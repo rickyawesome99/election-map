@@ -41,3 +41,4 @@ swdb,"Statewide Database, University of California, Berkeley (California's redis
 mggg,Metric Geometry and Gerrymandering Group state repositories,compiled,,2012 2014,https://github.com/mggg-states,,,precinct shapefiles with results joined
 tlc,Texas Legislative Council,compiled,TX,2012 2014,https://data.capitol.texas.gov,,,election data by voting district; the Council's own compilation
 press_report,Press reports of a count,press,,,,,,"a newspaper or broadcaster's report of a special election count, entered where no canvass is online; replaced when the certified figures are found"
+magnolia_reporter,"The Magnolia Reporter (Magnolia, Arkansas)",press,AR,2012,https://www.magnoliareporter.com,,,"unofficial county counts, used where no certified county figure was found"

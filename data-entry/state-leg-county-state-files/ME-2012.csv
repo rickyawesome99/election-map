@@ -1,0 +1,491 @@
+race_id,round,county_fips,candidate,slot,votes,source,estimated
+2012-ME-state_house-1,general,23003,Allen Michael Nadeau,R,2140,state_election_office,
+2012-ME-state_house-1,general,23003,John L. Martin,D,1863,state_election_office,
+2012-ME-state_house-10,general,23019,Debbi J. Perkins,R,1617,state_election_office,
+2012-ME-state_house-10,general,23019,Stephen S. Stanley,D,2336,state_election_office,
+2012-ME-state_house-100,general,23001,Colin Delaney Oneill,D,693,state_election_office,1
+2012-ME-state_house-100,general,23001,Roger A. Jackson,R,718,state_election_office,1
+2012-ME-state_house-100,general,23017,Colin Delaney Oneill,D,1063,state_election_office,1
+2012-ME-state_house-100,general,23017,Roger A. Jackson,R,1847,state_election_office,1
+2012-ME-state_house-101,general,23001,Christine B. Powers,D,469,state_election_office,1
+2012-ME-state_house-101,general,23001,Laurie A. Mondville,R,457,state_election_office,1
+2012-ME-state_house-101,general,23005,Christine B. Powers,D,2015,state_election_office,1
+2012-ME-state_house-101,general,23005,Laurie A. Mondville,R,1918,state_election_office,1
+2012-ME-state_house-102,general,23005,Michael A. Shaw,D,2301,state_election_office,
+2012-ME-state_house-102,general,23005,Michael Wakefield,O,573,state_election_office,
+2012-ME-state_house-102,general,23005,Todd R. Delaney,R,1546,state_election_office,
+2012-ME-state_house-103,general,23001,Leslie J. Stephenson,D,919,state_election_office,1
+2012-ME-state_house-103,general,23001,Michael D. McClellan,R,1005,state_election_office,1
+2012-ME-state_house-103,general,23005,Leslie J. Stephenson,D,1475,state_election_office,1
+2012-ME-state_house-103,general,23005,Michael D. McClellan,R,1710,state_election_office,1
+2012-ME-state_house-104,general,23001,Dale J. Crafts,R,3769,state_election_office,
+2012-ME-state_house-105,general,23001,Eleanor M. Espling,R,1438,state_election_office,1
+2012-ME-state_house-105,general,23001,Nichole Dawn Stevens,D,955,state_election_office,1
+2012-ME-state_house-105,general,23005,Eleanor M. Espling,R,1883,state_election_office,1
+2012-ME-state_house-105,general,23005,Nichole Dawn Stevens,D,1268,state_election_office,1
+2012-ME-state_house-106,general,23005,Jody M. James,R,1837,state_election_office,
+2012-ME-state_house-106,general,23005,Sara Gideon,D,3525,state_election_office,
+2012-ME-state_house-107,general,23005,Janice E. Cooper,D,3238,state_election_office,
+2012-ME-state_house-107,general,23005,Mark D. Hough,R,2146,state_election_office,
+2012-ME-state_house-108,general,23005,Joseph F. Kumiszcza,R,1999,state_election_office,
+2012-ME-state_house-108,general,23005,Stephen W. Moriarty,D,3994,state_election_office,
+2012-ME-state_house-109,general,23005,Anne P. Graham,D,2768,state_election_office,
+2012-ME-state_house-109,general,23005,Susan M. Austin,R,2734,state_election_office,
+2012-ME-state_house-11,general,23009,Beth Peloquin Turner,R,8,state_election_office,1
+2012-ME-state_house-11,general,23019,Beth Peloquin Turner,R,2160,state_election_office,1
+2012-ME-state_house-11,general,23029,Beth Peloquin Turner,R,1026,state_election_office,1
+2012-ME-state_house-110,general,23005,Ralph Johnston,D,2353,state_election_office,
+2012-ME-state_house-110,general,23005,Thomas M. Tyler,R,2675,state_election_office,
+2012-ME-state_house-111,general,23005,Jane P. Pringle,D,2559,state_election_office,
+2012-ME-state_house-111,general,23005,Stuart A. Pennels,R,2271,state_election_office,
+2012-ME-state_house-112,general,23005,John Logan Jones,R,2630,state_election_office,
+2012-ME-state_house-112,general,23005,Mary P. Nelson,D,3256,state_election_office,
+2012-ME-state_house-113,general,23005,Jeffrey W. Langholtz,R,1685,state_election_office,
+2012-ME-state_house-113,general,23005,Mark N. Dion,D,3503,state_election_office,
+2012-ME-state_house-114,general,23005,Eric V. Bleicken,R,1137,state_election_office,
+2012-ME-state_house-114,general,23005,Peter C. Stuckey,D,3649,state_election_office,
+2012-ME-state_house-115,general,23005,Erik C. Jorgensen,D,2867,state_election_office,
+2012-ME-state_house-115,general,23005,Seth Berner,O,1439,state_election_office,
+2012-ME-state_house-116,general,23005,Denise Patricia Harlow,D,3267,state_election_office,
+2012-ME-state_house-117,general,23005,Frederic A. Miller,R,1107,state_election_office,
+2012-ME-state_house-117,general,23005,Richard R. Farnsworth,D,3843,state_election_office,
+2012-ME-state_house-118,general,23005,Kevin Casey,R,658,state_election_office,
+2012-ME-state_house-118,general,23005,Matthew W. Moonen,D,2675,state_election_office,
+2012-ME-state_house-118,general,23005,Thomas Richard MacMillan,O,1260,state_election_office,
+2012-ME-state_house-119,general,23005,Benjamin M. Chipman,O,1904,state_election_office,
+2012-ME-state_house-119,general,23005,Gwendolyne Elissa Tuttle,R,320,state_election_office,
+2012-ME-state_house-119,general,23005,Herbert C. Adams,D,1287,state_election_office,
+2012-ME-state_house-12,general,23019,Aaron K. Gilman,D,1838,state_election_office,
+2012-ME-state_house-12,general,23019,Jeffery A. Gifford,R,2113,state_election_office,
+2012-ME-state_house-120,general,23005,Davian Jon Akers,R,658,state_election_office,
+2012-ME-state_house-120,general,23005,Diane Russellnatera,D,3008,state_election_office,
+2012-ME-state_house-120,general,23005,Justine A. Lynn,O,619,state_election_office,
+2012-ME-state_house-121,general,23005,Kimberly J. Monaghan-Derrig,D,3047,state_election_office,
+2012-ME-state_house-121,general,23005,Nancy E. Thompson,R,2336,state_election_office,
+2012-ME-state_house-122,general,23005,Christopher Kessler,O,1119,state_election_office,
+2012-ME-state_house-122,general,23005,Terry K. Morrison,D,3101,state_election_office,
+2012-ME-state_house-122,general,23005,Thomas George Sarbanis II,R,1009,state_election_office,
+2012-ME-state_house-123,general,23005,Kenneth Earl Myrick,R,1575,state_election_office,
+2012-ME-state_house-123,general,23005,Roger A. Bishop,O,939,state_election_office,
+2012-ME-state_house-123,general,23005,Scott M. Hamann,D,2726,state_election_office,
+2012-ME-state_house-124,general,23005,Bryan T. Kaenrath,D,2102,state_election_office,
+2012-ME-state_house-124,general,23005,Kevin J. Battle,R,1873,state_election_office,
+2012-ME-state_house-125,general,23005,Ann E. Peoples,D,2915,state_election_office,
+2012-ME-state_house-125,general,23005,Michael E. Lawson,R,1668,state_election_office,
+2012-ME-state_house-126,general,23005,Andrew M. Gattine,D,2437,state_election_office,
+2012-ME-state_house-126,general,23005,Matthew R. Maloney,R,1414,state_election_office,
+2012-ME-state_house-127,general,23005,Amy F. Volk,R,2728,state_election_office,
+2012-ME-state_house-127,general,23005,Paul Aranson,D,2716,state_election_office,
+2012-ME-state_house-128,general,23005,Heather W. Sirocki,R,3038,state_election_office,
+2012-ME-state_house-128,general,23005,Jeanmarie Caterina,D,2923,state_election_office,
+2012-ME-state_house-129,general,23005,Andrew J. McLean,D,3548,state_election_office,
+2012-ME-state_house-129,general,23005,Jane S. Knapp,R,2178,state_election_office,
+2012-ME-state_house-13,general,23019,Adam S. Kirkland,D,1429,state_election_office,
+2012-ME-state_house-13,general,23019,Anita Peavey Haskell,R,2623,state_election_office,
+2012-ME-state_house-130,general,23005,Linda F. Sanborn,D,1813,state_election_office,1
+2012-ME-state_house-130,general,23005,Matthew L. Mattingly,R,1224,state_election_office,1
+2012-ME-state_house-130,general,23031,Linda F. Sanborn,D,799,state_election_office,1
+2012-ME-state_house-130,general,23031,Matthew L. Mattingly,R,730,state_election_office,1
+2012-ME-state_house-131,general,23031,Donald G. Marean,R,2806,state_election_office,
+2012-ME-state_house-131,general,23031,Ronald E. Usher,D,2096,state_election_office,
+2012-ME-state_house-132,general,23031,Roxanne Victoria Frenette,D,2296,state_election_office,
+2012-ME-state_house-132,general,23031,Sharri K. MacDonald,R,2591,state_election_office,
+2012-ME-state_house-133,general,23031,Barry J. Hobbins,D,2702,state_election_office,
+2012-ME-state_house-133,general,23031,Demitroula Kouzounas,R,1741,state_election_office,
+2012-ME-state_house-134,general,23031,Justin Mark Chenette,D,3106,state_election_office,
+2012-ME-state_house-134,general,23031,Roland P. Wyman,R,2039,state_election_office,
+2012-ME-state_house-135,general,23031,Paulette G. Beaudoin,D,2588,state_election_office,
+2012-ME-state_house-135,general,23031,Perry V. Aberle,R,1474,state_election_office,
+2012-ME-state_house-136,general,23031,Lucille R. Rowe,R,760,state_election_office,
+2012-ME-state_house-136,general,23031,Megan M. Rochelo,D,1868,state_election_office,
+2012-ME-state_house-137,general,23031,Alan M. Casavant,D,2574,state_election_office,
+2012-ME-state_house-137,general,23031,William M. Guay,R,2559,state_election_office,
+2012-ME-state_house-138,general,23031,James J. Campbell Sr.,O,2842,state_election_office,
+2012-ME-state_house-138,general,23031,Judee Meyer,R,2267,state_election_office,
+2012-ME-state_house-139,general,23031,Aaron F. Libby,R,2572,state_election_office,
+2012-ME-state_house-139,general,23031,Joseph A. Wagner,D,2378,state_election_office,
+2012-ME-state_house-14,general,23019,Carol Lord Klitch,R,1351,state_election_office,
+2012-ME-state_house-14,general,23019,James Frederick Dill,D,2577,state_election_office,
+2012-ME-state_house-140,general,23031,Adam H. Spey,D,2112,state_election_office,
+2012-ME-state_house-140,general,23031,Wayne R. Parry,R,2964,state_election_office,
+2012-ME-state_house-141,general,23031,Edward Parker Legg,D,2679,state_election_office,
+2012-ME-state_house-141,general,23031,Paul Edward Bennett,R,2869,state_election_office,
+2012-ME-state_house-142,general,23031,Andrea M. Boland,D,3384,state_election_office,
+2012-ME-state_house-143,general,23031,Adam Jonathan Courtney,R,1449,state_election_office,
+2012-ME-state_house-143,general,23031,Annemarie Mastraccio,D,1728,state_election_office,
+2012-ME-state_house-144,general,23031,Daniel John Archambault,R,2351,state_election_office,
+2012-ME-state_house-144,general,23031,William F. Noon,D,2374,state_election_office,
+2012-ME-state_house-145,general,23031,Beth A. Oconnor,R,2267,state_election_office,
+2012-ME-state_house-145,general,23031,Joshua R. Plante,D,2410,state_election_office,
+2012-ME-state_house-146,general,23031,Burnell W. Bailey,R,1774,state_election_office,
+2012-ME-state_house-146,general,23031,David D. Burke,O,541,state_election_office,
+2012-ME-state_house-146,general,23031,Mark W. Eves,D,2839,state_election_office,
+2012-ME-state_house-147,general,23031,Caitlin MacIver,D,1590,state_election_office,
+2012-ME-state_house-147,general,23031,Kathleen D. Chase,R,3265,state_election_office,
+2012-ME-state_house-148,general,23031,Roberta B. Beavers,D,3180,state_election_office,
+2012-ME-state_house-148,general,23031,Sarah O. Lewin,R,2100,state_election_office,
+2012-ME-state_house-149,general,23031,Bradley S. Moulton,R,2586,state_election_office,
+2012-ME-state_house-149,general,23031,Paul D. McGowan,D,3082,state_election_office,
+2012-ME-state_house-15,general,23019,Adam Alden Goode,D,2465,state_election_office,
+2012-ME-state_house-15,general,23019,Samuel E. Canders,R,1155,state_election_office,
+2012-ME-state_house-150,general,23031,Ronald J. McAllister,D,2453,state_election_office,
+2012-ME-state_house-150,general,23031,Windol C. Weaver,R,2657,state_election_office,
+2012-ME-state_house-151,general,23031,Deane Rykerson,D,2274,state_election_office,
+2012-ME-state_house-151,general,23031,Gail P. Lemont,R,2064,state_election_office,
+2012-ME-state_house-16,general,23019,Douglas K. Damon,R,1293,state_election_office,
+2012-ME-state_house-16,general,23019,John C. Schneck,D,1884,state_election_office,
+2012-ME-state_house-17,general,23019,Mary A. Budd,R,1913,state_election_office,
+2012-ME-state_house-17,general,23019,Victoria P. Kornfield,D,2306,state_election_office,
+2012-ME-state_house-18,general,23019,Aaron M. Frey,D,2568,state_election_office,
+2012-ME-state_house-18,general,23019,James W. Parker,R,1890,state_election_office,
+2012-ME-state_house-19,general,23019,Adam Warren Littlefield,R,1334,state_election_office,
+2012-ME-state_house-19,general,23019,Ryan D. Tipping-Spitz,D,3154,state_election_office,
+2012-ME-state_house-2,general,23003,Charles Kenneth Theriault,D,2506,state_election_office,
+2012-ME-state_house-2,general,23003,Jonathan James Roy,R,1674,state_election_office,
+2012-ME-state_house-20,general,23009,Benjamin Marriner Pratt,D,507,state_election_office,1
+2012-ME-state_house-20,general,23009,David D. Johnson,R,477,state_election_office,1
+2012-ME-state_house-20,general,23019,Benjamin Marriner Pratt,D,1903,state_election_office,1
+2012-ME-state_house-20,general,23019,David D. Johnson,R,2481,state_election_office,1
+2012-ME-state_house-21,general,23019,Arthur C. Verow,D,2572,state_election_office,
+2012-ME-state_house-21,general,23019,William T. Rogers Jr.,R,2152,state_election_office,
+2012-ME-state_house-22,general,23019,David Allen Slagger,O,1299,state_election_office,
+2012-ME-state_house-22,general,23019,Stacey Kay Guerin,R,3653,state_election_office,
+2012-ME-state_house-23,general,23019,Richard A. Thomas,D,2089,state_election_office,
+2012-ME-state_house-23,general,23019,Roger E. Reed,R,3426,state_election_office,
+2012-ME-state_house-24,general,23019,David B. Pearson,D,1237,state_election_office,1
+2012-ME-state_house-24,general,23019,Raymond A. Wallace,R,1568,state_election_office,1
+2012-ME-state_house-24,general,23025,David B. Pearson,D,468,state_election_office,1
+2012-ME-state_house-24,general,23025,Raymond A. Wallace,R,548,state_election_office,1
+2012-ME-state_house-25,general,23019,Frederick H. Austin,D,1084,state_election_office,
+2012-ME-state_house-25,general,23019,Kenneth Wade Fredette,R,3342,state_election_office,
+2012-ME-state_house-26,general,23021,Paul T. Davis Sr.,R,3534,state_election_office,
+2012-ME-state_house-27,general,23021,Harold Burgess Dowse,D,1436,state_election_office,1
+2012-ME-state_house-27,general,23021,Peter B. Johnson,R,2941,state_election_office,1
+2012-ME-state_house-27,general,23025,Harold Burgess Dowse,D,124,state_election_office,1
+2012-ME-state_house-27,general,23025,Peter B. Johnson,R,137,state_election_office,1
+2012-ME-state_house-28,general,23025,Daniel S. Swain,D,1659,state_election_office,
+2012-ME-state_house-28,general,23025,Dean A. Cray,R,2826,state_election_office,
+2012-ME-state_house-29,general,23011,Robert G. Engelhardt Sr.,R,726,state_election_office,1
+2012-ME-state_house-29,general,23011,Stanley Byron Short Jr.,D,812,state_election_office,1
+2012-ME-state_house-29,general,23025,Robert G. Engelhardt Sr.,R,1118,state_election_office,1
+2012-ME-state_house-29,general,23025,Stanley Byron Short Jr.,D,1043,state_election_office,1
+2012-ME-state_house-3,general,23003,Bernard L. A. Ayotte,R,2025,state_election_office,
+2012-ME-state_house-3,general,23003,Gail C. Maynard,D,1330,state_election_office,
+2012-ME-state_house-30,general,23009,Dennis L. Mahar,D,524,state_election_office,1
+2012-ME-state_house-30,general,23009,Lawrence E. Lockman,R,900,state_election_office,1
+2012-ME-state_house-30,general,23029,Dennis L. Mahar,D,1558,state_election_office,1
+2012-ME-state_house-30,general,23029,Lawrence E. Lockman,R,1288,state_election_office,1
+2012-ME-state_house-31,general,23029,Harold R. Clark Jr.,D,1324,state_election_office,
+2012-ME-state_house-31,general,23029,Joyce A. Maker,R,2156,state_election_office,
+2012-ME-state_house-32,general,23029,Katherine Cassidy,D,2129,state_election_office,
+2012-ME-state_house-32,general,23029,Michael Radeka,R,1515,state_election_office,
+2012-ME-state_house-33,general,23029,Lawrence Finnegan,D,1670,state_election_office,
+2012-ME-state_house-33,general,23029,Peter Doak,R,2299,state_election_office,
+2012-ME-state_house-34,general,23009,Arthur M. Morison,O,568,state_election_office,
+2012-ME-state_house-34,general,23009,Richard S. Malaby,R,3224,state_election_office,
+2012-ME-state_house-35,general,23009,Brian L. Hubbell,D,2821,state_election_office,
+2012-ME-state_house-35,general,23009,Paul A. Paradis,R,2078,state_election_office,
+2012-ME-state_house-36,general,23009,Kim Strauss,R,1458,state_election_office,1
+2012-ME-state_house-36,general,23009,Walter A. Kumiega III,D,2506,state_election_office,1
+2012-ME-state_house-36,general,23013,Kim Strauss,R,258,state_election_office,1
+2012-ME-state_house-36,general,23013,Walter A. Kumiega III,D,700,state_election_office,1
+2012-ME-state_house-37,general,23009,Ralph Chapman,D,2958,state_election_office,
+2012-ME-state_house-37,general,23009,Sherman Hutchins,R,2349,state_election_office,
+2012-ME-state_house-38,general,23009,Louis Joseph Luchini,D,3118,state_election_office,
+2012-ME-state_house-38,general,23009,Matthew J. Foster,R,1954,state_election_office,
+2012-ME-state_house-39,general,23019,Brian M. Duprey,R,3046,state_election_office,
+2012-ME-state_house-39,general,23019,Kelly H. Bickmore,O,2374,state_election_office,
+2012-ME-state_house-4,general,23003,Carol A. McElwee,R,1367,state_election_office,
+2012-ME-state_house-4,general,23003,David Allen Martin,D,976,state_election_office,
+2012-ME-state_house-4,general,23003,R. Mark Goughan,O,1318,state_election_office,
+2012-ME-state_house-40,general,23009,Richard H. Campbell,R,1035,state_election_office,1
+2012-ME-state_house-40,general,23009,Sharon A. Dunbar,D,1370,state_election_office,1
+2012-ME-state_house-40,general,23019,Richard H. Campbell,R,1404,state_election_office,1
+2012-ME-state_house-40,general,23019,Sharon A. Dunbar,D,747,state_election_office,1
+2012-ME-state_house-41,general,23009,James S. Gillway,R,638,state_election_office,1
+2012-ME-state_house-41,general,23009,Meredith Ares,D,879,state_election_office,1
+2012-ME-state_house-41,general,23027,James S. Gillway,R,1752,state_election_office,1
+2012-ME-state_house-41,general,23027,Meredith Ares,D,1407,state_election_office,1
+2012-ME-state_house-42,general,23027,Joseph E. Brooks,O,2126,state_election_office,
+2012-ME-state_house-42,general,23027,Leo L. Lachance,R,2064,state_election_office,
+2012-ME-state_house-43,general,23027,Donna M. Hopkins,R,1811,state_election_office,
+2012-ME-state_house-43,general,23027,Erin D. Herbig,D,3177,state_election_office,
+2012-ME-state_house-44,general,23013,Jethro D. Pease,R,842,state_election_office,1
+2012-ME-state_house-44,general,23013,Lloyd S. Chase,D,810,state_election_office,1
+2012-ME-state_house-44,general,23027,Jethro D. Pease,R,1776,state_election_office,1
+2012-ME-state_house-44,general,23027,Lloyd S. Chase,D,1698,state_election_office,1
+2012-ME-state_house-45,general,23027,Brian L. Jones,D,2253,state_election_office,
+2012-ME-state_house-45,general,23027,R. Ryan Harmon,R,2222,state_election_office,
+2012-ME-state_house-46,general,23013,Carole A. Gartley,R,1985,state_election_office,
+2012-ME-state_house-46,general,23013,Joan W. Welsh,D,3212,state_election_office,
+2012-ME-state_house-47,general,23013,Elizabeth E. Dickerson,D,2590,state_election_office,
+2012-ME-state_house-47,general,23013,Gordon P. Mank Jr.,R,1045,state_election_office,
+2012-ME-state_house-48,general,23013,Charles B. Kruger,D,2384,state_election_office,
+2012-ME-state_house-48,general,23013,Michael D. Collins,R,1775,state_election_office,
+2012-ME-state_house-49,general,23013,Jeffrey Evangelos,O,2584,state_election_office,
+2012-ME-state_house-49,general,23013,Robert E. Carter Jr.,R,2092,state_election_office,
+2012-ME-state_house-5,general,23003,Michael J. Willette,R,1821,state_election_office,
+2012-ME-state_house-5,general,23003,Robert J. Saucier,D,1933,state_election_office,
+2012-ME-state_house-50,general,23015,Ellen A. Winchenbach,R,2513,state_election_office,
+2012-ME-state_house-50,general,23015,Joel Alan Pitcher,D,2056,state_election_office,
+2012-ME-state_house-51,general,23015,Alan E. Pinkham,R,2770,state_election_office,
+2012-ME-state_house-51,general,23015,Michael Gilbert Devin,D,2861,state_election_office,
+2012-ME-state_house-52,general,23011,Deborah J. Sanderson,R,770,state_election_office,1
+2012-ME-state_house-52,general,23011,Elizabeth S. Miller,D,554,state_election_office,1
+2012-ME-state_house-52,general,23013,Deborah J. Sanderson,R,415,state_election_office,1
+2012-ME-state_house-52,general,23013,Elizabeth S. Miller,D,419,state_election_office,1
+2012-ME-state_house-52,general,23015,Deborah J. Sanderson,R,1158,state_election_office,1
+2012-ME-state_house-52,general,23015,Elizabeth S. Miller,D,1230,state_election_office,1
+2012-ME-state_house-53,general,23011,Raymond A. Soule,R,529,state_election_office,1
+2012-ME-state_house-53,general,23011,Timothy I. Marks,D,1038,state_election_office,1
+2012-ME-state_house-53,general,23015,Raymond A. Soule,R,1862,state_election_office,1
+2012-ME-state_house-53,general,23015,Timothy I. Marks,D,1551,state_election_office,1
+2012-ME-state_house-54,general,23011,Catherine M. Nadeau,D,2248,state_election_office,
+2012-ME-state_house-54,general,23011,Susan E. Morissette,R,2196,state_election_office,
+2012-ME-state_house-55,general,23011,Amy E. Sylvester,D,1787,state_election_office,
+2012-ME-state_house-55,general,23011,H. David Cotta,R,2610,state_election_office,
+2012-ME-state_house-56,general,23011,Corey Scott Wilson,R,2084,state_election_office,
+2012-ME-state_house-56,general,23011,Doreen L. Sheive,D,1884,state_election_office,
+2012-ME-state_house-57,general,23011,Matthew G. Pouliot,R,1895,state_election_office,
+2012-ME-state_house-57,general,23011,Patsy Garside Crockett,D,1766,state_election_office,
+2012-ME-state_house-58,general,23011,Karen D. Foster,R,2072,state_election_office,
+2012-ME-state_house-58,general,23011,Lori Fowle,D,2528,state_election_office,
+2012-ME-state_house-59,general,23011,Gay M. Grant,D,2095,state_election_office,
+2012-ME-state_house-59,general,23011,Shirley W. Hanley,R,1736,state_election_office,
+2012-ME-state_house-6,general,23003,Darrell A. Adams,D,1550,state_election_office,
+2012-ME-state_house-6,general,23003,Tyler Clark,R,2307,state_election_office,
+2012-ME-state_house-60,general,23023,Andrew T. Mason,D,3075,state_election_office,
+2012-ME-state_house-60,general,23023,Jean A. Wolkens,R,1947,state_election_office,
+2012-ME-state_house-61,general,23015,Stephanie Hawke,R,2050,state_election_office,1
+2012-ME-state_house-61,general,23015,W. Bruce MacDonald,D,2266,state_election_office,1
+2012-ME-state_house-61,general,23023,Stephanie Hawke,R,341,state_election_office,1
+2012-ME-state_house-61,general,23023,W. Bruce MacDonald,D,679,state_election_office,1
+2012-ME-state_house-62,general,23023,Jennifer Dechant,D,2478,state_election_office,
+2012-ME-state_house-62,general,23023,Kyle Charles Rogers,R,1488,state_election_office,
+2012-ME-state_house-63,general,23005,Charles R. Priest,D,3246,state_election_office,
+2012-ME-state_house-63,general,23005,John J. Bouchard,R,1480,state_election_office,
+2012-ME-state_house-64,general,23005,Jeremy G. Saxton,D,2081,state_election_office,1
+2012-ME-state_house-64,general,23005,Kimberly Nichols Olsen,R,1239,state_election_office,1
+2012-ME-state_house-64,general,23023,Jeremy G. Saxton,D,899,state_election_office,1
+2012-ME-state_house-64,general,23023,Kimberly Nichols Olsen,R,1314,state_election_office,1
+2012-ME-state_house-65,general,23005,Jason K. Warnke,R,744,state_election_office,1
+2012-ME-state_house-65,general,23005,Peter S. Kent,D,1157,state_election_office,1
+2012-ME-state_house-65,general,23023,Jason K. Warnke,R,1152,state_election_office,1
+2012-ME-state_house-65,general,23023,Peter S. Kent,D,1840,state_election_office,1
+2012-ME-state_house-66,general,23005,Grant Alden Connors,R,1019,state_election_office,
+2012-ME-state_house-66,general,23005,K. Frederick Horch,O,1519,state_election_office,
+2012-ME-state_house-66,general,23005,Matthea Elisabeth Daughtry,D,2135,state_election_office,
+2012-ME-state_house-67,general,23023,Corey Nelson Troup,R,1827,state_election_office,
+2012-ME-state_house-67,general,23023,Seth A. Berry,D,3239,state_election_office,
+2012-ME-state_house-68,general,23001,Bettyann W. Sheats,D,2020,state_election_office,
+2012-ME-state_house-68,general,23001,Michael Gary Beaulieu,R,2674,state_election_office,
+2012-ME-state_house-69,general,23001,Brian D. Bolduc,D,1807,state_election_office,
+2012-ME-state_house-69,general,23001,Dennis E. Graise,R,1065,state_election_office,
+2012-ME-state_house-7,general,23003,Alexander Reginald Willette,R,2005,state_election_office,
+2012-ME-state_house-7,general,23003,Troy A. Haines,D,1824,state_election_office,
+2012-ME-state_house-70,general,23001,Bruce A. Bickford,R,2264,state_election_office,
+2012-ME-state_house-70,general,23001,R. Wayne Werts,D,2268,state_election_office,
+2012-ME-state_house-71,general,23001,Michel A. Lajoie,D,3669,state_election_office,
+2012-ME-state_house-72,general,23001,Michael E. Carey,D,1528,state_election_office,
+2012-ME-state_house-72,general,23001,Michael J. Marcotte,R,920,state_election_office,
+2012-ME-state_house-73,general,23001,Larry J. Poulin,R,1223,state_election_office,
+2012-ME-state_house-73,general,23001,Nathan L. Libby,D,2241,state_election_office,
+2012-ME-state_house-74,general,23001,Margaret R. Rotundo,D,2593,state_election_office,
+2012-ME-state_house-74,general,23001,Timothy John Lajoie,R,1441,state_election_office,
+2012-ME-state_house-75,general,23001,Katherine E. Versluis,D,1839,state_election_office,
+2012-ME-state_house-75,general,23001,Stephen J. Wood,R,2836,state_election_office,
+2012-ME-state_house-76,general,23011,Henry E. Murphy Beck,D,2304,state_election_office,
+2012-ME-state_house-76,general,23011,Mark Andre,R,1268,state_election_office,
+2012-ME-state_house-77,general,23011,Richard Perry,R,1209,state_election_office,
+2012-ME-state_house-77,general,23011,Thomas R. W. Longstaff,D,2511,state_election_office,
+2012-ME-state_house-78,general,23011,Harry Hayes,D,1849,state_election_office,
+2012-ME-state_house-78,general,23011,Robert W. Nutting,R,2898,state_election_office,
+2012-ME-state_house-79,general,23011,Sharon Treat,D,2758,state_election_office,
+2012-ME-state_house-79,general,23011,William G. Guerrette III,R,2349,state_election_office,
+2012-ME-state_house-8,general,23003,Joyce A. Fitzpatrick,R,2308,state_election_office,
+2012-ME-state_house-8,general,23003,Michael L. Jenkins,D,991,state_election_office,
+2012-ME-state_house-80,general,23001,Melvin Newendyke,R,445,state_election_office,1
+2012-ME-state_house-80,general,23001,Rachel Lynne Sukeforth,D,355,state_election_office,1
+2012-ME-state_house-80,general,23011,Melvin Newendyke,R,2014,state_election_office,1
+2012-ME-state_house-80,general,23011,Rachel Lynne Sukeforth,D,2100,state_election_office,1
+2012-ME-state_house-81,general,23001,L. Gary Knight,R,2027,state_election_office,1
+2012-ME-state_house-81,general,23001,Maurice C. Castonguay,D,1675,state_election_office,1
+2012-ME-state_house-81,general,23011,L. Gary Knight,R,361,state_election_office,1
+2012-ME-state_house-81,general,23011,Maurice C. Castonguay,D,362,state_election_office,1
+2012-ME-state_house-82,general,23011,Craig V. Hickman,D,2931,state_election_office,
+2012-ME-state_house-82,general,23011,Scott L. Davis,R,2060,state_election_office,
+2012-ME-state_house-83,general,23011,Dennis L. Keschl,R,2972,state_election_office,
+2012-ME-state_house-83,general,23011,Pamela J. Boivin,D,2380,state_election_office,
+2012-ME-state_house-84,general,23011,John J. Picchiotti,R,255,state_election_office,1
+2012-ME-state_house-84,general,23011,Karen Kusiak,D,304,state_election_office,1
+2012-ME-state_house-84,general,23025,John J. Picchiotti,R,1722,state_election_office,1
+2012-ME-state_house-84,general,23025,Karen Kusiak,D,1948,state_election_office,1
+2012-ME-state_house-85,general,23025,Donald L. Skillings,R,1423,state_election_office,
+2012-ME-state_house-85,general,23025,Jeffrey M. McCabe,D,2469,state_election_office,
+2012-ME-state_house-86,general,23025,Ann E. Dorney,D,2239,state_election_office,
+2012-ME-state_house-86,general,23025,Edward Russell Goff IV,R,1947,state_election_office,
+2012-ME-state_house-87,general,23007,Clinton W. Brooks,R,1612,state_election_office,1
+2012-ME-state_house-87,general,23007,Paul E. Gilbert,D,2385,state_election_office,1
+2012-ME-state_house-87,general,23025,Clinton W. Brooks,R,211,state_election_office,1
+2012-ME-state_house-87,general,23025,Paul E. Gilbert,D,448,state_election_office,1
+2012-ME-state_house-88,general,23007,Colby James Seams,D,211,state_election_office,1
+2012-ME-state_house-88,general,23007,Larry Charles Dunphy,R,283,state_election_office,1
+2012-ME-state_house-88,general,23021,Colby James Seams,D,70,state_election_office,1
+2012-ME-state_house-88,general,23021,Larry Charles Dunphy,R,39,state_election_office,1
+2012-ME-state_house-88,general,23025,Colby James Seams,D,1247,state_election_office,1
+2012-ME-state_house-88,general,23025,Larry Charles Dunphy,R,2466,state_election_office,1
+2012-ME-state_house-89,general,23007,Keith A. Welch,D,1854,state_election_office,
+2012-ME-state_house-89,general,23007,Lance E. Harvell,R,2368,state_election_office,
+2012-ME-state_house-9,general,23003,Patrick E. Hunt,D,1340,state_election_office,1
+2012-ME-state_house-9,general,23003,Ricky D. Long,R,1907,state_election_office,1
+2012-ME-state_house-9,general,23019,Patrick E. Hunt,D,300,state_election_office,1
+2012-ME-state_house-9,general,23019,Ricky D. Long,R,572,state_election_office,1
+2012-ME-state_house-90,general,23007,Richard M. Stovall,D,1401,state_election_office,
+2012-ME-state_house-90,general,23007,Russell J. Black,R,3066,state_election_office,
+2012-ME-state_house-91,general,23007,Jarrod S. Crockett,R,1023,state_election_office,1
+2012-ME-state_house-91,general,23007,Michael K. Broderick,D,733,state_election_office,1
+2012-ME-state_house-91,general,23017,Jarrod S. Crockett,R,2066,state_election_office,1
+2012-ME-state_house-91,general,23017,Michael K. Broderick,D,1214,state_election_office,1
+2012-ME-state_house-92,general,23007,Matthew J. Peterson,D,207,state_election_office,1
+2012-ME-state_house-92,general,23007,Thomas H. Skolfield,R,368,state_election_office,1
+2012-ME-state_house-92,general,23017,Matthew J. Peterson,D,2739,state_election_office,1
+2012-ME-state_house-92,general,23017,Thomas H. Skolfield,R,730,state_election_office,1
+2012-ME-state_house-93,general,23007,Lisa M. Keim,R,149,state_election_office,1
+2012-ME-state_house-93,general,23007,Sheryl J. Briggs,D,95,state_election_office,1
+2012-ME-state_house-93,general,23017,Lisa M. Keim,R,1894,state_election_office,1
+2012-ME-state_house-93,general,23017,Sheryl J. Briggs,D,2045,state_election_office,1
+2012-ME-state_house-94,general,23017,Teresea M. Hayes,D,2338,state_election_office,
+2012-ME-state_house-94,general,23017,Timothy G. Turner,R,2296,state_election_office,
+2012-ME-state_house-95,general,23017,Mary Lou Saintjohn,D,2170,state_election_office,
+2012-ME-state_house-95,general,23017,Tom J. Winsor,R,2336,state_election_office,
+2012-ME-state_house-96,general,23001,Jeffrey L. Timberlake,R,2364,state_election_office,1
+2012-ME-state_house-96,general,23001,Lawrence G. Sirois,D,2200,state_election_office,1
+2012-ME-state_house-96,general,23017,Jeffrey L. Timberlake,R,300,state_election_office,1
+2012-ME-state_house-96,general,23017,Lawrence G. Sirois,D,376,state_election_office,1
+2012-ME-state_house-97,general,23017,George G. Cunningham,R,1831,state_election_office,1
+2012-ME-state_house-97,general,23017,Helen Rankin,D,1988,state_election_office,1
+2012-ME-state_house-97,general,23031,George G. Cunningham,R,332,state_election_office,1
+2012-ME-state_house-97,general,23031,Helen Rankin,D,496,state_election_office,1
+2012-ME-state_house-98,general,23005,Lisa Renee Villa,D,2244,state_election_office,1
+2012-ME-state_house-98,general,23005,Roxanna R. Hagerman,R,1862,state_election_office,1
+2012-ME-state_house-98,general,23017,Lisa Renee Villa,D,567,state_election_office,1
+2012-ME-state_house-98,general,23017,Roxanna R. Hagerman,R,458,state_election_office,1
+2012-ME-state_house-99,general,23005,Elihu J. A. Upham,O,296,state_election_office,1
+2012-ME-state_house-99,general,23005,Jonathan Lee Kinney,R,782,state_election_office,1
+2012-ME-state_house-99,general,23005,Lee F. Goldsberry,D,596,state_election_office,1
+2012-ME-state_house-99,general,23017,Elihu J. A. Upham,O,195,state_election_office,1
+2012-ME-state_house-99,general,23017,Jonathan Lee Kinney,R,269,state_election_office,1
+2012-ME-state_house-99,general,23017,Lee F. Goldsberry,D,171,state_election_office,1
+2012-ME-state_house-99,general,23031,Elihu J. A. Upham,O,217,state_election_office,1
+2012-ME-state_house-99,general,23031,Jonathan Lee Kinney,R,1357,state_election_office,1
+2012-ME-state_house-99,general,23031,Lee F. Goldsberry,D,886,state_election_office,1
+2012-ME-state_senate-1,general,23031,Arthur Kyricos,R,8066,state_election_office,
+2012-ME-state_senate-1,general,23031,Dawn Hill,D,13592,state_election_office,
+2012-ME-state_senate-10,general,23005,Ralph J. Dean,R,6573,state_election_office,
+2012-ME-state_senate-10,general,23005,Stanley J. Gerzofsky,D,13636,state_election_office,
+2012-ME-state_senate-11,general,23005,Christopher M. Tyll,R,11687,state_election_office,
+2012-ME-state_senate-11,general,23005,Richard Woodbury,O,13117,state_election_office,
+2012-ME-state_senate-12,general,23005,Gary E. Plummer,R,10885,state_election_office,1
+2012-ME-state_senate-12,general,23005,Martin S. Shuer,O,6889,state_election_office,1
+2012-ME-state_senate-12,general,23031,Gary E. Plummer,R,1219,state_election_office,1
+2012-ME-state_senate-12,general,23031,Martin S. Shuer,O,969,state_election_office,1
+2012-ME-state_senate-13,general,23005,Dennise Dullea Whitley,D,3569,state_election_office,1
+2012-ME-state_senate-13,general,23005,James M. Hamper,R,3927,state_election_office,1
+2012-ME-state_senate-13,general,23017,Dennise Dullea Whitley,D,5351,state_election_office,1
+2012-ME-state_senate-13,general,23017,James M. Hamper,R,6402,state_election_office,1
+2012-ME-state_senate-14,general,23007,C. Harvey Calden,R,1241,state_election_office,1
+2012-ME-state_senate-14,general,23007,John L. Patrick,D,1175,state_election_office,1
+2012-ME-state_senate-14,general,23007,Leonard P. Greaney,O,80,state_election_office,1
+2012-ME-state_senate-14,general,23017,C. Harvey Calden,R,4321,state_election_office,1
+2012-ME-state_senate-14,general,23017,John L. Patrick,D,9354,state_election_office,1
+2012-ME-state_senate-14,general,23017,Leonard P. Greaney,O,2362,state_election_office,1
+2012-ME-state_senate-15,general,23001,John J. Cleveland,D,8999,state_election_office,1
+2012-ME-state_senate-15,general,23001,Lois A. Snowemello,R,7232,state_election_office,1
+2012-ME-state_senate-15,general,23005,John J. Cleveland,D,1342,state_election_office,1
+2012-ME-state_senate-15,general,23005,Lois A. Snowemello,R,1750,state_election_office,1
+2012-ME-state_senate-16,general,23001,Margaret M. Craven,D,10208,state_election_office,
+2012-ME-state_senate-16,general,23001,Robert Arthur Reed,R,4933,state_election_office,
+2012-ME-state_senate-17,general,23001,Colleen J. Quint,D,9790,state_election_office,
+2012-ME-state_senate-17,general,23001,Garrett Paul Mason,R,9818,state_election_office,
+2012-ME-state_senate-18,general,23007,Joanne F. Dunlap,D,4452,state_election_office,1
+2012-ME-state_senate-18,general,23007,Thomas B. Saviello,R,8853,state_election_office,1
+2012-ME-state_senate-18,general,23011,Joanne F. Dunlap,D,3003,state_election_office,1
+2012-ME-state_senate-18,general,23011,Thomas B. Saviello,R,3405,state_election_office,1
+2012-ME-state_senate-18,general,23025,Joanne F. Dunlap,D,389,state_election_office,1
+2012-ME-state_senate-18,general,23025,Thomas B. Saviello,R,465,state_election_office,1
+2012-ME-state_senate-19,general,23015,Jeffrey K. Pierce,R,491,state_election_office,1
+2012-ME-state_senate-19,general,23015,Seth A. Goodall,D,491,state_election_office,1
+2012-ME-state_senate-19,general,23023,Jeffrey K. Pierce,R,7132,state_election_office,1
+2012-ME-state_senate-19,general,23023,Seth A. Goodall,D,12954,state_election_office,1
+2012-ME-state_senate-2,general,23031,Richard J. Burns,O,4736,state_election_office,
+2012-ME-state_senate-2,general,23031,Ronald F. Collins,R,9301,state_election_office,
+2012-ME-state_senate-2,general,23031,Thomas J. Wright,D,6377,state_election_office,
+2012-ME-state_senate-20,general,23011,Christopher K. Johnson,D,635,state_election_office,1
+2012-ME-state_senate-20,general,23011,Leslie T. Fossel,R,590,state_election_office,1
+2012-ME-state_senate-20,general,23013,Christopher K. Johnson,D,734,state_election_office,1
+2012-ME-state_senate-20,general,23013,Leslie T. Fossel,R,710,state_election_office,1
+2012-ME-state_senate-20,general,23015,Christopher K. Johnson,D,9574,state_election_office,1
+2012-ME-state_senate-20,general,23015,Leslie T. Fossel,R,9472,state_election_office,1
+2012-ME-state_senate-21,general,23011,David W. Bustin,D,10031,state_election_office,
+2012-ME-state_senate-21,general,23011,Patrick S. Flood,R,10309,state_election_office,
+2012-ME-state_senate-22,general,23013,Christopher W. Rector,R,9142,state_election_office,
+2012-ME-state_senate-22,general,23013,Edward J. Mazurek,D,10535,state_election_office,
+2012-ME-state_senate-23,general,23027,Glenn Chip Curry,D,9306,state_election_office,
+2012-ME-state_senate-23,general,23027,Michael D. Thibodeau,R,10747,state_election_office,
+2012-ME-state_senate-24,general,23011,Penny A. Plourde,D,6973,state_election_office,
+2012-ME-state_senate-24,general,23011,Roger J. Katz,R,11504,state_election_office,
+2012-ME-state_senate-25,general,23011,Colleen M. Lachowicz,D,7844,state_election_office,1
+2012-ME-state_senate-25,general,23011,Thomas H. Martin Jr.,R,6602,state_election_office,1
+2012-ME-state_senate-25,general,23025,Colleen M. Lachowicz,D,868,state_election_office,1
+2012-ME-state_senate-25,general,23025,Thomas H. Martin Jr.,R,1171,state_election_office,1
+2012-ME-state_senate-26,general,23025,David W. Schwanke,D,6869,state_election_office,
+2012-ME-state_senate-26,general,23025,Rodney L. Whittemore,R,9756,state_election_office,
+2012-ME-state_senate-27,general,23019,Douglas A. Thomas,R,1648,state_election_office,1
+2012-ME-state_senate-27,general,23019,Herbert E. Clark,D,3660,state_election_office,1
+2012-ME-state_senate-27,general,23021,Douglas A. Thomas,R,5255,state_election_office,1
+2012-ME-state_senate-27,general,23021,Herbert E. Clark,D,3334,state_election_office,1
+2012-ME-state_senate-27,general,23025,Douglas A. Thomas,R,2578,state_election_office,1
+2012-ME-state_senate-27,general,23025,Herbert E. Clark,D,1067,state_election_office,1
+2012-ME-state_senate-28,general,23009,Brian D. Langley,R,10946,state_election_office,1
+2012-ME-state_senate-28,general,23009,David Allen White,D,10458,state_election_office,1
+2012-ME-state_senate-28,general,23013,Brian D. Langley,R,7,state_election_office,1
+2012-ME-state_senate-28,general,23013,David Allen White,D,42,state_election_office,1
+2012-ME-state_senate-29,general,23009,Anne C. Perry,D,385,state_election_office,1
+2012-ME-state_senate-29,general,23009,David C. Burns,R,604,state_election_office,1
+2012-ME-state_senate-29,general,23009,F. James Whalen,O,144,state_election_office,1
+2012-ME-state_senate-29,general,23019,Anne C. Perry,D,85,state_election_office,1
+2012-ME-state_senate-29,general,23019,David C. Burns,R,109,state_election_office,1
+2012-ME-state_senate-29,general,23019,F. James Whalen,O,30,state_election_office,1
+2012-ME-state_senate-29,general,23029,Anne C. Perry,D,5792,state_election_office,1
+2012-ME-state_senate-29,general,23029,David C. Burns,R,6445,state_election_office,1
+2012-ME-state_senate-29,general,23029,F. James Whalen,O,3008,state_election_office,1
+2012-ME-state_senate-3,general,23031,Bradford J. Littlefield,R,6801,state_election_office,
+2012-ME-state_senate-3,general,23031,John L. Tuttle Jr.,D,11070,state_election_office,
+2012-ME-state_senate-30,general,23019,Emily Ann Cain,D,11021,state_election_office,
+2012-ME-state_senate-30,general,23019,Roderick A. Hathaway,R,6537,state_election_office,
+2012-ME-state_senate-31,general,23009,Edward M. Youngblood,R,3023,state_election_office,1
+2012-ME-state_senate-31,general,23009,Emery A. Deabay,D,3927,state_election_office,1
+2012-ME-state_senate-31,general,23019,Edward M. Youngblood,R,8062,state_election_office,1
+2012-ME-state_senate-31,general,23019,Emery A. Deabay,D,4829,state_election_office,1
+2012-ME-state_senate-32,general,23019,Geoffrey M. Gratwick,D,8793,state_election_office,
+2012-ME-state_senate-32,general,23019,Nichi S. Farnham,R,8295,state_election_office,
+2012-ME-state_senate-33,general,23019,Andre E. Cushing III,R,11985,state_election_office,
+2012-ME-state_senate-33,general,23019,Sherman G. Leighton Jr.,D,7705,state_election_office,
+2012-ME-state_senate-34,general,23003,Daniel Antonio Levesque,D,6104,state_election_office,1
+2012-ME-state_senate-34,general,23003,Roger L. Sherman,R,9946,state_election_office,1
+2012-ME-state_senate-34,general,23019,Daniel Antonio Levesque,D,2,state_election_office,1
+2012-ME-state_senate-34,general,23019,Roger L. Sherman,R,1,state_election_office,1
+2012-ME-state_senate-35,general,23003,Peter Edgecomb,R,8016,state_election_office,
+2012-ME-state_senate-35,general,23003,Troy Dale Jackson,D,8521,state_election_office,
+2012-ME-state_senate-4,general,23031,David E. Dutremble,D,10062,state_election_office,
+2012-ME-state_senate-4,general,23031,James W. Booth,O,8749,state_election_office,
+2012-ME-state_senate-5,general,23031,Linda M. Valentino,D,12275,state_election_office,
+2012-ME-state_senate-5,general,23031,Timothy Norman Sevigny,R,8115,state_election_office,
+2012-ME-state_senate-6,general,23005,James A. Boyle,D,11879,state_election_office,
+2012-ME-state_senate-6,general,23005,Ruth A. Summers,R,9525,state_election_office,
+2012-ME-state_senate-7,general,23005,Michael Darren Wallace,R,7788,state_election_office,
+2012-ME-state_senate-7,general,23005,Rebecca J. Millett,D,13950,state_election_office,
+2012-ME-state_senate-8,general,23005,Asher Daniel Platts,O,5185,state_election_office,
+2012-ME-state_senate-8,general,23005,Justin L. Alfond,D,12672,state_election_office,
+2012-ME-state_senate-9,general,23005,Anne M. Haskell,D,14186,state_election_office,
+2012-ME-state_senate-9,general,23005,Kirsten Virginia Martin,R,5352,state_election_office,

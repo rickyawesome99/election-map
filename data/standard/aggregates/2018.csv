@@ -179,7 +179,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2018,CT,senate,D,825579,1,1,1
 2018,CT,senate,R,545717,0,1,1
 2018,CT,senate,O,15544,0,1,1
-2018,CT,state_house,D,730294,92,151,128
+2018,CT,state_house,D,730334,92,151,128
 2018,CT,state_house,R,603346,59,151,128
 2018,CT,state_house,O,2493,0,151,128
 2018,CT,state_senate,D,747054,23,36,34
@@ -261,7 +261,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2018,GA,secretary_of_state,R,764855,1,1,1
 2018,GA,secretary_of_state,O,0,0,1,1
 2018,GA,state_house,D,1582161,75,180,68
-2018,GA,state_house,R,1893492,103,180,68
+2018,GA,state_house,R,1884211,103,180,68
 2018,GA,state_house,O,4595,0,180,68
 2018,GA,state_senate,D,1603472,21,56,23
 2018,GA,state_senate,R,1914110,35,56,23
@@ -731,7 +731,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2018,NY,state_house,D,3705353,107,150,90
 2018,NY,state_house,R,1867251,43,150,90
 2018,NY,state_house,O,42373,0,150,90
-2018,NY,state_senate,D,3399074,39,63,40
+2018,NY,state_senate,D,3400417,39,63,40
 2018,NY,state_senate,R,2270510,23,63,40
 2018,NY,state_senate,O,105642,1,63,40
 2018,OH,attorney_general,D,2086715,0,1,1
@@ -843,8 +843,8 @@ year,state,office,party,votes,seats_won,races,races_contested
 2018,RI,senate,R,144421,0,1,1
 2018,RI,senate,O,840,0,1,1
 2018,RI,state_house,D,240258,66,75,24
-2018,RI,state_house,R,75569,9,75,24
-2018,RI,state_house,O,19555,0,75,24
+2018,RI,state_house,R,75363,9,75,24
+2018,RI,state_house,O,19761,0,75,24
 2018,RI,state_senate,D,242177,33,38,19
 2018,RI,state_senate,R,93049,5,38,19
 2018,RI,state_senate,O,8898,0,38,19
@@ -1007,13 +1007,13 @@ year,state,office,party,votes,seats_won,races,races_contested
 2018,US,senate,D,52566788,22,35,35
 2018,US,senate,R,34994303,11,35,35
 2018,US,senate,O,1960840,2,35,35
-2018,US,state_house,D,57485585,2420,4534,3021
-2018,US,state_house,R,48883377,2534,4534,3021
-2018,US,state_house,O,1302306,13,4534,3021
+2018,US,state_house,D,57485625,2420,4534,3021
+2018,US,state_house,R,48873890,2534,4534,3021
+2018,US,state_house,O,1302512,13,4534,3021
 2018,US,state_mine_inspector,D,1090346,0,1,1
 2018,US,state_mine_inspector,R,1168798,1,1,1
 2018,US,state_mine_inspector,O,6461,0,1,1
-2018,US,state_senate,D,33899899,528,1104,792
+2018,US,state_senate,D,33901242,528,1104,792
 2018,US,state_senate,R,29626888,587,1104,792
 2018,US,state_senate,O,814990,1,1104,792
 2018,US,superintendent,D,3685307,1,6,4

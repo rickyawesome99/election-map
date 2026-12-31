@@ -1032,9 +1032,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-CT-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,1080831,,1,site_files_2026-12
 2020-CT-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,714717,1,,site_files_2026-12
 2020-CT-president,general,,Other candidates,,O,,O,28309,,,site_files_2026-12
-2020-CT-state_house-1,general,matt-ritter,Matt Ritter,Matthew Ritter,D,,D,5269,1,1,klarner_slers
-2020-CT-state_house-1,general,mark-stewart-greenstein,Mark Stewart Greenstein,Mark Stewart Greenstein,O,,O,296,,,klarner_slers
-2020-CT-state_house-1,general,daniel-piper,Daniel Piper,Daniel Adam Piper,O,,O,177,,,klarner_slers
+2020-CT-state_house-1,general,matt-ritter,Matt Ritter,Matthew Ritter,D,,D,5193,1,1,klarner_slers
+2020-CT-state_house-1,general,mark-stewart-greenstein,Mark Stewart Greenstein,Mark Stewart Greenstein,O,,O,290,,,klarner_slers
+2020-CT-state_house-1,general,daniel-piper,Daniel Piper,Daniel Adam Piper,O,,O,176,,,klarner_slers
 2020-CT-state_house-10,general,henry-genga,Henry Genga,Henry J. Genga,D,,D,7028,1,1,klarner_slers
 2020-CT-state_house-100,general,quentin-phipps,Quentin Phipps,Quentin Phipps,D,,D,7431,1,1,klarner_slers
 2020-CT-state_house-100,general,tony-gennaro,Tony Gennaro,Tony Gennaro,R,,R,3945,,,klarner_slers
@@ -2202,7 +2202,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-GA-state_senate-37,general,lindsey-tippins,Lindsey Tippins,Lindsey Tippins,R,,R,60238,1,1,klarner_slers
 2020-GA-state_senate-37,general,vanessa-parker,Vanessa Parker,Vanessa Parker,D,,D,45370,,,klarner_slers
 2020-GA-state_senate-38,general,horacena-tate,Horacena Tate,Horacena Tate,D,,D,79748,1,1,klarner_slers
-2020-GA-state_senate-39,general,,Democratic candidates,,D,,D,5490,,,klarner_slers
+2020-GA-state_senate-39,first_round,sonya-halpern,Sonya Halpern,Sonya Halpern,D,,D,31294,,,state_election_office
+2020-GA-state_senate-39,first_round,linda-pritchett,Linda Pritchett,Linda Pritchett,D,,D,17573,,,state_election_office
+2020-GA-state_senate-39,first_round,joanna-potts,JoAnna Potts,JoAnna Potts,D,,D,10751,,,state_election_office
+2020-GA-state_senate-39,first_round,zan-fort,Zan Fort,Zan Fort,D,,D,9636,,,state_election_office
+2020-GA-state_senate-39,general,sonya-halpern,Sonya Halpern,Sonya Halpern,D,,D,4435,,1,klarner_slers
+2020-GA-state_senate-39,general,linda-pritchett,Linda Pritchett,Linda Pritchett,D,,D,1055,,,klarner_slers
 2020-GA-state_senate-39-special,primary,sonya-halpern,Sonya Halpern,Sonya Halpern,O,,O,31294,,,state_election_office
 2020-GA-state_senate-39-special,primary,linda-pritchett,Linda Pritchett,Linda Pritchett,O,,O,17573,,,state_election_office
 2020-GA-state_senate-39-special,primary,joanna-potts,JoAnna Potts,JoAnna Potts,O,,O,10751,,,state_election_office
@@ -8042,8 +8047,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-NY-state_house-98,general,karl-brabenec,Karl Brabenec,Karl A. Brabenec,R,,R,41502,1,1,klarner_slers
 2020-NY-state_house-99,general,colin-schmitt,Colin Schmitt,Colin J. Schmitt,R,,R,36606,1,1,klarner_slers
 2020-NY-state_house-99,general,sarita-bhandarkar,Sarita Bhandarkar,Sarita Bhandarkar,D,,D,27290,,,klarner_slers
-2020-NY-state_senate-1,general,tony-palumbo,Tony Palumbo,Anthony H. Palumbo,R,,R,86975,,1,klarner_slers
-2020-NY-state_senate-1,general,laura-ahearn,Laura Ahearn,Laura A. Ahearn,D,,D,81265,,,klarner_slers
+2020-NY-state_senate-1,general,tony-palumbo,Tony Palumbo,Anthony H. Palumbo,R,,R,87563,,1,klarner_slers
+2020-NY-state_senate-1,general,laura-ahearn,Laura Ahearn,Laura A. Ahearn,D,,D,82900,,,klarner_slers
 2020-NY-state_senate-10,general,james-sanders-ny,James Sanders,James Sanders Jr.,D,,D,94555,1,1,klarner_slers
 2020-NY-state_senate-11,general,john-liu,John Liu,John C. Liu,D,,D,78818,1,1,klarner_slers
 2020-NY-state_senate-11,general,elisa-nahoum,Elisa Nahoum,Elisa Nahoum,R,,R,45400,,,klarner_slers
@@ -8057,8 +8062,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-NY-state_senate-17,general,simcha-felder,Simcha Felder,Simcha Felder,D,,D,78650,1,1,klarner_slers
 2020-NY-state_senate-18,general,julia-salazar,Julia Salazar,Julia Salazar,D,,D,95939,1,1,klarner_slers
 2020-NY-state_senate-19,general,roxanne-persaud,Roxanne Persaud,Roxanne J. Persaud,D,,D,95755,1,1,klarner_slers
-2020-NY-state_senate-2,general,mario-mattera,Mario Mattera,Mario R. Mattera,R,,R,90984,,1,klarner_slers
-2020-NY-state_senate-2,general,michael-siderakis,Michael Siderakis,Michael G. Siderakis,D,,D,66575,,,klarner_slers
+2020-NY-state_senate-2,general,mario-mattera,Mario Mattera,Mario R. Mattera,R,,R,93224,,1,klarner_slers
+2020-NY-state_senate-2,general,michael-siderakis,Michael Siderakis,Michael G. Siderakis,D,,D,70833,,,klarner_slers
 2020-NY-state_senate-20,general,zellnor-myrie,Zellnor Myrie,Zellnor y. Myrie,D,,D,99491,1,1,klarner_slers
 2020-NY-state_senate-21,general,kevin-parker-ny,Kevin Parker,Kevin S. Parker,D,,D,118738,1,1,klarner_slers
 2020-NY-state_senate-22,general,andrew-gounardes,Andrew Gounardes,Andrew S. Gounardes,D,,D,51565,1,1,klarner_slers
@@ -8075,8 +8080,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-NY-state_senate-28,general,michael-zumbluskas,Michael Zumbluskas,Michael Zumbluskas,R,,R,31888,,,klarner_slers
 2020-NY-state_senate-29,general,jose-serrano-ny,Jose Serrano,Jose M. Serrano,D,,D,88643,1,1,klarner_slers
 2020-NY-state_senate-29,general,jose-colon,Jose Colon,Jose A. Colon,R,,R,12175,,,klarner_slers
-2020-NY-state_senate-3,general,alexis-weik,Alexis Weik,Alexis Weik,R,,R,68362,,1,klarner_slers
-2020-NY-state_senate-3,general,monica-martinez,Monica Martinez,Monica R. Martinez,D,,D,63285,1,,klarner_slers
+2020-NY-state_senate-3,general,alexis-weik,Alexis Weik,Alexis Weik,R,,R,68363,,1,klarner_slers
+2020-NY-state_senate-3,general,monica-martinez,Monica Martinez,Monica R. Martinez,D,,D,63286,1,,klarner_slers
 2020-NY-state_senate-30,general,brian-benjamin,Brian Benjamin,Brian A. Benjamin,D,,D,115397,1,1,klarner_slers
 2020-NY-state_senate-30,general,oz-sultan,Oz Sultan,Oz Sultan,R,,R,8477,,,klarner_slers
 2020-NY-state_senate-31,general,robert-jackson-ny,Robert Jackson,Robert Jackson,D,,D,107072,1,1,klarner_slers
@@ -8084,69 +8089,69 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-NY-state_senate-32,general,luis-sepulveda,Luis Sepúlveda,Luis R. Sepulveda,D,,D,84128,1,1,klarner_slers
 2020-NY-state_senate-33,general,gustavo-rivera,Gustavo Rivera,J. Gustavo Rivera,D,,D,67268,1,1,klarner_slers
 2020-NY-state_senate-33,general,dustin-martinez,Dustin Martinez,Dustin Martinez,R,,R,8288,,,klarner_slers
-2020-NY-state_senate-34,general,alessandra-biaggi,Alessandra Biaggi,Alessandra Biaggi,D,,D,83730,1,1,klarner_slers
+2020-NY-state_senate-34,general,alessandra-biaggi,Alessandra Biaggi,Alessandra Biaggi,D,,D,83731,1,1,klarner_slers
 2020-NY-state_senate-34,general,james-gisondi,James Gisondi,James B. Gisondi,R,,R,25634,,,klarner_slers
-2020-NY-state_senate-35,general,andrea-stewart-cousins,Andrea Stewart-Cousins,Andrea Stewart-Cousins,D,,D,103811,1,1,klarner_slers
-2020-NY-state_senate-36,general,jamaal-bailey,Jamaal Bailey,Jamaal T. Bailey,D,,D,98096,1,1,klarner_slers
-2020-NY-state_senate-37,general,shelley-mayer,Shelley Mayer,Shelley B. Mayer,D,,D,90124,1,1,klarner_slers
-2020-NY-state_senate-37,general,liviu-saimovici,Liviu Saimovici,Liviu Saimovici,R,,R,54026,,,klarner_slers
+2020-NY-state_senate-35,general,andrea-stewart-cousins,Andrea Stewart-Cousins,Andrea Stewart-Cousins,D,,D,103839,1,1,klarner_slers
+2020-NY-state_senate-36,general,jamaal-bailey,Jamaal Bailey,Jamaal T. Bailey,D,,D,98098,1,1,klarner_slers
+2020-NY-state_senate-37,general,shelley-mayer,Shelley Mayer,Shelley B. Mayer,D,,D,90146,1,1,klarner_slers
+2020-NY-state_senate-37,general,liviu-saimovici,Liviu Saimovici,Liviu Saimovici,R,,R,54036,,,klarner_slers
 2020-NY-state_senate-38,general,elijah-reichlin-melnick,Elijah Reichlin-Melnick,Elijah Reichlin-Melnick,D,,D,70809,,1,klarner_slers
 2020-NY-state_senate-38,general,bill-weber-ny,Bill Weber,William J. Weber Jr.,R,,R,60955,,,klarner_slers
-2020-NY-state_senate-39,general,james-skoufis,James Skoufis,James G. Skoufis,D,,D,72518,1,1,klarner_slers
-2020-NY-state_senate-39,general,steve-brescia,Steve Brescia,Steve Brescia,R,,R,54598,,,klarner_slers
-2020-NY-state_senate-4,general,philip-boyle,Philip Boyle,Philip M. Boyle,R,,R,79565,1,1,klarner_slers
-2020-NY-state_senate-4,general,christine-pellegrino,Christine Pellegrino,Christine Pellegrino,D,,D,64007,,,klarner_slers
-2020-NY-state_senate-40,general,pete-harckham,Pete Harckham,Peter B. Harckham,D,,D,83817,1,1,klarner_slers
+2020-NY-state_senate-39,general,james-skoufis,James Skoufis,James G. Skoufis,D,,D,72556,1,1,klarner_slers
+2020-NY-state_senate-39,general,steve-brescia,Steve Brescia,Steve Brescia,R,,R,54604,,,klarner_slers
+2020-NY-state_senate-4,general,philip-boyle,Philip Boyle,Philip M. Boyle,R,,R,79576,1,1,klarner_slers
+2020-NY-state_senate-4,general,christine-pellegrino,Christine Pellegrino,Christine Pellegrino,D,,D,64056,,,klarner_slers
+2020-NY-state_senate-40,general,pete-harckham,Pete Harckham,Peter B. Harckham,D,,D,83819,1,1,klarner_slers
 2020-NY-state_senate-40,general,rob-astorino,Rob Astorino,Rob Astorino,R,,R,77688,,,klarner_slers
 2020-NY-state_senate-41,general,susan-serino,Susan Serino,Susan J. Serino,R,,R,81080,1,1,klarner_slers
 2020-NY-state_senate-41,general,karen-smythe,Karen Smythe,Karen S. Smythe,D,,D,73288,,,klarner_slers
-2020-NY-state_senate-42,general,mike-martucci,Mike Martucci,Mike Martucci,R,,R,67745,,1,klarner_slers
-2020-NY-state_senate-42,general,jen-metzger,Jen Metzger,Jen Metzger,D,,D,66376,1,,klarner_slers
+2020-NY-state_senate-42,general,mike-martucci,Mike Martucci,Mike Martucci,R,,R,67759,,1,klarner_slers
+2020-NY-state_senate-42,general,jen-metzger,Jen Metzger,Jen Metzger,D,,D,66394,1,,klarner_slers
 2020-NY-state_senate-43,general,daphne-jordan,Daphne Jordan,Daphne V. Jordan,R,,R,86146,1,1,klarner_slers
 2020-NY-state_senate-43,general,patrick-nelson,Patrick Nelson,Patrick F. Nelson,D,,D,77425,,,klarner_slers
 2020-NY-state_senate-44,general,neil-breslin,Neil Breslin,Neil D. Breslin,D,,D,93015,1,1,klarner_slers
 2020-NY-state_senate-44,general,david-yule,David Yule,David R. Yule,R,,R,34269,,,klarner_slers
-2020-NY-state_senate-45,general,dan-stec,Dan Stec,Daniel G. Stec,R,,R,78130,,1,klarner_slers
-2020-NY-state_senate-45,general,kimberly-davis-ny,Kimberly Davis,Kimberly A. Davis,D,,D,56925,,,klarner_slers
+2020-NY-state_senate-45,general,dan-stec,Dan Stec,Daniel G. Stec,R,,R,78136,,1,klarner_slers
+2020-NY-state_senate-45,general,kimberly-davis-ny,Kimberly Davis,Kimberly A. Davis,D,,D,56928,,,klarner_slers
 2020-NY-state_senate-46,general,michelle-hinchey,Michelle Hinchey,Michelle Hinchey,D,,D,78102,,1,klarner_slers
 2020-NY-state_senate-46,general,richard-amedure,Richard Amedure,Richard M. Amedure Jr.,R,,R,75034,,,klarner_slers
-2020-NY-state_senate-47,general,joe-griffo,Joe Griffo,Joseph A. Griffo,R,,R,99923,1,1,klarner_slers
-2020-NY-state_senate-48,general,patricia-ritchie,Patricia Ritchie,Patricia A. Ritchie,R,,R,98311,1,1,klarner_slers
+2020-NY-state_senate-47,general,joe-griffo,Joe Griffo,Joseph A. Griffo,R,,R,100740,1,1,klarner_slers
+2020-NY-state_senate-48,general,patricia-ritchie,Patricia Ritchie,Patricia A. Ritchie,R,,R,98315,1,1,klarner_slers
 2020-NY-state_senate-49,general,jim-tedisco,Jim Tedisco,James N. Tedisco,R,,R,91935,1,1,klarner_slers
 2020-NY-state_senate-49,general,thearse-mccalmon,Thearse McCalmon,Thearse McCalmon,D,,D,52781,,,klarner_slers
-2020-NY-state_senate-5,general,james-gaughran,James Gaughran,James F. Gaughran,D,,D,84374,1,1,klarner_slers
-2020-NY-state_senate-5,general,edmund-smyth,Edmund Smyth,Edmund J. Smyth,R,,R,81239,,,klarner_slers
-2020-NY-state_senate-50,general,john-mannion,John Mannion,John W. Mannion,D,,D,82955,,1,klarner_slers
-2020-NY-state_senate-50,general,angi-renna,Angi Renna,Angi Renna,R,,R,74873,,,klarner_slers
-2020-NY-state_senate-51,general,peter-oberacker,Peter Oberacker,Peter Oberacker,R,,R,72997,,1,klarner_slers
-2020-NY-state_senate-51,general,jim-barber,Jim Barber,Jim Barber,D,,D,58685,,,klarner_slers
+2020-NY-state_senate-5,general,james-gaughran,James Gaughran,James F. Gaughran,D,,D,84480,1,1,klarner_slers
+2020-NY-state_senate-5,general,edmund-smyth,Edmund Smyth,Edmund J. Smyth,R,,R,81263,,,klarner_slers
+2020-NY-state_senate-50,general,john-mannion,John Mannion,John W. Mannion,D,,D,83182,,1,klarner_slers
+2020-NY-state_senate-50,general,angi-renna,Angi Renna,Angi Renna,R,,R,75043,,,klarner_slers
+2020-NY-state_senate-51,general,peter-oberacker,Peter Oberacker,Peter Oberacker,R,,R,73000,,1,klarner_slers
+2020-NY-state_senate-51,general,jim-barber,Jim Barber,Jim Barber,D,,D,58691,,,klarner_slers
 2020-NY-state_senate-52,general,frederick-akshar,Frederick Akshar,Frederick J. Akshar II,R,,R,96052,1,1,klarner_slers
-2020-NY-state_senate-52,general,thomas-quiter,Thomas Quiter,Thomas Daniel Quiter,O,,O,13803,,,klarner_slers
-2020-NY-state_senate-53,general,rachel-may,Rachel May,Rachel May,D,,D,66643,1,1,klarner_slers
-2020-NY-state_senate-53,general,sam-rodgers,Sam Rodgers,Sam Rodgers,R,,R,53734,,,klarner_slers
-2020-NY-state_senate-54,general,pam-helming,Pam Helming,Pamela A. Helming,R,,R,91262,1,1,klarner_slers
-2020-NY-state_senate-54,general,shauna-otoole,Shauna Otoole,Shauna Otoole,D,,D,51782,,,klarner_slers
-2020-NY-state_senate-55,general,samra-brouk,Samra Brouk,Samra G. Brouk,D,,D,90435,,1,klarner_slers
-2020-NY-state_senate-55,general,christopher-missick,Christopher Missick,Christopher M. Missick,R,,R,67122,,,klarner_slers
+2020-NY-state_senate-52,general,thomas-quiter,Thomas Quiter,Thomas Daniel Quiter,O,,O,13802,,,klarner_slers
+2020-NY-state_senate-53,general,rachel-may,Rachel May,Rachel May,D,,D,66699,1,1,klarner_slers
+2020-NY-state_senate-53,general,sam-rodgers,Sam Rodgers,Sam Rodgers,R,,R,53798,,,klarner_slers
+2020-NY-state_senate-54,general,pam-helming,Pam Helming,Pamela A. Helming,R,,R,90987,1,1,klarner_slers
+2020-NY-state_senate-54,general,shauna-otoole,Shauna Otoole,Shauna Otoole,D,,D,51609,,,klarner_slers
+2020-NY-state_senate-55,general,samra-brouk,Samra Brouk,Samra G. Brouk,D,,D,90410,,1,klarner_slers
+2020-NY-state_senate-55,general,christopher-missick,Christopher Missick,Christopher M. Missick,R,,R,67083,,,klarner_slers
 2020-NY-state_senate-56,general,jeremy-cooney,Jeremy Cooney,Jeremy A. Cooney,D,,D,69951,,1,klarner_slers
 2020-NY-state_senate-56,general,mike-barry,Mike Barry,Mike Barry,R,,R,55355,,,klarner_slers
 2020-NY-state_senate-57,general,george-borrello,George Borrello,George M. Borrello,R,,R,87934,,1,klarner_slers
-2020-NY-state_senate-57,general,frank-puglisi,Frank Puglisi,Frank V. Puglisi,D,,D,34713,,,klarner_slers
+2020-NY-state_senate-57,general,frank-puglisi,Frank Puglisi,Frank V. Puglisi,D,,D,34714,,,klarner_slers
 2020-NY-state_senate-58,general,tom-o-mara,Tom O'Mara,Thomas F. Omara,R,,R,70848,1,1,klarner_slers
 2020-NY-state_senate-58,general,leslie-danksburke,Leslie Danksburke,Leslie Danksburke,D,,D,54976,,,klarner_slers
-2020-NY-state_senate-59,general,patrick-gallivan,Patrick Gallivan,Patrick M. Gallivan,R,,R,106057,1,1,klarner_slers
+2020-NY-state_senate-59,general,patrick-gallivan,Patrick Gallivan,Patrick M. Gallivan,R,,R,106058,1,1,klarner_slers
 2020-NY-state_senate-59,general,jason-klimek,Jason Klimek,Jason W. Klimek,D,,D,51176,,,klarner_slers
 2020-NY-state_senate-6,general,kevin-thomas,Kevin Thomas,Kevin M. Thomas,D,,D,76588,1,1,klarner_slers
 2020-NY-state_senate-6,general,dennis-dunne,Dennis Dunne,Dennis Dunne Sr.,R,,R,73630,,,klarner_slers
-2020-NY-state_senate-60,general,sean-ryan,Sean Ryan,Sean M. Ryan,D,,D,91008,,1,klarner_slers
-2020-NY-state_senate-60,general,joshua-mertzlufft,Joshua Mertzlufft,Joshua Mertzlufft,R,,R,58817,,,klarner_slers
-2020-NY-state_senate-61,general,edward-rath,Edward Rath,Edward A. Rath III,R,,R,79454,,1,klarner_slers
-2020-NY-state_senate-61,general,jacqualine-berger,Jacqualine Berger,Jacqualine G. Berger,D,,D,68224,,,klarner_slers
+2020-NY-state_senate-60,general,sean-ryan,Sean Ryan,Sean M. Ryan,D,,D,91030,,1,klarner_slers
+2020-NY-state_senate-60,general,joshua-mertzlufft,Joshua Mertzlufft,Joshua Mertzlufft,R,,R,58823,,,klarner_slers
+2020-NY-state_senate-61,general,edward-rath,Edward Rath,Edward A. Rath III,R,,R,79457,,1,klarner_slers
+2020-NY-state_senate-61,general,jacqualine-berger,Jacqualine Berger,Jacqualine G. Berger,D,,D,68230,,,klarner_slers
 2020-NY-state_senate-62,general,rob-ortt,Rob Ortt,Robert G. Ortt,R,,R,101883,1,1,klarner_slers
-2020-NY-state_senate-63,general,timothy-kennedy,Timothy Kennedy,Timothy M. Kennedy,D,,D,95417,1,1,klarner_slers
+2020-NY-state_senate-63,general,timothy-kennedy,Timothy Kennedy,Timothy M. Kennedy,D,,D,95484,1,1,klarner_slers
 2020-NY-state_senate-7,general,anna-kaplan,Anna Kaplan,Anna M. Kaplan,D,,D,89287,1,1,klarner_slers
 2020-NY-state_senate-7,general,david-franklin,David Franklin,David C. Franklin,R,,R,66170,,,klarner_slers
-2020-NY-state_senate-8,general,john-e-brooks,John E. Brooks,John E. Brooks,D,,D,92901,1,1,klarner_slers
+2020-NY-state_senate-8,general,john-e-brooks,John E. Brooks,John E. Brooks,D,,D,92960,1,1,klarner_slers
 2020-NY-state_senate-9,general,todd-kaminsky,Todd Kaminsky,Todd D. Kaminsky,D,,D,94022,1,1,klarner_slers
 2020-NY-state_senate-9,general,victoria-johnson,Victoria Johnson,Victoria M. Johnson,R,,R,68961,,,klarner_slers
 2020-OH-house-1,general,kate-schroder,Kate Schroder,Kate Schroder,D,,D,172022,,,site_files_2026-12
@@ -9114,7 +9119,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-PA-state_house-64,general,lee-james,Lee James,R. Lee James,R,,R,23004,1,1,klarner_slers
 2020-PA-state_house-64,general,michael-bagdes-canning,Michael Bagdes-Canning,Michael Bagdes-Canning,O,,O,5587,,,klarner_slers
 2020-PA-state_house-65,general,kathy-rapp,Kathy Rapp,Kathy L. Rapp,R,,R,25343,1,1,klarner_slers
-2020-PA-state_house-66,general,brian-smith-pa,Brian Smith,Brian A. Smith,R,,R,28036,,1,klarner_slers
+2020-PA-state_house-66,general,brian-smith-pa,Brian Smith,Brian A. Smith,R,,R,28093,,1,klarner_slers
 2020-PA-state_house-67,general,marty-causer,Marty Causer,Martin T. Causer,R,,R,27302,1,1,klarner_slers
 2020-PA-state_house-68,general,clint-owlett,Clint Owlett,Clinton D. Owlett,R,,R,26055,1,1,klarner_slers
 2020-PA-state_house-68,general,noyes-lawton,Noyes Lawton,Noyes J. Lawton,O,,O,3183,,,klarner_slers
@@ -9190,8 +9195,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-PA-state_senate-21,general,shelbie-lynn-stromyer,Shelbie Lynn Stromyer,Shelbie Lynn Stromyer,D,,D,40570,,,klarner_slers
 2020-PA-state_senate-23,general,emerson-eugene-yaw,Emerson Eugene Yaw,Emerson Eugene Yaw,R,,R,87037,1,1,klarner_slers
 2020-PA-state_senate-23,general,jackie-baker,Jackie Baker,Jaclyn E. Baker,D,,D,32131,,,klarner_slers
-2020-PA-state_senate-25,general,cris-dush,Cris Dush,Cris Dush,R,,R,88951,,1,klarner_slers
-2020-PA-state_senate-25,general,margaret-satterwhite-brown,Margaret Satterwhite Brown,Margaret Satterwhite Brown,D,,D,30574,,,klarner_slers
+2020-PA-state_senate-25,general,cris-dush,Cris Dush,Cris Dush,R,,R,88994,,1,klarner_slers
+2020-PA-state_senate-25,general,margaret-satterwhite-brown,Margaret Satterwhite Brown,Margaret Satterwhite Brown,D,,D,30608,,,klarner_slers
 2020-PA-state_senate-27,general,john-gordner,John Gordner,John R. Gordner,R,,R,83629,1,1,klarner_slers
 2020-PA-state_senate-27,general,michelle-lynn-siegel,Michelle Lynn Siegel,Michelle Lynn Siegel,D,,D,32135,,,klarner_slers
 2020-PA-state_senate-29,general,dave-argall,Dave Argall,David G. Argall,R,,R,106205,1,1,klarner_slers

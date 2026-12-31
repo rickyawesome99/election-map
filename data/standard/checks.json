@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T10:19:39",
+ "built": "2026-12-30T23:59:39",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -352,7 +352,7 @@
    "examples": []
   },
   {
-   "check": "today's legislative district figures and candidate rows are reproduced (40,690 districts compared)",
+   "check": "today's legislative district figures and candidate rows are reproduced (40,688 districts compared)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -670,9 +670,9 @@
     "IL 2016 SLDL: 278 precincts",
     "IL 2018 SLDL: 276 precincts",
     "IL 2012 SLDL: 249 precincts",
-    "AK 2012 SLDU: 247 precincts",
     "NY 2020 SLDL: 230 precincts",
-    "IL 2012 USH: 223 precincts"
+    "IL 2012 USH: 223 precincts",
+    "NY 2012 SLDL: 219 precincts"
    ]
   },
   {
@@ -722,24 +722,24 @@
    "check": "candidates whose as-reported precinct lines add up to over 105% of their race total",
    "level": "list",
    "ok": false,
-   "count": 2146,
+   "count": 2145,
    "examples": [
     "2012-AZ-house-1 ann-kirkpatrick (heda): 141,553 in precinct lines, 122,774 in the race",
     "2012-AZ-house-1 jonathan-paton (heda): 121,455 in precinct lines, 113,594 in the race",
     "2012-AZ-state_senate-5 beth-weisser (heda): 21,801 in precinct lines, 20,040 in the race",
     "2012-AZ-state_senate-5 kelli-ward (heda): 53,106 in precinct lines, 49,613 in the race",
     "2012-AZ-state_senate-7 jack-jackson (heda): 69,348 in precinct lines, 49,639 in the race",
-    "2012-CT-state_house-24 peter-steele (official): 3,114 in precinct lines, 2,531 in the race",
-    "2012-CT-state_house-24 rick-lopes (official): 5,749 in precinct lines, 4,962 in the race",
     "2012-IL-house-12 william-enyart (heda): 167,782 in precinct lines, 157,000 in the race",
     "2012-IL-house-13 rodney-davis (official): 144,227 in precinct lines, 137,034 in the race",
     "2012-IL-house-17 bobby-schilling (heda): 142,052 in precinct lines, 134,623 in the race",
     "2012-IL-house-2 brian-woodworth (heda): 74,154 in precinct lines, 69,115 in the race",
-    "2012-IN-house-8 dave-crooks (table): 130,266 in precinct lines, 122,325 in the race"
+    "2012-IN-house-8 dave-crooks (table): 130,266 in precinct lines, 122,325 in the race",
+    "2012-IN-house-8 larry-bucshon (table): 161,132 in precinct lines, 151,533 in the race",
+    "2012-IN-state_senate-40 reid-dallas (table): 30,656 in precinct lines, 20,275 in the race"
    ]
   },
   {
-   "check": "every as-reported table is rebuilt from the rows, line for line (579 tables, 33,259,835 lines)",
+   "check": "every as-reported table is rebuilt from the rows, line for line (579 tables, 33,258,925 lines)",
    "level": "stop",
    "ok": true,
    "count": 0,

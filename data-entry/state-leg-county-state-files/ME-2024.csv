@@ -36,6 +36,9 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2024-ME-state_house-115,general,23005,Michael F Brennan,D,4714,state_election_office,
 2024-ME-state_house-116,general,23005,Samuel Lewis Zager,D,4537,state_election_office,
 2024-ME-state_house-117,general,23005,Matthew Moonen,D,3720,state_election_office,
+2024-ME-state_house-118,general,23005,Yusuf M Yusuf,D,3324,rdh,
+2024-ME-state_house-119,general,23005,Charles A Skold,D,4914,rdh,
+2024-ME-state_house-119,general,23005,Peter Ignatius Doyle,R,852,rdh,
 2024-ME-state_house-12,general,23009,Billy Bob Faulkingham,R,2893,state_election_office,1
 2024-ME-state_house-12,general,23009,Norman Edward Bamford,D,1907,state_election_office,1
 2024-ME-state_house-12,general,23029,Billy Bob Faulkingham,R,485,state_election_office,1
@@ -58,6 +61,8 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2024-ME-state_house-128,general,23005,Charles William Ellis,R,1792,state_election_office,
 2024-ME-state_house-128,general,23005,Suzanne M Salisbury,D,3359,state_election_office,
 2024-ME-state_house-129,general,23031,Marshall F Archer,D,4043,state_election_office,
+2024-ME-state_house-13,general,23009,J Mark Worth,D,2311,rdh,
+2024-ME-state_house-13,general,23009,Russell P White,R,2765,rdh,
 2024-ME-state_house-130,general,23031,Lynn Holland Copeland,D,3209,state_election_office,
 2024-ME-state_house-130,general,23031,Theodore L Sirois,R,2031,state_election_office,
 2024-ME-state_house-131,general,23031,Lori Kathryn Gramlich,D,3739,state_election_office,
@@ -154,6 +159,8 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2024-ME-state_house-37,general,23027,Scott William Cuddy,D,2721,state_election_office,
 2024-ME-state_house-38,general,23027,Benjamin C Hymes,R,2769,state_election_office,
 2024-ME-state_house-38,general,23027,Stephen B Ellis,D,2249,state_election_office,
+2024-ME-state_house-39,general,23027,Janice S Dodge,D,3951,rdh,
+2024-ME-state_house-39,general,23027,Stephen J Hemenway,R,1851,rdh,
 2024-ME-state_house-4,general,23003,Samantha Phyllis Paradis,D,1152,state_election_office,
 2024-ME-state_house-4,general,23003,Timothy C Guerrette,R,3480,state_election_office,
 2024-ME-state_house-40,general,23013,D Michael Ray,D,474,state_election_office,1
@@ -316,6 +323,8 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2024-ME-state_house-94,general,23001,Kendil E Snow-Black,R,1443,state_election_office,
 2024-ME-state_house-94,general,23001,Kristen Sarah Cloutier,D,2128,state_election_office,
 2024-ME-state_house-95,general,23001,Mana Hared Abdi,D,2160,state_election_office,
+2024-ME-state_house-96,general,23001,Kerryl Lee Clement,R,2514,rdh,
+2024-ME-state_house-96,general,23001,Michel A Lajoie,D,2550,rdh,
 2024-ME-state_house-97,general,23001,Richard G Mason,R,3425,state_election_office,
 2024-ME-state_house-98,general,23001,Guy M Lebida,R,1732,state_election_office,1
 2024-ME-state_house-98,general,23001,Kilton M Webb,D,1764,state_election_office,1
@@ -394,6 +403,7 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2024-ME-state_senate-26,general,23005,Timothy E Nangle,D,12124,state_election_office,
 2024-ME-state_senate-27,general,23005,Dale Jay Holman,R,4876,state_election_office,
 2024-ME-state_senate-27,general,23005,Jill C Duson,D,16500,state_election_office,
+2024-ME-state_senate-28,general,23005,Rachel Talbot Ross,D,18256,rdh,
 2024-ME-state_senate-29,general,23005,Anne M Carney,D,17518,state_election_office,
 2024-ME-state_senate-29,general,23005,Christopher M Howell,R,5884,state_election_office,
 2024-ME-state_senate-3,general,23011,Bradlee Thomas Farrin,R,2146,state_election_office,1
@@ -426,6 +436,10 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2024-ME-state_senate-6,general,23009,Marianne Moore,R,3533,state_election_office,1
 2024-ME-state_senate-6,general,23029,Jonathan C Goble,D,5076,state_election_office,1
 2024-ME-state_senate-6,general,23029,Marianne Moore,R,12064,state_election_office,1
+2024-ME-state_senate-7,general,23009,Nicole C Grohoski,D,15649,state_election_office,1
+2024-ME-state_senate-7,general,23009,Sherman Hutchins,R,9589,state_election_office,1
+2024-ME-state_senate-7,general,23013,Nicole C Grohoski,D,43,state_election_office,1
+2024-ME-state_senate-7,general,23013,Sherman Hutchins,R,17,state_election_office,1
 2024-ME-state_senate-8,general,23019,Leo C Kenney,R,10108,state_election_office,
 2024-ME-state_senate-8,general,23019,Michael Tipping,D,10240,state_election_office,
 2024-ME-state_senate-9,general,23019,Joseph M Baldacci,D,11601,state_election_office,

@@ -1,0 +1,459 @@
+race_id,round,county_fips,candidate,slot,votes,source,estimated
+2018-ME-state_house-1,general,23031,Andrew Howard,O,1241,state_election_office,
+2018-ME-state_house-1,general,23031,Deane Rykerson,D,2914,state_election_office,
+2018-ME-state_house-10,general,23031,Henry L. Ingwersen,D,2374,state_election_office,
+2018-ME-state_house-10,general,23031,James Booth,R,2214,state_election_office,
+2018-ME-state_house-100,general,23019,Danny E. Costain,R,2456,state_election_office,
+2018-ME-state_house-100,general,23019,Frederick H. Austin,D,1183,state_election_office,
+2018-ME-state_house-101,general,23019,David G. Haggan,R,2514,state_election_office,
+2018-ME-state_house-101,general,23019,James E. Davitt,D,1542,state_election_office,
+2018-ME-state_house-101,general,23019,Robin M. Downs,O,268,state_election_office,
+2018-ME-state_house-102,general,23019,Abigail W. Griffin,R,2432,state_election_office,
+2018-ME-state_house-102,general,23019,Kimberly C. Hammill,D,1262,state_election_office,
+2018-ME-state_house-103,general,23019,Roger E. Reed,R,2955,state_election_office,
+2018-ME-state_house-104,general,23019,Steven D. Foster,R,2881,state_election_office,
+2018-ME-state_house-105,general,23025,Joel R. Stetkis,R,2398,state_election_office,
+2018-ME-state_house-105,general,23025,John R. Clark,D,1249,state_election_office,
+2018-ME-state_house-106,general,23011,Scott Walter Strom,R,687,state_election_office,1
+2018-ME-state_house-106,general,23011,Stanley Byron Short Jr.,D,638,state_election_office,1
+2018-ME-state_house-106,general,23025,Scott Walter Strom,R,985,state_election_office,1
+2018-ME-state_house-106,general,23025,Stanley Byron Short Jr.,D,903,state_election_office,1
+2018-ME-state_house-107,general,23025,Anne C. Amadon,R,1474,state_election_office,
+2018-ME-state_house-107,general,23025,Betty A. Austin,D,1752,state_election_office,
+2018-ME-state_house-108,general,23025,Aaron Blaschke Rowden,D,1428,state_election_office,
+2018-ME-state_house-108,general,23025,Shelley J. Rudnicki,R,1988,state_election_office,
+2018-ME-state_house-109,general,23011,Bruce A. White,D,2369,state_election_office,
+2018-ME-state_house-109,general,23011,Karen A. Rancourt-Thomas,R,1126,state_election_office,
+2018-ME-state_house-11,general,23031,Emily M. Rousseau,R,1466,state_election_office,
+2018-ME-state_house-11,general,23031,Ryan Michael Fecteau,D,2395,state_election_office,
+2018-ME-state_house-110,general,23011,Colleen M. Madigan,D,1992,state_election_office,
+2018-ME-state_house-110,general,23011,Mark R. Andre,R,1262,state_election_office,
+2018-ME-state_house-111,general,23025,Katherine J. Wilder,D,1579,state_election_office,
+2018-ME-state_house-111,general,23025,Philip A. Curtis,R,2114,state_election_office,
+2018-ME-state_house-112,general,23007,Cynthia J. Soma-Hernandez,D,855,state_election_office,1
+2018-ME-state_house-112,general,23007,Thomas H. Skolfield,R,1629,state_election_office,1
+2018-ME-state_house-112,general,23025,Cynthia J. Soma-Hernandez,D,531,state_election_office,1
+2018-ME-state_house-112,general,23025,Thomas H. Skolfield,R,978,state_election_office,1
+2018-ME-state_house-113,general,23007,H. Scott Landry Jr.,D,2381,state_election_office,
+2018-ME-state_house-113,general,23007,Paul R. Brown,R,1692,state_election_office,
+2018-ME-state_house-114,general,23007,Cherieann Harrison,D,1437,state_election_office,
+2018-ME-state_house-114,general,23007,Maitland David Lord Jr.,O,408,state_election_office,
+2018-ME-state_house-114,general,23007,Randall C. Hall,R,2184,state_election_office,
+2018-ME-state_house-115,general,23017,John E. Madigan Jr.,D,1649,state_election_office,
+2018-ME-state_house-115,general,23017,Josanne C. Dolloff,R,1883,state_election_office,
+2018-ME-state_house-116,general,23017,Benjamin S. McCollister,D,1340,state_election_office,
+2018-ME-state_house-116,general,23017,Richard A. Pickett,R,2367,state_election_office,
+2018-ME-state_house-117,general,23007,Frances M. Head,R,778,state_election_office,1
+2018-ME-state_house-117,general,23007,Stephanie L. Leblanc,D,552,state_election_office,1
+2018-ME-state_house-117,general,23017,Frances M. Head,R,1719,state_election_office,1
+2018-ME-state_house-117,general,23017,Stephanie L. Leblanc,D,1864,state_election_office,1
+2018-ME-state_house-118,general,23007,Chad Wayne Grignon,R,15,state_election_office,1
+2018-ME-state_house-118,general,23007,John Thiele,D,17,state_election_office,1
+2018-ME-state_house-118,general,23021,Chad Wayne Grignon,R,61,state_election_office,1
+2018-ME-state_house-118,general,23021,John Thiele,D,46,state_election_office,1
+2018-ME-state_house-118,general,23025,Chad Wayne Grignon,R,2143,state_election_office,1
+2018-ME-state_house-118,general,23025,John Thiele,D,1175,state_election_office,1
+2018-ME-state_house-119,general,23021,Jaco Bebop Deertrack,O,127,state_election_office,
+2018-ME-state_house-119,general,23021,Paul A. Stearns,R,2324,state_election_office,
+2018-ME-state_house-119,general,23021,Tyler Jay Adkins,O,1499,state_election_office,
+2018-ME-state_house-12,general,23031,Victoria Foley,D,2389,state_election_office,
+2018-ME-state_house-120,general,23021,Norman E. Higgins,O,1853,state_election_office,
+2018-ME-state_house-120,general,23021,Richard A. Evans,D,1544,state_election_office,
+2018-ME-state_house-121,general,23019,Gary A. Drinkwater,R,2143,state_election_office,
+2018-ME-state_house-121,general,23019,Terri Jane Casavant,D,1208,state_election_office,
+2018-ME-state_house-122,general,23019,Delaina Marie Toothman,R,969,state_election_office,
+2018-ME-state_house-122,general,23019,Michelle Dunphy,D,2238,state_election_office,
+2018-ME-state_house-123,general,23019,Derek Andrew Jones,R,849,state_election_office,
+2018-ME-state_house-123,general,23019,Ryan S. Tipping-Spitz,D,2736,state_election_office,
+2018-ME-state_house-124,general,23019,Aaron M. Frey,D,2346,state_election_office,
+2018-ME-state_house-124,general,23019,Daniel R. Lapointe,R,1360,state_election_office,
+2018-ME-state_house-125,general,23019,Cody R. Blackburn,O,195,state_election_office,
+2018-ME-state_house-125,general,23019,Gary E. Capehart,R,1186,state_election_office,
+2018-ME-state_house-125,general,23019,Victoria P. Kornfield,D,1978,state_election_office,
+2018-ME-state_house-126,general,23019,John C. Schneck,D,1443,state_election_office,
+2018-ME-state_house-126,general,23019,Joshua Timothy Hiatt,R,1100,state_election_office,
+2018-ME-state_house-127,general,23019,Barbara A. Cardone,D,2028,state_election_office,
+2018-ME-state_house-127,general,23019,Carrie Mae Smith,O,1142,state_election_office,
+2018-ME-state_house-128,general,23019,Arthur C. Verow,D,1957,state_election_office,
+2018-ME-state_house-128,general,23019,Garrel Robert Craig,R,1792,state_election_office,
+2018-ME-state_house-129,general,23019,Peter A. Lyford,R,2734,state_election_office,
+2018-ME-state_house-13,general,23031,Lori Kathryn Gramlich,D,2775,state_election_office,
+2018-ME-state_house-13,general,23031,Sharri K. MacDonald,R,1889,state_election_office,
+2018-ME-state_house-130,general,23009,Michael L. Reynolds,D,970,state_election_office,1
+2018-ME-state_house-130,general,23009,Richard H. Campbell,R,1209,state_election_office,1
+2018-ME-state_house-130,general,23019,Michael L. Reynolds,D,707,state_election_office,1
+2018-ME-state_house-130,general,23019,Richard H. Campbell,R,1297,state_election_office,1
+2018-ME-state_house-131,general,23009,Nathalie J. Arruda,D,1586,state_election_office,1
+2018-ME-state_house-131,general,23009,Sherman H. Hutchins,R,1853,state_election_office,1
+2018-ME-state_house-131,general,23027,Nathalie J. Arruda,D,592,state_election_office,1
+2018-ME-state_house-131,general,23027,Sherman H. Hutchins,R,621,state_election_office,1
+2018-ME-state_house-132,general,23009,Mark S. Remick,R,2014,state_election_office,
+2018-ME-state_house-132,general,23009,Nicole Grohoski,D,2396,state_election_office,
+2018-ME-state_house-133,general,23009,Nancy Colwell,R,1759,state_election_office,
+2018-ME-state_house-133,general,23009,Sarah A. Pebworth,D,3039,state_election_office,
+2018-ME-state_house-134,general,23009,Genevieve L. McDonald,D,2397,state_election_office,1
+2018-ME-state_house-134,general,23009,Philip Brady Jr.,R,1278,state_election_office,1
+2018-ME-state_house-134,general,23013,Genevieve L. McDonald,D,714,state_election_office,1
+2018-ME-state_house-134,general,23013,Philip Brady Jr.,R,269,state_election_office,1
+2018-ME-state_house-135,general,23009,Brian L. Hubbell,D,3913,state_election_office,
+2018-ME-state_house-135,general,23009,Maurice Joseph Marshall,R,1300,state_election_office,
+2018-ME-state_house-136,general,23009,Kylie A. Bragdon,D,1510,state_election_office,1
+2018-ME-state_house-136,general,23009,William R. Faulkingham,R,2017,state_election_office,1
+2018-ME-state_house-136,general,23029,Kylie A. Bragdon,D,194,state_election_office,1
+2018-ME-state_house-136,general,23029,William R. Faulkingham,R,291,state_election_office,1
+2018-ME-state_house-137,general,23009,Douglas S. Bunker,D,542,state_election_office,1
+2018-ME-state_house-137,general,23009,Lawrence E. Lockman,R,506,state_election_office,1
+2018-ME-state_house-137,general,23019,Douglas S. Bunker,D,832,state_election_office,1
+2018-ME-state_house-137,general,23019,Lawrence E. Lockman,R,1452,state_election_office,1
+2018-ME-state_house-137,general,23029,Douglas S. Bunker,D,94,state_election_office,1
+2018-ME-state_house-137,general,23029,Lawrence E. Lockman,R,126,state_election_office,1
+2018-ME-state_house-138,general,23029,Kimberley Robinson,R,1621,state_election_office,
+2018-ME-state_house-138,general,23029,Robert W. Alley Sr.,D,2056,state_election_office,
+2018-ME-state_house-139,general,23029,Lisa M. Hanscom,D,1100,state_election_office,
+2018-ME-state_house-139,general,23029,William R. Tuell,R,2708,state_election_office,
+2018-ME-state_house-14,general,23031,Donna Bailey,D,2609,state_election_office,
+2018-ME-state_house-14,general,23031,Frederick Samp,O,678,state_election_office,
+2018-ME-state_house-14,general,23031,Stephen R. Dupuis,R,1282,state_election_office,
+2018-ME-state_house-140,general,23029,Anne C. Perry,D,1957,state_election_office,
+2018-ME-state_house-140,general,23029,Arthur L. Carter,R,1293,state_election_office,
+2018-ME-state_house-141,general,23019,Donald M. Green,D,376,state_election_office,1
+2018-ME-state_house-141,general,23019,Kathy I. Javner,R,1389,state_election_office,1
+2018-ME-state_house-141,general,23029,Donald M. Green,D,525,state_election_office,1
+2018-ME-state_house-141,general,23029,Kathy I. Javner,R,1128,state_election_office,1
+2018-ME-state_house-142,general,23019,Patricia A. Nobel,D,1184,state_election_office,
+2018-ME-state_house-142,general,23019,Sheldon M. Hanington,R,2034,state_election_office,
+2018-ME-state_house-143,general,23019,Galen S. Hale,R,1521,state_election_office,
+2018-ME-state_house-143,general,23019,Stephen S. Stanley,D,2185,state_election_office,
+2018-ME-state_house-144,general,23003,Gregory Lewis Swallow,R,1773,state_election_office,
+2018-ME-state_house-144,general,23003,Ted L. Sussman,D,1481,state_election_office,
+2018-ME-state_house-145,general,23003,Chris A. Johansen,R,2136,state_election_office,1
+2018-ME-state_house-145,general,23003,Laura A. Farnsworth,D,1065,state_election_office,1
+2018-ME-state_house-145,general,23019,Chris A. Johansen,R,145,state_election_office,1
+2018-ME-state_house-145,general,23019,Laura A. Farnsworth,D,83,state_election_office,1
+2018-ME-state_house-146,general,23003,Dustin Michael White,R,2456,state_election_office,
+2018-ME-state_house-146,general,23003,Sarah E. Leclaire,D,1308,state_election_office,
+2018-ME-state_house-147,general,23003,Harold L. Stewart III,R,1737,state_election_office,
+2018-ME-state_house-147,general,23003,Robert J. Saucier,D,1256,state_election_office,
+2018-ME-state_house-148,general,23003,David H. McCrea,D,2240,state_election_office,
+2018-ME-state_house-148,general,23003,Katherine Louise Schupbach,R,1134,state_election_office,
+2018-ME-state_house-149,general,23003,John Deveau,R,2649,state_election_office,
+2018-ME-state_house-15,general,23031,Joseph F. Lynch,R,1622,state_election_office,
+2018-ME-state_house-15,general,23031,Margaret M. Oneil,D,2747,state_election_office,
+2018-ME-state_house-150,general,23003,Aaron Cyr,R,1474,state_election_office,
+2018-ME-state_house-150,general,23003,Roland Daniel Martin,D,2272,state_election_office,
+2018-ME-state_house-151,general,23003,John L. Martin,D,2254,state_election_office,
+2018-ME-state_house-151,general,23003,Kevin A. Bushey,R,1527,state_election_office,
+2018-ME-state_house-16,general,23031,David P. Durrell,D,2115,state_election_office,
+2018-ME-state_house-16,general,23031,Donald G. Marean,R,2710,state_election_office,
+2018-ME-state_house-17,general,23031,Dwayne W. Prescott,R,3022,state_election_office,
+2018-ME-state_house-18,general,23031,Annemarie Mastraccio,D,1583,state_election_office,
+2018-ME-state_house-18,general,23031,Pamela Diane Buck,R,1133,state_election_office,
+2018-ME-state_house-19,general,23031,Jeremy Meadows Mele,D,1477,state_election_office,
+2018-ME-state_house-19,general,23031,Matthew A. Harrington,R,1879,state_election_office,
+2018-ME-state_house-2,general,23031,Dan Lee Ammons,R,1854,state_election_office,
+2018-ME-state_house-2,general,23031,Michele Meyer,D,3045,state_election_office,
+2018-ME-state_house-20,general,23031,Daniel J. Lauzon,D,1643,state_election_office,
+2018-ME-state_house-20,general,23031,Theodore J. Kryzak Jr.,R,2215,state_election_office,
+2018-ME-state_house-21,general,23031,Heidi H. Sampson,R,2296,state_election_office,
+2018-ME-state_house-21,general,23031,Justin L. Reinhardt,O,369,state_election_office,
+2018-ME-state_house-21,general,23031,Kelcy McNamara,D,1700,state_election_office,
+2018-ME-state_house-22,general,23005,Mark John Blier,R,155,state_election_office,1
+2018-ME-state_house-22,general,23005,Richard J. Fitzgerald,D,171,state_election_office,1
+2018-ME-state_house-22,general,23031,Mark John Blier,R,2104,state_election_office,1
+2018-ME-state_house-22,general,23031,Richard J. Fitzgerald,D,1799,state_election_office,1
+2018-ME-state_house-23,general,23005,Lester S. Ordway,R,2298,state_election_office,
+2018-ME-state_house-23,general,23005,Timothy H. Goodwin,D,1917,state_election_office,
+2018-ME-state_house-24,general,23005,Mark E. Bryant,D,2337,state_election_office,
+2018-ME-state_house-24,general,23005,Thomas M. Tyler,R,1960,state_election_office,
+2018-ME-state_house-25,general,23005,Jennie L. Butler,D,1735,state_election_office,
+2018-ME-state_house-25,general,23005,Patrick W. Corey,R,2222,state_election_office,
+2018-ME-state_house-26,general,23005,Maureen Fitzgerald Terry,D,3306,state_election_office,
+2018-ME-state_house-27,general,23005,Andrew John McLean,D,3056,state_election_office,
+2018-ME-state_house-27,general,23005,Roger E. Densmore III,R,2072,state_election_office,
+2018-ME-state_house-28,general,23005,Christopher J. Caiazzo,D,2792,state_election_office,
+2018-ME-state_house-28,general,23005,Linwood M. Higgins,R,2476,state_election_office,
+2018-ME-state_house-29,general,23005,Karen R. Vachon,R,2602,state_election_office,
+2018-ME-state_house-29,general,23005,Shawn A. Babine,D,3001,state_election_office,
+2018-ME-state_house-3,general,23031,Allyson M. Cavaretta,R,2161,state_election_office,
+2018-ME-state_house-3,general,23031,Lydia Blume,D,3272,state_election_office,
+2018-ME-state_house-30,general,23005,Anne M. Carney,D,4028,state_election_office,
+2018-ME-state_house-30,general,23005,Charles Peter Rich,R,1332,state_election_office,
+2018-ME-state_house-31,general,23005,Kenneth R. Decatur,R,1063,state_election_office,
+2018-ME-state_house-31,general,23005,Lois Galgay Reckitt,D,4017,state_election_office,
+2018-ME-state_house-32,general,23005,Christopher J. Kessler,D,3192,state_election_office,
+2018-ME-state_house-32,general,23005,Tammy B. Walter,R,1308,state_election_office,
+2018-ME-state_house-33,general,23005,Christopher J. Hoy,R,906,state_election_office,
+2018-ME-state_house-33,general,23005,Victoria E. Morales,D,2644,state_election_office,
+2018-ME-state_house-34,general,23005,Andrew Gattine,D,3322,state_election_office,
+2018-ME-state_house-35,general,23005,Ann E. Peoples,D,2689,state_election_office,
+2018-ME-state_house-35,general,23005,James R. Bourque,R,1617,state_election_office,
+2018-ME-state_house-36,general,23005,Michael F. Brennan,D,2617,state_election_office,
+2018-ME-state_house-36,general,23005,Samuel P. Ledue,R,755,state_election_office,
+2018-ME-state_house-37,general,23005,Justin Benjamin Pollard,O,391,state_election_office,
+2018-ME-state_house-37,general,23005,Richard R. Farnsworth,D,2974,state_election_office,
+2018-ME-state_house-38,general,23005,Matthew W. Moonen,D,4235,state_election_office,
+2018-ME-state_house-39,general,23005,Michael Sylvester,D,4270,state_election_office,
+2018-ME-state_house-39,general,23005,Peter I. Doyle,R,659,state_election_office,
+2018-ME-state_house-4,general,23031,Bradley S. Moulton,R,2058,state_election_office,
+2018-ME-state_house-4,general,23031,Patricia Hymanson,D,2902,state_election_office,
+2018-ME-state_house-40,general,23005,Rachel Talbot Ross,D,3134,state_election_office,
+2018-ME-state_house-41,general,23005,Erik Clark Jorgensen,D,4021,state_election_office,
+2018-ME-state_house-42,general,23005,Benjamin T. Collings,D,3293,state_election_office,
+2018-ME-state_house-42,general,23005,Susan M. Abercrombie,R,944,state_election_office,
+2018-ME-state_house-43,general,23005,W. Edward Crockett,D,4161,state_election_office,
+2018-ME-state_house-44,general,23005,Sarah Sandlin,R,2090,state_election_office,
+2018-ME-state_house-44,general,23005,Teresa S. Pierce,D,3474,state_election_office,
+2018-ME-state_house-45,general,23005,Dale Denno,D,3731,state_election_office,
+2018-ME-state_house-45,general,23005,Tamsin M. Thomas,R,2007,state_election_office,
+2018-ME-state_house-46,general,23001,Braden K. Sharpe,D,956,state_election_office,1
+2018-ME-state_house-46,general,23001,Paul B. Chace,R,1232,state_election_office,1
+2018-ME-state_house-46,general,23005,Braden K. Sharpe,D,1696,state_election_office,1
+2018-ME-state_house-46,general,23005,Paul B. Chace,R,1341,state_election_office,1
+2018-ME-state_house-47,general,23005,Dennis Ward Welsh,O,2635,state_election_office,
+2018-ME-state_house-47,general,23005,Janice E. Cooper,D,2987,state_election_office,
+2018-ME-state_house-48,general,23005,Paul Benjamin Schulz,R,1440,state_election_office,
+2018-ME-state_house-48,general,23005,Sara Gideon,D,4003,state_election_office,
+2018-ME-state_house-49,general,23005,Matthea E. L. Daughtry,D,3877,state_election_office,
+2018-ME-state_house-49,general,23005,Michael R. Stevens,R,1590,state_election_office,
+2018-ME-state_house-5,general,23031,Beth A. Oconnor,R,1941,state_election_office,
+2018-ME-state_house-5,general,23031,Charles Galemmo,D,1356,state_election_office,
+2018-ME-state_house-5,general,23031,Noah Arthur Cobb,O,482,state_election_office,
+2018-ME-state_house-50,general,23005,Michael J. Lawler,R,1168,state_election_office,
+2018-ME-state_house-50,general,23005,Ralph L. Tucker,D,3653,state_election_office,
+2018-ME-state_house-51,general,23005,Joyce McCreight,D,2478,state_election_office,1
+2018-ME-state_house-51,general,23005,Sean N. Hall,R,1526,state_election_office,1
+2018-ME-state_house-51,general,23023,Joyce McCreight,D,637,state_election_office,1
+2018-ME-state_house-51,general,23023,Sean N. Hall,R,482,state_election_office,1
+2018-ME-state_house-52,general,23023,Bil Weidner,R,1173,state_election_office,
+2018-ME-state_house-52,general,23023,Jennifer Dechant,D,2959,state_election_office,
+2018-ME-state_house-53,general,23015,Allison L. Hepler,D,401,state_election_office,1
+2018-ME-state_house-53,general,23015,Jeffrey K. Pierce,R,537,state_election_office,1
+2018-ME-state_house-53,general,23023,Allison L. Hepler,D,2182,state_election_office,1
+2018-ME-state_house-53,general,23023,Jeffrey K. Pierce,R,1929,state_election_office,1
+2018-ME-state_house-54,general,23023,Denise A. Tepler,D,3273,state_election_office,
+2018-ME-state_house-54,general,23023,Leon C. Brillant,R,1868,state_election_office,
+2018-ME-state_house-55,general,23023,Guy M. Lebida,R,2066,state_election_office,
+2018-ME-state_house-55,general,23023,Seth A. Berry,D,2667,state_election_office,
+2018-ME-state_house-56,general,23001,Martha M. S. Poliquin,D,1556,state_election_office,
+2018-ME-state_house-56,general,23001,Richard G. Mason,R,2390,state_election_office,
+2018-ME-state_house-57,general,23001,Eryn M. Gilchrist,D,1493,state_election_office,
+2018-ME-state_house-57,general,23001,Thomas H. Martin Jr.,R,2526,state_election_office,
+2018-ME-state_house-58,general,23001,Denise Mary Hurilla,R,1978,state_election_office,
+2018-ME-state_house-58,general,23001,James R. Handy,D,2019,state_election_office,
+2018-ME-state_house-59,general,23001,John D. Reeder,R,1799,state_election_office,
+2018-ME-state_house-59,general,23001,Margaret M. Craven,D,2503,state_election_office,
+2018-ME-state_house-6,general,23031,Manley C. Gove Sr.,R,1731,state_election_office,
+2018-ME-state_house-6,general,23031,Tiffany D. Roberts-Lovell,D,2400,state_election_office,
+2018-ME-state_house-60,general,23001,Kristen S. Cloutier,D,2040,state_election_office,
+2018-ME-state_house-60,general,23001,Leslie T. Dubois,R,649,state_election_office,
+2018-ME-state_house-61,general,23001,Heidi E. Brooks,D,1350,state_election_office,
+2018-ME-state_house-61,general,23001,Kimberly K. Pfusch,O,72,state_election_office,
+2018-ME-state_house-61,general,23001,Luke Dylan Jensen,O,151,state_election_office,
+2018-ME-state_house-61,general,23001,Michael R. Lachance,R,1005,state_election_office,
+2018-ME-state_house-62,general,23001,Gina M. Melaragno,D,1943,state_election_office,
+2018-ME-state_house-63,general,23001,Brian S. Carrier,D,1652,state_election_office,
+2018-ME-state_house-63,general,23001,Bruce A. Bickford,R,2403,state_election_office,
+2018-ME-state_house-64,general,23001,Bettyann W. Sheats,D,2497,state_election_office,
+2018-ME-state_house-64,general,23001,Michael C. Travers,R,1892,state_election_office,
+2018-ME-state_house-65,general,23001,Amy B. Arata,R,834,state_election_office,1
+2018-ME-state_house-65,general,23001,Misty L. Coolidge,D,640,state_election_office,1
+2018-ME-state_house-65,general,23005,Amy B. Arata,R,1534,state_election_office,1
+2018-ME-state_house-65,general,23005,Misty L. Coolidge,D,1356,state_election_office,1
+2018-ME-state_house-66,general,23001,Gregory Earl Foster,R,606,state_election_office,1
+2018-ME-state_house-66,general,23001,Jessica L. Fay,D,595,state_election_office,1
+2018-ME-state_house-66,general,23005,Gregory Earl Foster,R,1381,state_election_office,1
+2018-ME-state_house-66,general,23005,Jessica L. Fay,D,1912,state_election_office,1
+2018-ME-state_house-67,general,23005,Anne B. Gass,O,2134,state_election_office,
+2018-ME-state_house-67,general,23005,Susan M. Austin,R,2417,state_election_office,
+2018-ME-state_house-68,general,23005,Janice C. Barter,D,1671,state_election_office,1
+2018-ME-state_house-68,general,23005,Richard M. Cebra,R,1949,state_election_office,1
+2018-ME-state_house-68,general,23031,Janice C. Barter,D,492,state_election_office,1
+2018-ME-state_house-68,general,23031,Richard M. Cebra,R,461,state_election_office,1
+2018-ME-state_house-69,general,23005,Tony W. Lorrain,R,1704,state_election_office,1
+2018-ME-state_house-69,general,23005,Walter N. Riseman,O,2068,state_election_office,1
+2018-ME-state_house-69,general,23017,Tony W. Lorrain,R,275,state_election_office,1
+2018-ME-state_house-69,general,23017,Walter N. Riseman,O,352,state_election_office,1
+2018-ME-state_house-7,general,23031,Daniel J. Hobbs,D,2820,state_election_office,
+2018-ME-state_house-7,general,23031,John W. Howarth,R,2536,state_election_office,
+2018-ME-state_house-70,general,23017,Nathan J. Wadsworth,R,2213,state_election_office,
+2018-ME-state_house-70,general,23017,Warren E. Richardson,D,1892,state_election_office,
+2018-ME-state_house-71,general,23017,Doretta M. Colburn,D,1755,state_election_office,
+2018-ME-state_house-71,general,23017,H. Sawin Millett Jr.,R,2159,state_election_office,
+2018-ME-state_house-72,general,23001,Dennis M. Oconnor,O,236,state_election_office,1
+2018-ME-state_house-72,general,23001,Kathleen Rose Jackson Dillingham,R,658,state_election_office,1
+2018-ME-state_house-72,general,23001,Raymond Cote,D,340,state_election_office,1
+2018-ME-state_house-72,general,23017,Dennis M. Oconnor,O,430,state_election_office,1
+2018-ME-state_house-72,general,23017,Kathleen Rose Jackson Dillingham,R,1585,state_election_office,1
+2018-ME-state_house-72,general,23017,Raymond Cote,D,616,state_election_office,1
+2018-ME-state_house-73,general,23017,John E. Andrews,R,2054,state_election_office,
+2018-ME-state_house-73,general,23017,Robert F. Faunce,D,1466,state_election_office,
+2018-ME-state_house-74,general,23001,Christina Riley,D,948,state_election_office,1
+2018-ME-state_house-74,general,23001,Robert P. Staples II,R,679,state_election_office,1
+2018-ME-state_house-74,general,23007,Christina Riley,D,1303,state_election_office,1
+2018-ME-state_house-74,general,23007,Robert P. Staples II,R,819,state_election_office,1
+2018-ME-state_house-75,general,23001,John M. Nutting,D,1972,state_election_office,
+2018-ME-state_house-75,general,23001,Joshua K. Morris,R,2212,state_election_office,
+2018-ME-state_house-76,general,23011,Carol L. Carothers,D,2324,state_election_office,
+2018-ME-state_house-76,general,23011,Dennis L. Keschl,R,2562,state_election_office,
+2018-ME-state_house-77,general,23011,Michael D. Perkins,R,3601,state_election_office,
+2018-ME-state_house-78,general,23011,Benjamin B. Twitchell III,R,1717,state_election_office,
+2018-ME-state_house-78,general,23011,Catherine M. Nadeau,D,2153,state_election_office,
+2018-ME-state_house-79,general,23011,Dawn Marie Castner,D,1140,state_election_office,
+2018-ME-state_house-79,general,23011,Lindsey D. Harwath,O,379,state_election_office,
+2018-ME-state_house-79,general,23011,Timothy S. Theriault,R,2366,state_election_office,
+2018-ME-state_house-8,general,23031,Bradley Scott Ducharme,R,1879,state_election_office,
+2018-ME-state_house-8,general,23031,Christopher W. Babbidge,D,3501,state_election_office,
+2018-ME-state_house-80,general,23011,Richard T. Bradstreet,R,2169,state_election_office,1
+2018-ME-state_house-80,general,23011,Stephen Ball,D,1643,state_election_office,1
+2018-ME-state_house-80,general,23015,Richard T. Bradstreet,R,143,state_election_office,1
+2018-ME-state_house-80,general,23015,Stephen Ball,D,132,state_election_office,1
+2018-ME-state_house-81,general,23011,Craig V. Hickman,D,3120,state_election_office,
+2018-ME-state_house-82,general,23001,Kent Ackley,O,186,state_election_office,1
+2018-ME-state_house-82,general,23001,Randall Adam Greenwood,R,506,state_election_office,1
+2018-ME-state_house-82,general,23011,Kent Ackley,O,1969,state_election_office,1
+2018-ME-state_house-82,general,23011,Randall Adam Greenwood,R,1633,state_election_office,1
+2018-ME-state_house-83,general,23011,Denis Coutts,R,1817,state_election_office,
+2018-ME-state_house-83,general,23011,Thomas A. Harnett,D,2164,state_election_office,
+2018-ME-state_house-84,general,23011,Charlotte May Warren,D,2421,state_election_office,
+2018-ME-state_house-84,general,23011,Earle L. McCormick,R,2320,state_election_office,
+2018-ME-state_house-85,general,23011,Donna R. Doore,D,2274,state_election_office,
+2018-ME-state_house-85,general,23011,James Andrew Glusker,R,1362,state_election_office,
+2018-ME-state_house-86,general,23011,Jennifer L. Day,D,1612,state_election_office,
+2018-ME-state_house-86,general,23011,Justin J. Fecteau,R,1682,state_election_office,
+2018-ME-state_house-87,general,23011,Jason G. Putnam,D,846,state_election_office,1
+2018-ME-state_house-87,general,23011,Jeffery P. Hanley,R,1369,state_election_office,1
+2018-ME-state_house-87,general,23015,Jason G. Putnam,D,1263,state_election_office,1
+2018-ME-state_house-87,general,23015,Jeffery P. Hanley,R,1047,state_election_office,1
+2018-ME-state_house-88,general,23011,Chloe S. Maxmin,D,528,state_election_office,1
+2018-ME-state_house-88,general,23011,Michael H. Lemelin,R,679,state_election_office,1
+2018-ME-state_house-88,general,23015,Chloe S. Maxmin,D,1744,state_election_office,1
+2018-ME-state_house-88,general,23015,Michael H. Lemelin,R,1375,state_election_office,1
+2018-ME-state_house-89,general,23015,Holly B. Stover,D,2624,state_election_office,
+2018-ME-state_house-89,general,23015,Stephanie Hawke,R,2464,state_election_office,
+2018-ME-state_house-9,general,23031,Diane M. Denk,D,2857,state_election_office,
+2018-ME-state_house-9,general,23031,Roger Alan Seavey,R,1984,state_election_office,
+2018-ME-state_house-90,general,23015,Michael Gilbert Devin,D,3363,state_election_office,
+2018-ME-state_house-90,general,23015,Richard E. van Knowe,R,1783,state_election_office,
+2018-ME-state_house-91,general,23013,Abden Stephen Simmons,R,911,state_election_office,1
+2018-ME-state_house-91,general,23013,Jeffrey Evangelos,O,1003,state_election_office,1
+2018-ME-state_house-91,general,23015,Abden Stephen Simmons,R,1124,state_election_office,1
+2018-ME-state_house-91,general,23015,Jeffrey Evangelos,O,1165,state_election_office,1
+2018-ME-state_house-92,general,23013,Ann H. Matlack,D,2346,state_election_office,
+2018-ME-state_house-92,general,23013,Justin Thompson,R,1930,state_election_office,
+2018-ME-state_house-93,general,23013,Anne H. Beebe-Center,D,2408,state_election_office,
+2018-ME-state_house-93,general,23013,Maynard L. Stanley Jr.,R,1478,state_election_office,
+2018-ME-state_house-94,general,23013,Owen D. Casas,O,2472,state_election_office,1
+2018-ME-state_house-94,general,23013,Victoria W. Doudera,D,2780,state_election_office,1
+2018-ME-state_house-94,general,23027,Owen D. Casas,O,187,state_election_office,1
+2018-ME-state_house-94,general,23027,Victoria W. Doudera,D,190,state_election_office,1
+2018-ME-state_house-95,general,23013,Paula G. Sutton,R,1893,state_election_office,
+2018-ME-state_house-95,general,23013,William Donohue Pluecker,O,2259,state_election_office,
+2018-ME-state_house-96,general,23027,Robert M. Currier,R,2136,state_election_office,
+2018-ME-state_house-96,general,23027,Stanley Paige Zeigler,D,2644,state_election_office,
+2018-ME-state_house-97,general,23027,Bevelyn Zakia Beatty,R,1292,state_election_office,
+2018-ME-state_house-97,general,23027,Janice S. Dodge,D,3440,state_election_office,
+2018-ME-state_house-98,general,23027,Brian Kresge,R,1927,state_election_office,
+2018-ME-state_house-98,general,23027,Scott W. Cuddy,D,2338,state_election_office,
+2018-ME-state_house-99,general,23027,April Dawn Turner,D,1971,state_election_office,
+2018-ME-state_house-99,general,23027,Maryanne Kinney,R,2125,state_election_office,
+2018-ME-state_senate-1,general,23003,A. Michael Nadeau,R,5683,state_election_office,
+2018-ME-state_senate-1,general,23003,Troy Dale Jackson,D,8793,state_election_office,
+2018-ME-state_senate-10,general,23019,Stacey K. Guerin,R,10431,state_election_office,
+2018-ME-state_senate-10,general,23019,William J. Lippincott,D,5336,state_election_office,
+2018-ME-state_senate-11,general,23027,Erin D. Herbig,D,11659,state_election_office,
+2018-ME-state_senate-11,general,23027,Jayne Crosby Giles,R,8100,state_election_office,
+2018-ME-state_senate-12,general,23013,David R. Miramant,D,12467,state_election_office,
+2018-ME-state_senate-12,general,23013,Wendy P. Pelletier,R,7192,state_election_office,
+2018-ME-state_senate-13,general,23011,Dana L. Dow,R,731,state_election_office,1
+2018-ME-state_senate-13,general,23011,Laura A. Fortman,D,370,state_election_office,1
+2018-ME-state_senate-13,general,23013,Dana L. Dow,R,484,state_election_office,1
+2018-ME-state_senate-13,general,23013,Laura A. Fortman,D,311,state_election_office,1
+2018-ME-state_senate-13,general,23015,Dana L. Dow,R,9051,state_election_office,1
+2018-ME-state_senate-13,general,23015,Laura A. Fortman,D,9200,state_election_office,1
+2018-ME-state_senate-14,general,23011,Matthew William Stone,R,7850,state_election_office,
+2018-ME-state_senate-14,general,23011,Shenna Bellows,D,10790,state_election_office,
+2018-ME-state_senate-15,general,23011,Kellie Julia,D,7197,state_election_office,
+2018-ME-state_senate-15,general,23011,Matthew Pouliot,R,9497,state_election_office,
+2018-ME-state_senate-16,general,23011,Karen Kusiak,D,6603,state_election_office,1
+2018-ME-state_senate-16,general,23011,Scott W. Cyrway,R,6470,state_election_office,1
+2018-ME-state_senate-16,general,23025,Karen Kusiak,D,1175,state_election_office,1
+2018-ME-state_senate-16,general,23025,Scott W. Cyrway,R,1432,state_election_office,1
+2018-ME-state_senate-17,general,23007,Jan M. Collins,D,6203,state_election_office,1
+2018-ME-state_senate-17,general,23007,Russell Black,R,7984,state_election_office,1
+2018-ME-state_senate-17,general,23011,Jan M. Collins,D,1902,state_election_office,1
+2018-ME-state_senate-17,general,23011,Russell Black,R,1731,state_election_office,1
+2018-ME-state_senate-18,general,23001,James F. Wilfong,D,746,state_election_office,1
+2018-ME-state_senate-18,general,23001,Lisa M. Keim,R,1381,state_election_office,1
+2018-ME-state_senate-18,general,23017,James F. Wilfong,D,5043,state_election_office,1
+2018-ME-state_senate-18,general,23017,Lisa M. Keim,R,9585,state_election_office,1
+2018-ME-state_senate-19,general,23005,James M. Hamper,R,3702,state_election_office,1
+2018-ME-state_senate-19,general,23005,Michael A. McKinney,D,2881,state_election_office,1
+2018-ME-state_senate-19,general,23017,James M. Hamper,R,6465,state_election_office,1
+2018-ME-state_senate-19,general,23017,Michael A. McKinney,D,4436,state_election_office,1
+2018-ME-state_senate-2,general,23003,Karen Ann Reynolds,R,6208,state_election_office,1
+2018-ME-state_senate-2,general,23003,Michael E. Carpenter,D,6822,state_election_office,1
+2018-ME-state_senate-2,general,23019,Karen Ann Reynolds,R,1018,state_election_office,1
+2018-ME-state_senate-2,general,23019,Michael E. Carpenter,D,611,state_election_office,1
+2018-ME-state_senate-20,general,23001,Eleanor Espling,R,7061,state_election_office,1
+2018-ME-state_senate-20,general,23001,Ned Claxton,D,7780,state_election_office,1
+2018-ME-state_senate-20,general,23005,Eleanor Espling,R,1697,state_election_office,1
+2018-ME-state_senate-20,general,23005,Ned Claxton,D,1213,state_election_office,1
+2018-ME-state_senate-21,general,23001,Nathan L. Libby,D,8210,state_election_office,
+2018-ME-state_senate-21,general,23001,Nelson M. J. Peters Jr.,R,5378,state_election_office,
+2018-ME-state_senate-22,general,23001,Jeffrey L. Timberlake,R,9207,state_election_office,1
+2018-ME-state_senate-22,general,23001,Lois E. Kilby-Chesley,D,5261,state_election_office,1
+2018-ME-state_senate-22,general,23011,Jeffrey L. Timberlake,R,1365,state_election_office,1
+2018-ME-state_senate-22,general,23011,Lois E. Kilby-Chesley,D,1016,state_election_office,1
+2018-ME-state_senate-23,general,23015,Eloise A. Vitelli,D,478,state_election_office,1
+2018-ME-state_senate-23,general,23015,Richard W. Donaldson,R,450,state_election_office,1
+2018-ME-state_senate-23,general,23023,Eloise A. Vitelli,D,11102,state_election_office,1
+2018-ME-state_senate-23,general,23023,Richard W. Donaldson,R,8040,state_election_office,1
+2018-ME-state_senate-24,general,23005,Diana Garcia,R,7315,state_election_office,
+2018-ME-state_senate-24,general,23005,Everett Brownie Carson,D,15374,state_election_office,
+2018-ME-state_senate-25,general,23005,Catherine E. Breen,D,15348,state_election_office,
+2018-ME-state_senate-25,general,23005,Cathleen M. Nichols,R,9448,state_election_office,
+2018-ME-state_senate-26,general,23005,G. William Diamond,D,14743,state_election_office,
+2018-ME-state_senate-27,general,23005,Benjamin M. Chipman,D,14858,state_election_office,
+2018-ME-state_senate-27,general,23005,Crystal Canney,O,4975,state_election_office,
+2018-ME-state_senate-28,general,23005,Heather B. Sanborn,D,15940,state_election_office,
+2018-ME-state_senate-29,general,23005,George Willard van Syckel,R,5215,state_election_office,
+2018-ME-state_senate-29,general,23005,Rebecca J. Millett,D,15077,state_election_office,
+2018-ME-state_senate-3,general,23011,Bradlee Thomas Farrin,R,254,state_election_office,1
+2018-ME-state_senate-3,general,23011,Jeffrey B. Johnson,D,257,state_election_office,1
+2018-ME-state_senate-3,general,23025,Bradlee Thomas Farrin,R,8622,state_election_office,1
+2018-ME-state_senate-3,general,23025,Jeffrey B. Johnson,D,5570,state_election_office,1
+2018-ME-state_senate-30,general,23005,Amy Fern Volk,R,9044,state_election_office,1
+2018-ME-state_senate-30,general,23005,Linda F. Sanborn,D,9657,state_election_office,1
+2018-ME-state_senate-30,general,23031,Amy Fern Volk,R,1931,state_election_office,1
+2018-ME-state_senate-30,general,23031,Linda F. Sanborn,D,1513,state_election_office,1
+2018-ME-state_senate-31,general,23031,Justin M. Chenette,D,12122,state_election_office,
+2018-ME-state_senate-31,general,23031,Stavros J. Mendros,R,6113,state_election_office,
+2018-ME-state_senate-32,general,23031,Scott Wageman Normandeau,R,6338,state_election_office,
+2018-ME-state_senate-32,general,23031,Susan A. Deschambault,D,10620,state_election_office,
+2018-ME-state_senate-33,general,23031,David Woodsome,R,9030,state_election_office,
+2018-ME-state_senate-33,general,23031,John L. Tuttle Jr.,D,6298,state_election_office,
+2018-ME-state_senate-34,general,23031,Robert A. Foley,R,10456,state_election_office,
+2018-ME-state_senate-34,general,23031,Thomas J. Wright,D,9776,state_election_office,
+2018-ME-state_senate-35,general,23031,Mark W. Lawrence,D,13408,state_election_office,
+2018-ME-state_senate-35,general,23031,Michael L. Estes,R,8050,state_election_office,
+2018-ME-state_senate-4,general,23019,Paul T. Davis Sr.,R,2471,state_election_office,1
+2018-ME-state_senate-4,general,23019,Susan D. MacKey Andrews,D,1116,state_election_office,1
+2018-ME-state_senate-4,general,23021,Paul T. Davis Sr.,R,4712,state_election_office,1
+2018-ME-state_senate-4,general,23021,Susan D. MacKey Andrews,D,2791,state_election_office,1
+2018-ME-state_senate-4,general,23025,Paul T. Davis Sr.,R,2712,state_election_office,1
+2018-ME-state_senate-4,general,23025,Susan D. MacKey Andrews,D,1205,state_election_office,1
+2018-ME-state_senate-5,general,23019,Debbi J. Perkins,R,5855,state_election_office,
+2018-ME-state_senate-5,general,23019,James F. Dill,D,8789,state_election_office,
+2018-ME-state_senate-5,general,23019,Maia R. Dendinger,O,1124,state_election_office,
+2018-ME-state_senate-6,general,23009,Christina Marie Therrien,D,812,state_election_office,1
+2018-ME-state_senate-6,general,23009,Marianne Moore,R,887,state_election_office,1
+2018-ME-state_senate-6,general,23029,Christina Marie Therrien,D,4849,state_election_office,1
+2018-ME-state_senate-6,general,23029,Marianne Moore,R,8092,state_election_office,1
+2018-ME-state_senate-7,general,23009,Louis Joseph Luchini,D,13363,state_election_office,
+2018-ME-state_senate-7,general,23009,Richard S. Malaby,R,7486,state_election_office,
+2018-ME-state_senate-8,general,23009,Beverly B. Uhlenhake,D,2407,state_election_office,1
+2018-ME-state_senate-8,general,23009,Kimberley C. Rosen,R,3358,state_election_office,1
+2018-ME-state_senate-8,general,23019,Beverly B. Uhlenhake,D,5051,state_election_office,1
+2018-ME-state_senate-8,general,23019,Kimberley C. Rosen,R,7163,state_election_office,1
+2018-ME-state_senate-9,general,23019,Geoffrey M. Gratwick,D,9203,state_election_office,
+2018-ME-state_senate-9,general,23019,James C. Labrecque,R,5990,state_election_office,

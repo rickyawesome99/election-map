@@ -158,9 +158,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AK-state_senate-H,general,mia-costello,Mia Costello,Mia Costello,R,,R,7271,1,,klarner_slers
 2022-AK-state_senate-I,general,loki-tobin,Löki Tobin,Loki Tobin,D,,D,5011,,1,klarner_slers
 2022-AK-state_senate-I,general,heather-herndon,Heather Herndon,Heather Herndon,O,,O,2428,,,klarner_slers
-2022-AK-state_senate-J,general,forrest-dunbar,Forrest Dunbar,Forrest Dunbar,D,,D,4332,,1,klarner_slers
-2022-AK-state_senate-J,general,andrew-satterfield,Andrew Satterfield,Andrew E. Satterfield,R,,R,2833,,,klarner_slers
-2022-AK-state_senate-J,general,geran-tarr,Geran Tarr,Geran Tarr,D,,D,1465,,,klarner_slers
+2022-AK-state_senate-J,general,forrest-dunbar,Forrest Dunbar,Forrest Dunbar,D,,D,4306,,1,klarner_slers
+2022-AK-state_senate-J,general,andrew-satterfield,Andrew Satterfield,Andrew E. Satterfield,R,,R,2813,,,klarner_slers
+2022-AK-state_senate-J,general,geran-tarr,Geran Tarr,Geran Tarr,D,,D,1443,,,klarner_slers
 2022-AK-state_senate-K,general,bill-wielechowski,Bill Wielechowski,Bill Wielechowski,D,,D,6267,1,1,klarner_slers
 2022-AK-state_senate-K,general,john-cunningham-ak,John Cunningham,John W. Cunningham,R,,R,4504,,,klarner_slers
 2022-AK-state_senate-L,general,kelly-merrick,Kelly Merrick,Kelly R. Merrick,R,,R,8497,,1,klarner_slers
@@ -643,6 +643,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AR-state_senate-17,general,david-barber,David Barber,David Barber,D,,D,11834,,,klarner_slers
 2022-AR-state_senate-18,general,jonathan-dismang,Jonathan Dismang,Jonathan Dismang,R,,R,21632,1,1,klarner_slers
 2022-AR-state_senate-18,general,nick-cartwright,Nick Cartwright,Nick Cartwright,D,,D,4383,,,klarner_slers
+2022-AR-state_senate-18,general,james-burk,James Burk,James Burk,O,,O,882,,,klarner_slers
 2022-AR-state_senate-19,general,dave-wallace-ar,Dave Wallace,Dave Wallace,R,,R,17507,1,1,klarner_slers
 2022-AR-state_senate-2,general,matt-stone-ar,Matt Stone,Matt Stone,R,,R,17791,,1,klarner_slers
 2022-AR-state_senate-2,general,garry-smith-ar,Garry Smith,Garry L. Smith,D,,D,8466,,,klarner_slers
@@ -1062,13 +1063,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-state_house-30,general,vicki-nohrden,Vicki Nohrden,Vicki Nohrden,R,,R,77079,,,klarner_slers
 2022-CA-state_house-31,general,joaquin-arambula,Joaquin Arambula,Joaquin Arambula,D,,D,44255,1,1,klarner_slers
 2022-CA-state_house-31,general,dolce-misol-calandra,Dolce Misol Calandra,Dolce Misol Calandra,R,,R,28557,,,klarner_slers
-2022-CA-state_house-32,general,vince-fong,Vince Fong,Vince Fong,R,,R,129323,1,1,klarner_slers
+2022-CA-state_house-32,general,vince-fong,Vince Fong,Vince Fong,R,,R,129326,1,1,klarner_slers
 2022-CA-state_house-33,general,devon-mathis,Devon Mathis,Devon J. Mathis,R,,R,52436,1,1,klarner_slers
 2022-CA-state_house-33,general,jose-sigala,Jose Sigala,Jose Sigala,D,,D,31486,,,klarner_slers
 2022-CA-state_house-34,general,tom-lackey,Tom Lackey,Tom Lackey,R,,R,63840,1,1,klarner_slers
 2022-CA-state_house-34,general,thurston-smith,Thurston Smith,Thurston Smith,R,,R,49183,1,,klarner_slers
-2022-CA-state_house-35,general,jasmeet-bains,Jasmeet Bains,Jasmeet Bains,D,,D,35997,,1,klarner_slers
-2022-CA-state_house-35,general,leticia-perez,Leticia Perez,Leticia Perez,D,,D,23707,,,klarner_slers
+2022-CA-state_house-35,general,jasmeet-bains,Jasmeet Bains,Jasmeet Bains,D,,D,35998,,1,klarner_slers
+2022-CA-state_house-35,general,leticia-perez,Leticia Perez,Leticia Perez,D,,D,23709,,,klarner_slers
 2022-CA-state_house-36,general,eduardo-garcia,Eduardo Garcia,Eduardo Garcia,D,,D,50482,1,1,klarner_slers
 2022-CA-state_house-36,general,ian-weeks,Ian Weeks,Ian M. Weeks,R,,R,44055,,,klarner_slers
 2022-CA-state_house-37,general,gregg-hart,Gregg Hart,Gregg Hart,D,,D,84345,,1,klarner_slers
@@ -1178,12 +1179,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-state_house-9,general,mushtaq-tahirkheli,Mushtaq Tahirkheli,Mushtaq A. Tahirkheli,D,,D,43109,,,klarner_slers
 2022-CA-state_senate-10,general,aisha-wahab,Aisha Wahab,Aisha Wahab,D,,D,114997,,1,klarner_slers
 2022-CA-state_senate-10,general,lily-mei,Lily Mei,Lily Mei,D,,D,99011,,,klarner_slers
-2022-CA-state_senate-12,general,shannon-grove,Shannon Grove,Shannon Grove,R,,R,196014,1,1,klarner_slers
-2022-CA-state_senate-12,general,susanne-gundy,Susanne Gundy,Susanne Gundy,D,,D,89469,,,klarner_slers
+2022-CA-state_senate-12,general,shannon-grove,Shannon Grove,Shannon Grove,R,,R,196017,1,1,klarner_slers
+2022-CA-state_senate-12,general,susanne-gundy,Susanne Gundy,Susanne Gundy,D,,D,89471,,,klarner_slers
 2022-CA-state_senate-14,general,anna-caballero,Anna Caballero,Anna Caballero,D,,D,90016,1,1,klarner_slers
 2022-CA-state_senate-14,general,amnon-shor,Amnon Shor,Amnon Shor,R,,R,69970,,,klarner_slers
-2022-CA-state_senate-16,general,melissa-hurtado,Melissa Hurtado,Melissa Hurtado,D,,D,68457,1,1,klarner_slers
-2022-CA-state_senate-16,general,david-shepard-ca,David Shepard,David Shepard,R,,R,68437,,,klarner_slers
+2022-CA-state_senate-16,general,melissa-hurtado,Melissa Hurtado,Melissa Hurtado,D,,D,68460,1,1,klarner_slers
+2022-CA-state_senate-16,general,david-shepard-ca,David Shepard,David Shepard,R,,R,68438,,,klarner_slers
 2022-CA-state_senate-18,general,steve-padilla,Steve Padilla,Steve Padilla,D,,D,115103,,1,klarner_slers
 2022-CA-state_senate-18,general,alejandro-galicia,Alejandro Galicia,Alejandro Galicia,R,,R,77223,,,klarner_slers
 2022-CA-state_senate-2,general,mike-mcguire,Mike McGuire,Mike McGuire,D,,D,283689,1,1,klarner_slers
@@ -4428,9 +4429,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MA-state_house-1st_Franklin,general,natalie-blais,Natalie Blais,Natalie M. Blais,D,,D,16086,1,1,klarner_slers
 2022-MA-state_house-1st_Hampden,general,todd-smola,Todd Smola,Todd M. Smola,R,,R,13297,1,1,klarner_slers
 2022-MA-state_house-1st_Hampshire,general,lindsay-sabadosa,Lindsay Sabadosa,Lindsay N. Sabadosa,D,,D,17592,1,1,klarner_slers
-2022-MA-state_house-1st_Middlesex,general,margaret-scarsdale,Margaret Scarsdale,Margaret R. Scarsdale,D,,D,9384,,1,klarner_slers
-2022-MA-state_house-1st_Middlesex,general,andrew-james-shepherd,Andrew James Shepherd,Andrew James Shepherd,R,,R,9367,,,klarner_slers
-2022-MA-state_house-1st_Middlesex,general,catherine-lundeen,Catherine Lundeen,Catherine Lundeen,O,,O,1074,,,klarner_slers
+2022-MA-state_house-1st_Middlesex,general,margaret-scarsdale,Margaret Scarsdale,Margaret R. Scarsdale,D,,D,9409,,1,klarner_slers
+2022-MA-state_house-1st_Middlesex,general,andrew-james-shepherd,Andrew James Shepherd,Andrew James Shepherd,R,,R,9402,,,klarner_slers
+2022-MA-state_house-1st_Middlesex,general,catherine-lundeen,Catherine Lundeen,Catherine Lundeen,O,,O,1075,,,klarner_slers
 2022-MA-state_house-1st_Norfolk,general,bruce-ayers,Bruce Ayers,Bruce J. Ayers,D,,D,11027,1,1,klarner_slers
 2022-MA-state_house-1st_Plymouth,general,mathew-muratore,Mathew Muratore,Mathew J. Muratore,R,,R,12470,1,1,klarner_slers
 2022-MA-state_house-1st_Plymouth,general,stephen-michael-palmer,Stephen Michael Palmer,Stephen Michael Palmer,D,,D,9121,,,klarner_slers
@@ -4453,8 +4454,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MA-state_house-2nd_Berkshire,general,tricia-farley-bouvier,Tricia Farley-Bouvier,Tricia Farley-Bouvier,D,,D,10883,1,1,klarner_slers
 2022-MA-state_house-2nd_Bristol,general,jim-hawkins,Jim Hawkins,James K. Hawkins,D,,D,8468,1,1,klarner_slers
 2022-MA-state_house-2nd_Bristol,general,steven-escobar,Steven Escobar,Steven Joseph Escobar,R,,R,5516,,,klarner_slers
-2022-MA-state_house-2nd_Essex,general,leonard-mirra,Leonard Mirra,Leonard Mirra,R,,R,11754,1,1,klarner_slers
-2022-MA-state_house-2nd_Essex,general,kristin-kassner,Kristin Kassner,Kristin E. Kassner,D,,D,11744,,,klarner_slers
+2022-MA-state_house-2nd_Essex,general,leonard-mirra,Leonard Mirra,Leonard Mirra,R,,R,11762,1,,klarner_slers
+2022-MA-state_house-2nd_Essex,general,kristin-kassner,Kristin Kassner,Kristin E. Kassner,D,,D,11763,,1,klarner_slers
 2022-MA-state_house-2nd_Franklin,general,susannah-whipps-lee,Susannah Whipps Lee,Susannah M. Whipps Lee,O,,O,9797,1,1,klarner_slers
 2022-MA-state_house-2nd_Franklin,general,jeffrey-raymond,Jeffrey Raymond,Jeffrey L. Raymond,R,,R,4892,,,klarner_slers
 2022-MA-state_house-2nd_Franklin,general,kevin-mckeown,Kevin McKeown,Kevin Patrick McKeown,O,,O,736,,,klarner_slers
@@ -7149,8 +7150,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NE-state_senate-26,general,russ-barger,Russ Barger,Russ Barger,O,,R,5736,,,wikipedia
 2022-NE-state_senate-28,general,jane-raybould,Jane Raybould,Jane Raybould,O,,D,7879,,1,wikipedia
 2022-NE-state_senate-28,general,roy-christensen,Roy Christensen,Roy A. Christensen,O,,R,3977,,,wikipedia
-2022-NE-state_senate-30,general,,Democratic candidates,,D,,D,7306,,,wikipedia
-2022-NE-state_senate-30,general,,Republican candidates,,R,,R,20679,,,wikipedia
+2022-NE-state_senate-30,general,myron-dorn,Myron Dorn,Myron Dorn,R,,R,12603,1,1,wikipedia
 2022-NE-state_senate-31,general,kathleen-kauth,Kathleen Kauth,Kathleen Kauth,R,,R,8076,1,1,wikipedia
 2022-NE-state_senate-31,general,tim-royers,Tim Royers,Tim Royers,D,,D,7306,,,wikipedia
 2022-NE-state_senate-31-special,general,kathleen-kauth,Kathleen Kauth,Kathleen Kauth,O,Nonpartisan,O,8076,1,1,ballotpedia
@@ -8498,7 +8498,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NV-state_senate-12,general,cherlyn-arrington,Cherlyn Arrington,Cherlyn Arrington,R,,R,24104,,,klarner_slers
 2022-NV-state_senate-13,general,skip-daly,Skip Daly,Richard Daly,D,,D,23416,,1,klarner_slers
 2022-NV-state_senate-13,general,matthew-buehler,Matthew Buehler,Matthew R. Buehler,R,,R,14618,,,klarner_slers
-2022-NV-state_senate-14,general,ira-hansen,Ira Hansen,Ira Hansen,R,,R,47891,1,1,klarner_slers
+2022-NV-state_senate-14,general,ira-hansen,Ira Hansen,Ira Hansen,R,,R,47925,1,1,klarner_slers
 2022-NV-state_senate-16,general,lisa-krasner,Lisa Krasner,Lisa Krasner,R,,R,42871,,1,klarner_slers
 2022-NV-state_senate-16,general,aaron-sims,Aaron Sims,Aaron Sims,D,,D,28172,,,klarner_slers
 2022-NV-state_senate-17,general,robin-titus,Robin Titus,Robin L. Titus,R,,R,53823,,1,klarner_slers

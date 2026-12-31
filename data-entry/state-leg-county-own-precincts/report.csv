@@ -1,70 +1,70 @@
 year,state,races,taken,not_taken
-2012,AK,59,56,a precinct is not filed under a county on the list: 3
+2012,AK,59,59,
 2012,AR,72,70,race not in the precinct table: 1; a major candidate's precincts differ from the certified figure: 1
 2012,AZ,60,60,
 2012,CA,100,91,a major candidate is not in the table: 8; a major candidate's precincts differ from the certified figure: 1
-2012,CO,85,83,a major candidate's precincts differ from the certified figure: 2
-2012,CT,187,186,a major candidate's precincts differ from the certified figure: 1
+2012,CO,85,85,
+2012,CT,187,187,
 2012,DE,62,62,
-2012,FL,105,98,a major candidate's precincts differ from the certified figure: 6; a major candidate is not in the table: 1
-2012,GA,236,235,race not in the precinct table: 1
+2012,FL,105,99,a major candidate's precincts differ from the certified figure: 6
+2012,GA,235,235,
 2012,HI,48,48,
-2012,IA,126,125,a major candidate is not in the table: 1
+2012,IA,126,126,
 2012,ID,105,34,race not in the precinct table: 70; a major candidate's precincts differ from the certified figure: 1
 2012,IL,177,177,
 2012,IN,125,125,
-2012,KS,165,162,a major candidate's precincts differ from the certified figure: 2; a major candidate is not in the table: 1
-2012,KY,119,118,a major candidate is not in the table: 1
+2012,KS,165,163,a major candidate's precincts differ from the certified figure: 2
+2012,KY,119,119,
 2012,MA,200,168,race not in the precinct table: 32
-2012,ME,186,185,a major candidate is not in the table: 1
+2012,ME,186,186,
 2012,MI,110,110,
 2012,MN,201,201,
-2012,MO,180,173,a major candidate's precincts differ from the certified figure: 5; a precinct is not filed under a county on the list: 1; a major candidate is not in the table: 1
-2012,MT,126,125,a major candidate is not in the table: 1
+2012,MO,180,174,a major candidate's precincts differ from the certified figure: 6
+2012,MT,126,126,
 2012,NC,170,170,
-2012,ND,50,49,a major candidate is not in the table: 1
+2012,ND,50,50,
 2012,NE,25,25,
 2012,NH,228,228,
 2012,NM,112,63,a major candidate's precincts differ from the certified figure: 48; a major candidate is not in the table: 1
-2012,NV,54,18,a major candidate's precincts differ from the certified figure: 35; a party's precincts differ from the certified figure: 1
-2012,NY,213,198,a major candidate's precincts differ from the certified figure: 15
-2012,OH,117,111,a major candidate's precincts differ from the certified figure: 4; a major candidate is not in the table: 1; a party's precincts differ from the certified figure: 1
-2012,OK,46,45,a major candidate is not in the table: 1
+2012,NV,54,48,a major candidate's precincts differ from the certified figure: 6
+2012,NY,213,213,
+2012,OH,117,117,
+2012,OK,46,46,
 2012,OR,76,76,
 2012,PA,228,223,a major candidate's precincts differ from the certified figure: 5
 2012,RI,113,113,
 2012,SC,170,170,
 2012,SD,72,72,
-2012,TN,115,102,a major candidate's precincts differ from the certified figure: 13
+2012,TN,115,115,
 2012,TX,181,94,race not in the precinct table: 72; a major candidate's precincts differ from the certified figure: 15
 2012,UT,91,91,
-2012,VT,117,115,no Democratic or Republican line: 2
+2012,VT,117,117,
 2012,WA,124,26,race not in the precinct table: 98
-2012,WI,115,112,a major candidate is not in the table: 3
+2012,WI,115,115,
 2012,WV,84,84,
 2012,WY,75,75,
-2013,NJ,80,79,a major candidate is not in the table: 1
-2013,VA,100,99,a major candidate is not in the table: 1
+2013,NJ,80,80,
+2013,VA,100,100,
 2014,AK,54,54,
 2014,AL,140,128,a major candidate's precincts differ from the certified figure: 12
 2014,AR,42,42,
 2014,AZ,60,58,a major candidate's precincts differ from the certified figure: 2
 2014,CA,100,93,a major candidate is not in the table: 7
-2014,CO,83,82,a major candidate is not in the table: 1
-2014,CT,187,186,a major candidate's precincts differ from the certified figure: 1
+2014,CO,83,83,
+2014,CT,187,187,
 2014,DE,51,51,
-2014,FL,84,74,a major candidate's precincts differ from the certified figure: 9; race not in the precinct table: 1
-2014,GA,236,233,a major candidate's precincts differ from the certified figure: 2; no Democratic or Republican line: 1
+2014,FL,83,74,a major candidate's precincts differ from the certified figure: 9
+2014,GA,236,236,
 2014,HI,51,51,
 2014,IA,125,125,
 2014,ID,105,35,race not in the precinct table: 70
 2014,IL,137,137,
 2014,IN,125,125,
 2014,KS,125,125,
-2014,KY,119,118,a major candidate is not in the table: 1
+2014,KY,119,119,
 2014,MA,200,168,race not in the precinct table: 32
 2014,MD,114,114,
-2014,ME,186,183,a precinct is not filed under a county on the list: 3
+2014,ME,186,186,
 2014,MI,148,148,
 2014,MN,134,134,
 2014,MO,180,180,
@@ -72,178 +72,178 @@ year,state,races,taken,not_taken
 2014,NC,170,170,
 2014,ND,48,48,
 2014,NE,24,24,
-2014,NH,228,226,a major candidate's precincts differ from the certified figure: 1; a major candidate is not in the table: 1
+2014,NH,228,227,a major candidate's precincts differ from the certified figure: 1
 2014,NM,70,70,
 2014,NV,53,46,a major candidate's precincts differ from the certified figure: 7
 2014,NY,213,212,a major candidate's precincts differ from the certified figure: 1
 2014,OH,116,116,
 2014,OK,48,48,
-2014,OR,76,74,another candidate's precincts exceed the certified figure: 1; a major candidate's precincts differ from the certified figure: 1
+2014,OR,76,75,another candidate's precincts exceed the certified figure: 1
 2014,PA,228,218,a major candidate's precincts differ from the certified figure: 10
-2014,RI,113,110,a precinct is not filed under a county on the list: 3
+2014,RI,113,111,a precinct is not filed under a county on the list: 2
 2014,SC,124,124,
-2014,SD,72,70,a major candidate is not in the table: 2
+2014,SD,72,72,
 2014,TN,117,117,
 2014,TX,165,82,race not in the precinct table: 69; a major candidate's precincts differ from the certified figure: 14
 2014,UT,89,89,
-2014,VT,117,116,no Democratic or Republican line: 1
-2014,WA,123,24,race not in the precinct table: 98; a party's precincts differ from the certified figure: 1
-2014,WI,116,114,a major candidate is not in the table: 2
+2014,VT,117,117,
+2014,WA,123,25,race not in the precinct table: 98
+2014,WI,116,116,
 2014,WV,84,84,
 2014,WY,75,75,
 2015,LA,70,70,
-2015,MS,174,173,a major candidate is not in the table: 1
-2015,NJ,40,38,a major candidate's precincts differ from the certified figure: 2
-2015,VA,140,139,a major candidate is not in the table: 1
-2016,AK,50,49,a major candidate's precincts differ from the certified figure: 1
-2016,AR,39,38,a major candidate is not in the table: 1
+2015,MS,174,174,
+2015,NJ,40,40,
+2015,VA,140,140,
+2016,AK,50,50,
+2016,AR,39,39,
 2016,AZ,60,60,
 2016,CA,100,71,a major candidate's precincts differ from the certified figure: 29
-2016,CO,83,82,a major candidate is not in the table: 1
-2016,CT,187,184,a major candidate's precincts differ from the certified figure: 2; a major candidate is not in the table: 1
+2016,CO,83,83,
+2016,CT,187,186,a major candidate's precincts differ from the certified figure: 1
 2016,DE,52,10,a major candidate is not in the table: 42
 2016,FL,103,102,a major candidate's precincts differ from the certified figure: 1
 2016,GA,236,234,a major candidate's precincts differ from the certified figure: 1; a major candidate is not in the table: 1
 2016,HI,39,39,
 2016,IA,125,125,
 2016,ID,105,35,race not in the precinct table: 70
-2016,IL,158,157,a major candidate is not in the table: 1
-2016,IN,125,73,a major candidate's precincts differ from the certified figure: 49; a major candidate is not in the table: 3
-2016,KS,165,160,a major candidate is not in the table: 3; a major candidate's precincts differ from the certified figure: 2
-2016,KY,119,103,a major candidate's precincts differ from the certified figure: 13; a major candidate is not in the table: 3
+2016,IL,158,158,
+2016,IN,125,82,a major candidate's precincts differ from the certified figure: 41; a major candidate is not in the table: 2
+2016,KS,165,164,a major candidate's precincts differ from the certified figure: 1
+2016,KY,119,105,a major candidate's precincts differ from the certified figure: 13; a major candidate is not in the table: 1
 2016,MA,200,168,race not in the precinct table: 32
 2016,ME,186,145,a precinct is not filed under a county on the list: 36; a major candidate's precincts differ from the certified figure: 5
 2016,MI,110,108,a major candidate's precincts differ from the certified figure: 2
-2016,MN,201,197,a major candidate is not in the table: 3; race not in the precinct table: 1
-2016,MO,180,161,a precinct is not filed under a county on the list: 17; a major candidate's precincts differ from the certified figure: 1; a major candidate is not in the table: 1
+2016,MN,200,200,
+2016,MO,180,179,a major candidate's precincts differ from the certified figure: 1
 2016,MT,125,124,a major candidate's precincts differ from the certified figure: 1
-2016,NC,170,169,a major candidate is not in the table: 1
-2016,ND,46,42,a major candidate is not in the table: 4
-2016,NE,25,23,no Democratic or Republican line: 1; a party's precincts differ from the certified figure: 1
-2016,NH,228,215,a precinct is not filed under a county on the list: 12; a major candidate's precincts differ from the certified figure: 1
-2016,NM,112,111,a major candidate is not in the table: 1
+2016,NC,170,170,
+2016,ND,46,46,
+2016,NE,25,25,
+2016,NH,228,227,a major candidate's precincts differ from the certified figure: 1
+2016,NM,112,112,
 2016,NV,53,48,a major candidate's precincts differ from the certified figure: 5
-2016,NY,213,185,a major candidate's precincts differ from the certified figure: 21; a major candidate is not in the table: 5; a precinct is not filed under a county on the list: 2
+2016,NY,213,190,a major candidate's precincts differ from the certified figure: 21; a major candidate is not in the table: 2
 2016,OH,115,115,
 2016,OK,92,92,
-2016,OR,76,75,a major candidate is not in the table: 1
-2016,PA,228,227,a major candidate is not in the table: 1
-2016,RI,113,77,a major candidate is not in the table: 35; no Democratic or Republican line: 1
+2016,OR,76,76,
+2016,PA,228,228,
+2016,RI,113,79,a major candidate is not in the table: 34
 2016,SC,170,0,a major candidate's precincts differ from the certified figure: 169; a major candidate is not in the table: 1
-2016,SD,72,49,a major candidate's precincts differ from the certified figure: 18; a major candidate is not in the table: 3; a precinct is not filed under a county on the list: 2
+2016,SD,72,51,a major candidate's precincts differ from the certified figure: 20; a major candidate is not in the table: 1
 2016,TN,115,115,
-2016,TX,166,122,a major candidate's precincts differ from the certified figure: 42; a major candidate is not in the table: 2
+2016,TX,166,125,a major candidate's precincts differ from the certified figure: 39; a major candidate is not in the table: 2
 2016,UT,90,77,a major candidate's precincts differ from the certified figure: 13
-2016,VT,117,110,a major candidate's precincts differ from the certified figure: 3; no Democratic or Republican line: 2; a major candidate is not in the table: 2
+2016,VT,117,116,a major candidate's precincts differ from the certified figure: 1
 2016,WA,124,18,race not in the precinct table: 98; a major candidate's precincts differ from the certified figure: 8
-2016,WI,115,110,a major candidate is not in the table: 5
+2016,WI,115,115,
 2016,WV,84,83,a major candidate's precincts differ from the certified figure: 1
-2016,WY,75,74,a major candidate's precincts differ from the certified figure: 1
-2017,NJ,80,79,a major candidate is not in the table: 1
-2017,VA,100,99,a major candidate's precincts differ from the certified figure: 1
+2016,WY,75,75,
+2017,NJ,80,80,
+2017,VA,100,100,
 2018,AK,50,50,
-2018,AL,140,27,a major candidate's precincts differ from the certified figure: 113
-2018,AR,55,54,a major candidate is not in the table: 1
+2018,AL,140,28,a major candidate's precincts differ from the certified figure: 112
+2018,AR,55,55,
 2018,AZ,60,54,a major candidate's precincts differ from the certified figure: 6
 2018,CA,100,100,
 2018,CO,82,82,
-2018,CT,187,178,a major candidate's precincts differ from the certified figure: 5; a major candidate is not in the table: 4
+2018,CT,187,187,
 2018,DE,51,48,a major candidate is not in the table: 3
 2018,FL,104,100,a major candidate's precincts differ from the certified figure: 4
-2018,GA,236,234,race not in the precinct table: 2
-2018,HI,27,25,a major candidate's precincts differ from the certified figure: 2
+2018,GA,234,234,
+2018,HI,27,27,
 2018,IA,125,125,
 2018,ID,105,35,race not in the precinct table: 70
 2018,IL,157,157,
 2018,IN,125,77,a major candidate's precincts differ from the certified figure: 48
 2018,KS,125,125,
-2018,KY,119,110,a major candidate's precincts differ from the certified figure: 8; a major candidate is not in the table: 1
+2018,KY,119,111,a major candidate's precincts differ from the certified figure: 8
 2018,MA,200,168,race not in the precinct table: 32
-2018,MD,114,113,a major candidate is not in the table: 1
-2018,ME,186,179,a major candidate is not in the table: 5; a major candidate's precincts differ from the certified figure: 2
+2018,MD,114,114,
+2018,ME,186,183,a major candidate's precincts differ from the certified figure: 2; a major candidate is not in the table: 1
 2018,MI,148,148,
 2018,MN,134,134,
-2018,MO,180,160,a precinct is not filed under a county on the list: 15; a major candidate's precincts differ from the certified figure: 4; a major candidate is not in the table: 1
-2018,MT,125,124,a major candidate is not in the table: 1
-2018,NC,170,169,a major candidate is not in the table: 1
-2018,ND,48,47,a major candidate is not in the table: 1
+2018,MO,180,175,a major candidate's precincts differ from the certified figure: 4; a precinct is not filed under a county on the list: 1
+2018,MT,125,125,
+2018,NC,170,170,
+2018,ND,48,48,
 2018,NE,24,24,
-2018,NH,228,23,race not in the precinct table: 204; a major candidate is not in the table: 1
+2018,NH,228,24,race not in the precinct table: 204
 2018,NM,70,70,
 2018,NV,53,53,
-2018,NY,213,171,a major candidate's precincts differ from the certified figure: 36; a major candidate is not in the table: 5; no Democratic or Republican line: 1
+2018,NY,213,176,a major candidate's precincts differ from the certified figure: 34; a major candidate is not in the table: 3
 2018,OH,116,116,
-2018,OK,92,91,a major candidate is not in the table: 1
+2018,OK,92,92,
 2018,OR,77,71,a major candidate's precincts differ from the certified figure: 5; a party's precincts differ from the certified figure: 1
 2018,PA,228,227,a major candidate's precincts differ from the certified figure: 1
-2018,RI,113,111,a major candidate's precincts differ from the certified figure: 1; a major candidate is not in the table: 1
+2018,RI,113,113,
 2018,SC,124,122,race not in the precinct table: 1; a major candidate's precincts differ from the certified figure: 1
-2018,SD,72,67,a major candidate is not in the table: 2; a precinct is not filed under a county on the list: 2; a major candidate's precincts differ from the certified figure: 1
+2018,SD,72,70,a major candidate's precincts differ from the certified figure: 2
 2018,TN,116,116,
 2018,TX,164,138,a major candidate's precincts differ from the certified figure: 26
 2018,UT,90,86,a major candidate's precincts differ from the certified figure: 4
-2018,VT,117,113,a major candidate is not in the table: 2; no Democratic or Republican line: 2
-2018,WA,123,77,a major candidate's precincts differ from the certified figure: 45; a party's precincts differ from the certified figure: 1
-2018,WI,116,115,a major candidate is not in the table: 1
-2018,WV,84,83,a major candidate is not in the table: 1
+2018,VT,117,117,
+2018,WA,123,78,a major candidate's precincts differ from the certified figure: 44; a party's precincts differ from the certified figure: 1
+2018,WI,116,116,
+2018,WV,84,84,
 2018,WY,75,75,
 2019,LA,92,63,a major candidate's precincts differ from the certified figure: 29
-2019,MS,174,136,a major candidate's precincts differ from the certified figure: 38
+2019,MS,174,141,a major candidate's precincts differ from the certified figure: 33
 2019,NJ,40,13,a major candidate is not in the table: 27
-2019,VA,140,139,a major candidate is not in the table: 1
+2019,VA,140,140,
 2020,AK,50,50,
-2020,AR,114,113,a major candidate is not in the table: 1
+2020,AR,114,114,
 2020,AZ,60,60,
-2020,CA,100,88,a major candidate's precincts differ from the certified figure: 10; a major candidate is not in the table: 2
+2020,CA,100,97,a major candidate's precincts differ from the certified figure: 3
 2020,CO,83,83,
-2020,CT,187,183,a major candidate's precincts differ from the certified figure: 4
+2020,CT,187,184,a major candidate's precincts differ from the certified figure: 3
 2020,DE,52,52,
 2020,FL,115,111,a major candidate's precincts differ from the certified figure: 4
-2020,GA,236,234,a major candidate is not in the table: 1; race not in the precinct table: 1
+2020,GA,236,235,race not in the precinct table: 1
 2020,HI,41,41,
 2020,IA,125,125,
 2020,ID,105,35,race not in the precinct table: 70
 2020,IL,138,138,
 2020,IN,125,124,a major candidate's precincts differ from the certified figure: 1
 2020,KS,165,165,
-2020,KY,119,76,a major candidate's precincts differ from the certified figure: 42; a major candidate is not in the table: 1
+2020,KY,119,77,a major candidate's precincts differ from the certified figure: 42
 2020,MA,200,169,race not in the precinct table: 31
 2020,ME,186,186,
 2020,MI,110,108,a major candidate's precincts differ from the certified figure: 2
-2020,MN,201,200,a major candidate is not in the table: 1
-2020,MO,180,163,a precinct is not filed under a county on the list: 17
-2020,MT,125,124,a major candidate is not in the table: 1
+2020,MN,201,201,
+2020,MO,180,180,
+2020,MT,125,125,
 2020,NC,170,170,
-2020,ND,46,43,a major candidate is not in the table: 3
+2020,ND,46,46,
 2020,NE,25,25,
 2020,NH,228,23,race not in the precinct table: 204; a major candidate's precincts differ from the certified figure: 1
-2020,NM,112,103,a major candidate's precincts differ from the certified figure: 7; no Democratic or Republican line: 1; a major candidate is not in the table: 1
+2020,NM,112,106,a major candidate's precincts differ from the certified figure: 6
 2020,NV,52,46,a major candidate's precincts differ from the certified figure: 6
-2020,NY,213,154,a major candidate's precincts differ from the certified figure: 59
+2020,NY,213,161,a major candidate's precincts differ from the certified figure: 52
 2020,OH,115,115,
 2020,OK,50,50,
-2020,OR,75,68,a major candidate's precincts differ from the certified figure: 7
-2020,PA,228,143,a major candidate's precincts differ from the certified figure: 85
-2020,RI,113,112,a major candidate is not in the table: 1
-2020,SC,169,167,a major candidate is not in the table: 2
-2020,SD,72,69,a precinct is not filed under a county on the list: 2; a major candidate's precincts differ from the certified figure: 1
+2020,OR,75,70,a major candidate's precincts differ from the certified figure: 5
+2020,PA,228,145,a major candidate's precincts differ from the certified figure: 83
+2020,RI,113,113,
+2020,SC,169,169,
+2020,SD,72,71,a major candidate's precincts differ from the certified figure: 1
 2020,TN,115,115,
 2020,TX,166,138,a major candidate's precincts differ from the certified figure: 26; a major candidate is not in the table: 2
 2020,UT,90,86,a major candidate's precincts differ from the certified figure: 4
-2020,VT,117,115,no Democratic or Republican line: 2
+2020,VT,117,117,
 2020,WA,123,123,
-2020,WI,115,113,a major candidate is not in the table: 2
-2020,WV,84,83,a major candidate is not in the table: 1
+2020,WI,115,115,
+2020,WV,84,84,
 2020,WY,75,75,
 2021,NJ,80,53,a major candidate is not in the table: 27
 2021,VA,100,100,
-2022,AK,59,46,a major candidate's precincts differ from the certified figure: 13
-2022,AL,140,139,a major candidate is not in the table: 1
+2022,AK,59,49,a major candidate's precincts differ from the certified figure: 10
+2022,AL,140,140,
 2022,AR,135,123,a major candidate is not in the table: 7; race not in the precinct table: 3; a major candidate's precincts differ from the certified figure: 2
-2022,AZ,60,52,a major candidate's precincts differ from the certified figure: 8
-2022,CA,100,96,a major candidate's precincts differ from the certified figure: 2; a major candidate is not in the table: 2
-2022,CO,82,81,a major candidate is not in the table: 1
-2022,CT,187,183,a major candidate's precincts differ from the certified figure: 4
+2022,AZ,60,53,a major candidate's precincts differ from the certified figure: 7
+2022,CA,100,93,a major candidate's precincts differ from the certified figure: 5; a major candidate is not in the table: 2
+2022,CO,82,82,
+2022,CT,187,186,a major candidate's precincts differ from the certified figure: 1
 2022,DE,62,62,
 2022,FL,100,99,a major candidate's precincts differ from the certified figure: 1
 2022,GA,236,233,a precinct is not filed under a county on the list: 3
@@ -251,43 +251,43 @@ year,state,races,taken,not_taken
 2022,IA,134,134,
 2022,ID,105,12,race not in the precinct table: 70; a major candidate's precincts differ from the certified figure: 23
 2022,IL,177,176,race not in the precinct table: 1
-2022,IN,125,23,race not in the precinct table: 52; a major candidate's precincts differ from the certified figure: 49; a major candidate is not in the table: 1
-2022,KS,125,124,a major candidate is not in the table: 1
-2022,KY,119,111,a major candidate's precincts differ from the certified figure: 6; a major candidate is not in the table: 2
+2022,IN,125,24,race not in the precinct table: 52; a major candidate's precincts differ from the certified figure: 49
+2022,KS,125,125,
+2022,KY,119,113,a major candidate's precincts differ from the certified figure: 6
 2022,MA,200,0,race not in the precinct table: 200
 2022,MD,118,118,
-2022,ME,186,130,a major candidate's precincts differ from the certified figure: 56
+2022,ME,186,131,a major candidate's precincts differ from the certified figure: 55
 2022,MI,148,136,a major candidate's precincts differ from the certified figure: 11; race not in the precinct table: 1
-2022,MN,201,200,a major candidate is not in the table: 1
-2022,MO,180,165,a precinct is not filed under a county on the list: 11; a major candidate's precincts differ from the certified figure: 4
+2022,MN,201,201,
+2022,MO,180,176,a major candidate's precincts differ from the certified figure: 4
 2022,MT,125,125,
 2022,NC,170,157,a major candidate's precincts differ from the certified figure: 13
 2022,ND,67,67,
-2022,NE,25,24,a party's precincts differ from the certified figure: 1
+2022,NE,25,25,
 2022,NH,227,219,race not in the precinct table: 7; a major candidate's precincts differ from the certified figure: 1
 2022,NM,70,66,a major candidate's precincts differ from the certified figure: 4
 2022,NV,53,44,a major candidate's precincts differ from the certified figure: 9
-2022,NY,213,186,a major candidate's precincts differ from the certified figure: 25; race not in the precinct table: 1; a major candidate is not in the table: 1
+2022,NY,213,189,a major candidate's precincts differ from the certified figure: 23; race not in the precinct table: 1
 2022,OH,116,116,
 2022,OK,38,38,
-2022,OR,75,73,a major candidate is not in the table: 1; a major candidate's precincts differ from the certified figure: 1
+2022,OR,75,74,a major candidate's precincts differ from the certified figure: 1
 2022,PA,228,222,a major candidate's precincts differ from the certified figure: 6
-2022,RI,113,112,a major candidate is not in the table: 1
-2022,SC,124,66,a major candidate's precincts differ from the certified figure: 57; a major candidate is not in the table: 1
-2022,SD,72,70,a precinct is not filed under a county on the list: 2
+2022,RI,113,113,
+2022,SC,124,68,a major candidate's precincts differ from the certified figure: 55; a major candidate is not in the table: 1
+2022,SD,72,72,
 2022,TN,116,116,
 2022,TX,113,93,a major candidate's precincts differ from the certified figure: 20
 2022,UT,90,86,a major candidate's precincts differ from the certified figure: 4
-2022,VT,125,123,no Democratic or Republican line: 2
+2022,VT,125,125,
 2022,WA,122,24,race not in the precinct table: 98
-2022,WI,116,115,a major candidate is not in the table: 1
-2022,WV,117,116,a major candidate is not in the table: 1
-2022,WY,78,75,a major candidate is not in the table: 3
+2022,WI,116,116,
+2022,WV,117,117,
+2022,WY,78,78,
 2023,LA,76,56,a major candidate's precincts differ from the certified figure: 20
-2023,MS,174,173,no Democratic or Republican line: 1
+2023,MS,174,174,
 2023,NJ,80,39,a major candidate is not in the table: 25; a major candidate's precincts differ from the certified figure: 16
-2023,VA,140,133,a major candidate's precincts differ from the certified figure: 7
-2024,AK,50,40,a major candidate's precincts differ from the certified figure: 10
+2023,VA,140,140,
+2024,AK,50,42,a major candidate's precincts differ from the certified figure: 8
 2024,AR,118,118,
 2024,AZ,60,48,a major candidate's certified figure is no candidate's precinct sum: 10; race not in the precinct table: 2
 2024,CA,100,100,
@@ -304,30 +304,30 @@ year,state,races,taken,not_taken
 2024,KS,165,165,
 2024,KY,119,119,
 2024,MA,200,200,
-2024,ME,186,1,a major candidate's certified figure is no candidate's precinct sum: 185
+2024,ME,186,39,a major candidate's certified figure is no candidate's precinct sum: 147
 2024,MI,110,110,
 2024,MN,134,134,
-2024,MO,180,166,a precinct is not filed under a county on the list: 14
+2024,MO,180,180,
 2024,MT,125,125,
 2024,NC,170,170,
 2024,ND,52,45,race not in the precinct table: 5; a major candidate's certified figure is no candidate's precinct sum: 2
-2024,NE,25,24,a major candidate's certified figure is no candidate's precinct sum: 1
-2024,NH,227,218,a major candidate's certified figure is no candidate's precinct sum: 9
+2024,NE,25,25,
+2024,NH,227,227,
 2024,NM,112,49,race not in the precinct table: 62; a major candidate's certified figure is no candidate's precinct sum: 1
 2024,NV,52,52,
-2024,NY,213,141,a major candidate's certified figure is no candidate's precinct sum: 58; race not in the precinct table: 14
+2024,NY,213,159,a major candidate's certified figure is no candidate's precinct sum: 40; race not in the precinct table: 14
 2024,OH,115,115,
 2024,OK,43,43,
-2024,OR,75,61,a major candidate's certified figure is no candidate's precinct sum: 14
+2024,OR,75,62,a major candidate's certified figure is no candidate's precinct sum: 13
 2024,PA,228,227,a major candidate's certified figure is no candidate's precinct sum: 1
-2024,RI,115,110,a major candidate's certified figure is no candidate's precinct sum: 3; race not in the precinct table: 2
+2024,RI,113,110,race not in the precinct table: 2; a major candidate's certified figure is no candidate's precinct sum: 1
 2024,SC,170,170,
 2024,SD,72,70,a precinct is not filed under a county on the list: 2
 2024,TN,115,115,
-2024,TX,165,138,a major candidate's certified figure is no candidate's precinct sum: 26; race not in the precinct table: 1
+2024,TX,165,145,a major candidate's certified figure is no candidate's precinct sum: 19; race not in the precinct table: 1
 2024,UT,90,90,
 2024,VT,125,123,a major candidate's certified figure is no candidate's precinct sum: 2
-2024,WA,74,43,a major candidate's certified figure is no candidate's precinct sum: 31
+2024,WA,74,50,a major candidate's certified figure is no candidate's precinct sum: 24
 2024,WI,115,115,
 2024,WV,117,117,
 2024,WY,77,77,

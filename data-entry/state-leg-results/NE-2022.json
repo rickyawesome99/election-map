@@ -276,10 +276,20 @@
     ]
    },
    "30": {
-    "demVotes": 7306,
-    "repVotes": 20679,
+    "demVotes": 0,
+    "repVotes": 12603,
     "othVotes": 0,
-    "totalVotes": 27985
+    "totalVotes": 12603,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Myron Dorn",
+      "party": "R",
+      "votes": 12603,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
    },
    "31": {
     "demVotes": 7306,
@@ -299,7 +309,8 @@
       "party": "D",
       "votes": 7306
      }
-    ]
+    ],
+    "note": "a special election for the remaining two years of the term (odd districts are elected in presidential years), held with the regular election of 8 November 2022 and counted with the chamber's results under the same-day rule; also held as 2022-NE-state_senate-31-special"
    },
    "32": {
     "demVotes": 0,

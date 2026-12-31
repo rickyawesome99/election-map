@@ -1,5 +1,14 @@
 year,state,office,builder,variant,source,shape_source,written,shapes,reported_units,units_with_id,votes_in,votes_matched,votes_spread,votes_moved,built_votes,rebuilt_exact,rebuilt_one_off,rebuilt_differ,changed_after_precincts,changed_after_votes
+2012,AK,PRES,build_results_medsl,official,ak-official-2012,vest-2016,2026-12-30T23:09:01Z,441,631,631,300495,177848,122647,0,300495,402,0,0,0,0
+2012,AK,SLDL,build_results_medsl,official,ak-official-2012,vest-2016,2026-12-30T23:09:03Z,441,629,629,259106,164144,94962,0,259106,402,0,0,0,0
+2012,AK,SLDU,build_results_medsl,official,ak-official-2012,vest-2016,2026-12-30T23:09:02Z,441,599,599,250425,157481,92944,0,250425,402,0,0,0,0
+2012,AK,USH,build_results_medsl,official,ak-official-2012,vest-2016,2026-12-30T23:09:02Z,441,630,630,289804,174907,114897,0,289804,402,0,0,0,0
 2012,VT,SLDL,build_results_medsl,oe,openelections-2012,"base precincts, by name",2026-12-26T08:11:02Z,283,246,246,376939,245730,131209,0,376939,283,0,0,0,0
+2014,AK,GOV,build_results_medsl,official,ak-official-2014,vest-2016,2026-12-30T22:59:28Z,441,648,648,279958,194529,85429,0,279958,402,0,0,0,0
+2014,AK,SLDL,build_results_medsl,official,ak-official-2014,vest-2016,2026-12-30T22:59:30Z,441,648,648,255402,185329,70073,0,255402,402,0,0,0,0
+2014,AK,SLDU,build_results_medsl,official,ak-official-2014,vest-2016,2026-12-30T22:59:28Z,441,506,506,185535,133620,51915,0,185535,402,0,0,0,0
+2014,AK,USH,build_results_medsl,official,ak-official-2014,vest-2016,2026-12-30T22:59:28Z,441,648,648,279741,194247,85494,0,279741,402,0,0,0,0
+2014,AK,USS,build_results_medsl,official,ak-official-2014,vest-2016,2026-12-30T22:59:27Z,441,647,647,282400,195962,86438,0,282400,402,0,0,0,0
 2014,VT,SLDL,build_results_medsl,oe,openelections-2014,"base precincts, by name",2026-12-26T08:11:03Z,283,246,246,256657,174050,82607,0,256657,283,0,0,0,0
 2016,AZ,SLDL,build_results_medsl,official,az-official-2016,vest-2016,2026-12-25T02:54:59Z,1469,1464,1464,3596721,3596711,10,0,3596721,1733,0,0,0,0
 2016,AZ,SLDU,build_results_medsl,official,az-official-2016,vest-2016,2026-12-25T02:54:58Z,1469,1464,1464,2221502,2221497,5,0,2221502,1733,0,0,0,0

@@ -449,21 +449,26 @@
     ]
    },
    "24": {
-    "demVotes": 4962,
-    "repVotes": 2531,
-    "othVotes": 0,
-    "totalVotes": 7493,
+    "demVotes": 5749,
+    "repVotes": 3114,
+    "othVotes": 404,
+    "totalVotes": 9267,
     "candidates": [
      {
       "name": "Rick Lopes",
       "party": "D",
-      "votes": 4962,
+      "votes": 5749,
       "winner": true
      },
      {
       "name": "Peter C. Steele",
       "party": "R",
-      "votes": 2531
+      "votes": 3114
+     },
+     {
+      "name": "Thomas A. Bozek",
+      "party": "O",
+      "votes": 404
      }
     ]
    },

@@ -340,8 +340,8 @@
    "19": {
     "demVotes": 14895,
     "repVotes": 15236,
-    "othVotes": 0,
-    "totalVotes": 30131,
+    "othVotes": 1288,
+    "totalVotes": 31419,
     "candidates": [
      {
       "name": "Julie Olthoff",
@@ -354,6 +354,11 @@
       "name": "Rochelle Lynn Vandenburgh",
       "party": "D",
       "votes": 14895
+     },
+     {
+      "name": "Evan J. Demaree",
+      "party": "L",
+      "votes": 1288
      }
     ]
    },
@@ -989,22 +994,22 @@
     ]
    },
    "53": {
-    "demVotes": 6780,
-    "repVotes": 19964,
+    "demVotes": 6779,
+    "repVotes": 19957,
     "othVotes": 1979,
-    "totalVotes": 28723,
+    "totalVotes": 28715,
     "candidates": [
      {
       "name": "Robert W. Cherry",
       "party": "R",
-      "votes": 19964,
+      "votes": 19957,
       "incumbent": true,
       "winner": true
      },
      {
       "name": "Nancy L. Webb-Tibbett",
       "party": "D",
-      "votes": 6780
+      "votes": 6779
      },
      {
       "name": "Richard Brown Jr.",
@@ -1422,14 +1427,14 @@
    },
    "75": {
     "demVotes": 9429,
-    "repVotes": 21146,
+    "repVotes": 19765,
     "othVotes": 0,
-    "totalVotes": 30575,
+    "totalVotes": 29194,
     "candidates": [
      {
       "name": "Ron Bacon",
       "party": "R",
-      "votes": 21146,
+      "votes": 19765,
       "incumbent": true,
       "winner": true
      },
@@ -1662,22 +1667,22 @@
     ]
    },
    "88": {
-    "demVotes": 13059,
-    "repVotes": 24550,
+    "demVotes": 13058,
+    "repVotes": 24548,
     "othVotes": 0,
-    "totalVotes": 37609,
+    "totalVotes": 37606,
     "candidates": [
      {
       "name": "Brian Bosma",
       "party": "R",
-      "votes": 24550,
+      "votes": 24548,
       "incumbent": true,
       "winner": true
      },
      {
       "name": "Dana Black",
       "party": "D",
-      "votes": 13059
+      "votes": 13058
      }
     ]
    },
@@ -1723,15 +1728,15 @@
    },
    "91": {
     "demVotes": 0,
-    "repVotes": 17393,
+    "repVotes": 17394,
     "othVotes": 0,
-    "totalVotes": 17393,
+    "totalVotes": 17394,
     "uncontested": true,
     "candidates": [
      {
       "name": "Robert W. Behning",
       "party": "R",
-      "votes": 17393,
+      "votes": 17394,
       "incumbent": true,
       "winner": true
      }
@@ -2058,14 +2063,14 @@
    },
    "13": {
     "demVotes": 10872,
-    "repVotes": 33720,
+    "repVotes": 33721,
     "othVotes": 0,
-    "totalVotes": 44592,
+    "totalVotes": 44593,
     "candidates": [
      {
       "name": "C. Susan Glick",
       "party": "R",
-      "votes": 33720,
+      "votes": 33721,
       "incumbent": true,
       "winner": true
      },
@@ -2152,30 +2157,30 @@
     ]
    },
    "28": {
-    "demVotes": 21166,
-    "repVotes": 38404,
+    "demVotes": 21163,
+    "repVotes": 38397,
     "othVotes": 0,
-    "totalVotes": 59570,
+    "totalVotes": 59560,
     "candidates": [
      {
       "name": "Michael R. Crider",
       "party": "R",
-      "votes": 38404,
+      "votes": 38397,
       "incumbent": true,
       "winner": true
      },
      {
       "name": "Ken Kern",
       "party": "D",
-      "votes": 21166
+      "votes": 21163
      }
     ]
    },
    "30": {
     "demVotes": 33220,
     "repVotes": 36848,
-    "othVotes": 0,
-    "totalVotes": 70068,
+    "othVotes": 2564,
+    "totalVotes": 72632,
     "candidates": [
      {
       "name": "John C. Ruckelshaus",
@@ -2187,6 +2192,11 @@
       "name": "Pamela L. Hickman",
       "party": "D",
       "votes": 33220
+     },
+     {
+      "name": "Zachary Roberts",
+      "party": "L",
+      "votes": 2564
      }
     ]
    },
@@ -2248,14 +2258,14 @@
    },
    "35": {
     "demVotes": 18655,
-    "repVotes": 26631,
+    "repVotes": 26632,
     "othVotes": 0,
-    "totalVotes": 45286,
+    "totalVotes": 45287,
     "candidates": [
      {
       "name": "R. Michael Young",
       "party": "R",
-      "votes": 26631,
+      "votes": 26632,
       "incumbent": true,
       "winner": true
      },
@@ -2267,10 +2277,10 @@
     ]
    },
    "36": {
-    "demVotes": 23384,
+    "demVotes": 18384,
     "repVotes": 26710,
     "othVotes": 0,
-    "totalVotes": 50094,
+    "totalVotes": 45094,
     "candidates": [
      {
       "name": "Jack E. Sandlin",
@@ -2281,7 +2291,7 @@
      {
       "name": "Sean Gorman",
       "party": "D",
-      "votes": 23384
+      "votes": 18384
      }
     ]
    },

@@ -24,8 +24,10 @@ Where a table carries a total line beside by-mode lines, the total lines are rea
 the race's lines hold no votes at all is not written (some tables list a race under every county).
 
 A race not taken that way whose precinct lines all sit in one county, and whose Democratic and Republican lines
-add up to within 0.5% of the certified figures, lies inside that county: each certified line is its county figure
-(2026-12-30).
+add up to within 0.5% of the certified figures (or all its lines, to the race's whole vote, where the table's lines
+carry no party or no name: Nebraska's nonpartisan ballot), lies inside that county: each certified line is its county
+figure (2026-12-30). In Hawaii a county is an island or a group of islands and no district crosses
+the sea between two, so there the precinct lines' county is enough, whatever their votes (2026-12-30, build 147).
 
 Alaska (2016 on): boroughs and census areas, with each district's absentee, early and question ballots divided
 among its boroughs (alaska below); such rows are marked estimated.
@@ -46,7 +48,8 @@ import pandas as pd
 
 warnings.simplefilter("ignore")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STD = os.path.join(ROOT, "data", "standard")
+# STANDARD_DIR=.standard-work/build reads a staged build (after a totals change that is not yet accepted)
+STD = os.environ.get("STANDARD_DIR") or os.path.join(ROOT, "data", "standard")
 OUT = os.path.join(ROOT, "data-entry", "state-leg-county-own-precincts")
 # the precinct table's label -> the source the county rows are filed under, in the order tried
 SOURCES = [("official", "state_election_office"), ("oe", "openelections"), ("table", "mit_precinct_returns"), ("vest", "vest"), ("heda", "heda")]
@@ -64,8 +67,53 @@ def take(lines, cert):
     named = [t for t in cert if t["candidate_id"]]
     major = [t for t in cert if t["slot"] in ("D", "R")]
     if not major:
-        return None, "no Democratic or Republican line"
+        # a race with no Democrat or Republican (independents, Vermont's Progressives): every named line with
+        # votes is held to the exact rule in their place
+        major = [t for t in cert if t["candidate_id"] and t["v"] > 0]
+        if not major:
+            return None, "no Democratic or Republican line"
     if named and all(t["candidate_id"] for t in major):
+        # A certified candidate filed in the table under another name (a changed surname) is the table's one
+        # unclaimed candidate on the same side whose precincts add up to exactly the certified figure.
+        have = set(lines.candidate_id)
+        claimed = {t["candidate_id"] for t in named}
+        for t in major:
+            if t["candidate_id"] not in have and t["v"] > 0:
+                free = lines[(lines.slot == t["slot"]) & ~lines.candidate_id.isin(claimed) & (lines.candidate_id != "")]
+                sums_free = free.groupby("candidate_id").votes.sum()
+                hit = [c for c, v in sums_free.items() if int(v) == t["v"]]
+                if not hit:
+                    # ... or filed on another side (Minnesota 2022 Senate 39: the DFL candidate, under a former
+                    # surname, carries no party in the table): the one unclaimed candidate of any side with exactly
+                    # the certified figure
+                    anyside = lines[~lines.candidate_id.isin(claimed) & (lines.candidate_id != "") & (lines.slot != t["slot"])]
+                    alt = [c for c, v in anyside.groupby("candidate_id").votes.sum().items() if int(v) == t["v"]]
+                    hit = alt if len(alt) == 1 else []
+                if len(hit) == 1:
+                    lines = lines.assign(candidate_id=lines.candidate_id.where(lines.candidate_id != hit[0], t["candidate_id"]))
+                elif not hit:
+                    # ... or the table's lines on that side that carry no person at all (a name the table spells
+                    # another way), where they add up to exactly the certified figure.
+                    blank = (lines.slot == t["slot"]) & (lines.candidate_id == "")
+                    if blank.any() and int(lines[blank].votes.sum()) == t["v"]:
+                        lines = lines.assign(candidate_id=lines.candidate_id.where(~blank, t["candidate_id"]))
+                    else:
+                        # ... or, on another side, the one printed name with no person whose lines add up to
+                        # exactly the certified figure (Minnesota 2022 Senate 39: "MARY K KUNESH", no party)
+                        loose = lines[(lines.candidate_id == "") & (lines.slot != t["slot"])]
+                        by_name = loose.groupby(loose.candidate.astype(str)).votes.sum()
+                        fits = [n for n, v in by_name.items() if int(v) == t["v"]]
+                        if len(fits) == 1:
+                            pick = (lines.candidate_id == "") & (lines.candidate.astype(str) == fits[0])
+                            lines = lines.assign(candidate_id=lines.candidate_id.where(~pick, t["candidate_id"]))
+        # A candidate the table names in some counties and not in others: the lines of that side with no person
+        # complete the candidate where the two together add up to exactly the certified figure.
+        for t in major:
+            if t["candidate_id"] in set(lines.candidate_id) and t["v"] > 0:
+                own = int(lines[lines.candidate_id == t["candidate_id"]].votes.sum())
+                blank = (lines.slot == t["slot"]) & (lines.candidate_id == "")
+                if own != t["v"] and blank.any() and own + int(lines[blank].votes.sum()) == t["v"]:
+                    lines = lines.assign(candidate_id=lines.candidate_id.where(~blank, t["candidate_id"]))
         got = lines[lines.candidate_id.isin([t["candidate_id"] for t in named])]
         sums = got.groupby("candidate_id").votes.sum()
         for t in major:
@@ -153,6 +201,8 @@ def medsl_2024(want, cert, race_total, counties):
                     continue
                 rid = f"2024-{st}-state_{chamber.lower()}-{dkey.replace(' ', '_')}"
                 county = (row.get("county_fips") or "").strip().split(".")[0].zfill(5)
+                if county == "36000" and (row.get("county_name") or "").strip().upper() == "KANSAS CITY":
+                    county = "29095"  # the Kansas City Election Board: the part of the city in Jackson County
                 unit[(rid, county)]["TOTAL" if (row.get("mode") or "").strip().upper() == "TOTAL" else "MODES"][cand] += v
         table = collections.defaultdict(dict)  # race -> county -> Counter(candidate)
         for (rid, county), u in unit.items():
@@ -177,6 +227,19 @@ def medsl_2024(want, cert, race_total, counties):
                     fit.append((t, hits[0]))
                     used.add(hits[0])
             if not major or any(t not in [f[0] for f in fit] for t in major):
+                # One county, as for the other years: every precinct of the race sits in one county and the race's
+                # votes there are within 0.5% of the certified Democratic and Republican lines together, so each
+                # certified line is its county figure, under the line's own source (2024 New York Senate 9, where
+                # the precincts give Lynch 70,423 against the certified 70,405).
+                want_dr = sum(t["v"] for t in major)
+                lines = [t for t in cert[rid] if t["v"] > 0]
+                keys = [(t["name_as_filed"], t["slot"]) for t in lines]
+                if len(live) == 1 and want_dr and abs(sum(sums.values()) - sum(t["v"] for t in lines)) <= 0.005 * want_dr \
+                        and len(set(keys)) == len(keys):
+                    county = next(iter(live))
+                    rows += [(rid, "general", county, t["name_as_filed"], t["slot"], t["v"], t["source"]) for t in lines]
+                    taken += 1
+                    continue
                 why["a major candidate's certified figure is no candidate's precinct sum"] += 1
                 continue
             got = [(c, t["name_as_filed"], t["slot"], live[c][cand]) for t, cand in fit for c in sorted(live) if live[c][cand]]
@@ -230,14 +293,14 @@ def alaska(year, want, cert, race_total, counties):
         path = os.path.join(STD, "precinct", str(year), "AK.parquet")
         if not os.path.exists(path):
             return [], 0, collections.Counter({"no precinct table": len(want)})
-        t = pd.read_parquet(path, columns=["race_id", "place_id", "candidate_id", "votes", "mode"])
+        t = pd.read_parquet(path, columns=["race_id", "place_id", "candidate_id", "votes", "mode", "slot"])
         t = t[t.race_id.isin(want)]
         if (t["mode"] == "TOTAL").any():
             t = t[t["mode"] == "TOTAL"]
-        for rid, place, cid, v in zip(t.race_id.astype(str), t.place_id.astype(str), t.candidate_id.astype(object), t.votes):
+        for rid, place, cid, v, slot in zip(t.race_id.astype(str), t.place_id.astype(str), t.candidate_id.astype(object), t.votes, t.slot.astype(str)):
             label = place.split("~", 1)[1]
             m = re.match(r"DISTRICT_(\d+)_", label)
-            cid = cid if isinstance(cid, str) else ""
+            cid = cid if isinstance(cid, str) and cid else "#" + slot  # lines with no person are kept by side
             if m:
                 lines.append((rid, m.group(1), None, cid, int(v)))
             else:
@@ -261,8 +324,8 @@ def alaska(year, want, cert, race_total, counties):
             a = by_name.get(A.norm(name), set())
             if A.norm(name) in hand:
                 where[p] = hand[A.norm(name)]
-            elif d in A.PLACED_DISTRICTS[2014]:
-                where[p] = A.PLACED_DISTRICTS[2014][d]
+            elif d in A.PLACED_DISTRICTS[2012 if year < 2014 else 2014]:  # 2012 voted on the interim lines, numbered apart
+                where[p] = A.PLACED_DISTRICTS[2012 if year < 2014 else 2014][d]
             elif len(a & seen[d]) == 1:
                 where[p] = next(iter(a & seen[d]))
             elif not a and len(seen[d]) == 1:
@@ -284,7 +347,7 @@ def alaska(year, want, cert, race_total, counties):
         sums = collections.Counter()
         for ln in ls:
             sums[ln[3]] += ln[4]
-        major = [t for t in cert[rid] if t["slot"] in ("D", "R")]
+        major = [t for t in cert[rid] if t["slot"] in ("D", "R")] or [t for t in cert[rid] if t["v"] > 0]  # independents only: every line with votes
         fit = []
         for t in cert[rid]:
             if year == 2024:
@@ -293,6 +356,8 @@ def alaska(year, want, cert, race_total, counties):
                     fit.append((t, hits[0]))
             elif t["candidate_id"] and sums.get(t["candidate_id"]) == t["v"] and t["v"] > 0:
                 fit.append((t, t["candidate_id"]))
+            elif t["slot"] in ("D", "R") and t["v"] > 0 and sums.get("#" + t["slot"]) == t["v"]:
+                fit.append((t, "#" + t["slot"]))  # the side's lines with no person add up to exactly this candidate
         if not major or any(t not in [f[0] for f in fit] for t in major):
             why["a major candidate's precincts differ from the certified figure"] += 1
             continue
@@ -371,10 +436,25 @@ def main():
             if not os.path.exists(path):
                 why["no precinct table"] = len(by_state[st])
             else:
-                p = pd.read_parquet(path, columns=["race_id", "place_id", "candidate_id", "slot", "votes", "mode", "source"])
-                p = p[p.race_id.isin(by_state[st])].astype({"race_id": str, "source": str, "mode": str, "slot": str})
+                p = pd.read_parquet(path, columns=["race_id", "place_id", "candidate_id", "candidate", "slot", "votes", "mode", "source"])
+                p = p[p.race_id.isin(by_state[st])].astype({"race_id": str, "source": str, "mode": str, "slot": str, "candidate": str})
                 p["candidate_id"] = p.candidate_id.astype(object).where(p.candidate_id.notna(), "").astype(str)
                 p["county"] = p.place_id.astype(str).str.split("-").str[1]
+                # A precinct filed under no county on the list takes its jurisdiction's county: Missouri's "Kansas City"
+                # is the Kansas City Election Board, the part of the city in Jackson County; elsewhere a town whose
+                # other precincts (any race of the table) all sit in one county takes that county.
+                # county codes that changed: Shannon County, South Dakota, is Oglala Lakota (46102); Wade Hampton, Alaska,
+                # is Kusilvak (02158); Bedford city, Virginia, joined Bedford County (51019)
+                p["county"] = p.county.replace({"46113": "46102", "02270": "02158", "51515": "51019"})
+                jur = p.place_id.astype(str).str.split("-", n=2).str[2].str.split("~").str[0]
+                off = ~p.county.isin(counties)
+                if off.any():
+                    if st == "MO":
+                        p.loc[off & (jur == "KANSAS_CITY"), "county"] = "29095"
+                    else:
+                        known = p[~off].assign(jur=jur[~off]).groupby("jur").county.agg(lambda x: set(x))
+                        one = {j: next(iter(c)) for j, c in known.items() if len(c) == 1}
+                        p.loc[off, "county"] = [one.get(j, c) for j, c in zip(jur[off], p.county[off])]
                 groups = {k: g for k, g in p.groupby(["race_id", "source"])}
                 for rid in by_state[st]:
                     reason = "race not in the precinct table"
@@ -399,7 +479,8 @@ def main():
                             break
                     if reason:
                         # One county: every precinct line of the race (any table) sits in one county on the list and the
-                        # Democratic and Republican lines add up to within 0.5% of the certified figures, so the district lies
+                        # Democratic and Republican lines (or, where the table's lines carry no party or no name, all its lines)
+                        # add up to within 0.5% of the certified figures, so the district lies
                         # inside that county and each line's county figure is its certified figure, under the line's own source.
                         for label, _ in SOURCES:
                             g = groups.get((rid, label))
@@ -411,7 +492,7 @@ def main():
                             want = sum(t["v"] for t in cert[rid] if t["slot"] in ("D", "R"))
                             lines = [t for t in cert[rid] if t["v"] > 0]
                             keys = [(t["name_as_filed"], t["slot"]) for t in lines]
-                            if g.county.nunique() == 1 and g.county.iloc[0] in counties and want and abs(int(g[g.slot.isin(["D", "R"])].votes.sum()) - want) <= 0.005 * want and len(set(keys)) == len(keys):
+                            if g.county.nunique() == 1 and g.county.iloc[0] in counties and want and (st == "HI" or abs(int(g[g.slot.isin(["D", "R"])].votes.sum()) - want) <= 0.005 * want or abs(int(g.votes.sum()) - sum(t["v"] for t in lines)) <= 0.005 * want) and len(set(keys)) == len(keys):
                                 out += [(rid, "general", g.county.iloc[0], t["name_as_filed"], t["slot"], t["v"], t["source"]) for t in lines]
                                 taken += 1
                                 one_county += 1
@@ -436,6 +517,17 @@ def main():
             done = {r[0] for r in out}
             more, n, w = alaska(year, [r for r in by_state["AK"] if r not in done], cert, race_total, counties)
             out += more
+            if year >= 2022:
+                # ranked-choice races: the precincts report first choices, which are the race's round rcv_first
+                first = collections.defaultdict(list)
+                for t in csv.DictReader(open(os.path.join(STD, "totals", f"{year}.csv"), encoding="utf-8")):
+                    if t["race_id"] in by_state["AK"] and t["round"] == "rcv_first":
+                        t["v"] = int(float(t["votes"] or 0))
+                        first[t["race_id"]].append(t)
+                more1, n1, w1 = alaska(year, sorted(first), first, {r: str(sum(t["v"] for t in ts)) for r, ts in first.items()}, counties)
+                out += [(r[0], "rcv_first") + tuple(r[2:]) for r in more1]
+                total["Alaska first rounds"] += n1
+                print(f"AK {year} first rounds: {len(first)} races, {n1} taken; {dict(w1)}")
             total["taken"] += n
             total["Alaska"] += n
             for line in report:

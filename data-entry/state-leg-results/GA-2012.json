@@ -3509,11 +3509,12 @@
     ]
    },
    "30": {
-    "demVotes": 0,
-    "repVotes": 6463,
-    "othVotes": 0,
-    "totalVotes": 6463,
-    "uncontested": true
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "note": "no general election was held on 6 November 2012: the ballot carried a special Republican primary for the seat; the seat was filled by the special election of 8 January 2013 (2013-GA-state_senate-30-special)"
    },
    "31": {
     "demVotes": 0,

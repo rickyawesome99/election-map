@@ -3,28 +3,28 @@
   "source": "Klarner SLERS 1967-2022",
   "districts": {
    "1": {
-    "demVotes": 5269,
+    "demVotes": 5193,
     "repVotes": 0,
-    "othVotes": 473,
-    "totalVotes": 5742,
+    "othVotes": 466,
+    "totalVotes": 5659,
     "uncontested": true,
     "candidates": [
      {
       "name": "Matthew Ritter",
       "party": "D",
-      "votes": 5269,
+      "votes": 5193,
       "incumbent": true,
       "winner": true
      },
      {
       "name": "Mark Stewart Greenstein",
       "party": "O",
-      "votes": 296
+      "votes": 290
      },
      {
       "name": "Daniel Adam Piper",
       "party": "O",
-      "votes": 177
+      "votes": 176
      }
     ]
    },

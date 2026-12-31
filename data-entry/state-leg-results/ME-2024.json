@@ -3026,24 +3026,25 @@
         ]
       },
       "7": {
-        "demVotes": 15686,
-        "repVotes": 9603,
+        "demVotes": 15692,
+        "repVotes": 9606,
         "othVotes": 0,
-        "totalVotes": 25289,
+        "totalVotes": 25298,
         "candidates": [
           {
             "name": "Nicole C Grohoski",
             "party": "D",
-            "votes": 15686,
+            "votes": 15692,
             "winner": true,
             "incumbent": true
           },
           {
             "name": "Sherman Hutchins",
             "party": "R",
-            "votes": 9603
+            "votes": 9606
           }
-        ]
+        ],
+        "note": "The certified totals include 402 overseas and military (UOCAVA) votes (Grohoski 371, Hutchins 31) that the Secretary of State counts in a statewide line with no county of origin; the county figures divide them between Hancock and Knox in proportion to each candidate's vote there, and are marked estimated."
       },
       "8": {
         "demVotes": 10240,

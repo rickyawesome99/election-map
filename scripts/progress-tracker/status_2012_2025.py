@@ -41,7 +41,8 @@ for y in YEARS:
         counted = x[x.status != "no_count"]
         want_cty = counted if st != "AK" else x.iloc[0:0]
         none = x[x.status == "no_count"]
-        exempt = int(((none.type == "regular") & (st in OFF_BALLOT)).sum() + ((none.type != "regular") & ~none.race_id.isin(OWED_SPECIAL)).sum())
+        # a regular race whose note says no general was held or counted (set aside, not certified, filled by a later special) owes nothing
+        exempt = int(((none.type == "regular") & ((st in OFF_BALLOT) | (none.note != ""))).sum() + ((none.type != "regular") & ~none.race_id.isin(OWED_SPECIAL)).sum())
         exempt += offb
         return {"n": len(x) + offb - exempt, "exempt": exempt, "total": len(counted), "state": int(sum(KIND.get(tsrc.get(i, ""), "") == "state_certified" for i in counted.race_id)),
                 "ctyWant": len(want_cty), "cty": int(want_cty.race_id.isin(csrc.index).sum()),

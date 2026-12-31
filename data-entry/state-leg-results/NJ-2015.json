@@ -4,9 +4,9 @@
   "districts": {
    "1": {
     "demVotes": 39371,
-    "repVotes": 33213,
+    "repVotes": 33233,
     "othVotes": 0,
-    "totalVotes": 72584,
+    "totalVotes": 72604,
     "candidates": [
      {
       "name": "Bob Andrzejczak",
@@ -24,7 +24,7 @@
      {
       "name": "Sam Fiocchi",
       "party": "R",
-      "votes": 16818,
+      "votes": 16838,
       "incumbent": true
      },
      {
@@ -256,10 +256,10 @@
     ]
    },
    "9": {
-    "demVotes": 24809,
+    "demVotes": 24799,
     "repVotes": 48001,
     "othVotes": 0,
-    "totalVotes": 72810,
+    "totalVotes": 72800,
     "candidates": [
      {
       "name": "Brian E. Rumpf",
@@ -278,7 +278,7 @@
      {
       "name": "Fran Zimmer",
       "party": "D",
-      "votes": 12638
+      "votes": 12628
      },
      {
       "name": "John Bingham",

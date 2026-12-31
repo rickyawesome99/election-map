@@ -3595,28 +3595,37 @@ def delaware(year: int) -> None:
     write("DE", year, df, variant="official")
 
 
-def _ak_county(rows: list[tuple]) -> list[tuple]:
-    """Alaska precincts carry no borough. The precinct's name ("01-446 Aurora") as in the 2024 layer, else its
-    3-digit number (renumbered with each plan, so second); a district's absentee/early/question lines and anything unmatched
-    take the borough most of that district's matched votes are in."""
-    from collections import Counter, defaultdict
-    anchor = json.loads((ROOT / "data-entry" / "precincts" / "anchors" / "AK.json").read_text())["precincts"]
-    by_no, by_name = {}, {}
-    # The 2016 shapes first (2026-12-20): they are on the 2014 plan, where the 2024 layer's numbers are the 2022 plan's.
-    sys.path.insert(0, str(ROOT / "scripts" / "precincts"))
-    import build_results_medsl as M
-    import build_results_vest as V
-    shp = V.load_old("AK", 2016)
-    for nm, c in [(str(a["name"]), str(a["county"])) for a in anchor.values()] + list(zip(shp["NAME"].astype(str), M.county_of(shp, "AK"))):
-        m = re.match(r"\d+-(\d+)\s+(.*)", nm)
+def _ak_county(rows: list[tuple], year: int) -> list[tuple]:
+    """Alaska precincts carry no borough. Each precinct ("01-446 Aurora") is placed by the borough helper
+    (scripts/project2012/build-alaska-boroughs.py: its name in the 2024 layer, the hand list, then the year's own
+    House district), which stops on a precinct it cannot place (2026-12-30: the 3-digit number used before is
+    numbered within a district and renumbered with each plan, and had put Anchorage precincts in Skagway, Juneau,
+    Haines and Southeast Fairbanks); a district's absentee/early/question lines take the boroughs of that district's
+    precincts, divided by their votes."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("ak_boroughs", ROOT / "scripts" / "project2012" / "build-alaska-boroughs.py")
+    A = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(A)
+    _, borough_names = A.borough_index()
+    hand = {k.lower(): k for k in {**A.PLACED, **A.PLACED_YEAR.get(year, {})}}
+    keys = {}
+    for r in rows:
+        m = re.match(r"(\d+)-(\d+)\s+(.*)", r[2])
         if m:
-            by_no[m.group(1)] = str(c)
-            by_name[re.sub(r"[^a-z]", "", m.group(2).lower())] = str(c)
+            keys[r[2]] = f"{int(m.group(1)):02d}-{m.group(2)} {hand.get(m.group(3).strip().lower(), m.group(3).strip())}"
+    placed = A.place(year, sorted(set(keys.values())), borough_names)
+    rows_placed = {k: placed[v][0] for k, v in keys.items()}
+    return _ak_spread(rows, rows_placed)
+
+
+def _ak_spread(rows: list[tuple], placed: dict) -> list[tuple]:
+    """Rows with their precinct's borough; a district's own lines divided among its precincts' boroughs."""
+    from collections import Counter, defaultdict
     hd = defaultdict(Counter)
     got = []
     for r in rows:
         m = re.match(r"(\d+)-(\d+)\s+(.*)", r[2])
-        c = (by_name.get(re.sub(r"[^a-z]", "", m.group(3).lower())) or by_no.get(m.group(2))) if m else None  # numbers change with each plan
+        c = placed.get(r[2]) if m else None
         got.append(c)
         if c and m:
             hd[int(m.group(1))][c] += r[-1]
@@ -3661,7 +3670,7 @@ def alaska_2014() -> None:
             last, _, first = cand.partition(",")
             rows.append(("", "", pre, *(sw or ("SLDU" if m.group(1) == "SENATE" else "SLDL", m.group(2))), "WRITE-IN" if wi else f"{first.strip()} {last.strip()}".strip().upper(),
                          "" if wi else {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "NA": "NONPARTISAN", "NP": "NONPARTISAN"}.get(party, party), wi, "TOTAL", int(v or 0)))
-    df = pd.DataFrame(_ak_county(rows), columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    df = pd.DataFrame(_ak_county(rows, 2014), columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
     print("AK 2014", len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "boroughs", df["county"].nunique())
     write("AK", 2014, df, variant="official")
 
@@ -4915,6 +4924,7 @@ def _ak_sovc(pdf: Path) -> list[tuple]:
             ws = sorted(ws)
             first_x = min(x for x, _, _ in colmap) if colmap else 0
             name = " ".join(w[4] for w in ws if w[2] < first_x - 5)
+            name = re.sub(r"^(District \d+)\s*-\s*", r"\1 - ", name)  # the HD34 recount prints "District 34- Question"
             if not re.match(r"^(\d{2}-\d{3} |District \d+ - )", name):
                 continue
             for w in ws:
@@ -4953,7 +4963,7 @@ def alaska_2012() -> None:
         last, _, first = name.partition(",")
         rows.append(("", "", pre, *(sw or ("SLDU" if m.group(1) == "SENATE" else "SLDL", m.group(2))), "WRITE-IN" if wi else f"{first.strip()} {last.strip()}".strip().upper(),
                      "" if wi or not pm else {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "NA": "NONPARTISAN", "NP": "NONPARTISAN"}.get(pm.group(1), pm.group(1)), wi, "TOTAL", v))
-    df = pd.DataFrame(_ak_county(rows), columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    df = pd.DataFrame(_ak_county(rows, 2012), columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
     print("AK 2012", len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "boroughs", df["county"].nunique())
     write("AK", 2012, df, variant="official")
 

@@ -22,22 +22,22 @@
     ]
    },
    "2nd Essex": {
-    "demVotes": 11744,
-    "repVotes": 11754,
+    "demVotes": 11763,
+    "repVotes": 11762,
     "othVotes": 0,
-    "totalVotes": 23498,
+    "totalVotes": 23525,
     "candidates": [
      {
       "name": "Leonard Mirra",
       "party": "R",
-      "votes": 11754,
-      "incumbent": true,
-      "winner": true
+      "votes": 11762,
+      "incumbent": true
      },
      {
       "name": "Kristin E. Kassner",
       "party": "D",
-      "votes": 11744
+      "votes": 11763,
+      "winner": true
      }
     ]
    },
@@ -1627,26 +1627,26 @@
     ]
    },
    "1st Middlesex": {
-    "demVotes": 9384,
-    "repVotes": 9367,
-    "othVotes": 1074,
-    "totalVotes": 19825,
+    "demVotes": 9409,
+    "repVotes": 9402,
+    "othVotes": 1075,
+    "totalVotes": 19886,
     "candidates": [
      {
       "name": "Margaret R. Scarsdale",
       "party": "D",
-      "votes": 9384,
+      "votes": 9409,
       "winner": true
      },
      {
       "name": "Andrew James Shepherd",
       "party": "R",
-      "votes": 9367
+      "votes": 9402
      },
      {
       "name": "Catherine Lundeen",
       "party": "O",
-      "votes": 1074
+      "votes": 1075
      }
     ]
    },

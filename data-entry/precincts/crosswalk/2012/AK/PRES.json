@@ -1,0 +1,23 @@
+{
+ "year": 2012,
+ "st": "AK",
+ "office": "PRES",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ak-official-2012",
+ "written": "2026-12-30T23:09:01Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 2000001,
+ "n": 402,
+ "shapes": 441,
+ "shapes_are_base": false,
+ "shape_source": "vest-2016",
+ "basis": "slot",
+ "rows": {
+  "units": 1844,
+  "spread": 11227,
+  "lines": 592,
+  "unit_names": 631,
+  "built": 402
+ }
+}

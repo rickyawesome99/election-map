@@ -1,0 +1,23 @@
+{
+ "year": 2014,
+ "st": "AK",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ak-official-2014",
+ "written": "2026-12-30T22:59:28Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 2000001,
+ "n": 402,
+ "shapes": 441,
+ "shapes_are_base": false,
+ "shape_source": "vest-2016",
+ "basis": "party",
+ "rows": {
+  "units": 1139,
+  "spread": 10874,
+  "lines": 592,
+  "unit_names": 506,
+  "built": 382
+ }
+}

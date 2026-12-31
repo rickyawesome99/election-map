@@ -53,8 +53,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-AK-state_house-33,general,peggy-wilson,Peggy Wilson,Peggy Wilson,R,,R,4131,1,1,klarner_slers
 2012-AK-state_house-33,general,matt-olsen,Matt Olsen,Matt Olsen,D,,D,2332,,,klarner_slers
 2012-AK-state_house-33,general,kyle-johansen,Kyle Johansen,Kyle B. Johansen,O,,O,641,1,,klarner_slers
-2012-AK-state_house-34,general,jonathan-kreiss-tomkins,Jonathan Kreiss-Tomkins,Jona Kreiss-Tomkins,D,,D,4125,,1,klarner_slers
-2012-AK-state_house-34,general,william-thomas,William Thomas,William A. Thomas,R,,R,4091,1,,klarner_slers
+2012-AK-state_house-34,general,jonathan-kreiss-tomkins,Jonathan Kreiss-Tomkins,Jona Kreiss-Tomkins,D,,D,4130,,1,klarner_slers
+2012-AK-state_house-34,general,william-thomas,William Thomas,William A. Thomas,R,,R,4098,1,,klarner_slers
 2012-AK-state_house-35,general,alan-austerman,Alan Austerman,Alan Austerman,R,,R,5226,1,1,klarner_slers
 2012-AK-state_house-36,general,bryce-edgmon,Bryce Edgmon,Bryce Edgmon,D,,D,2536,1,1,klarner_slers
 2012-AK-state_house-36,general,carl-morgan,Carl Morgan,Carl M. Morgan Jr.,R,,R,2071,,,klarner_slers
@@ -91,8 +91,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-AK-state_senate-H,general,don-smith,Don Smith,Don Smith,R,,R,4730,,,klarner_slers
 2012-AK-state_senate-I,general,johnny-ellis,Johnny Ellis,Johnny Ellis,D,,D,6818,1,1,klarner_slers
 2012-AK-state_senate-I,general,paul-kendall,Paul Kendall,Paul D. Kendall,R,,R,3190,,,klarner_slers
-2012-AK-state_senate-J,general,hollis-french,Hollis French,Hollis S. French II,D,,D,7593,1,1,klarner_slers
-2012-AK-state_senate-J,general,bob-bell,Bob Bell,Bob Bell,R,,R,7542,,,klarner_slers
+2012-AK-state_senate-J,general,hollis-french,Hollis French,Hollis S. French II,D,,D,7605,1,1,klarner_slers
+2012-AK-state_senate-J,general,bob-bell,Bob Bell,Bob Bell,R,,R,7546,,,klarner_slers
 2012-AK-state_senate-K,general,lesil-mcguire,Lesil McGuire,Lesil L. McGuire,R,,R,9291,1,1,klarner_slers
 2012-AK-state_senate-K,general,roselynn-cacy,Roselynn Cacy,Roselynn Cacy,D,,D,4694,,,klarner_slers
 2012-AK-state_senate-L,general,kevin-meyer,Kevin Meyer,Kevin Meyer,R,,R,10304,1,1,klarner_slers
@@ -1007,7 +1007,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-CO-state_house-61,general,kathleen-curry,Kathleen Curry,Kathleen Curry,O,,O,5732,,,klarner_slers
 2012-CO-state_house-61,general,ellen-temby,Ellen Temby,Ellen Temby,O,,O,1132,,,klarner_slers
 2012-CO-state_house-61,general,robert-petrowsky,Robert Petrowsky,Robert E. Petrowsky,O,,O,783,,,klarner_slers
-2012-CO-state_house-62,general,ed-vigil,Ed Vigil,Edward Vigil,D,,D,21124,1,1,klarner_slers
+2012-CO-state_house-62,general,ed-vigil,Ed Vigil,Edward Vigil,D,,D,21125,1,1,klarner_slers
 2012-CO-state_house-62,general,tim-walters-co,Tim Walters,Tim Walters,R,,R,13685,,,klarner_slers
 2012-CO-state_house-63,general,lori-saine,Lori Saine,Lori Saine,R,,R,21162,,1,klarner_slers
 2012-CO-state_house-63,general,tim-erickson,Tim Erickson,Tim Erickson,D,,D,14960,,,klarner_slers
@@ -1060,7 +1060,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-CO-state_senate-33,general,mike-johnston,Mike Johnston,Mike Johnston,D,,D,51357,1,1,klarner_slers
 2012-CO-state_senate-33,general,jason-deberry,Jason Deberry,Jason Deberry,R,,R,8456,,,klarner_slers
 2012-CO-state_senate-35,general,larry-crowder,Larry Crowder,Larry W. Crowder,R,,R,31117,,1,klarner_slers
-2012-CO-state_senate-35,general,crestina-martinez,Crestina Martinez,Crestina Martinez,D,,D,29617,,,klarner_slers
+2012-CO-state_senate-35,general,crestina-martinez,Crestina Martinez,Crestina Martinez,D,,D,29618,,,klarner_slers
+2012-CO-state_senate-35,general,william-stuart-bartley,William Stuart Bartley,William Stuart Bartley,O,,O,2461,,,klarner_slers
 2012-CO-state_senate-4,general,mark-scheffel,Mark Scheffel,Mark Scheffel,R,,R,50173,1,1,klarner_slers
 2012-CO-state_senate-4,general,holly-gorman,Holly Gorman,Holly Gorman,D,,D,24968,,,klarner_slers
 2012-CO-state_senate-8,general,randy-baumgardner,Randy Baumgardner,Randy L. Baumgardner,R,,R,34187,,1,klarner_slers
@@ -1216,8 +1217,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-CT-state_house-22,general,scott-saunders,Scott Saunders,Scott Saunders,R,,R,3036,,,klarner_slers
 2012-CT-state_house-23,general,marilyn-giuliano,Marilyn Giuliano,Marilyn Giuliano,R,,R,7848,1,1,klarner_slers
 2012-CT-state_house-23,general,adam-stillman,Adam Stillman,Adam Stillman,D,,D,4940,,,klarner_slers
-2012-CT-state_house-24,general,rick-lopes,Rick Lopes,Rick Lopes,D,,D,4962,,1,klarner_slers
-2012-CT-state_house-24,general,peter-steele,Peter Steele,Peter C. Steele,R,,R,2531,,,klarner_slers
+2012-CT-state_house-24,general,rick-lopes,Rick Lopes,Rick Lopes,D,,D,5749,,1,klarner_slers
+2012-CT-state_house-24,general,peter-steele,Peter Steele,Peter C. Steele,R,,R,3114,,,klarner_slers
+2012-CT-state_house-24,general,thomas-bozek,Thomas Bozek,Thomas A. Bozek,O,,O,404,,,klarner_slers
 2012-CT-state_house-25,general,bobby-sanchez,Bobby Sanchez,Robert Sanchez,D,,D,3986,,1,klarner_slers
 2012-CT-state_house-25,general,richard-gadomski,Richard Gadomski,Richard H. Gadomski,R,,R,743,,,klarner_slers
 2012-CT-state_house-26,general,peter-tercyak,Peter Tercyak,Peter A. Tercyak,D,,D,4044,1,1,klarner_slers
@@ -2155,7 +2157,6 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-GA-state_senate-28,general,mike-crane,Mike Crane,Mike Crane,R,,R,60129,,1,klarner_slers
 2012-GA-state_senate-29,general,josh-mckoon,Josh McKoon,Josh McKoon,R,,R,56560,1,1,klarner_slers
 2012-GA-state_senate-3,general,william-ligon,William Ligon,William Ligon Jr.,R,,R,50088,1,1,klarner_slers
-2012-GA-state_senate-30,general,,Republican candidates,,R,,R,6463,,,klarner_slers
 2012-GA-state_senate-31,general,bill-heath,Bill Heath,Bill Heath,R,,R,51950,1,1,klarner_slers
 2012-GA-state_senate-32,general,judson-hill,Judson Hill,Judson Hill,R,,R,73560,1,1,klarner_slers
 2012-GA-state_senate-33,general,steve-thompson-ga,Steve Thompson,Steve Thompson,D,,D,50384,1,1,klarner_slers
@@ -7519,7 +7520,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NM-state_senate-7,general,john-woods-nm,John Woods,John Patrick Woods,R,,R,12595,,1,klarner_slers
 2012-NM-state_senate-8,general,pete-campos,Pete Campos,Pete Campos,D,,D,15820,1,1,klarner_slers
 2012-NM-state_senate-9,general,john-sapien,John Sapien,John M. Sapien,D,,D,11654,1,1,klarner_slers
-2012-NM-state_senate-9,general,david-doyle,David Doyle,David L. Doyle,R,,R,11493,,,klarner_slers
+2012-NM-state_senate-9,general,david-doyle,David Doyle,David L. Doyle,R,,R,11492,,,klarner_slers
 2012-NV-house-1,general,dina-titus,Dina Titus,Dina Titus,D,,D,113967,,1,medsl
 2012-NV-house-1,general,chris-edwards,Chris Edwards,Chris Edwards,R,,R,56521,,,medsl
 2012-NV-house-1,general,,Other candidates,,O,,O,8790,,,medsl
@@ -7724,18 +7725,18 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-senate,general,kirsten-gillibrand,Kirsten Gillibrand,Kirsten Gillibrand,D,,D,4822330,1,1,site_files_2026-12
 2012-NY-senate,general,wendy-long,Wendy Long,Wendy Long,R,,R,1758702,,,site_files_2026-12
 2012-NY-senate,general,,Other candidates,,O,,O,98646,,,site_files_2026-12
-2012-NY-state_house-1,general,fred-thiele,Fred Thiele,Fred W. Thiele Jr.,D,,D,38005,1,1,klarner_slers
-2012-NY-state_house-10,general,chad-lupinacci,Chad Lupinacci,Chad A. Lupinacci,R,,R,26310,,1,klarner_slers
-2012-NY-state_house-10,general,joseph-dujmic,Joseph Dujmic,Joseph S. Dujmic Jr.,D,,D,21241,,,klarner_slers
+2012-NY-state_house-1,general,fred-thiele,Fred Thiele,Fred W. Thiele Jr.,D,,D,38145,1,1,klarner_slers
+2012-NY-state_house-10,general,chad-lupinacci,Chad Lupinacci,Chad A. Lupinacci,R,,R,26410,,1,klarner_slers
+2012-NY-state_house-10,general,joseph-dujmic,Joseph Dujmic,Joseph S. Dujmic Jr.,D,,D,21331,,,klarner_slers
 2012-NY-state_house-100,general,aileen-gunther,Aileen Gunther,Aileen M. Gunther,D,,D,31299,1,1,klarner_slers
 2012-NY-state_house-100,general,gary-linton,Gary Linton,Gary D. Linton,R,,R,12528,,,klarner_slers
 2012-NY-state_house-101,general,claudia-tenney,Claudia Tenney,Claudia Tenney,R,,R,32067,1,1,klarner_slers
-2012-NY-state_house-101,general,daniel-carter,Daniel Carter,Daniel R. Carter,D,,D,17543,,,klarner_slers
-2012-NY-state_house-102,general,peter-lopez,Peter Lopez,Peter D. Lopez,R,,R,35171,1,1,klarner_slers
-2012-NY-state_house-102,general,james-miller-ny,James Miller,James A. Miller,D,,D,18423,,,klarner_slers
-2012-NY-state_house-103,general,kevin-cahill,Kevin Cahill,Kevin A. Cahill,D,,D,46665,1,1,klarner_slers
-2012-NY-state_house-104,general,frank-skartados,Frank Skartados,Frank K. Skartados,D,,D,26987,,1,klarner_slers
-2012-NY-state_house-104,general,christine-bello,Christine Bello,Christine M. Bello,R,,R,12972,,,klarner_slers
+2012-NY-state_house-101,general,daniel-carter,Daniel Carter,Daniel R. Carter,D,,D,17542,,,klarner_slers
+2012-NY-state_house-102,general,peter-lopez,Peter Lopez,Peter D. Lopez,R,,R,35292,1,1,klarner_slers
+2012-NY-state_house-102,general,james-miller-ny,James Miller,James A. Miller,D,,D,18522,,,klarner_slers
+2012-NY-state_house-103,general,kevin-cahill,Kevin Cahill,Kevin A. Cahill,D,,D,47352,1,1,klarner_slers
+2012-NY-state_house-104,general,frank-skartados,Frank Skartados,Frank K. Skartados,D,,D,27000,,1,klarner_slers
+2012-NY-state_house-104,general,christine-bello,Christine Bello,Christine M. Bello,R,,R,12979,,,klarner_slers
 2012-NY-state_house-105,general,kieran-michael-lalor,Kieran Michael Lalor,Kieran Michael Lalor,R,,R,29664,,1,klarner_slers
 2012-NY-state_house-105,general,paul-curran,Paul Curran,Paul F. Curran,D,,D,23556,,,klarner_slers
 2012-NY-state_house-106,general,didi-barrett,Didi Barrett,Didi Barrett,D,,D,28297,,1,klarner_slers
@@ -7745,10 +7746,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-108,general,john-mcdonald-ny,John McDonald,John T. McDonald III,D,,D,28197,,1,klarner_slers
 2012-NY-state_house-108,general,carolyn-mclaughlin,Carolyn McLaughlin,Carolyn McLaughlin,O,,O,7646,,,klarner_slers
 2012-NY-state_house-108,general,james-campbell-ny,James Campbell,James Campbell,O,,O,1117,,,klarner_slers
-2012-NY-state_house-109,general,pat-fahy,Pat Fahy,Patricia A. Fahy,D,,D,37966,,1,klarner_slers
+2012-NY-state_house-109,general,pat-fahy,Pat Fahy,Patricia A. Fahy,D,,D,37967,,1,klarner_slers
 2012-NY-state_house-109,general,ted-danz,Ted Danz,Theodore J. Danz Jr.,R,,R,19319,,,klarner_slers
-2012-NY-state_house-11,general,robert-sweeney,Robert Sweeney,Robert K. Sweeney,D,,D,27854,1,1,klarner_slers
-2012-NY-state_house-11,general,rashad-cureton,Rashad Cureton,Rashad Cureton,R,,R,7287,,,klarner_slers
+2012-NY-state_house-11,general,robert-sweeney,Robert Sweeney,Robert K. Sweeney,D,,D,28064,1,1,klarner_slers
+2012-NY-state_house-11,general,rashad-cureton,Rashad Cureton,Rashad Cureton,R,,R,7326,,,klarner_slers
 2012-NY-state_house-110,general,phil-steck,Phil Steck,Phillip G. Steck,D,,D,32664,,1,klarner_slers
 2012-NY-state_house-110,general,jennifer-whalen,Jennifer Whalen,Jennifer A. Whalen,R,,R,24488,,,klarner_slers
 2012-NY-state_house-111,general,angelo-santabarbara,Angelo Santabarbara,Angelo L. Santabarbara,D,,D,27305,,1,klarner_slers
@@ -7767,7 +7768,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-118,general,marc-butler,Marc Butler,Marc W. Butler,R,,R,26685,1,1,klarner_slers
 2012-NY-state_house-118,general,joseph-chilelli,Joseph Chilelli,Joseph Chilelli,D,,D,12503,,,klarner_slers
 2012-NY-state_house-119,general,anthony-brindisi,Anthony Brindisi,Anthony J. Brindisi,D,,D,32951,,1,klarner_slers
-2012-NY-state_house-12,general,andrew-raia,Andrew Raia,Andrew P. Raia,R,,R,38641,1,1,klarner_slers
+2012-NY-state_house-12,general,andrew-raia,Andrew Raia,Andrew P. Raia,R,,R,38726,1,1,klarner_slers
 2012-NY-state_house-120,general,will-barclay,Will Barclay,William A. Barclay,R,,R,38991,1,1,klarner_slers
 2012-NY-state_house-121,general,bill-magee,Bill Magee,Bill Magee,D,,D,29148,1,1,klarner_slers
 2012-NY-state_house-121,general,levi-spires,Levi Spires,Levi Spires,R,,R,18605,,,klarner_slers
@@ -7832,8 +7833,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-18,general,elton-mccabe,Elton McCabe,Elton E. McCabe,R,,R,3848,,,klarner_slers
 2012-NY-state_house-19,general,ed-ra,Ed Ra,Edward P. Ra,R,,R,28799,1,1,klarner_slers
 2012-NY-state_house-19,general,gary-port,Gary Port,Gary B. Port,D,,D,17599,,,klarner_slers
-2012-NY-state_house-2,general,daniel-losquadro,Daniel Losquadro,Daniel P. Losquadro,R,,R,34305,1,1,klarner_slers
-2012-NY-state_house-2,general,nicholas-deegan,Nicholas Deegan,Nicholas F. Deegan,D,,D,18159,,,klarner_slers
+2012-NY-state_house-2,general,daniel-losquadro,Daniel Losquadro,Daniel P. Losquadro,R,,R,34379,1,1,klarner_slers
+2012-NY-state_house-2,general,nicholas-deegan,Nicholas Deegan,Nicholas F. Deegan,D,,D,18226,,,klarner_slers
 2012-NY-state_house-20,general,harvey-weisenberg,Harvey Weisenberg,Harvey Weisenberg,D,,D,21730,1,1,klarner_slers
 2012-NY-state_house-20,general,david-sussman,David Sussman,David J. Sussman,R,,R,17091,,,klarner_slers
 2012-NY-state_house-21,general,brian-curran,Brian Curran,Brian F. Curran,R,,R,27627,1,1,klarner_slers
@@ -7841,7 +7842,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-22,general,michaelle-solages,Michaelle Solages,Michaelle C. Solages,D,,D,30205,,1,klarner_slers
 2012-NY-state_house-22,general,sean-wright,Sean Wright,Sean Wright,R,,R,16471,,,klarner_slers
 2012-NY-state_house-23,general,phillip-goldfeder,Phillip Goldfeder,Phillip Goldfeder,D,,D,17366,,1,klarner_slers
-2012-NY-state_house-24,general,david-weprin,David Weprin,David I. Weprin,D,,D,26357,1,1,klarner_slers
+2012-NY-state_house-24,general,david-weprin,David Weprin,David I. Weprin,D,,D,26358,1,1,klarner_slers
 2012-NY-state_house-25,general,nily-rozic,Nily Rozic,Nily D. Rozic,D,,D,16479,,1,klarner_slers
 2012-NY-state_house-25,general,abraham-fuchs,Abraham Fuchs,Abraham M. Fuchs,R,,R,6098,,,klarner_slers
 2012-NY-state_house-25,general,jerry-iannece,Jerry Iannece,Jerry M. Iannece,O,,O,1431,,,klarner_slers
@@ -7850,12 +7851,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-27,general,michael-simanowitz,Michael Simanowitz,Michael A. Simanowitz,D,,D,24157,,1,klarner_slers
 2012-NY-state_house-28,general,andrew-hevesi,Andrew Hevesi,Andrew D. Hevesi,D,,D,26808,1,1,klarner_slers
 2012-NY-state_house-29,general,william-scarborough,William Scarborough,William Scarborough,D,,D,36496,1,1,klarner_slers
-2012-NY-state_house-3,general,edward-hennessey,Edward Hennessey,Edward J. Hennessey,D,,D,19295,,1,klarner_slers
-2012-NY-state_house-3,general,dean-murray,Dean Murray,Dean Murray,R,,R,19056,1,,klarner_slers
-2012-NY-state_house-30,general,margaret-markey,Margaret Markey,Margaret M. Markey,D,,D,19618,1,1,klarner_slers
+2012-NY-state_house-3,general,edward-hennessey,Edward Hennessey,Edward J. Hennessey,D,,D,19379,,1,klarner_slers
+2012-NY-state_house-3,general,dean-murray,Dean Murray,Dean Murray,R,,R,19117,1,,klarner_slers
+2012-NY-state_house-30,general,margaret-markey,Margaret Markey,Margaret M. Markey,D,,D,19619,1,1,klarner_slers
 2012-NY-state_house-30,general,anthony-nunziato,Anthony Nunziato,Anthony P. Nunziato,R,,R,9077,,,klarner_slers
 2012-NY-state_house-31,general,michele-titus,Michele Titus,Michele R. Titus,D,,D,22634,1,1,klarner_slers
-2012-NY-state_house-32,general,vivian-cook,Vivian Cook,Vivian E. Cook,D,,D,34414,1,1,klarner_slers
+2012-NY-state_house-32,general,vivian-cook,Vivian Cook,Vivian E. Cook,D,,D,34415,1,1,klarner_slers
 2012-NY-state_house-33,general,barbara-clark,Barbara Clark,Barbara M. Clark,D,,D,34564,1,1,klarner_slers
 2012-NY-state_house-33,general,clyde-vanel,Clyde Vanel,Clyde Vanel,O,,O,4093,,,klarner_slers
 2012-NY-state_house-34,general,michael-dendekker,Michael Dendekker,Michael G. Dendekker,D,,D,18833,1,1,klarner_slers
@@ -7864,11 +7865,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-36,general,julia-haich,Julia Haich,Julia Haich,R,,R,4993,,,klarner_slers
 2012-NY-state_house-37,general,catherine-nolan,Catherine Nolan,Catherine T. Nolan,D,,D,24343,1,1,klarner_slers
 2012-NY-state_house-37,general,john-wilson-ny,John Wilson,John Kevin Wilson,R,,R,3384,,,klarner_slers
-2012-NY-state_house-38,general,michael-miller-ny,Michael Miller,Michael G. Miller,D,,D,19812,1,1,klarner_slers
+2012-NY-state_house-38,general,michael-miller-ny,Michael Miller,Michael G. Miller,D,,D,19814,1,1,klarner_slers
 2012-NY-state_house-39,general,francisco-moya,Francisco Moya,Francisco P. Moya,D,,D,14663,1,1,klarner_slers
-2012-NY-state_house-4,general,steven-englebright,Steven Englebright,Steven Englebright,D,,D,28506,1,1,klarner_slers
-2012-NY-state_house-4,general,deborah-mckee,Deborah McKee,Deborah J. McKee,R,,R,16929,,,klarner_slers
-2012-NY-state_house-40,general,ron-kim,Ron Kim,Ron Kim,D,,D,13460,,1,klarner_slers
+2012-NY-state_house-4,general,steven-englebright,Steven Englebright,Steven Englebright,D,,D,28653,1,1,klarner_slers
+2012-NY-state_house-4,general,deborah-mckee,Deborah McKee,Deborah J. McKee,R,,R,16990,,,klarner_slers
+2012-NY-state_house-40,general,ron-kim,Ron Kim,Ron Kim,D,,D,13461,,1,klarner_slers
 2012-NY-state_house-40,general,philip-gim,Philip Gim,Philip Gim,R,,R,6409,,,klarner_slers
 2012-NY-state_house-41,general,helene-weinstein,Helene Weinstein,Helene E. Weinstein,D,,D,26257,1,1,klarner_slers
 2012-NY-state_house-41,general,joseph-hayon,Joseph Hayon,Joseph Hayon,R,,R,6695,,,klarner_slers
@@ -7888,8 +7889,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-48,general,mitchell-tischler,Mitchell Tischler,Mitchell Tischler,O,,O,1216,,,klarner_slers
 2012-NY-state_house-49,general,peter-abbate,Peter Abbate,Peter J. Abbate Jr.,D,,D,12108,1,1,klarner_slers
 2012-NY-state_house-49,general,vincent-katinas,Vincent Katinas,Vincent Katinas,O,,O,1429,,,klarner_slers
-2012-NY-state_house-5,general,alfred-graf,Alfred Graf,Alfred C. Graf,R,,R,24438,1,1,klarner_slers
-2012-NY-state_house-5,general,victor-salamone,Victor Salamone,Victor E. Salamone,D,,D,17128,,,klarner_slers
+2012-NY-state_house-5,general,alfred-graf,Alfred Graf,Alfred C. Graf,R,,R,24493,1,1,klarner_slers
+2012-NY-state_house-5,general,victor-salamone,Victor Salamone,Victor E. Salamone,D,,D,17183,,,klarner_slers
 2012-NY-state_house-50,general,joseph-lentol,Joseph Lentol,Joseph R. Lentol,D,,D,25561,1,1,klarner_slers
 2012-NY-state_house-50,general,victor-best,Victor Best,Victor V. Best,R,,R,2925,,,klarner_slers
 2012-NY-state_house-51,general,felix-ortiz,Felix Ortiz,Felix W. Ortiz,D,,D,18918,1,1,klarner_slers
@@ -7909,8 +7910,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-58,general,nick-perry,Nick Perry,N. Nick Perry,D,,D,38495,1,1,klarner_slers
 2012-NY-state_house-59,general,alan-maisel,Alan Maisel,Alan N. Maisel,D,,D,31273,1,1,klarner_slers
 2012-NY-state_house-59,general,robert-maresca,Robert Maresca,Robert Maresca,O,,O,2921,,,klarner_slers
-2012-NY-state_house-6,general,phil-ramos,Phil Ramos,Philip R. Ramos,D,,D,22506,1,1,klarner_slers
-2012-NY-state_house-6,general,manuel-troche,Manuel Troche,Manuel Troche,R,,R,5358,,,klarner_slers
+2012-NY-state_house-6,general,phil-ramos,Phil Ramos,Philip R. Ramos,D,,D,22623,1,1,klarner_slers
+2012-NY-state_house-6,general,manuel-troche,Manuel Troche,Manuel Troche,R,,R,5375,,,klarner_slers
 2012-NY-state_house-60,general,inez-barron,Inez Barron,Inez D. Barron,D,,D,34514,1,1,klarner_slers
 2012-NY-state_house-60,general,kenneth-waluyn,Kenneth Waluyn,Kenneth Waluyn,R,,R,1180,,,klarner_slers
 2012-NY-state_house-61,general,matthew-titone,Matthew Titone,Matthew J. Titone,D,,D,28616,1,1,klarner_slers
@@ -7920,38 +7921,38 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-63,general,michael-cusick,Michael Cusick,Michael J. Cusick,D,,D,25294,1,1,klarner_slers
 2012-NY-state_house-63,general,sam-pirozzolo,Sam Pirozzolo,Samuel T. Pirozzolo,R,,R,12977,,,klarner_slers
 2012-NY-state_house-64,general,nicole-malliotakis,Nicole Malliotakis,Nicole Malliotakis,R,,R,21173,1,1,klarner_slers
-2012-NY-state_house-64,general,john-mancuso,John Mancuso,John M. Mancuso,D,,D,13239,,,klarner_slers
-2012-NY-state_house-65,general,sheldon-silver,Sheldon Silver,Sheldon Silver,D,,D,25128,1,1,klarner_slers
-2012-NY-state_house-65,general,wave-chan,Wave Chan,Wave Chan,R,,R,4906,,,klarner_slers
-2012-NY-state_house-66,general,deborah-glick,Deborah Glick,Deborah J. Glick,D,,D,40104,1,1,klarner_slers
-2012-NY-state_house-67,general,linda-rosenthal,Linda Rosenthal,Linda B. Rosenthal,D,,D,43196,1,1,klarner_slers
-2012-NY-state_house-68,general,robert-rodriguez-ny,Robert Rodriguez,Robert J. Rodriguez,D,,D,31517,1,1,klarner_slers
-2012-NY-state_house-69,general,daniel-odonnell,Daniel Odonnell,Daniel J. Odonnell,D,,D,44468,1,1,klarner_slers
-2012-NY-state_house-7,general,andrew-garbarino,Andrew Garbarino,Andrew R. Garbarino,R,,R,28435,,1,klarner_slers
-2012-NY-state_house-7,general,christopher-bodkin,Christopher Bodkin,Christopher D. Bodkin,D,,D,21659,,,klarner_slers
-2012-NY-state_house-70,general,keith-wright,Keith Wright,Keith L. T. Wright,D,,D,40387,1,1,klarner_slers
-2012-NY-state_house-71,general,herman-farrell,Herman Farrell,Herman D. Farrell Jr.,D,,D,36239,1,1,klarner_slers
-2012-NY-state_house-72,general,gabriela-rosa,Gabriela Rosa,Gabriela Rosa,D,,D,28815,,1,klarner_slers
-2012-NY-state_house-72,general,ronnie-cabrera,Ronnie Cabrera,Ronnie Cabrera,R,,R,2006,,,klarner_slers
-2012-NY-state_house-73,general,dan-quart,Dan Quart,Dan Quart,D,,D,32146,,1,klarner_slers
-2012-NY-state_house-73,general,david-casavis,David Casavis,David B. Casavis,R,,R,14501,,,klarner_slers
-2012-NY-state_house-74,general,brian-kavanagh,Brian Kavanagh,Brian P. Kavanagh,D,,D,34736,1,1,klarner_slers
-2012-NY-state_house-75,general,richard-gottfried,Richard Gottfried,Richard N. Gottfried,D,,D,38718,1,1,klarner_slers
-2012-NY-state_house-76,general,micah-kellner,Micah Kellner,Micah Z. Kellner,D,,D,33410,1,1,klarner_slers
-2012-NY-state_house-76,general,michael-zumbluskas,Michael Zumbluskas,Michael K. Zumbluskas,R,,R,11317,,,klarner_slers
+2012-NY-state_house-64,general,john-mancuso,John Mancuso,John M. Mancuso,D,,D,13241,,,klarner_slers
+2012-NY-state_house-65,general,sheldon-silver,Sheldon Silver,Sheldon Silver,D,,D,25144,1,1,klarner_slers
+2012-NY-state_house-65,general,wave-chan,Wave Chan,Wave Chan,R,,R,4907,,,klarner_slers
+2012-NY-state_house-66,general,deborah-glick,Deborah Glick,Deborah J. Glick,D,,D,40142,1,1,klarner_slers
+2012-NY-state_house-67,general,linda-rosenthal,Linda Rosenthal,Linda B. Rosenthal,D,,D,43192,1,1,klarner_slers
+2012-NY-state_house-68,general,robert-rodriguez-ny,Robert Rodriguez,Robert J. Rodriguez,D,,D,31543,1,1,klarner_slers
+2012-NY-state_house-69,general,daniel-odonnell,Daniel Odonnell,Daniel J. Odonnell,D,,D,44593,1,1,klarner_slers
+2012-NY-state_house-7,general,andrew-garbarino,Andrew Garbarino,Andrew R. Garbarino,R,,R,28501,,1,klarner_slers
+2012-NY-state_house-7,general,christopher-bodkin,Christopher Bodkin,Christopher D. Bodkin,D,,D,21701,,,klarner_slers
+2012-NY-state_house-70,general,keith-wright,Keith Wright,Keith L. T. Wright,D,,D,40352,1,1,klarner_slers
+2012-NY-state_house-71,general,herman-farrell,Herman Farrell,Herman D. Farrell Jr.,D,,D,36220,1,1,klarner_slers
+2012-NY-state_house-72,general,gabriela-rosa,Gabriela Rosa,Gabriela Rosa,D,,D,28896,,1,klarner_slers
+2012-NY-state_house-72,general,ronnie-cabrera,Ronnie Cabrera,Ronnie Cabrera,R,,R,2010,,,klarner_slers
+2012-NY-state_house-73,general,dan-quart,Dan Quart,Dan Quart,D,,D,32153,,1,klarner_slers
+2012-NY-state_house-73,general,david-casavis,David Casavis,David B. Casavis,R,,R,14503,,,klarner_slers
+2012-NY-state_house-74,general,brian-kavanagh,Brian Kavanagh,Brian P. Kavanagh,D,,D,34875,1,1,klarner_slers
+2012-NY-state_house-75,general,richard-gottfried,Richard Gottfried,Richard N. Gottfried,D,,D,38762,1,1,klarner_slers
+2012-NY-state_house-76,general,micah-kellner,Micah Kellner,Micah Z. Kellner,D,,D,33409,1,1,klarner_slers
+2012-NY-state_house-76,general,michael-zumbluskas,Michael Zumbluskas,Michael K. Zumbluskas,R,,R,11320,,,klarner_slers
 2012-NY-state_house-77,general,vanessa-gibson,Vanessa Gibson,Vanessa L. Gibson,D,,D,26551,1,1,klarner_slers
 2012-NY-state_house-77,general,tanya-carmichael,Tanya Carmichael,Tanya Carmichael,R,,R,470,,,klarner_slers
 2012-NY-state_house-78,general,jose-rivera,Jose Rivera,Jose Rivera,D,,D,20241,1,1,klarner_slers
 2012-NY-state_house-78,general,luana-malavolta,Luana Malavolta,Luana G. Malavolta,R,,R,990,,,klarner_slers
 2012-NY-state_house-79,general,eric-stevenson,Eric Stevenson,Eric Stevenson,D,,D,28225,1,1,klarner_slers
-2012-NY-state_house-8,general,mike-fitzpatrick,Mike Fitzpatrick,Michael J. Fitzpatrick,R,,R,35775,1,1,klarner_slers
-2012-NY-state_house-8,general,jesse-safer,Jesse Safer,Jesse A. Safer,D,,D,15558,,,klarner_slers
+2012-NY-state_house-8,general,mike-fitzpatrick,Mike Fitzpatrick,Michael J. Fitzpatrick,R,,R,35842,1,1,klarner_slers
+2012-NY-state_house-8,general,jesse-safer,Jesse Safer,Jesse A. Safer,D,,D,15586,,,klarner_slers
 2012-NY-state_house-80,general,mark-gjonaj,Mark Gjonaj,Mark Gjonaj,D,,D,22386,,1,klarner_slers
 2012-NY-state_house-80,general,nicole-torres,Nicole Torres,Nicole J. Torres,R,,R,2600,,,klarner_slers
 2012-NY-state_house-80,general,naomi-rivera,Naomi Rivera,Naomi Rivera,O,,O,2186,1,,klarner_slers
 2012-NY-state_house-80,general,patrick-mcmanus,Patrick McManus,Patrick A. McManus,O,,O,861,,,klarner_slers
 2012-NY-state_house-80,general,william-edstrom,William Edstrom,William Edstrom,O,,O,274,,,klarner_slers
-2012-NY-state_house-81,general,jeffrey-dinowitz,Jeffrey Dinowitz,Jeffrey Dinowitz,D,,D,32251,1,1,klarner_slers
+2012-NY-state_house-81,general,jeffrey-dinowitz,Jeffrey Dinowitz,Jeffrey Dinowitz,D,,D,32250,1,1,klarner_slers
 2012-NY-state_house-81,general,judith-kunz,Judith Kunz,Judith Kunz,O,,O,2434,,,klarner_slers
 2012-NY-state_house-82,general,michael-benedetto,Michael Benedetto,Michael R. Benedetto,D,,D,32082,1,1,klarner_slers
 2012-NY-state_house-82,general,william-britt,William Britt,William E. Britt Jr.,R,,R,5804,,,klarner_slers
@@ -7966,8 +7967,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-88,general,amy-paulin,Amy Paulin,Amy R. Paulin,D,,D,40615,1,1,klarner_slers
 2012-NY-state_house-89,general,gary-pretlow,Gary Pretlow,Gary J. Pretlow,D,,D,33141,1,1,klarner_slers
 2012-NY-state_house-89,general,rosemarie-jarosz,Rosemarie Jarosz,Rosemarie Jarosz,O,,O,2147,,,klarner_slers
-2012-NY-state_house-9,general,joseph-saladino,Joseph Saladino,Joseph S. Saladino,R,,R,34287,1,1,klarner_slers
-2012-NY-state_house-9,general,jay-cherlin,Jay Cherlin,Jay S. Cherlin,D,,D,15585,,,klarner_slers
+2012-NY-state_house-9,general,joseph-saladino,Joseph Saladino,Joseph S. Saladino,R,,R,34333,1,1,klarner_slers
+2012-NY-state_house-9,general,jay-cherlin,Jay Cherlin,Jay S. Cherlin,D,,D,15617,,,klarner_slers
 2012-NY-state_house-90,general,shelley-mayer,Shelley Mayer,Shelley B. Mayer,D,,D,28648,,1,klarner_slers
 2012-NY-state_house-91,general,steve-otis,Steve Otis,Steven Otis,D,,D,25905,,1,klarner_slers
 2012-NY-state_house-91,general,william-villanova,William Villanova,William Villanova,R,,R,15397,,,klarner_slers
@@ -7985,55 +7986,55 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_house-98,general,gerard-mcquade,Gerard McQuade,Gerard T. McQuade Jr.,D,,D,20064,,,klarner_slers
 2012-NY-state_house-99,general,james-skoufis,James Skoufis,James G. Skoufis,D,,D,29030,,1,klarner_slers
 2012-NY-state_house-99,general,kyle-roddey,Kyle Roddey,Kyle P. Roddey,R,,R,23171,,,klarner_slers
-2012-NY-state_senate-1,general,kenneth-lavalle,Kenneth Lavalle,Kenneth P. Lavalle,R,,R,75783,1,1,klarner_slers
-2012-NY-state_senate-1,general,bridget-fleming,Bridget Fleming,Bridget M. Fleming,D,,D,51023,,,klarner_slers
+2012-NY-state_senate-1,general,kenneth-lavalle,Kenneth Lavalle,Kenneth P. Lavalle,R,,R,76006,1,1,klarner_slers
+2012-NY-state_senate-1,general,bridget-fleming,Bridget Fleming,Bridget M. Fleming,D,,D,51301,,,klarner_slers
 2012-NY-state_senate-10,general,james-sanders-ny,James Sanders,James Sanders Jr.,D,,D,67474,,1,klarner_slers
-2012-NY-state_senate-11,general,tony-avella,Tony Avella,Tony Avella,D,,D,64775,1,1,klarner_slers
+2012-NY-state_senate-11,general,tony-avella,Tony Avella,Tony Avella,D,,D,64776,1,1,klarner_slers
 2012-NY-state_senate-11,general,joseph-concannon,Joseph Concannon,Joseph R. Concannon,R,,R,23550,,,klarner_slers
 2012-NY-state_senate-12,general,mike-gianaris,Mike Gianaris,Michael N. Gianaris,D,,D,61843,1,1,klarner_slers
 2012-NY-state_senate-12,general,aurelio-arcabascio,Aurelio Arcabascio,Aurelio A. Arcabascio,R,,R,9775,,,klarner_slers
 2012-NY-state_senate-13,general,jose-peralta,Jose Peralta,Jose R. Peralta,D,,D,49893,1,1,klarner_slers
-2012-NY-state_senate-14,general,malcolm-smith,Malcolm Smith,Malcolm A. Smith,D,,D,86417,1,1,klarner_slers
-2012-NY-state_senate-15,general,joe-addabbo,Joe Addabbo,Joseph P. Addabbo Jr.,D,,D,42187,1,1,klarner_slers
+2012-NY-state_senate-14,general,malcolm-smith,Malcolm Smith,Malcolm A. Smith,D,,D,86419,1,1,klarner_slers
+2012-NY-state_senate-15,general,joe-addabbo,Joe Addabbo,Joseph P. Addabbo Jr.,D,,D,42190,1,1,klarner_slers
 2012-NY-state_senate-15,general,eric-ulrich,Eric Ulrich,Eric A. Ulrich,R,,R,31036,,,klarner_slers
-2012-NY-state_senate-16,general,toby-ann-stavisky,Toby Ann Stavisky,Toby Ann Stavisky,D,,D,43979,1,1,klarner_slers
-2012-NY-state_senate-16,general,j-d-kim,J. D. Kim,J. D. Kim,R,,R,13506,,,klarner_slers
+2012-NY-state_senate-16,general,toby-ann-stavisky,Toby Ann Stavisky,Toby Ann Stavisky,D,,D,43980,1,1,klarner_slers
+2012-NY-state_senate-16,general,j-d-kim,J. D. Kim,J. D. Kim,R,,R,13507,,,klarner_slers
 2012-NY-state_senate-17,general,simcha-felder,Simcha Felder,Simcha Felder,D,,D,39266,,1,klarner_slers
 2012-NY-state_senate-17,general,david-storobin,David Storobin,David Storobin,R,,R,19338,,,klarner_slers
 2012-NY-state_senate-18,general,martin-malave-dilan,Martin Malave Dilan,Martin Malave Dilan,D,,D,69749,1,1,klarner_slers
 2012-NY-state_senate-18,general,michael-freeman-saulsberre,Michael Freeman-Saulsberre,Michael E. Freemansaulsberre,R,,R,3987,,,klarner_slers
 2012-NY-state_senate-19,general,john-sampson-ny,John Sampson,John L. Sampson,D,,D,78974,1,1,klarner_slers
 2012-NY-state_senate-19,general,jane-neal,Jane Neal,Jane Neal,R,,R,7226,,,klarner_slers
-2012-NY-state_senate-2,general,john-flanagan,John Flanagan,John J. Flanagan,R,,R,79784,1,1,klarner_slers
-2012-NY-state_senate-2,general,errol-toulon,Errol Toulon,Errol D. Toulon Jr.,D,,D,38322,,,klarner_slers
+2012-NY-state_senate-2,general,john-flanagan,John Flanagan,John J. Flanagan,R,,R,80004,1,1,klarner_slers
+2012-NY-state_senate-2,general,errol-toulon,Errol Toulon,Errol D. Toulon Jr.,D,,D,38482,,,klarner_slers
 2012-NY-state_senate-20,general,eric-adams,Eric Adams,Eric Adams,D,,D,81110,1,1,klarner_slers
 2012-NY-state_senate-20,general,rose-laney,Rose Laney,Rose Laney,R,,R,2683,,,klarner_slers
 2012-NY-state_senate-21,general,kevin-parker-ny,Kevin Parker,Kevin S. Parker,D,,D,95310,1,1,klarner_slers
 2012-NY-state_senate-22,general,martin-golden,Martin Golden,Martin J. Golden,R,,R,38584,1,1,klarner_slers
 2012-NY-state_senate-22,general,andrew-gounardes,Andrew Gounardes,Andrew S. Gounardes,D,,D,28243,,,klarner_slers
-2012-NY-state_senate-23,general,diane-savino,Diane Savino,Diane J. Savino,D,,D,50553,1,1,klarner_slers
+2012-NY-state_senate-23,general,diane-savino,Diane Savino,Diane J. Savino,D,,D,50555,1,1,klarner_slers
 2012-NY-state_senate-23,general,lisa-grey,Lisa Grey,Lisa Grey,R,,R,15131,,,klarner_slers
 2012-NY-state_senate-24,general,andrew-lanza,Andrew Lanza,Andrew J. Lanza,R,,R,78418,1,1,klarner_slers
 2012-NY-state_senate-24,general,gary-carsel,Gary Carsel,Gary W. Carsel,D,,D,26893,,,klarner_slers
 2012-NY-state_senate-25,general,velmanette-montgomery,Velmanette Montgomery,Velmanette Montgomery,D,,D,102940,1,1,klarner_slers
 2012-NY-state_senate-25,general,john-jasilli,John Jasilli,John A. Jasilli,R,,R,2944,,,klarner_slers
-2012-NY-state_senate-26,general,daniel-squadron,Daniel Squadron,Daniel Squadron,D,,D,70306,1,1,klarner_slers
-2012-NY-state_senate-26,general,jacqueline-haro,Jacqueline Haro,Jacqueline Haro,R,,R,10787,,,klarner_slers
-2012-NY-state_senate-27,general,brad-hoylman,Brad Hoylman,Brad M. Hoylman,D,,D,93469,,1,klarner_slers
-2012-NY-state_senate-28,general,liz-krueger,Liz Krueger,Liz Krueger,D,,D,83327,1,1,klarner_slers
-2012-NY-state_senate-28,general,david-paul-garland,David Paul Garland,David Paul Garland,R,,R,29403,,,klarner_slers
-2012-NY-state_senate-29,general,jose-serrano-ny,Jose Serrano,Jose M. Serrano,D,,D,72637,1,1,klarner_slers
-2012-NY-state_senate-29,general,robert-goodman,Robert Goodman,Robert Goodman,O,,O,3381,,,klarner_slers
+2012-NY-state_senate-26,general,daniel-squadron,Daniel Squadron,Daniel Squadron,D,,D,71621,1,1,klarner_slers
+2012-NY-state_senate-26,general,jacqueline-haro,Jacqueline Haro,Jacqueline Haro,R,,R,10943,,,klarner_slers
+2012-NY-state_senate-27,general,brad-hoylman,Brad Hoylman,Brad M. Hoylman,D,,D,93569,,1,klarner_slers
+2012-NY-state_senate-28,general,liz-krueger,Liz Krueger,Liz Krueger,D,,D,83503,1,1,klarner_slers
+2012-NY-state_senate-28,general,david-paul-garland,David Paul Garland,David Paul Garland,R,,R,29440,,,klarner_slers
+2012-NY-state_senate-29,general,jose-serrano-ny,Jose Serrano,Jose M. Serrano,D,,D,72650,1,1,klarner_slers
+2012-NY-state_senate-29,general,robert-goodman,Robert Goodman,Robert Goodman,O,,O,3382,,,klarner_slers
 2012-NY-state_senate-29,general,thomas-siracuse,Thomas Siracuse,Thomas Siracuse,O,,O,1245,,,klarner_slers
-2012-NY-state_senate-3,general,lee-zeldin,Lee Zeldin,Lee M. Zeldin,R,,R,51920,1,1,klarner_slers
-2012-NY-state_senate-3,general,francis-genco,Francis Genco,Francis T. Genco,D,,D,41139,,,klarner_slers
-2012-NY-state_senate-30,general,bill-perkins,Bill Perkins,Bill Perkins,D,,D,98201,1,1,klarner_slers
-2012-NY-state_senate-31,general,adriano-espaillat,Adriano Espaillat,Adriano Espaillat,D,,D,84944,1,1,klarner_slers
-2012-NY-state_senate-31,general,martin-chicon,Martin Chicon,Martin Chicon,R,,R,8184,,,klarner_slers
+2012-NY-state_senate-3,general,lee-zeldin,Lee Zeldin,Lee M. Zeldin,R,,R,52057,1,1,klarner_slers
+2012-NY-state_senate-3,general,francis-genco,Francis Genco,Francis T. Genco,D,,D,41372,,,klarner_slers
+2012-NY-state_senate-30,general,bill-perkins,Bill Perkins,Bill Perkins,D,,D,98138,1,1,klarner_slers
+2012-NY-state_senate-31,general,adriano-espaillat,Adriano Espaillat,Adriano Espaillat,D,,D,85162,1,1,klarner_slers
+2012-NY-state_senate-31,general,martin-chicon,Martin Chicon,Martin Chicon,R,,R,8190,,,klarner_slers
 2012-NY-state_senate-32,general,ruben-diaz,Ruben Diaz,Ruben M. Diaz,D,,D,72950,1,1,klarner_slers
 2012-NY-state_senate-33,general,gustavo-rivera,Gustavo Rivera,J. Gustavo Rivera,D,,D,57167,1,1,klarner_slers
 2012-NY-state_senate-33,general,michael-walters-ny,Michael Walters,Michael E. Walters,R,,R,2296,,,klarner_slers
-2012-NY-state_senate-34,general,jeffrey-klein,Jeffrey Klein,Jeffrey D. Klein,D,,D,80421,1,1,klarner_slers
+2012-NY-state_senate-34,general,jeffrey-klein,Jeffrey Klein,Jeffrey D. Klein,D,,D,80422,1,1,klarner_slers
 2012-NY-state_senate-34,general,elizabeth-perri,Elizabeth Perri,Elizabeth Perri,O,,O,3940,,,klarner_slers
 2012-NY-state_senate-34,general,carl-lundgren,Carl Lundgren,Carl Lundgren,O,,O,1348,,,klarner_slers
 2012-NY-state_senate-35,general,andrea-stewart-cousins,Andrea Stewart-Cousins,Andrea Stewart-Cousins,D,,D,84180,1,1,klarner_slers
@@ -8044,14 +8045,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_senate-38,general,janis-castaldi,Janis Castaldi,Janis A. Castaldi,R,,R,31460,,,klarner_slers
 2012-NY-state_senate-39,general,william-larkin,William Larkin,William J. Larkin Jr.,R,,R,54921,1,1,klarner_slers
 2012-NY-state_senate-39,general,chris-eachus,Chris Eachus,Christopher W. Eachus,D,,D,49746,,,klarner_slers
-2012-NY-state_senate-4,general,philip-boyle,Philip Boyle,Philip M. Boyle,R,,R,54312,,1,klarner_slers
-2012-NY-state_senate-4,general,ricardo-montano,Ricardo Montano,Ricardo Montano,D,,D,48951,,,klarner_slers
+2012-NY-state_senate-4,general,philip-boyle,Philip Boyle,Philip M. Boyle,R,,R,54515,,1,klarner_slers
+2012-NY-state_senate-4,general,ricardo-montano,Ricardo Montano,Ricardo Montano,D,,D,49223,,,klarner_slers
 2012-NY-state_senate-40,general,gregory-ball,Gregory Ball,Gregory R. Ball,R,,R,64991,1,1,klarner_slers
 2012-NY-state_senate-40,general,justin-wagner-ny,Justin Wagner,Justin R. Wagner,D,,D,62325,,,klarner_slers
 2012-NY-state_senate-41,general,terry-gipson,Terry Gipson,Terry W. Gipson,D,,D,53562,,1,klarner_slers
 2012-NY-state_senate-41,general,stephen-saland,Stephen Saland,Stephen M. Saland,R,,R,51466,1,,klarner_slers
 2012-NY-state_senate-41,general,neil-dicarlo,Neil Dicarlo,Neil A. Dicarlo,O,,O,17300,,,klarner_slers
-2012-NY-state_senate-42,general,john-bonacic,John Bonacic,John J. Bonacic,R,,R,72374,1,1,klarner_slers
+2012-NY-state_senate-42,general,john-bonacic,John Bonacic,John J. Bonacic,R,,R,72878,1,1,klarner_slers
 2012-NY-state_senate-43,general,kathleen-marchione,Kathleen Marchione,Kathleen A. Marchione,R,,R,60856,,1,klarner_slers
 2012-NY-state_senate-43,general,robin-andrews,Robin Andrews,Robin Andrews,D,,D,47022,,,klarner_slers
 2012-NY-state_senate-43,general,roy-mcdonald,Roy McDonald,Roy J. McDonald,O,,O,20929,1,,klarner_slers
@@ -8065,12 +8066,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_senate-48,general,amy-tresidder,Amy Tresidder,Amy M. Tresidder,D,,D,28470,,,klarner_slers
 2012-NY-state_senate-49,general,hugh-farley,Hugh Farley,Hugh T. Farley,R,,R,69861,1,1,klarner_slers
 2012-NY-state_senate-49,general,madelyn-thorne,Madelyn Thorne,Madelyn C. Thorne,D,,D,46415,,,klarner_slers
-2012-NY-state_senate-5,general,carl-marcellino,Carl Marcellino,Carl L. Marcellino,R,,R,73824,1,1,klarner_slers
-2012-NY-state_senate-5,general,david-wright-ny,David Wright,David B. Wright,D,,D,49528,,,klarner_slers
+2012-NY-state_senate-5,general,carl-marcellino,Carl Marcellino,Carl L. Marcellino,R,,R,73947,1,1,klarner_slers
+2012-NY-state_senate-5,general,david-wright-ny,David Wright,David B. Wright,D,,D,49647,,,klarner_slers
 2012-NY-state_senate-50,general,john-defrancisco,John Defrancisco,John A. Defrancisco,R,,R,94910,1,1,klarner_slers
 2012-NY-state_senate-50,general,michael-donnelly,Michael Donnelly,Michael F. Donnelly,O,,O,15591,,,klarner_slers
 2012-NY-state_senate-51,general,james-seward,James Seward,James L. Seward,R,,R,76428,1,1,klarner_slers
-2012-NY-state_senate-51,general,howard-leib,Howard Leib,Howard Leib,D,,D,34966,,,klarner_slers
+2012-NY-state_senate-51,general,howard-leib,Howard Leib,Howard Leib,D,,D,34967,,,klarner_slers
 2012-NY-state_senate-52,general,thomas-libous,Thomas Libous,Thomas W. Libous,R,,R,71912,1,1,klarner_slers
 2012-NY-state_senate-52,general,john-orzel,John Orzel,John P. Orzel,D,,D,37856,,,klarner_slers
 2012-NY-state_senate-53,general,david-valesky,David Valesky,David J. Valesky,D,,D,84429,1,1,klarner_slers
@@ -8094,8 +8095,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-state_senate-63,general,timothy-kennedy,Timothy Kennedy,Timothy M. Kennedy,D,,D,82458,1,1,klarner_slers
 2012-NY-state_senate-7,general,jack-martins,Jack Martins,Jack M. Martins,R,,R,58039,1,1,klarner_slers
 2012-NY-state_senate-7,general,daniel-ross,Daniel Ross,Daniel S. Ross,D,,D,53987,,,klarner_slers
-2012-NY-state_senate-8,general,charles-fuschillo,Charles Fuschillo,Charles J. Fuschillo Jr.,R,,R,68677,1,1,klarner_slers
-2012-NY-state_senate-8,general,carol-gordon,Carol Gordon,Carol A. Gordon,D,,D,47317,,,klarner_slers
+2012-NY-state_senate-8,general,charles-fuschillo,Charles Fuschillo,Charles J. Fuschillo Jr.,R,,R,68708,1,1,klarner_slers
+2012-NY-state_senate-8,general,carol-gordon,Carol Gordon,Carol A. Gordon,D,,D,47393,,,klarner_slers
 2012-NY-state_senate-9,general,dean-skelos,Dean Skelos,Dean G. Skelos,R,,R,68816,1,1,klarner_slers
 2012-NY-state_senate-9,general,thomas-feffer,Thomas Feffer,Thomas H. Feffer,D,,D,44646,,,klarner_slers
 2012-OH-house-1,general,jeff-sinnard,Jeff Sinnard,Jeff Sinnard,D,,D,131490,,,medsl
@@ -8144,17 +8145,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-senate,general,,Other candidates,,O,,O,250616,,,site_files_2026-12
 2012-OH-state_house-1,general,ron-amstutz,Ron Amstutz,Ron Amstutz,R,,R,32110,1,1,klarner_slers
 2012-OH-state_house-1,general,john-maglio,John Maglio,John Maglio,D,,D,16626,,,klarner_slers
-2012-OH-state_house-10,general,bill-patmon,Bill Patmon,Bill Patmon,D,,D,28910,1,1,klarner_slers
-2012-OH-state_house-11,general,sandra-williams,Sandra Williams,Sandra Williams,D,,D,27890,1,1,klarner_slers
-2012-OH-state_house-12,general,john-barnes-oh,John Barnes,John Barnes,D,,D,36425,1,1,klarner_slers
-2012-OH-state_house-13,general,nickie-antonio,Nickie Antonio,Nickie Antonio,D,,D,28562,1,1,klarner_slers
+2012-OH-state_house-10,general,bill-patmon,Bill Patmon,Bill Patmon,D,,D,28911,1,1,klarner_slers
+2012-OH-state_house-11,general,sandra-williams,Sandra Williams,Sandra Williams,D,,D,27898,1,1,klarner_slers
+2012-OH-state_house-12,general,john-barnes-oh,John Barnes,John Barnes,D,,D,36429,1,1,klarner_slers
+2012-OH-state_house-13,general,nickie-antonio,Nickie Antonio,Nickie Antonio,D,,D,28563,1,1,klarner_slers
 2012-OH-state_house-13,general,john-zappala,John Zappala,John Zappala,R,,R,9087,,,klarner_slers
-2012-OH-state_house-14,general,mike-foley-oh,Mike Foley,Mike Foley,D,,D,29197,1,1,klarner_slers
+2012-OH-state_house-14,general,mike-foley-oh,Mike Foley,Mike Foley,D,,D,29200,1,1,klarner_slers
 2012-OH-state_house-14,general,richard-cyngier,Richard Cyngier,Richard Cyngier,R,,R,13017,,,klarner_slers
 2012-OH-state_house-15,general,nicholas-celebrezze,Nicholas Celebrezze,Nicholas Celebrezze,D,,D,25486,,1,klarner_slers
 2012-OH-state_house-15,general,patricia-gascoyne,Patricia Gascoyne,Patricia Gascoyne,R,,R,14533,,,klarner_slers
-2012-OH-state_house-16,general,nan-baker,Nan Baker,Nan Baker,R,,R,34456,1,1,klarner_slers
-2012-OH-state_house-16,general,andrew-meyer,Andrew Meyer,Andrew Meyer,D,,D,24827,,,klarner_slers
+2012-OH-state_house-16,general,nan-baker,Nan Baker,Nan Baker,R,,R,34458,1,1,klarner_slers
+2012-OH-state_house-16,general,andrew-meyer,Andrew Meyer,Andrew Meyer,D,,D,24828,,,klarner_slers
 2012-OH-state_house-17,general,mike-curtin,Mike Curtin,Mike Curtin,D,,D,21481,,1,klarner_slers
 2012-OH-state_house-17,general,nicholas-szabo,Nicholas Szabo,Nicholas Szabo,R,,R,12825,,,klarner_slers
 2012-OH-state_house-18,general,michael-stinziano,Michael Stinziano,Michael Stinziano,D,,D,35174,1,1,klarner_slers
@@ -8181,10 +8182,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-state_house-27,general,nathan-wissman,Nathan Wissman,Nathan Wissman,D,,D,20645,,,klarner_slers
 2012-OH-state_house-28,general,connie-pillich,Connie Pillich,Connie Pillich,D,,D,33588,1,1,klarner_slers
 2012-OH-state_house-28,general,mike-wilson-oh,Mike Wilson,Mike Wilson,R,,R,28154,,,klarner_slers
+2012-OH-state_house-28,general,robert-ryan,Robert Ryan,Robert Ryan,O,,O,2860,,,klarner_slers
 2012-OH-state_house-29,general,louis-blessing,Louis Blessing,Louis W. Blessing III,R,,R,31427,1,1,klarner_slers
 2012-OH-state_house-29,general,hubert-brown,Hubert Brown,Hubert Brown,D,,D,19869,,,klarner_slers
 2012-OH-state_house-3,general,tim-brown-oh,Tim Brown,Tim Brown,R,,R,30834,,1,klarner_slers
 2012-OH-state_house-3,general,kelly-wicks,Kelly Wicks,Kelly Wicks,D,,D,26385,,,klarner_slers
+2012-OH-state_house-3,general,nathan-eberly,Nathan Eberly,Nathan Eberly,O,,O,2780,,,klarner_slers
 2012-OH-state_house-30,general,lou-terhar,Lou Terhar,Lou Terhar,R,,R,37707,,1,klarner_slers
 2012-OH-state_house-30,general,steven-newsome,Steven Newsome,Steven Newsome,D,,D,16804,,,klarner_slers
 2012-OH-state_house-31,general,denise-driehaus,Denise Driehaus,Denise Driehaus,D,,D,35982,1,1,klarner_slers
@@ -8223,6 +8226,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-state_house-47,general,jeff-bunck,Jeff Bunck,Jeff Bunck,D,,D,23748,,,klarner_slers
 2012-OH-state_house-48,general,kirk-schuring,Kirk Schuring,Kirk Schuring,R,,R,33387,1,1,klarner_slers
 2012-OH-state_house-48,general,amanda-trump,Amanda Trump,Amanda Trump,D,,D,22729,,,klarner_slers
+2012-OH-state_house-48,general,john-deagan,John Deagan,John Deagan,O,,O,2423,,,klarner_slers
 2012-OH-state_house-49,general,stephen-slesnick,Stephen Slesnick,Stephen Slesnick,D,,D,32667,1,1,klarner_slers
 2012-OH-state_house-49,general,monique-moore,Monique Moore,Monique Moore,R,,R,13898,,,klarner_slers
 2012-OH-state_house-5,general,nick-barborak,Nick Barborak,Nick Barborak,D,,D,22586,,1,klarner_slers
@@ -8246,8 +8250,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-state_house-58,general,bob-hagan,Bob Hagan,Robert Hagan,D,,D,43309,1,1,klarner_slers
 2012-OH-state_house-59,general,ronald-gerberry,Ronald Gerberry,Ronald Gerberry,D,,D,36692,1,1,klarner_slers
 2012-OH-state_house-59,general,kimberly-poma,Kimberly Poma,Kimberly Poma,R,,R,25845,,,klarner_slers
-2012-OH-state_house-6,general,marlene-anielski,Marlene Anielski,Marlene Anielski,R,,R,33675,1,1,klarner_slers
-2012-OH-state_house-6,general,anthony-fossaceca,Anthony Fossaceca,Anthony Fossaceca,D,,D,27077,,,klarner_slers
+2012-OH-state_house-6,general,marlene-anielski,Marlene Anielski,Marlene Anielski,R,,R,33678,1,1,klarner_slers
+2012-OH-state_house-6,general,anthony-fossaceca,Anthony Fossaceca,Anthony Fossaceca,D,,D,27078,,,klarner_slers
 2012-OH-state_house-60,general,john-rogers-oh,John Rogers,John Rogers,D,,D,27115,,1,klarner_slers
 2012-OH-state_house-60,general,lori-dinallo,Lori Dinallo,Lori Dinallo,R,,R,21767,,,klarner_slers
 2012-OH-state_house-61,general,ron-young,Ron Young,Ron Young,R,,R,32328,1,1,klarner_slers
@@ -8268,8 +8272,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-state_house-68,general,john-ryerson,John Ryerson,John Ryerson,D,,D,18280,,,klarner_slers
 2012-OH-state_house-69,general,william-batchelder,William Batchelder,William Batchelder,R,,R,35486,1,1,klarner_slers
 2012-OH-state_house-69,general,judith-cross,Judith Cross,Judith Cross,D,,D,23047,,,klarner_slers
-2012-OH-state_house-7,general,mike-dovilla,Mike Dovilla,Mike Dovilla,R,,R,27731,1,1,klarner_slers
-2012-OH-state_house-7,general,matt-patten,Matt Patten,Matt Patten,D,,D,27613,,,klarner_slers
+2012-OH-state_house-7,general,mike-dovilla,Mike Dovilla,Mike Dovilla,R,,R,27735,1,1,klarner_slers
+2012-OH-state_house-7,general,matt-patten,Matt Patten,Matt Patten,D,,D,27615,,,klarner_slers
 2012-OH-state_house-70,general,dave-hall-oh,Dave Hall,Dave Hall,R,,R,30170,1,1,klarner_slers
 2012-OH-state_house-70,general,steve-johnson-oh,Steve Johnson,Steve Johnson,D,,D,19729,,,klarner_slers
 2012-OH-state_house-71,general,jay-hottinger,Jay Hottinger,Jay Hottinger,R,,R,33441,1,1,klarner_slers
@@ -8278,8 +8282,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-state_house-72,general,david-dilly,David Dilly,David Dilly,D,,D,22260,,,klarner_slers
 2012-OH-state_house-73,general,rick-perales,Rick Perales,Rick Perales,R,,R,35100,,1,klarner_slers
 2012-OH-state_house-73,general,bill-conner,Bill Conner,Bill Conner,D,,D,20209,,,klarner_slers
-2012-OH-state_house-74,general,robert-hackett,Robert Hackett,Robert Hackett,R,,R,31471,1,1,klarner_slers
-2012-OH-state_house-74,general,steve-key,Steve Key,Steve Key,D,,D,17122,,,klarner_slers
+2012-OH-state_house-74,general,robert-hackett,Robert Hackett,Robert Hackett,R,,R,31472,1,1,klarner_slers
+2012-OH-state_house-74,general,steve-key,Steve Key,Steve Key,D,,D,17120,,,klarner_slers
 2012-OH-state_house-75,general,kathleen-clyde,Kathleen Clyde,Kathleen Clyde,D,,D,30637,1,1,klarner_slers
 2012-OH-state_house-75,general,nick-skeriotis,Nick Skeriotis,Nick Skeriotis,R,,R,19567,,,klarner_slers
 2012-OH-state_house-76,general,matt-lynch,Matt Lynch,Matt Lynch,R,,R,32985,,1,klarner_slers
@@ -8288,9 +8292,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-state_house-77,general,kelly-bryant,Kelly Bryant,Kelly Bryant,D,,D,21604,,,klarner_slers
 2012-OH-state_house-78,general,ron-hood,Ron Hood,Ron Hood,R,,R,28885,,1,klarner_slers
 2012-OH-state_house-78,general,jeremy-van-meter,Jeremy van Meter,Jeremy van Meter,D,,D,21309,,,klarner_slers
-2012-OH-state_house-79,general,ross-mcgregor,Ross McGregor,Ross McGregor,R,,R,28151,1,1,klarner_slers
-2012-OH-state_house-79,general,david-herier,David Herier,David Herier,D,,D,22824,,,klarner_slers
-2012-OH-state_house-8,general,armond-budish,Armond Budish,Armond Budish,D,,D,40877,1,1,klarner_slers
+2012-OH-state_house-79,general,ross-mcgregor,Ross McGregor,Ross McGregor,R,,R,28163,1,1,klarner_slers
+2012-OH-state_house-79,general,david-herier,David Herier,David Herier,D,,D,22830,,,klarner_slers
+2012-OH-state_house-8,general,armond-budish,Armond Budish,Armond Budish,D,,D,40881,1,1,klarner_slers
 2012-OH-state_house-8,general,tony-hocevar,Tony Hocevar,Tony Hocevar,R,,R,8472,,,klarner_slers
 2012-OH-state_house-80,general,richard-adams,Richard Adams,Richard Adams,R,,R,40006,1,1,klarner_slers
 2012-OH-state_house-80,general,dave-fisher,Dave Fisher,Dave Fisher,D,,D,17719,,,klarner_slers
@@ -8311,11 +8315,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-state_house-88,general,bill-young-oh,Bill Young,Bill Young,D,,D,22290,,,klarner_slers
 2012-OH-state_house-89,general,chris-redfern,Chris Redfern,Chris Redfern,D,,D,36025,,1,klarner_slers
 2012-OH-state_house-89,general,donald-janik,Donald Janik,Donald Janik,R,,R,22600,,,klarner_slers
-2012-OH-state_house-9,general,barbara-boyd-oh,Barbara Boyd,Barbara Boyd,D,,D,43389,1,1,klarner_slers
+2012-OH-state_house-9,general,barbara-boyd-oh,Barbara Boyd,Barbara Boyd,D,,D,43390,1,1,klarner_slers
 2012-OH-state_house-90,general,terry-johnson,Terry Johnson,Terry Johnson,R,,R,28894,1,1,klarner_slers
 2012-OH-state_house-90,general,john-haas,John Haas,John Haas,D,,D,17749,,,klarner_slers
-2012-OH-state_house-91,general,cliff-rosenberger,Cliff Rosenberger,Cliff Rosenberger,R,,R,28866,1,1,klarner_slers
-2012-OH-state_house-91,general,peter-pence,Peter Pence,Peter Pence,D,,D,18124,,,klarner_slers
+2012-OH-state_house-91,general,cliff-rosenberger,Cliff Rosenberger,Cliff Rosenberger,R,,R,28869,1,1,klarner_slers
+2012-OH-state_house-91,general,peter-pence,Peter Pence,Peter Pence,D,,D,18129,,,klarner_slers
 2012-OH-state_house-92,general,gary-scherer,Gary Scherer,Gary Scherer,R,,R,23000,,1,klarner_slers
 2012-OH-state_house-92,general,robert-armstrong,Robert Armstrong,Robert Armstrong,D,,D,20780,,,klarner_slers
 2012-OH-state_house-93,general,ryan-smith-oh,Ryan Smith,Ryan Smith,R,,R,29866,,1,klarner_slers
@@ -8327,18 +8331,18 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-state_house-96,general,jack-cera,Jack Cera,Jack Cera,D,,D,37479,,1,klarner_slers
 2012-OH-state_house-97,general,brian-hill-oh,Brian Hill,Brian Hill,R,,R,28781,,1,klarner_slers
 2012-OH-state_house-97,general,frank-fleischer,Frank Fleischer,Frank Fleischer,D,,D,18901,,,klarner_slers
-2012-OH-state_house-98,general,al-landis,Al Landis,Al Landis,R,,R,23392,1,1,klarner_slers
-2012-OH-state_house-98,general,joshua-ofarrell,Joshua Ofarrell,Joshua Ofarrell,D,,D,23378,,,klarner_slers
+2012-OH-state_house-98,general,al-landis,Al Landis,Al Landis,R,,R,23393,1,1,klarner_slers
+2012-OH-state_house-98,general,joshua-ofarrell,Joshua Ofarrell,Joshua Ofarrell,D,,D,23385,,,klarner_slers
 2012-OH-state_house-99,general,john-patterson-oh,John Patterson,John Patterson,D,,D,25230,,1,klarner_slers
 2012-OH-state_house-99,general,casey-kozlowski,Casey Kozlowski,Casey Kozlowski,R,,R,22395,1,,klarner_slers
-2012-OH-state_senate-1,general,,Republican candidates,,R,,R,107472,,,klarner_slers
-2012-OH-state_senate-10,general,chris-widener,Chris Widener,Chris Widener,R,,R,95440,1,1,klarner_slers
-2012-OH-state_senate-10,general,jeff-robertson,Jeff Robertson,Jeff Robertson,D,,D,60191,,,klarner_slers
+2012-OH-state_senate-1,general,cliff-hite,Cliff Hite,Cliff Hite,R,,R,107472,,1,klarner_slers
+2012-OH-state_senate-10,general,chris-widener,Chris Widener,Chris Widener,R,,R,95455,1,1,klarner_slers
+2012-OH-state_senate-10,general,jeff-robertson,Jeff Robertson,Jeff Robertson,D,,D,60199,,,klarner_slers
 2012-OH-state_senate-12,general,keith-faber,Keith Faber,Keith Faber,R,,R,111694,1,1,klarner_slers
 2012-OH-state_senate-12,general,paul-hinds,Paul Hinds,Paul Hinds,O,,O,29974,,,klarner_slers
 2012-OH-state_senate-14,general,joe-uecker,Joe Uecker,Joe Uecker,R,,R,110109,,1,klarner_slers
 2012-OH-state_senate-16,general,jim-hughes,Jim Hughes,Jim Hughes,R,,R,129136,1,1,klarner_slers
-2012-OH-state_senate-17,general,,Republican candidates,,R,,R,93829,,,klarner_slers
+2012-OH-state_senate-17,general,bob-peterson-oh,Bob Peterson,Bob Peterson,R,,R,93835,,1,klarner_slers
 2012-OH-state_senate-18,general,john-eklund-oh,John Eklund,John Eklund,R,,R,90962,,1,klarner_slers
 2012-OH-state_senate-18,general,jim-mueller,Jim Mueller,Jim Mueller,D,,D,75354,,,klarner_slers
 2012-OH-state_senate-2,general,randy-gardner,Randy Gardner,Randy Gardner,R,,R,102319,,1,klarner_slers
@@ -8347,8 +8351,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-state_senate-20,general,teresa-scarmack,Teresa Scarmack,Teresa Scarmack,D,,D,61077,,,klarner_slers
 2012-OH-state_senate-22,general,larry-obhof,Larry Obhof,Larry Obhof,R,,R,94525,,1,klarner_slers
 2012-OH-state_senate-22,general,james-riley,James Riley,James Riley,D,,D,64700,,,klarner_slers
-2012-OH-state_senate-24,general,tom-patton,Tom Patton,Thomas Patton,R,,R,104247,1,1,klarner_slers
-2012-OH-state_senate-24,general,jennifer-brady-oh,Jennifer Brady,Jennifer Brady,D,,D,72592,,,klarner_slers
+2012-OH-state_senate-24,general,tom-patton,Tom Patton,Thomas Patton,R,,R,104252,1,1,klarner_slers
+2012-OH-state_senate-24,general,jennifer-brady-oh,Jennifer Brady,Jennifer Brady,D,,D,72594,,,klarner_slers
 2012-OH-state_senate-26,general,dave-burke,Dave Burke,Dave Burke,R,,R,86055,,1,klarner_slers
 2012-OH-state_senate-26,general,tanyce-addison,Tanyce Addison,Tanyce Addison,D,,D,56741,,,klarner_slers
 2012-OH-state_senate-28,general,thomas-sawyer,Thomas Sawyer,Thomas Sawyer,D,,D,104697,1,1,klarner_slers
@@ -9971,31 +9975,31 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-TN-state_house-97,general,jim-coley,Jim Coley,Jim Coley,R,,R,18609,1,1,klarner_slers
 2012-TN-state_house-98,general,antonio-parkinson,Antonio Parkinson,Antonio Parkinson,D,,D,15271,,1,klarner_slers
 2012-TN-state_house-99,general,ron-lollar,Ron Lollar,Ron Lollar,R,,R,22968,1,1,klarner_slers
-2012-TN-state_senate-10,general,todd-gardenhire,Todd Gardenhire,Todd Gardenhire,R,,R,36540,,1,klarner_slers
-2012-TN-state_senate-10,general,andrae-mcgary,Andrae McGary,Andrae McGary,D,,D,30740,,,klarner_slers
-2012-TN-state_senate-12,general,ken-yager,Ken Yager,Ken Yager,R,,R,51050,1,1,klarner_slers
-2012-TN-state_senate-14,general,jim-tracy,Jim Tracy,Jim Tracy,R,,R,50206,1,1,klarner_slers
-2012-TN-state_senate-16,general,janice-bowling,Janice Bowling,Janice Bowling,R,,R,40109,,1,klarner_slers
-2012-TN-state_senate-16,general,jim-lewis,Jim Lewis,Jim Lewis,D,,D,23608,,,klarner_slers
-2012-TN-state_senate-18,general,ferrell-haile,Ferrell Haile,Ferrell Haile,R,,R,49442,,1,klarner_slers
-2012-TN-state_senate-18,general,maria-brewer,Maria Brewer,Maria A. Brewer,D,,D,21953,,,klarner_slers
-2012-TN-state_senate-2,general,doug-overbey,Doug Overbey,Doug Overbey,R,,R,60488,1,1,klarner_slers
-2012-TN-state_senate-20,general,steven-reid-dickerson,Steven Reid Dickerson,Steven Reid Dickerson,R,,R,46230,,1,klarner_slers
-2012-TN-state_senate-20,general,phillip-north,Phillip North,Phillip L. North,D,,D,39250,,,klarner_slers
-2012-TN-state_senate-22,general,mark-green,Mark Green,Mark E. Green,R,,R,31868,,1,klarner_slers
-2012-TN-state_senate-22,general,tim-barnes,Tim Barnes,Tim Barnes,D,,D,28141,1,,klarner_slers
-2012-TN-state_senate-24,general,john-stevens-tn,John Stevens,John Stevens,R,,R,38656,,1,klarner_slers
-2012-TN-state_senate-24,general,brad-thompson-tn,Brad Thompson,Brad Thompson,D,,D,29799,,,klarner_slers
-2012-TN-state_senate-26,general,dolores-gresham,Dolores Gresham,Dolores Gresham,R,,R,42965,1,1,klarner_slers
-2012-TN-state_senate-26,general,meryl-rice,Meryl Rice,Meryl Rice,D,,D,28112,,,klarner_slers
-2012-TN-state_senate-28,general,joey-hensley,Joey Hensley,Joey Hensley,R,,R,37351,,1,klarner_slers
-2012-TN-state_senate-28,general,tyler-cobb,Tyler Cobb,Tyler Cobb,D,,D,30365,,,klarner_slers
-2012-TN-state_senate-30,general,jim-kyle,Jim Kyle,Jim Kyle,D,,D,47786,1,1,klarner_slers
-2012-TN-state_senate-32,general,mark-norris,Mark Norris,Mark Norris,R,,R,69764,1,1,klarner_slers
-2012-TN-state_senate-4,general,ron-ramsey,Ron Ramsey,Ron Ramsey,R,,R,54451,1,1,klarner_slers
-2012-TN-state_senate-6,general,becky-massey,Becky Massey,Becky Duncan Massey,R,,R,49712,,1,klarner_slers
-2012-TN-state_senate-6,general,evelyn-gill,Evelyn Gill,Evelyn Gill,D,,D,22665,,,klarner_slers
-2012-TN-state_senate-8,general,frank-niceley,Frank Niceley,Frank Niceley,R,,R,43671,,1,klarner_slers
+2012-TN-state_senate-10,general,todd-gardenhire,Todd Gardenhire,Todd Gardenhire,R,,R,36557,,1,klarner_slers
+2012-TN-state_senate-10,general,andrae-mcgary,Andrae McGary,Andrae McGary,D,,D,30745,,,klarner_slers
+2012-TN-state_senate-12,general,ken-yager,Ken Yager,Ken Yager,R,,R,51076,1,1,klarner_slers
+2012-TN-state_senate-14,general,jim-tracy,Jim Tracy,Jim Tracy,R,,R,50235,1,1,klarner_slers
+2012-TN-state_senate-16,general,janice-bowling,Janice Bowling,Janice Bowling,R,,R,40139,,1,klarner_slers
+2012-TN-state_senate-16,general,jim-lewis,Jim Lewis,Jim Lewis,D,,D,23636,,,klarner_slers
+2012-TN-state_senate-18,general,ferrell-haile,Ferrell Haile,Ferrell Haile,R,,R,49472,,1,klarner_slers
+2012-TN-state_senate-18,general,maria-brewer,Maria Brewer,Maria A. Brewer,D,,D,21970,,,klarner_slers
+2012-TN-state_senate-2,general,doug-overbey,Doug Overbey,Doug Overbey,R,,R,60517,1,1,klarner_slers
+2012-TN-state_senate-20,general,steven-reid-dickerson,Steven Reid Dickerson,Steven Reid Dickerson,R,,R,46254,,1,klarner_slers
+2012-TN-state_senate-20,general,phillip-north,Phillip North,Phillip L. North,D,,D,39280,,,klarner_slers
+2012-TN-state_senate-22,general,mark-green,Mark Green,Mark E. Green,R,,R,31963,,1,klarner_slers
+2012-TN-state_senate-22,general,tim-barnes,Tim Barnes,Tim Barnes,D,,D,28257,1,,klarner_slers
+2012-TN-state_senate-24,general,john-stevens-tn,John Stevens,John Stevens,R,,R,38667,,1,klarner_slers
+2012-TN-state_senate-24,general,brad-thompson-tn,Brad Thompson,Brad Thompson,D,,D,29807,,,klarner_slers
+2012-TN-state_senate-26,general,dolores-gresham,Dolores Gresham,Dolores Gresham,R,,R,42990,1,1,klarner_slers
+2012-TN-state_senate-26,general,meryl-rice,Meryl Rice,Meryl Rice,D,,D,28131,,,klarner_slers
+2012-TN-state_senate-28,general,joey-hensley,Joey Hensley,Joey Hensley,R,,R,37361,,1,klarner_slers
+2012-TN-state_senate-28,general,tyler-cobb,Tyler Cobb,Tyler Cobb,D,,D,30375,,,klarner_slers
+2012-TN-state_senate-30,general,jim-kyle,Jim Kyle,Jim Kyle,D,,D,47822,1,1,klarner_slers
+2012-TN-state_senate-32,general,mark-norris,Mark Norris,Mark Norris,R,,R,69818,1,1,klarner_slers
+2012-TN-state_senate-4,general,ron-ramsey,Ron Ramsey,Ron Ramsey,R,,R,55913,1,1,klarner_slers
+2012-TN-state_senate-6,general,becky-massey,Becky Massey,Becky Duncan Massey,R,,R,49744,,1,klarner_slers
+2012-TN-state_senate-6,general,evelyn-gill,Evelyn Gill,Evelyn Gill,D,,D,22691,,,klarner_slers
+2012-TN-state_senate-8,general,frank-niceley,Frank Niceley,Frank Niceley,R,,R,43687,,1,klarner_slers
 2012-TX-house-1,general,shirley-mckellar,Shirley McKellar,Shirley McKellar,D,,D,67222,,,medsl
 2012-TX-house-1,general,louie-gohmert,Louie Gohmert,Louie Gohmert,R,,R,178322,1,1,medsl
 2012-TX-house-1,general,,Other candidates,,O,,O,4114,,,medsl

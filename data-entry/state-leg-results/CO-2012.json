@@ -1301,15 +1301,15 @@
     ]
    },
    "62": {
-    "demVotes": 21124,
+    "demVotes": 21125,
     "repVotes": 13685,
     "othVotes": 0,
-    "totalVotes": 34809,
+    "totalVotes": 34810,
     "candidates": [
      {
       "name": "Edward Vigil",
       "party": "D",
-      "votes": 21124,
+      "votes": 21125,
       "incumbent": true,
       "winner": true
      },
@@ -1752,10 +1752,10 @@
     ]
    },
    "35": {
-    "demVotes": 29617,
+    "demVotes": 29618,
     "repVotes": 31117,
-    "othVotes": 0,
-    "totalVotes": 60734,
+    "othVotes": 2461,
+    "totalVotes": 63196,
     "candidates": [
      {
       "name": "Larry W. Crowder",
@@ -1766,7 +1766,12 @@
      {
       "name": "Crestina Martinez",
       "party": "D",
-      "votes": 29617
+      "votes": 29618
+     },
+     {
+      "name": "William Stuart Bartley",
+      "party": "L",
+      "votes": 2461
      }
     ]
    }

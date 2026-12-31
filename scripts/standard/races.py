@@ -545,7 +545,8 @@ def stateleg(cur, names, first_rounds=None):
                             if from_rows != on_file:
                                 carried.append([rid, field, on_file, from_rows])
                                 note_over = note_over or "the party sums on file differ from the candidate rows (see carried_figures.csv)"
-                note = "votes the source could not place in a district" if key.strip().lower() == "statewide" else note_over
+                # a district's own note in the file (why a seat holds no count) comes first
+                note = r.get("note") or ("votes the source could not place in a district" if key.strip().lower() == "statewide" else note_over)
                 for fr in first_rounds.pop((st, year, x["chamber"], key), []) if not by_post else []:
                     fp = fr["party"] if fr["party"] in ("D", "R") else "O"
                     cid = names.resolve(fr["candidate"], st, year, rid)

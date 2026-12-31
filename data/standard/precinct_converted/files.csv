@@ -1,8 +1,8 @@
 year,state,position,office,basis,precincts,has_districts,has_estimates,has_split,split_pieces,sources,reconciled
 2012,AK,-1,,,402,1,1,1,0,"[""ak-official-2012"", ""heda-2012"", ""openelections-2012"", ""vest-2012""]",{}
 2012,AK,0,USH,slot,402,1,1,0,0,,
-2012,AK,1,SLDU,party,402,1,1,1,1791,,
-2012,AK,2,SLDL,party,402,1,1,1,151,,
+2012,AK,1,SLDU,party,402,1,1,1,1403,,
+2012,AK,2,SLDL,party,402,1,1,1,156,,
 2012,AK,3,PRES,slot,402,0,1,0,0,,"{""halved"": 1, ""scaled"": 7, ""spread (GOV 2014)"": 4, ""spread (PRES 2016)"": 2, ""spread (equal shares)"": 5}"
 2012,AL,-1,,,1947,1,1,1,0,"[""al-official-2012"", ""dra-2012"", ""heda-2012"", ""openelections-2012"", ""vest-2012""]",{}
 2012,AL,0,PRES,slot,1947,0,1,0,0,,"{""scaled"": 29}"
@@ -291,7 +291,7 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2013,VA,1,GOV,slot,2537,0,1,0,0,,"{""scaled"": 35, ""spread (GOV 2017)"": 3}"
 2014,AK,-1,,,402,1,1,1,0,"[""ak-official-2014"", ""openelections-2014"", ""vest-2014""]",
 2014,AK,0,USH,slot,402,1,1,0,0,,
-2014,AK,1,SLDU,party,402,1,1,1,970,,
+2014,AK,1,SLDU,party,402,1,1,1,914,,
 2014,AK,2,SLDL,party,402,1,1,1,125,,
 2014,AK,3,USS,slot,402,0,1,0,0,,
 2014,AK,4,GOV,slot,402,0,1,0,0,,

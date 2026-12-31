@@ -1,5 +1,5 @@
 year,state,source,file,rows,precincts,votes
-2012,AK,official,data-entry/precincts/raw/medsl/2012/by_state/AK.official.parquet,10067,685,1099137
+2012,AK,official,data-entry/precincts/raw/medsl/2012/by_state/AK.official.parquet,9416,634,1099830
 2012,AK,table,data-entry/precincts/raw/medsl/2012/by_state/AK.parquet,6696,557,1099830
 2012,AL,heda,data-entry/precincts/raw/medsl/2012/by_state/AL.heda.parquet,9650,2028,3934788
 2012,AL,official,data-entry/precincts/raw/medsl/2012/by_state/AL.official.parquet,14903,2106,3829265
@@ -102,7 +102,7 @@ year,state,source,file,rows,precincts,votes
 2012,WY,table,data-entry/precincts/raw/medsl/2012/by_state/WY.parquet,9033,482,1064143
 2013,NJ,official,data-entry/precincts/raw/medsl/2013/by_state/NJ.official.parquet,7996,676,7766602
 2013,VA,official,data-entry/precincts/raw/medsl/2013/by_state/VA.official.parquet,18585,3496,4264672
-2014,AK,official,data-entry/precincts/raw/medsl/2014/by_state/AK.official.parquet,11990,666,1283036
+2014,AK,official,data-entry/precincts/raw/medsl/2014/by_state/AK.official.parquet,11731,648,1283036
 2014,AK,table,data-entry/precincts/raw/medsl/2014/by_state/AK.parquet,10522,561,1283036
 2014,AL,heda,data-entry/precincts/raw/medsl/2014/by_state/AL.heda.parquet,25028,2259,5126222
 2014,AL,official,data-entry/precincts/raw/medsl/2014/by_state/AL.official.parquet,32148,2307,5149731

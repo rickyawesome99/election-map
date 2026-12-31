@@ -2149,8 +2149,8 @@
    "18": {
     "demVotes": 4383,
     "repVotes": 21632,
-    "othVotes": 0,
-    "totalVotes": 26015,
+    "othVotes": 882,
+    "totalVotes": 26897,
     "candidates": [
      {
       "name": "Jonathan Dismang",
@@ -2163,6 +2163,11 @@
       "name": "Nick Cartwright",
       "party": "D",
       "votes": 4383
+     },
+     {
+      "name": "James Burk",
+      "party": "O",
+      "votes": 882
      }
     ]
    },

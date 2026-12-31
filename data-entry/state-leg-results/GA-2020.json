@@ -3873,7 +3873,20 @@
     "repVotes": 0,
     "othVotes": 0,
     "totalVotes": 5490,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Sonya Halpern",
+      "party": "D",
+      "votes": 4435,
+      "winner": true
+     },
+     {
+      "name": "Linda Pritchett",
+      "party": "D",
+      "votes": 1055
+     }
+    ]
    },
    "40": {
     "demVotes": 54359,
