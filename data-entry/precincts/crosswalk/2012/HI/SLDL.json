@@ -1,0 +1,25 @@
+{
+ "year": 2012,
+ "st": "HI",
+ "office": "SLDL",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "hi-official-2012",
+ "written": "2026-12-31T14:55:32Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 15000001,
+ "n": 247,
+ "shapes": 263,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "party",
+ "district_copies": 0,
+ "rows": {
+  "units": 317,
+  "spread": 18,
+  "moves": 12,
+  "lines": 539,
+  "unit_names": 153,
+  "built": 152
+ }
+}

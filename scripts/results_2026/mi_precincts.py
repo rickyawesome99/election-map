@@ -197,7 +197,7 @@ def _marquette(path):
 def _summary_pdf(path):
     """Bay: "Precinct Results Report". The precinct's name stands above "Statistics", a contest's title above
     "Vote For n", and a choice is a party code, the name, and the total first."""
-    lines = tx_precincts._text(path)
+    lines = tx_precincts._text(path).splitlines()
     pct = contest = None
     for i, ln in enumerate(lines):
         t = ln.strip()

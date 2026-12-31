@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "KY",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-31T07:44:54Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 21000001,
+ "n": 3237,
+ "shapes": 3237,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 8399,
+  "spread": 2404,
+  "unit_names": 3101,
+  "built": 3196
+ }
+}

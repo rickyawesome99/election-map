@@ -1,7 +1,7 @@
 year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geometry,split
-2016,AK,1,02013,Aleutians East,85,282,40,407,aggregate,exact,yes,no
-2016,AK,1,02016,Aleutians West,495,629,132,1256,aggregate,exact,yes,no
-2016,AK,1,02020,Anchorage,50961,60160,14763,125884,aggregate,exact,yes,no
+2016,AK,1,02013,Aleutians East,126,334,48,508,aggregate,exact,yes,no
+2016,AK,1,02016,Aleutians West,454,577,124,1155,aggregate,exact,yes,no
+2016,AK,1,02020,Anchorage,50962,60160,14763,125885,aggregate,exact,yes,no
 2016,AK,1,02050,Bethel,2162,2230,385,4777,aggregate,exact,yes,no
 2016,AK,1,02060,Bristol Bay,121,267,60,448,aggregate,exact,yes,no
 2016,AK,1,02068,Denali,364,552,146,1062,aggregate,exact,yes,no
@@ -10,7 +10,7 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2016,AK,1,02100,Haines,811,589,189,1589,aggregate,exact,yes,no
 2016,AK,1,02105,Hoonah-Angoon,622,569,183,1374,aggregate,exact,yes,no
 2016,AK,1,02110,Juneau,8047,6002,1810,15859,aggregate,exact,yes,no
-2016,AK,1,02122,Kenai Peninsula,8168,14127,4269,26564,aggregate,exact,yes,no
+2016,AK,1,02122,Kenai Peninsula,8435,14821,4448,27704,aggregate,exact,yes,no
 2016,AK,1,02130,Ketchikan Gateway,1765,3359,846,5970,aggregate,exact,yes,no
 2016,AK,1,02150,Kodiak Island,1840,2833,763,5436,aggregate,exact,yes,no
 2016,AK,1,02158,Kusilvak,674,1198,118,1990,aggregate,exact,yes,no
@@ -27,7 +27,7 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2016,AK,1,02261,Valdez-Cordova,1250,2286,715,4251,aggregate,exact,yes,no
 2016,AK,1,02275,Wrangell,276,678,128,1082,aggregate,exact,yes,no
 2016,AK,1,02282,Yakutat,132,168,35,335,aggregate,exact,yes,no
-2016,AK,1,02290,Yukon-Koyukuk,1122,2147,465,3734,aggregate,exact,yes,no
+2016,AK,1,02290,Yukon-Koyukuk,855,1452,287,2594,aggregate,exact,yes,no
 2016,AL,1,01003,Baldwin,0,76995,1991,78986,aggregate,exact,yes,no
 2016,AL,1,01025,Clarke,0,2848,44,2892,aggregate,exact,yes,yes
 2016,AL,1,01053,Escambia,0,10394,203,10597,aggregate,exact,yes,no
@@ -3753,8 +3753,8 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2016,WY,1,56041,Uinta,1826,5686,786,8298,openelections,exact,yes,no
 2016,WY,1,56043,Washakie,799,2733,251,3783,openelections,exact,yes,no
 2016,WY,1,56045,Weston,621,2460,385,3466,openelections,exact,yes,no
-2018,AK,1,02013,Aleutians East,122,263,0,385,aggregate,exact,yes,no
-2018,AK,1,02016,Aleutians West,531,547,0,1078,aggregate,exact,yes,no
+2018,AK,1,02013,Aleutians East,165,327,0,492,aggregate,exact,yes,no
+2018,AK,1,02016,Aleutians West,488,483,0,971,aggregate,exact,yes,no
 2018,AK,1,02020,Anchorage,57460,55823,0,113283,aggregate,exact,yes,no
 2018,AK,1,02050,Bethel,2996,2099,0,5095,aggregate,exact,yes,no
 2018,AK,1,02060,Bristol Bay,155,232,0,387,aggregate,exact,yes,no
@@ -3764,7 +3764,7 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2018,AK,1,02100,Haines,994,555,0,1549,aggregate,exact,yes,no
 2018,AK,1,02105,Hoonah-Angoon,832,524,0,1356,aggregate,exact,yes,no
 2018,AK,1,02110,Juneau,9907,5686,0,15593,aggregate,exact,yes,no
-2018,AK,1,02122,Kenai Peninsula,9830,15292,0,25122,aggregate,exact,yes,no
+2018,AK,1,02122,Kenai Peninsula,10173,16007,0,26180,aggregate,exact,yes,no
 2018,AK,1,02130,Ketchikan Gateway,2486,2983,0,5469,aggregate,exact,yes,no
 2018,AK,1,02150,Kodiak Island,2205,2513,0,4718,aggregate,exact,yes,no
 2018,AK,1,02158,Kusilvak,1181,1120,0,2301,aggregate,exact,yes,no
@@ -3781,7 +3781,7 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2018,AK,1,02261,Valdez-Cordova,1618,2306,0,3924,aggregate,exact,yes,no
 2018,AK,1,02275,Wrangell,384,622,0,1006,aggregate,exact,yes,no
 2018,AK,1,02282,Yakutat,186,126,0,312,aggregate,exact,yes,no
-2018,AK,1,02290,Yukon-Koyukuk,1551,1891,0,3442,aggregate,exact,yes,no
+2018,AK,1,02290,Yukon-Koyukuk,1208,1176,0,2384,aggregate,exact,yes,no
 2018,AL,1,01003,Baldwin,17779,59992,58,77829,aggregate,exact,yes,no
 2018,AL,1,01025,Clarke,1221,2645,3,3869,aggregate,exact,yes,yes
 2018,AL,1,01053,Escambia,3763,8313,0,12076,aggregate,exact,yes,no
@@ -7483,9 +7483,9 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2018,WY,1,56041,Uinta,1256,4517,419,6192,openelections,exact,yes,no
 2018,WY,1,56043,Washakie,592,2263,217,3072,openelections,exact,yes,no
 2018,WY,1,56045,Weston,372,2100,191,2663,openelections,exact,yes,no
-2020,AK,1,02013,Aleutians East,163,303,0,466,aggregate,exact,yes,no
-2020,AK,1,02016,Aleutians West,603,677,0,1280,aggregate,exact,yes,no
-2020,AK,1,02020,Anchorage,72299,70262,0,142561,aggregate,exact,yes,no
+2020,AK,1,02013,Aleutians East,188,340,0,528,aggregate,exact,yes,no
+2020,AK,1,02016,Aleutians West,579,640,0,1219,aggregate,exact,yes,no
+2020,AK,1,02020,Anchorage,72298,70262,0,142560,aggregate,exact,yes,no
 2020,AK,1,02050,Bethel,2939,2106,0,5045,aggregate,exact,yes,no
 2020,AK,1,02060,Bristol Bay,197,299,0,496,aggregate,exact,yes,no
 2020,AK,1,02068,Denali,469,637,0,1106,aggregate,exact,yes,no
@@ -7494,7 +7494,7 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2020,AK,1,02100,Haines,1913,883,0,2796,aggregate,exact,yes,no
 2020,AK,1,02105,Hoonah-Angoon,1345,741,0,2086,aggregate,exact,yes,no
 2020,AK,1,02110,Juneau,10664,6297,0,16961,aggregate,exact,yes,no
-2020,AK,1,02122,Kenai Peninsula,11250,20328,0,31578,aggregate,exact,yes,no
+2020,AK,1,02122,Kenai Peninsula,11676,21436,0,33112,aggregate,exact,yes,no
 2020,AK,1,02130,Ketchikan Gateway,2788,3904,0,6692,aggregate,exact,yes,no
 2020,AK,1,02150,Kodiak Island,2881,3559,0,6440,aggregate,exact,yes,no
 2020,AK,1,02158,Kusilvak,1145,1002,0,2147,aggregate,exact,yes,no
@@ -7511,7 +7511,7 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2020,AK,1,02261,Valdez-Cordova,1816,2881,0,4697,aggregate,exact,yes,no
 2020,AK,1,02275,Wrangell,500,791,0,1291,aggregate,exact,yes,no
 2020,AK,1,02282,Yakutat,251,220,0,471,aggregate,exact,yes,no
-2020,AK,1,02290,Yukon-Koyukuk,1835,2448,0,4283,aggregate,exact,yes,no
+2020,AK,1,02290,Yukon-Koyukuk,1409,1340,0,2749,aggregate,exact,yes,no
 2020,AL,1,01003,Baldwin,24326,83964,104,108394,aggregate,exact,yes,no
 2020,AL,1,01025,Clarke,1408,2978,5,4391,aggregate,exact,yes,yes
 2020,AL,1,01053,Escambia,4983,10687,9,15679,aggregate,exact,yes,no

@@ -5,19 +5,19 @@
  "builder": "build_results_medsl",
  "variant": "official",
  "src": "ak-official-2012",
- "written": "2026-12-30T23:09:02Z",
+ "written": "2026-12-31T14:55:44Z",
  "rounding": "each side to its rounded total by largest remainder",
  "first_pid": 2000001,
  "n": 402,
- "shapes": 441,
+ "shapes": 439,
  "shapes_are_base": false,
- "shape_source": "vest-2016",
+ "shape_source": "own-2012",
  "basis": "party",
  "rows": {
   "units": 1456,
-  "spread": 10062,
-  "lines": 592,
+  "spread": 1821,
+  "lines": 636,
   "unit_names": 599,
-  "built": 389
+  "built": 388
  }
 }

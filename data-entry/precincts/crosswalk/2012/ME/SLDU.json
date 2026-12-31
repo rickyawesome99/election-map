@@ -1,0 +1,25 @@
+{
+ "year": 2012,
+ "st": "ME",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "me-official-2012",
+ "written": "2026-12-31T14:55:20Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 23000001,
+ "n": 878,
+ "shapes": 904,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "party",
+ "district_copies": 7,
+ "rows": {
+  "units": 1256,
+  "spread": 3535,
+  "moves": 56,
+  "lines": 964,
+  "unit_names": 557,
+  "built": 542
+ }
+}

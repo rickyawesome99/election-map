@@ -2,7 +2,7 @@
 // (gitignored; read by lib/countyTplRows.ts for calculateCountyModel). Adopted 2026-12-20.
 //
 // Runs before every `next build` and `next dev` (npm's prebuild / predev hooks, after chamber-margins, whose file it
-// reads), or by hand after the precinct returns, the statewide county results or the state-leg results change:
+// reads), or by hand after the precinct returns, the standard's county results or the state-leg results change:
 //   npx tsx --conditions=react-server scripts/buildCountyTplRows.ts [--check]
 //
 // The rows are lib/countyLegRows.ts countyTplRowsBuilt, unchanged; built ahead because they sum precinct files no

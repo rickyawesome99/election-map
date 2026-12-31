@@ -1266,7 +1266,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2016-HI-state_house-7,2016,2016-11-08,HI,state_house,7,,1,regular,general,9515,contested,,
 2016-HI-state_house-8,2016,2016-11-08,HI,state_house,8,,1,regular,general,9089,contested,,
 2016-HI-state_house-9,2016,2016-11-08,HI,state_house,9,,1,regular,general,,no_count,,
-2016-HI-state_senate-1,2016,2016-11-08,HI,state_senate,1,,1,regular,general,16304,uncontested,,
+2016-HI-state_senate-1,2016,2016-11-08,HI,state_senate,1,,1,regular,general,16304,uncontested,,"Election for the unexpired term (""State Senator, Dist 1 Vacancy""): Kahele, appointed after his father's death, against Kimberly Arianoff (Libertarian). Candidates from the Office of Elections' 2016 general results (files.hawaii.gov/elections/files/results/2016/general/media.txt), whose figures equal these"
 2016-HI-state_senate-10,2016,2016-11-08,HI,state_senate,10,,1,regular,general,16557,uncontested,,
 2016-HI-state_senate-11,2016,2016-11-08,HI,state_senate,11,,1,regular,general,18359,contested,,
 2016-HI-state_senate-13,2016,2016-11-08,HI,state_senate,13,,1,regular,general,14641,contested,,
@@ -3519,7 +3519,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2016-NE-state_senate-23,2016,2016-11-08,NE,state_senate,23,,1,regular,general,15643,contested,,
 2016-NE-state_senate-25,2016,2016-11-08,NE,state_senate,25,,1,regular,general,23157,contested,,
 2016-NE-state_senate-27,2016,2016-11-08,NE,state_senate,27,,1,regular,general,13587,contested,,
-2016-NE-state_senate-29,2016,2016-11-08,NE,state_senate,29,,1,regular,general,17217,contested,,
+2016-NE-state_senate-29,2016,2016-11-08,NE,state_senate,29,,1,regular,general,17217,contested,,"Candidates from the precinct returns (MEDSL), whose figures equal these; both are registered Democrats on the nonpartisan ballot"
 2016-NE-state_senate-3,2016,2016-11-08,NE,state_senate,3,,1,regular,general,15435,contested,,
 2016-NE-state_senate-31,2016,2016-11-08,NE,state_senate,31,,1,regular,general,18747,contested,,
 2016-NE-state_senate-33,2016,2016-11-08,NE,state_senate,33,,1,regular,general,15217,contested,,
@@ -3951,7 +3951,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2016-NV-state_house-9,2016,2016-11-08,NV,state_house,9,,1,regular,general,27443,contested,,
 2016-NV-state_senate-1,2016,2016-11-08,NV,state_senate,1,,1,regular,general,51488,contested,,
 2016-NV-state_senate-11,2016,2016-11-08,NV,state_senate,11,,1,regular,general,38889,contested,,
-2016-NV-state_senate-13,2016,2016-11-08,NV,state_senate,13,,1,regular,general,45497,contested,,
+2016-NV-state_senate-13,2016,2016-11-08,NV,state_senate,13,,1,regular,general,45497,contested,,"Candidates from the precinct returns (MEDSL); the returns give Jacobs (Libertarian) 2,406 exactly and Ratti and Bailey 14 and 20 votes fewer than these totals"
 2016-NV-state_senate-15,2016,2016-11-08,NV,state_senate,15,,1,regular,general,60595,contested,,
 2016-NV-state_senate-18,2016,2016-11-08,NV,state_senate,18,,1,regular,general,61669,contested,,
 2016-NV-state_senate-19,2016,2016-11-08,NV,state_senate,19,,1,regular,general,50541,uncontested,,

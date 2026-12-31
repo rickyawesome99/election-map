@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "GA",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-31T19:43:02Z",
+ "rounding": "each side to its rounded total within each district by largest remainder",
+ "first_pid": 13000001,
+ "n": 2720,
+ "shapes": 2720,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 5208,
+  "spread": 272,
+  "unit_names": 2570,
+  "built": 2616
+ }
+}

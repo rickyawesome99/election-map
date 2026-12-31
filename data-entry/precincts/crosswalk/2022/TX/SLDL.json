@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "TX",
+ "office": "SLDL",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T07:13:23Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 48000001,
+ "n": 9712,
+ "shapes": 9636,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "party",
+ "district_copies": 2,
+ "rows": {
+  "units": 11651,
+  "spread": 275,
+  "moves": 8,
+  "lines": 9772,
+  "unit_names": 5519,
+  "built": 5555
+ }
+}

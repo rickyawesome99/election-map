@@ -4,6 +4,23 @@ Written 2026-12-27 for a new session that takes over one job: getting 2026 preci
 district splits that follow from them, for the states that still lack them. Read this, then
 `CLAUDE.md`, then the parts of `docs/data-standard.md` named below, before touching anything.
 
+## Where this stands (31 December 2026, after build 184)
+
+All 50 states have 2026 precincts on the map; 13 have gaps filled with certified county totals, marked as estimates.
+The state notes in `scripts/progress-tracker/status_2026.py` list what is in and what is missing for each.
+
+- **Wanted by hand (sites that refuse scripts):** Pinellas and Osceola FL (Florida is nearly complete with them); Lincoln,
+  Taney, Camden and Phelps MO; Westmoreland PA (the precinct report, not the summary); Benton and Hood River OR;
+  Kendall and Knox IL.
+- **Can go on without the user:** the largest missing counties of Pennsylvania and Missouri, from their clerks' sites.
+- **Wait for a state file:** Tennessee governor (January 2027), Oregon's records site (from January 2027), Texas
+  (Legislative Council, early 2027), Pennsylvania (spring), California (Statewide Database, spring to summer 2027).
+- **Precincts still far too large** (redrawn or renamed since 2024): Arkansas 58, Louisiana 26, Georgia 22, Florida 20,
+  New York 19 (Orange, Chemung and Westchester need those counties' 2026 district maps).
+- **District splits after a one-state build:** `build_leg_gov_senate_2026.py --write ST` clears the other states' files in
+  `data-entry/state-leg-statewide-2026-own/`, and each split script writes `report.csv` for that state alone. Restore the
+  files with git and merge the report lines. Missouri needs no rerun: its splits use none of these precincts.
+
 ## The job
 
 The user's goal for 2026 has two layers, the same as for 2012 to 2025:

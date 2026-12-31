@@ -904,7 +904,12 @@ def ks_sos(state="KS"):
     ballots are already in the voter's precinct. A cell printed REDACTED (one small Johnson precinct) reads
     0, so county and state rows are given here: the four counties' own totals lines and, for the rest,
     the precincts added up. The unit is "County-Precinct", the name the map's precincts carry. The
-    governor's line names the ticket ("A / B"): the first name is kept."""
+    governor's line names the ticket ("A / B"): the first name is kept.
+
+    The Kansas House and Kansas Senate workbooks (state_house.xlsx, state_senate.xlsx; posted by 2026-12-31):
+    a district wholly inside one of the four large counties is not on the long sheet, so its candidates
+    (name, party, district) are taken from the certified Official Vote Totals; the Senate was not up in
+    2026, so its two contests (24 on the long sheet, 25 on Sedgwick's) are the specials for unexpired terms."""
     import glob
     import openpyxl
     party_of = {"DEM": "Democratic", "REP": "Republican", "LIB": "Libertarian"}
@@ -924,6 +929,9 @@ def ks_sos(state="KS"):
             if i == 0 or not row or not row[0]:
                 continue
             cname, pct, contest, cand, party, v = (str(x).strip() if isinstance(x, str) else x for x in row[:6])
+            m = re.fullmatch(r"Kansas Senate (\d+)", contest or "")
+            if m:
+                contest = f"State Senate {m.group(1)} (Unexpired Term)"
             last, _, first = cand.split(" / ")[0].partition(",")
             name = re.sub(r"\s+", " ", f"{first.strip()} {last.strip()}").strip()
             if (contest, name, party) not in known[name_key(name)]:
@@ -933,6 +941,13 @@ def ks_sos(state="KS"):
                 unmatched.add(cname)
             add(contest, name, party, fips, cname, pct, num(v))
             county[(contest, name, party, fips, cname)] += num(v)
+        stem = path.rsplit("/", 1)[-1]
+        if stem.startswith("state_"):
+            on_sheet = {k[0] for ks in known.values() for k in ks}
+            office = "state_house" if "house" in stem else "state_senate"
+            for contest, name, party, _v in _ks_totals_lines(state):
+                if contest not in on_sheet and classify(contest)[0] == office:
+                    known[name_key(name)].append((contest, name, party))
         for ws in wb.worksheets[1:]:
             cname = ws.title.strip().title()
             fips = county_fips(state, cname)
@@ -947,8 +962,10 @@ def ks_sos(state="KS"):
                 if not label:
                     continue
                 head = str(rows[0][j] or "")
+                if stem.startswith("state_") and not re.search(r"(?i)representative|senat", head):
+                    continue                     # Johnson's legislative sheet also carries the State Board of Education
                 dist = re.search(r"(\d+)", head)
-                hits = [k for k in known[name_key(label.split(" / ")[0])] if not dist or re.search(rf"\b{dist.group(1)}$", k[0])]
+                hits = [k for k in known[name_key(label.split(" / ")[0])] if not dist or re.search(rf"\b{dist.group(1)}\D*$", k[0])]
                 if len(hits) != 1:
                     raise RuntimeError(f"KS {ws.title} {head!r} {label!r}: {len(hits)} candidates match")
                 cols[j] = hits[0]
@@ -968,18 +985,19 @@ def ks_sos(state="KS"):
             if r:
                 out.append(r)
         for (contest, name, party), v in state_tot.items():
+            if stem.startswith("state_"):
+                continue                         # the legislature's state figures are the certified Official Vote Totals' (Wyandotte's own total for House 36 is one vote above)
             r = _row(state, contest, "state", "", state, name, party, v, "")
             if r:
                 out.append(r)
-    out += ks_vote_totals(state, {(r.office, r.seat, r.special) for r in out if r.office.startswith("state_")})
+    out += ks_vote_totals(state, {(r.office, r.seat, r.special) for r in out if r.office.startswith("state_") and r.level == "state"})
     return out, unmatched
 
 
-def ks_vote_totals(state, have):
-    """The Kansas Secretary of State's certified Official Vote Totals (raw/direct/KS/official-vote-totals.pdf),
-    for the legislative contests no precinct workbook covers: the Kansas House and the Senate specials
-    (24, 25). Toplines only. pdftotext -layout prints a contest line ("Kansas House of Representatives 2",
-    "Kansas Senate 25"), then one line per candidate: "D-Avery Rowland   2,783   34.21%"."""
+def _ks_totals_lines(state):
+    """The Kansas Secretary of State's certified Official Vote Totals (raw/direct/KS/official-vote-totals.pdf), its
+    legislative contests: (contest, candidate, party, votes). pdftotext -layout prints a contest line ("Kansas House
+    of Representatives 2", "Kansas Senate 25"), then one line per candidate: "D-Avery Rowland   2,783   34.21%"."""
     import subprocess
     pdf = RAW / "direct" / state / "official-vote-totals.pdf"
     if not pdf.exists():
@@ -998,9 +1016,18 @@ def ks_vote_totals(state, have):
             continue
         m = re.match(r"^\s+(?:([A-Z])-)?(.+?)\s{2,}([\d,]+)\s+[\d.]+%\s*$", line)
         if contest and m:
-            r = _row(state, contest, "state", "", state, m.group(2).strip(), party_of.get(m.group(1) or "", m.group(1) or ""), num(m.group(3)), "")
-            if r and (r.office, r.seat, r.special) not in have:
-                out.append(r)
+            out.append((contest, m.group(2).strip(), party_of.get(m.group(1) or "", m.group(1) or ""), num(m.group(3))))
+    return out
+
+
+def ks_vote_totals(state, have):
+    """Toplines from the certified Official Vote Totals (_ks_totals_lines): the state figures of the Kansas House and
+    the Senate specials (their workbooks give the county and precinct rows only)."""
+    out = []
+    for contest, name, party, v in _ks_totals_lines(state):
+        r = _row(state, contest, "state", "", state, name, party, v, "")
+        if r and (r.office, r.seat, r.special) not in have:
+            out.append(r)
     return out
 
 
@@ -1565,10 +1592,10 @@ def mi_sos(state="MI"):
             return "Governor"
         if re.match(r"(UNITED STATES?|U ?S) SENAT", t):   # Benzie: "United State Senator"
             return "United States Senator"
-        m = re.match(r"(REP(?:RESENTATIVE)? IN CONGRESS|U ?S CONGRESS|STATE SENAT(?:OR|E)|REP(?:RESENTATIVE)? IN STATE LEG(?:ISLATURE)?|STATE REP(?:RESENTATIVE)?)\D*(\d+)", t)
+        m = re.match(r"(REP(?:RESENTATIVE)? IN CONGRESS|U ?S CONGRESS|U ?S REPRESENTATIVE|STATE SENAT(?:OR|E)|REP(?:RESENTATIVE)? IN STATE LEG(?:ISLATURE)?|STATE REP(?:RESENTATIVE)?)\D*(\d+)", t)
         if not m:
             return None
-        office = "U.S. House District" if "CONGRESS" in m[1] else "State Senate District" if "SENAT" in m[1] else "State House District"
+        office = "U.S. House District" if "CONGRESS" in m[1] or m[1].startswith("U") else "State Senate District" if "SENAT" in m[1] else "State House District"
         return f"{office} {int(m[2])}"
     root = Path(os.environ.get("MI_PRECINCT_ROOT") or RAW / "direct" / state / "precincts")   # the variable is for trying a download before it is filed
     lines = {(r.county_fips, r.contest) for r in out if r.level == "county" and r.votes}
@@ -2088,9 +2115,26 @@ def pa_dos(state="PA"):
     import pa_precincts
 
     def contest_of(title):
-        m = re.match(r"(Governor)|(Representative in Congress|Senator in the General Assembly|Representative in the General Assembly)\W+(?:District )?(\d+)", title, re.I)
+        m = re.match(r"(Governor)|(Representative in Congress|Senator in the General Assembly|Representative in the General Assembly)\W+(?:District |[HS]D)?(\d+)", title, re.I)
         return None if not m else "Governor" if m[1] else f"{office_of[m[2].title().replace(' In ', ' in ').replace(' The ', ' the ')]} {m[3]}"
-    out += _local_precincts(state, out, pa_precincts.precincts(RAW / "direct" / state / "precincts"), contest_of)
+    # A county wholly inside one district may print the office with no number ("REPRESENTATIVE IN CONGRESS"): the
+    # district is the one the state's file has for that county; with two there, the title cannot be read and we stop.
+    here = defaultdict(set)
+    for r in out:
+        m = re.match(r"(.+) (\d+)$", r.contest)
+        if m:
+            here[(r.county_fips, m[1])].add(m[2])
+
+    def numbered(items):
+        for county, pct, title, cand, v in items:
+            m = re.match(r"(Representative in Congress|Senator in the General Assembly|Representative in the General Assembly)\W*$", title, re.I)
+            if m:
+                found = here[(county_fips(state, county), office_of[m[1].title().replace(" In ", " in ").replace(" The ", " the ")])]
+                if len(found) != 1:
+                    raise RuntimeError(f"PA {county}: {title!r} names no district and the county has {sorted(found)}")
+                title = f"{m[1]} {next(iter(found))}"
+            yield county, pct, title, cand, v
+    out += _local_precincts(state, out, numbered(pa_precincts.precincts(RAW / "direct" / state / "precincts")), contest_of)
     return out, unmatched
 
 
@@ -2399,6 +2443,7 @@ def mo_sos(state="MO"):
         contest = f"U.S. House District {int(m[2])}" if m[2] else f"State Senator District {int(m[4])}" if m[4] else f"State Representative District {int(m[6])}"
         if contest not in certified:
             raise RuntimeError(f"MO {county}: {title!r} is not a certified contest")
+        printed = printed.replace("Stinnett", "Stinett")   # Senate 30: the state's canvass drops an n
         words = [name_key(w) for w in re.split(r"[\s,]+", re.sub(r"\([^)]*\)", " ", printed)) if w]
         who = next((certified[contest][w] for w in reversed(words) if w in certified[contest]), None)
         if who:   # the counties print every write-in vote; the state certifies only those for declared candidates

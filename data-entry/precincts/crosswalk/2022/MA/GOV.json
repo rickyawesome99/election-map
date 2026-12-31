@@ -1,0 +1,23 @@
+{
+ "year": 2022,
+ "st": "MA",
+ "office": "GOV",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T07:11:42Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 25000001,
+ "n": 2383,
+ "shapes": 2256,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "slot",
+ "rows": {
+  "units": 7106,
+  "spread": 11034,
+  "lines": 2384,
+  "unit_names": 2382,
+  "built": 2359
+ }
+}

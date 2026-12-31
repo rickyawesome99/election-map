@@ -185,6 +185,13 @@ section("Presidential results by state", (differ) => {
 
 // Districts changed in data-entry/state-leg-results/ since the copy was frozen: no longer the copy's.
 const LEG_CHANGED: Record<string, string> = {
+  "NY 2024 house 26": "2026-12-31 (build 185): Robert J. Speranza's Conservative (11,944) and Common Sense (794) lines joined, 12,738, the fusion rule (a candidate's party lines count together); figures unchanged",
+  "HI 2016 senate 1": "2026-12-31 (build 176): candidates named, figures unchanged: Kaialii (Kai) Kahele 14,488 and Kimberly Arianoff (Libertarian) 1,816, the Office of Elections' 2016 results (the election for the unexpired term)",
+  "AK 2020 senate M": "2026-12-31 (build 176): candidates named, figures unchanged: Josh Revak 10,410 and Andy Holleman 7,607, the Division of Elections' official precinct results",
+  "CO 2014 senate 19": "2026-12-31 (build 176): candidates named, figures unchanged: Laura Woods 29,907, Rachel Zenzinger 29,244 and Gregg Miller (Libertarian) 3,664, the Secretary of State's official precinct results",
+  "NE 2016 senate 29": "2026-12-31 (build 176): candidates named, figures unchanged: Kate Bolz 14,281 and Melody Vaccaro 2,936, the precinct returns",
+  "NV 2016 senate 13": "2026-12-31 (build 176): candidates named, figures unchanged: Julia Ratti 27,280, Kent Bailey 15,811 and Brandon Jacobs (Libertarian) 2,406, the precinct returns",
+  "OR 2014 senate 23": "2026-12-31 (build 176): candidates named, figures unchanged: Michael Dembrow 40,948 and Michael Marvin (Libertarian) 6,097, the Secretary of State's official precinct results",
   "ME 2024 senate 7": "2026-12-30 (build 164): Nicole Grohoski 15,686 to 15,692 and Sherman Hutchins 9,603 to 9,606, the Secretary of State's certified tabulation (State Senator FINAL workbook, held under raw/ME/), overseas (UOCAVA) ballots included",
   "MA 2016 senate First Suffolk and Middlesex": "2026-12-30 (build 164): Joseph A. Boncore 53,407 to 50,978, the Secretary of the Commonwealth's results by town (electionstats, pages supplied by the user); the file had added the special of 10 May 2016 (2,429), held as its own race",
   "RI 2024 house Statewide": "2026-12-30 (build 164): removed: the 10,473 write-in votes are every House district's unnamed write-ins added together (the Board of Elections' totals by district, supplied by the user); unnamed write-ins are not entered",
@@ -879,6 +886,9 @@ const SPECIALS_ADDED: Record<string, string> = {
   "SLH-ND-9-2024-11-05": "2026-12-27: North Dakota Secretary of State, one contest for two seats (was SLH-ND-9A and SLH-ND-9B)",
 };
 const SPECIALS_CHANGED: Record<string, string> = {
+  "H-PA-07-2018-11-06": "2026-12-31 (build 185): source relabelled to the state election office (Pennsylvania Department of State official returns); figures unchanged",
+  "H-NY-27-2020-06-23": "2026-12-31 (build 185): source relabelled to the state election office (New York State Board of Elections certified results); figures unchanged",
+  "H-NM-01-2021-06-01": "2026-12-31 (build 185): source relabelled to the state election office (New Mexico Secretary of State certified results); figures unchanged",
   "SLH-CA-45-2013-09-17": "2026-12-29: corrected to the state's result file (Shelley 14,665 -> 14,655)",
   "SLH-VA-4-2014-12-09": "2026-12-29: corrected to the state's result file (Pillion 4,570 -> 4,568, Rife 2,327 -> 2,330)",
   "SLH-VA-74-2015-07-21": "2026-12-29: corrected to the state's result file (had held a copy of the January special; now Bagby 2,192, Lambert 399)",
@@ -938,7 +948,9 @@ section("Special elections", (differ) => {
   // Specials changed through data-entry/specials/special_elections.csv since the copy was frozen: no longer the copy's.
   // A special whose race holds a later count shows the race's figures (special_details.csv, `list_figures`): not the copy's either.
   const fromRace = new Set(specialDetailRows().filter((d) => d.list_figures).map((d) => d.special_id));
-  for (const e of specialsRaw as { id: string }[]) if (!SPECIALS_CHANGED[e.id] && !SPECIALS_REMOVED[e.id] && !fromRace.has(e.id)) differ(e.id, drop(e), byId.get(e.id));
+  // a special's county rows are the standard's since 2026-12-31 (user): compared apart from the record (County file: special list)
+  const noCounties = (e: unknown) => { if (!e) return e; const { counties: _c, ...rest } = e as Record<string, unknown>; return rest; };
+  for (const e of specialsRaw as { id: string }[]) if (!SPECIALS_CHANGED[e.id] && !SPECIALS_REMOVED[e.id] && !fromRace.has(e.id)) differ(e.id, noCounties(drop(e)), noCounties(byId.get(e.id)));
   return specialsRaw.length - Object.keys(SPECIALS_CHANGED).length - fromRace.size;
 });
 
@@ -1041,7 +1053,7 @@ countyFile("House pieces 2016-2024", "data-entry/house_district_county_results.c
 countyFile("House pieces 2012-2014", "data-entry/house_district_county_results_2012_2014.csv", housePieceFileRows("house_pieces_2012_2014"), pieceKey);
 countyFile("House pieces 2026", "data-entry/results-2026/house_district_county_results_2026.csv", housePieceFileRows("house_pieces_2026"), pieceKey, { merge: ALASKA_2026 });
 countyFile("statewide offices", "data-entry/statewide/statewide_county_results.csv", statewideCountyFileRows(), (r) => `${r.race_id} ${r.county_fips}`);
-countyFile("third candidates", "data-entry/county_third_candidates.csv", thirdCandidateFileRows(), (r) => `${r.office}|${r.year}|${r.special}|${r.state}|${r.district}|${r.fips}`);
+countyFile("third candidates", "data-entry/county_third_candidates.csv", thirdCandidateFileRows(), (r) => `${r.office}|${r.year}|${r.special}|${r.state}|${r.district}|${r.fips}|${r.candidate}`); // several named candidates per county since 2026-12-31
 // each special's counties in the file's order; the specials themselves are compared in id order
 countyFile("special list", "data-entry/specials/special_county_results.csv", [...specialCountyFileRows()].sort((x, y) => x.special_id.localeCompare(y.special_id)), (r) => `${r.special_id} ${r.county}`, { sort: (x, y) => x.special_id.localeCompare(y.special_id) });
 // County rows entered by hand from an office's own report (data-entry/results_2026_official_rows.csv) name that office in the
@@ -1194,12 +1206,15 @@ section("First rounds", (differ) => {
   return n;
 });
 
+// Since 2026-12-31 the pages read county results from the standard by race and round, with no old file's own figure
+// (user): the county modules and county files are no longer the old files, so their differences are listed, not failures.
+const LISTED_ONLY = (name: string) => (name.startsWith("County results: ") || name.startsWith("County file: ")) && name !== "County file: 2026 candidates" && name !== "County file: third candidates";
 let bad = 0;
 for (const [name, n, out, corrected] of sections) {
-  console.log(`${name}: ${n.toLocaleString()} compared, ${out.length} differ${corrected.length ? `, ${corrected.length} of corrected races` : ""}`);
+  console.log(`${name}: ${n.toLocaleString()} compared, ${out.length} differ${corrected.length ? `, ${corrected.length} of corrected races` : ""}${LISTED_ONLY(name) && out.length ? " (listed: pages read the standard since 2026-12-31)" : ""}`);
   for (const line of out.slice(0, 8)) console.log("    " + line);
   for (const line of corrected.slice(0, 8)) console.log("    corrected: " + line);
-  bad += out.length;
+  if (!LISTED_ONLY(name)) bad += out.length;
 }
 if (pastIntended) console.log(`${pastIntended} figure(s) of the past-results files changed at the source since the copy were taken into account (printed shares set from the votes; ${PAST_TOTALS.size} race totals).`);
 if (ownTaken) console.log(`${ownTaken} state chamber(s) of the president-by-era tables take that year's own precincts in place of the overlay (store leg_pres_own): expected to differ from the overlay's fingerprint.`);

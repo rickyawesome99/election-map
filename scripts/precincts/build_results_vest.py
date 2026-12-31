@@ -109,6 +109,66 @@ NOT_ON_2016: dict[tuple[str, int], set[str]] = {("ND", 2012): {"SLDU", "SLDL"}}
 # A state's own precinct shapes for a year with no VEST file (added 2026-12-27): Texas 2026 is the Legislative Council's
 # Precincts26G, which carries no votes. Its precincts are named as the county files name them: county and code, "085-0001".
 OWN_SHAPES: dict[tuple[str, int], str] = {("TX", 2026): "tlc/2026/precincts26g.zip"}
+# 2022 precinct shapes from the states' own files (fetch_boundaries.py, 2026-12-31), each tested against the by-name route
+# before it is listed here. A path is a zip (its .shp, or "zip::member.shp" where it holds several) or a .geojson.
+OWN_SHAPES_2022: dict[str, str] = {
+    # dry trials 2026-12-31, share of votes placed by a real precinct match, by name onto 2024 → on the state's 2022 file
+    "WA": "precincts_2022general_ok_consol/statewide_precincts_2022general_ok_consol.zip",  # .546 → .997 (Secretary of State, consolidated as reported)
+    "TX": "tlc_vtds_22g/vtds_22g.zip",  # .994 → .999 (Legislative Council VTDs 22G)
+    "NC": "sbe_20220831/SBE_PRECINCTS_20220831.zip",  # .713 → .736 (State Board, 2022-08-31)
+    "MA": "wardsprecincts2022/wardsprecincts2022_poly.zip",  # .969 → .976 with own_shape_names.ma_2022
+    "OK": "csa_2020_precincts/csa_2020_precincts.geojson",  # .935 → .935
+    "LA": "precincts_20221225/2022_Louisiana_Precincts_(12-25-2022).zip",  # .608 → .605 (early votes by parish cap both)
+    # Added 2026-12-31 after name columns (own_shape_names.py); district sums against certified, by name → own file:
+    "MI": "voting_precincts_2022/voting_precincts_2022.geojson",  # .72 → .80; USH gap 32.7k → 17.7k, SLDL 68.9k → 20.2k
+    "GA": "precincts2022/ga-precincts2022-shape.zip",  # .86 → 1.00 (USS .93 → .92); SLDL gap 138.8k → 113.8k
+    "WV": "precinct_2022_103122/WV_Precinct_2022_103122_UTM83.zip",  # .95 → .97; SLDL gap 1,930 → 124
+    # Redistricting Data Hub 2022 precinct files (no-splits layer, 2022 votes on each shape, so the fingerprint match works),
+    # added 2026-12-31 on the user's choice; matched share by name → on the file; D+R district gaps against certified:
+    "AL": "rdh_2022/al_gen_22_no_splits_prec.zip",  # .87 → .97; state Senate 18.9k → 16.9k, House 35.4k → 32.0k
+    "AZ": "rdh_2022/az_2022_gen_prec.zip",  # .92 → 1.00; state Senate 4,439 → 3,919, House 4,519 → 1,182
+    "FL": "rdh_2022/fl_gen_22_no_splits_prec.zip",  # .89 → 1.00; state Senate 12.6k → 11.6k, House 22.2k → 17.4k
+    "KS": "rdh_2022/ks_2022_gen_no_splits_prec.zip",  # .91 → 1.00; U.S. House 17 → 53, state House by district 125/125, gap 462
+    "MT": "rdh_2022/mt_22_no_splits_prec.zip",  # .60 → 1.00; U.S. House 402 → 6, state Senate 10.4k → 2.1k, House 35.0k → 19.4k
+    "OH": "rdh_2022/oh_2022_gen_prec_no_splits.zip",  # .99 → 1.00; U.S. House 4,228 → 2,996, state House 8,324 → 6,172
+}
+# Also tried on Redistricting Data Hub files 2026-12-31 and left by name: NV (.96 → 1.00 but district gaps unchanged and
+# statewide votes in the wrong county 11 → 178), HI (1.00 both, no change).
+# Maryland (.942 → .991) and Indiana (.369 → .402, 2023 file) taken back out 2026-12-31: their 2022 district sums by precinct
+# came out worse (votes moved across district lines through the blocks); to retry once spreading keeps each district's votes inside it.
+# Alaska is left out: its offices come from build_alaska_rcv.py (final round, ballot by ballot), .624 → .625.
+# Tried and left by name onto 2024: MN .995 → .740, DE 1.0 → .998, NH 1.0 → .999, RI .995 → .989 (no gain); NY .772 → .612,
+# MI .720 → .652, TN .971 → .410, IA .945 → .538, KS .908 → .429, AR .927 → .633, WV .950 → .905, GA .934 → .923 (names differ).
+OWN_SHAPES.update({(s_, 2022): f"boundaries/2022/{s_}/{p_}" for s_, p_ in OWN_SHAPES_2022.items()})
+# 2012 and 2014 on the year's own precinct file instead of the 2016 shapes (2026-12-31; user's choice of the clear gains).
+# Trials, the state's own results file each way (--variant official): share matched by a real precinct, 2016 shapes → own file;
+# district sums by precinct against the certified totals (D+R gap) fell in each, and votes placed in the wrong county did not grow.
+OWN_SHAPES_1214: dict[tuple[str, int], str] = {
+    ("GA", 2012): "vtd2012/ga-VTD2012.zip::VTD2012.shp",  # .86 → 1.00; state House gap 198.6k → 156.5k (Reapportionment Office VTD2012)
+    ("ME", 2012): "mggg_towns/Maine.zip",  # .77 → .99 (towns)
+    ("VT", 2012): "votetab2012/Voting_Tabulation_Areas_2012.zip",  # by name .65 → .99; state Senate gap 8,841 → 27
+    ("HI", 2012): "precincts_2012/2012_hi_precincts.zip",  # 1.00 both; U.S. House gap 3,464 → 14, state House 20.7k → 3.3k
+    ("AK", 2012): "amended_2012/SW_Amended_Precinct_shape_files.zip",  # .60 → .57; state House gap 17.4k → 4.6k
+    ("OK", 2012): "csa_2010_precincts/csa_2010_precincts.geojson",  # .96 both; U.S. House gap 2,254 → 602
+    ("NM", 2012): "rgis_2012_2020/precincts_2012.original.zip",  # .93 → .92; state House gap 3,208 → 1,276
+    ("WA", 2012): "sos_2012/2012.zip",  # .98 → .95; state Senate gap 2,702 → 68, House 15.4k → 4.8k
+    ("HI", 2014): "precincts_2014/Election_Precincts_Polygon.zip",  # 1.00 both; state House gap 27.3k → 5.3k
+    ("AK", 2014): "mggg_precincts/AK_precincts.zip",  # .69 both; state Senate gap 14.1k → 3.2k
+    # Added 2026-12-31 (second round, with name columns from own_shape_names.py; a path from boundaries/ is another year's file):
+    ("MA", 2012): "wardsprecincts_2012/wardsprecincts_poly.zip",  # .98 → .97; state Senate gap 18,347 → 87, House 30,604 → 6,250
+    ("WA", 2014): "sos_2014/wa_2014_valid.geojson",  # 1.00 → .99 (three shapes repaired, merge_boundaries.py); state House gap 9,118 → 2,190
+    ("MI", 2014): "voting_precincts_2014/voting_precincts_2014.geojson",  # .95 both; state House gap 11,428 → 5,194
+    ("MA", 2014): "boundaries/2012/MA/wardsprecincts_2012/wardsprecincts_poly.zip",  # state Senate gap 12,414 → 432, House 23,450 → 3,434
+    ("OK", 2014): "boundaries/2012/OK/csa_2010_precincts/csa_2010_precincts.geojson",  # state House gap 3,074 → 282
+    ("VT", 2014): "boundaries/2012/VT/votetab2012/Voting_Tabulation_Areas_2012.zip",  # by name .67 → .99; state Senate gap 6,011 → 22
+    ("NM", 2014): "boundaries/2012/NM/rgis_2012_2020/precincts_2012.original.zip",  # state House gap 2,373 → 1,751
+    ("ME", 2014): "boundaries/2012/ME/mggg_towns/Maine.zip",  # .78 → .99 (statewide and U.S. House)
+}
+# Tried and left on the 2016 shapes (worse or mixed): AR, IA, LA, MD, MS, NC, NH, OR, UT 2012; GA, IA, LA, NC, SC, VA 2014.
+# PA 2012 tried again with name columns: worse (.88 → .70). KS 2022 on the state's own file (.91 → .44; .755 after name columns, U.S. House gap 17 → 491), IA, TN and upstate NY 2022:
+# names not fixable. Kansas 2022 is on its Redistricting Data Hub file instead (OWN_SHAPES_2022).
+OWN_SHAPES.update({k: p_ if p_.startswith("boundaries/") else f"boundaries/{k[1]}/{k[0]}/{p_}" for k, p_ in OWN_SHAPES_1214.items()})
+SHAPES_2016 -= set(OWN_SHAPES_1214)
 # The last crosswalk's block sums by (old precinct, 2024 precinct), kept for carrying 2024 weights back to the old shapes.
 PAIRS: dict[str, pd.DataFrame] = {}
 
@@ -174,9 +234,15 @@ def vest_layer(st: str, year: int) -> str | None:
     # estimates on 2020 VTDs for them, which are a far finer starting point.
     est = RAW / "vest" / str(year) / f"{st.lower()}_{year}_vtd_estimates.zip"
     if (st, year) in OWN_SHAPES:
-        est = RAW / OWN_SHAPES[(st, year)]
+        spec = OWN_SHAPES[(st, year)]
+        member = spec.split("::", 1)[1] if "::" in spec else None
+        est = RAW / spec.split("::", 1)[0]
         if not est.exists():
             return None
+        if est.suffix.lower() in (".geojson", ".json"):
+            return str(est)
+        if member:
+            return f"/vsizip/{est}/{member}"
     z = est if est.exists() else RAW / "vest" / str(year) / f"{st.lower()}_{year}.zip"
     if not z.exists():
         z = RAW / "vest" / str(year) / f"{st.lower()}.zip"  # some 2016 files carry no year in the name
@@ -232,6 +298,9 @@ def load_old(st: str, year: int) -> gpd.GeoDataFrame | None:
         old = names_2016(old, st)
     if "/mggg/" in layer:
         old = mggg_as_vest(old, st, year)
+    if (st, year) in OWN_SHAPES and (st, year) != ("TX", 2026):  # name columns written as the state's results write them
+        from own_shape_names import add_names
+        old = add_names(old, st, year)
     if (st, year) == ("TX", 2026):
         old = gpd.GeoDataFrame({"NAME": [f"{int(c):03d}-{p}" for c, p in zip(old["CNTY"], old["PREC"])]}, geometry=old.geometry, crs=old.crs)
     old = old[~old.geometry.isna() & ~old.geometry.is_empty].reset_index(drop=True)

@@ -1,0 +1,24 @@
+{
+ "year": 2014,
+ "st": "MI",
+ "office": "GOV",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "mi-official-2014",
+ "written": "2026-12-31T17:01:44Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 26000001,
+ "n": 4342,
+ "shapes": 4829,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "slot",
+ "rows": {
+  "units": 14957,
+  "spread": 163896,
+  "moves": 6,
+  "lines": 6187,
+  "unit_names": 5042,
+  "built": 4341
+ }
+}

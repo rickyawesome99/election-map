@@ -1,0 +1,23 @@
+{
+ "year": 2022,
+ "st": "LA",
+ "office": "USS",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T07:13:37Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 22000001,
+ "n": 3656,
+ "shapes": 3784,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "slot",
+ "rows": {
+  "units": 11748,
+  "spread": 6420,
+  "lines": 3998,
+  "unit_names": 4009,
+  "built": 3646
+ }
+}

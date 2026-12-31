@@ -29,8 +29,35 @@ contest (a few ballots the county assigns to no precinct; they stay out of the p
 line is unproved and all the others are proved, it is taken as the printed total less the others, and printed in
 the run's output.
 
+Utah's scans (2026) are the "Summary Results Report", a typed page per precinct, already upright, and need two steps
+only: the pages recognised once each (`ocr p-NNN.png`, its lines written with the page number as the first column),
+then
+
+    python3 read_summaries.py pg County.tsv FIPS data-entry/results_2026_scan_reads/UT/County.csv ./ocr
+
+which reads every figure twice and settles it on the printed total or percentage. Figures read off the page by eye
+are rows of `by_eye.csv`. A precinct printed blank had too few ballots to publish: its votes stay in the county
+total, and the county's precincts may fall short of the certified figure by no more than those ballots (checked by
+hand: Daggett 3, Juab 7, San Juan 27 votes of 30 ballots). The scans are `data-entry/precincts/raw/official/ut/2026/`.
+
 Settings that were needed: Tuscola rendered at 300 dpi with `TEXTSCALE=1` (small print); Keweenaw `THINH=10`
 for `cells.py` (thin rules). A precinct name the recognition garbles is a row of `name_fixes.csv`.
 
 The page images and the .tsv files are working files and are not kept in the repository; the scan itself is
 `raw/direct/{ST}/precincts/{County}/sovc-scan.pdf`.
+
+Washington County, Oregon (2026) scanned the "Ballots Cast per Contest with Precincts" report, a table per contest with
+a percentage beside every figure. The page is read whole and again cut into enlarged columns (the recogniser skips or
+turns over whole columns of a page), and each figure is settled on the printed total and percentage:
+
+    pdftoppm -r 300 -png -gray ballots-cast-per-contest-precincts.pdf pg/p
+    (cd pg; for f in p-*.png; do ../ocr $f; done) > W.tsv
+    python3 -I crop_columns.py pg crop 35                      # 35: the last page with a contest we hold
+    (cd crop; ls | xargs -n 40 ../ocr) > C.tsv
+    python3 -I read_per_contest.py W.tsv C.tsv OR 41067 data-entry/results-2026/counties.csv data-entry/results_2026_scan_reads/OR/Washington.csv 35
+
+If `swiftc` stops on the newest SDK, name an older one (`-sdk /Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk`).
+
+Coos County, Oregon (2026): `python3 -I read_small.py PAGES.tsv OR 41011 data-entry/results-2026/counties.csv OUT.csv`,
+where PAGES.tsv is the recogniser's output for the pages. Morrow, Wallowa, Sherman, Grant and Polk were small enough to
+read off the page by eye; their reads are in `data-entry/results_2026_scan_reads/OR/` with the others.

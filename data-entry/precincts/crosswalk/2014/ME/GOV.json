@@ -1,0 +1,24 @@
+{
+ "year": 2014,
+ "st": "ME",
+ "office": "GOV",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "me-official-2014",
+ "written": "2026-12-31T17:02:59Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 23000001,
+ "n": 878,
+ "shapes": 897,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "slot",
+ "rows": {
+  "units": 1553,
+  "spread": 4312,
+  "moves": 18,
+  "lines": 947,
+  "unit_names": 529,
+  "built": 547
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "year": 2012,
+ "st": "WA",
+ "office": "SLDL",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "wa-official-2012",
+ "written": "2026-12-31T14:57:46Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 53000001,
+ "n": 8134,
+ "shapes": 7034,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "party",
+ "district_copies": 3,
+ "rows": {
+  "units": 15478,
+  "spread": 2436,
+  "moves": 83,
+  "lines": 9873,
+  "unit_names": 6924,
+  "built": 8003
+ }
+}

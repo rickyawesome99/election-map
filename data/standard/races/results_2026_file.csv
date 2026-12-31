@@ -14,7 +14,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-LA-senate,senate,LA,,0,LA,Louisiana,contested,2,Jamie Davis,Julia Letlow,Julia Letlow,R,Julia Letlow,R,,64,0,,1466982,0.0,,
 2026-MA-senate,senate,MA,,0,MA-2,Massachusetts,contested,4,Edward J. Markey,John Deaton,Edward J. Markey,D,Edward J. Markey,D,,14,2393,1.0,2694427,0.141,,
 2026-ME-senate,senate,ME,,0,ME-2,Maine,contested,2,Troy Jackson,Susan Collins,Troy Jackson,D,Troy Jackson,D,,16,493,1.0,709758,1.267,,
-2026-MI-senate,senate,MI,,0,MI-2,Michigan,contested,6,Abdul El-Sayed,Mike Rogers,Abdul El-Sayed,D,Abdul El-Sayed,D,,83,3793,0.9655,4781063,0.363,,
+2026-MI-senate,senate,MI,,0,MI-2,Michigan,contested,6,Abdul El-Sayed,Mike Rogers,Abdul El-Sayed,D,Abdul El-Sayed,D,,83,3835,0.9759,4781063,0.363,,
 2026-MN-senate,senate,MN,,0,MN-2,Minnesota,contested,4,Peggy Flanagan,Michele Tafoya,Peggy Flanagan,D,Peggy Flanagan,D,,87,4105,1.0,2832868,0.0,,
 2026-MS-senate,senate,MS,,0,MS-2,Mississippi,contested,3,Scott Colom,Cindy Hyde-Smith,Scott Colom,D,Scott Colom,D,,82,0,,972744,0.0,,
 2026-MT-senate,senate,MT,,0,MT-2,Montana,contested,4,Alani Bankhead,Kurt Alme,Kurt Alme,R,Kurt Alme,R,,56,728,1.0,489269,0.0,,
@@ -25,7 +25,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-NM-senate,senate,NM,,0,NM-2,New Mexico,contested,2,Ben Ray Luján,Larry Marker,Ben Ray Luján,D,Ben Ray Luján,D,,33,2204,0.9999,725576,0.0,,
 2026-OH-senate-special,senate,OH,,1,OH-2,Ohio (special),contested,4,Sherrod Brown,Jon Husted,Sherrod Brown,D,Sherrod Brown,D,,88,0,,4601925,1.829,,
 2026-OK-senate,senate,OK,,0,OK,Oklahoma,contested,5,N'Kiyla Jasmine Thomas,Kevin Hern,Kevin Hern,R,Kevin Hern,R,,77,0,,1118730,0.0,,
-2026-OR-senate,senate,OR,,0,OR,Oregon,contested,4,Jeff Merkley,David Brock Smith,Jeff Merkley,D,Jeff Merkley,D,,36,369,0.3941,1969212,0.616,,
+2026-OR-senate,senate,OR,,0,OR,Oregon,contested,4,Jeff Merkley,David Brock Smith,Jeff Merkley,D,Jeff Merkley,D,,36,1043,0.8911,1969212,0.616,,
 2026-RI-senate,senate,RI,,0,RI-2,Rhode Island,contested,3,John F. Reed,Raymond T. McKay,John F. Reed,D,John F. Reed,D,,5,458,1.0,360424,0.0,,
 2026-SC-senate,senate,SC,,0,SC,South Carolina,contested,4,Annie Andrews,Darline Graham,Annie Andrews,D,Annie Andrews,D,,46,2450,1.0,2041665,-0.009,,
 2026-SD-senate,senate,SD,,0,SD,South Dakota,contested,2,,Mike Rounds,Mike Rounds,R,Mike Rounds,R,,66,670,1.0,305103,0.0,,
@@ -51,7 +51,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MA-governor,governor,MA,,0,MA,Massachusetts,contested,3,Maura Healey,Michael Roger Minogue,Maura Healey,D,Maura Healey,D,,14,2393,1.0,2711615,0.092,,
 2026-MD-governor,governor,MD,,0,MD,Maryland,contested,4,Wes Moore,Dan Cox,Wes Moore,D,Wes Moore,D,,24,1979,1.0,2254987,0.249,,
 2026-ME-governor,governor,ME,,0,ME,Maine,contested,3,Hannah Pingree,Bobby Charles,Hannah Pingree,D,Hannah Pingree,D,,16,493,1.0,711565,1.526,,
-2026-MI-governor,governor,MI,,0,MI,Michigan,contested,5,Jocelyn Benson,John James,Jocelyn Benson,D,Jocelyn Benson,D,,83,3798,0.9659,4774001,0.38,,
+2026-MI-governor,governor,MI,,0,MI,Michigan,contested,5,Jocelyn Benson,John James,Jocelyn Benson,D,Jocelyn Benson,D,,83,3840,0.9763,4774001,0.38,,
 2026-MN-governor,governor,MN,,0,MN,Minnesota,contested,3,Amy Klobuchar and Ben Schierer,Lisa Demuth and Ryan Wilson,Amy Klobuchar and Ben Schierer,D,,,,87,4105,1.0,2831267,0.0,,
 2026-NE-governor,governor,NE,,0,NE,Nebraska,contested,4,Lynne Walz,Jim Pillen,Jim Pillen,R,Jim Pillen,R,,93,1415,1.0,768267,0.0,,
 2026-NH-governor,governor,NH,,0,NH,New Hampshire,contested,3,Cinde Warmington,Kelly Ayotte,Kelly Ayotte,R,Kelly Ayotte,R,,10,320,1.0,631981,0.152,,
@@ -60,8 +60,8 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-NY-governor,governor,NY,,0,NY,New York,contested,2,Kathy Hochul,Bruce Blakeman,Kathy Hochul,D,Kathy Hochul,D,,62,9256,0.7168,6077473,3.803,,
 2026-OH-governor,governor,OH,,0,OH,Ohio,contested,3,Amy Acton,Vivek Ramaswamy,Amy Acton,D,Amy Acton,D,,88,0,,4597270,1.834,,
 2026-OK-governor,governor,OK,,0,OK,Oklahoma,contested,5,Cyndi Munson,Mike Mazzei,Mike Mazzei,R,Mike Mazzei,R,,77,0,,1120930,0.0,,
-2026-OR-governor,governor,OR,,0,OR,Oregon,contested,3,Tina Kotek,Christine Drazan,Tina Kotek,D,Tina Kotek,D,,36,370,0.3942,1981854,0.567,,
-2026-PA-governor,governor,PA,,0,PA,Pennsylvania,contested,3,Josh Shapiro,Stacy Garrity,Josh Shapiro,D,Josh Shapiro,D,,67,3426,0.3731,5019125,0.004,,
+2026-OR-governor,governor,OR,,0,OR,Oregon,contested,3,Tina Kotek,Christine Drazan,Tina Kotek,D,Tina Kotek,D,,36,1044,0.8907,1981854,0.567,,
+2026-PA-governor,governor,PA,,0,PA,Pennsylvania,contested,3,Josh Shapiro,Stacy Garrity,Josh Shapiro,D,Josh Shapiro,D,,67,7246,0.8309,5019125,0.004,,
 2026-RI-governor,governor,RI,,0,RI,Rhode Island,contested,5,Helena Buonanno Foulkes,Aaron C. Guckian,Helena Buonanno Foulkes,D,Helena Buonanno Foulkes,D,,5,454,1.0,359709,0.0,,
 2026-SC-governor,governor,SC,,0,SC,South Carolina,contested,4,Jermaine Johnson,Alan Wilson,Alan Wilson,R,Alan Wilson,R,,46,2450,1.0,2038395,-0.009,,
 2026-SD-governor,governor,SD,,0,SD,South Dakota,contested,2,Dan Ahlers,Larry Rhoden,Larry Rhoden,R,Larry Rhoden,R,,66,670,1.0,304496,0.0,,
@@ -106,7 +106,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-CA-house-13,house,CA,13,0,0613,CA-13,contested,2,Adam Gray,Kevin Lincoln,Adam Gray,D,Adam Gray,D,,5,0,,175219,0.098,,
 2026-CA-house-14,house,CA,14,0,0614,CA-14,same_party,2,Aisha Wahab,,Aisha Wahab,D,Aisha Wahab,D,,1,322,0.9994,212719,0.0,,
 2026-CA-house-15,house,CA,15,0,0615,CA-15,contested,2,Kevin Mullin,Charles Hoelter,Kevin Mullin,D,Kevin Mullin,D,,2,238,0.8764,246590,0.014,,
-2026-CA-house-16,house,CA,16,0,0616,CA-16,contested,2,Sam Liccardo,Peter Sundin Soulé,Sam Liccardo,D,Sam Liccardo,D,,2,95,0.1603,281907,0.004,,
+2026-CA-house-16,house,CA,16,0,0616,CA-16,contested,2,Sam Liccardo,Peter Sundin Soulé,Sam Liccardo,D,Sam Liccardo,D,,2,95,0.2016,281907,0.004,,
 2026-CA-house-17,house,CA,17,0,0617,CA-17,contested,2,Ro Khanna,Ritesh Tandon,Ro Khanna,D,Ro Khanna,D,,2,21,0.1237,212552,0.0,,
 2026-CA-house-18,house,CA,18,0,0618,CA-18,contested,2,Zoe Lofgren,Shane Lewis,Zoe Lofgren,D,Zoe Lofgren,D,,6,0,,200179,0.031,,
 2026-CA-house-19,house,CA,19,0,0619,CA-19,contested,2,Jimmy Panetta,Peter Verbica,Jimmy Panetta,D,Jimmy Panetta,D,,4,0,,312592,0.18,,
@@ -275,7 +275,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MI-house-5,house,MI,5,0,2605,MI-05,contested,5,Christian Vukasovich,Tim Walberg,Tim Walberg,R,Tim Walberg,R,,10,341,0.9918,337595,-0.032,,
 2026-MI-house-6,house,MI,6,0,2606,MI-06,contested,6,Debbie Dingell,Heather Smiley,Debbie Dingell,D,Debbie Dingell,D,,4,226,1.0,390218,4.417,,
 2026-MI-house-7,house,MI,7,0,2607,MI-07,contested,3,William Lawrence,Tom Barrett,William Lawrence,D,William Lawrence,D,,7,265,1.0,397486,-0.054,,
-2026-MI-house-8,house,MI,8,0,2608,MI-08,contested,5,Kristen McDonald Rivet,Tom Smith,Kristen McDonald Rivet,D,Kristen McDonald Rivet,D,,5,241,0.8596,352924,0.001,,
+2026-MI-house-8,house,MI,8,0,2608,MI-08,contested,5,Kristen McDonald Rivet,Tom Smith,Kristen McDonald Rivet,D,Kristen McDonald Rivet,D,,5,283,1.0,352924,0.001,,
 2026-MI-house-9,house,MI,9,0,2609,MI-09,contested,6,Ray Pooley,Lisa McClain,Lisa McClain,R,Lisa McClain,R,,7,273,0.9606,395847,-0.038,,
 2026-MI-house-10,house,MI,10,0,2610,MI-10,contested,5,Christina Hines,Michael Bouchard Jr.,Christina Hines,D,Christina Hines,D,,2,215,1.0,359286,-0.126,,
 2026-MI-house-11,house,MI,11,0,2611,MI-11,contested,5,Jeremy Moss,Ethan Baker,Jeremy Moss,D,Jeremy Moss,D,,1,230,1.0,392301,0.066,,
@@ -290,13 +290,13 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MN-house-7,house,MN,7,0,2707,MN-07,contested,2,Erik Osberg,Michelle Fischbach,Michelle Fischbach,R,Michelle Fischbach,R,,38,1327,1.0,330882,0.0,,
 2026-MN-house-8,house,MN,8,0,2708,MN-08,contested,2,Trina Swanson,Pete Stauber,Pete Stauber,R,Pete Stauber,R,,21,834,1.0,359463,0.0,,
 2026-MO-house-1,house,MO,1,0,2901,MO-01,contested,3,Wesley Bell,Paul Berry,Wesley Bell,D,Wesley Bell,D,,2,656,1.0,232150,0.366,,
-2026-MO-house-2,house,MO,2,0,2902,MO-02,contested,3,Fred Wellman,Ann Wagner,Fred Wellman,D,Fred Wellman,D,,4,536,0.8553,331478,0.119,,
-2026-MO-house-3,house,MO,3,0,2903,MO-03,contested,3,Bethany Mann,Bob Onder,Bob Onder,R,Bob Onder,R,,16,173,0.6516,282513,0.101,,
-2026-MO-house-4,house,MO,4,0,2904,MO-04,contested,3,Jordan Herrera,Mark Alford,Mark Alford,R,Mark Alford,R,,24,90,0.2059,250742,0.185,,
-2026-MO-house-5,house,MO,5,0,2905,MO-05,contested,3,Emanuel Cleaver,Rick Brattin,Emanuel Cleaver,D,Emanuel Cleaver,D,,2,215,0.7121,257956,0.581,,
-2026-MO-house-6,house,MO,6,0,2906,MO-06,contested,3,Josh Smead,Chris Stigall,Chris Stigall,R,Chris Stigall,R,,39,8,0.015,257865,0.154,,
-2026-MO-house-7,house,MO,7,0,2907,MO-07,contested,3,Missi Hesketh,Eric Burlison,Eric Burlison,R,Eric Burlison,R,,10,82,0.4107,254740,0.111,,
-2026-MO-house-8,house,MO,8,0,2908,MO-08,contested,3,Christopher Reichard,Jason Smith,Jason Smith,R,Jason Smith,R,,28,38,0.2364,225436,-0.476,,
+2026-MO-house-2,house,MO,2,0,2902,MO-02,contested,3,Fred Wellman,Ann Wagner,Fred Wellman,D,Fred Wellman,D,,4,572,0.9718,331478,0.119,,
+2026-MO-house-3,house,MO,3,0,2903,MO-03,contested,3,Bethany Mann,Bob Onder,Bob Onder,R,Bob Onder,R,,16,192,0.7012,282513,0.101,,
+2026-MO-house-4,house,MO,4,0,2904,MO-04,contested,3,Jordan Herrera,Mark Alford,Mark Alford,R,Mark Alford,R,,24,166,0.5124,250742,0.185,,
+2026-MO-house-5,house,MO,5,0,2905,MO-05,contested,3,Emanuel Cleaver,Rick Brattin,Emanuel Cleaver,D,Emanuel Cleaver,D,,2,261,0.9154,257956,0.581,,
+2026-MO-house-6,house,MO,6,0,2906,MO-06,contested,3,Josh Smead,Chris Stigall,Chris Stigall,R,Chris Stigall,R,,39,107,0.4825,257865,0.154,,
+2026-MO-house-7,house,MO,7,0,2907,MO-07,contested,3,Missi Hesketh,Eric Burlison,Eric Burlison,R,Eric Burlison,R,,10,207,0.7946,254740,0.111,,
+2026-MO-house-8,house,MO,8,0,2908,MO-08,contested,3,Christopher Reichard,Jason Smith,Jason Smith,R,Jason Smith,R,,28,144,0.5428,225436,-0.476,,
 2026-MS-house-1,house,MS,1,0,2801,MS-01,contested,3,Cliff Johnson,Trent Kelly,Trent Kelly,R,Trent Kelly,R,,21,0,,243938,0.0,,
 2026-MS-house-2,house,MS,2,0,2802,MS-02,contested,3,Bennie Thompson,Ron Eller,Bennie Thompson,D,Bennie Thompson,D,,30,0,,248993,0.0,,
 2026-MS-house-3,house,MS,3,0,2803,MS-03,contested,3,Michael Chiaradio,Michael Guest,Michael Guest,R,Michael Guest,R,,23,0,,257170,0.0,,
@@ -329,7 +329,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-NJ-house-4,house,NJ,4,0,3404,NJ-04,contested,2,Rachel Peace,Chris Smith,Chris Smith,R,Chris Smith,R,,2,530,0.9998,269038,-0.101,,
 2026-NJ-house-5,house,NJ,5,0,3405,NJ-05,contested,3,Josh Gottheimer,Sean Kirrane,Josh Gottheimer,D,Josh Gottheimer,D,,3,533,0.9999,276144,-0.009,,
 2026-NJ-house-6,house,NJ,6,0,3406,NJ-06,contested,2,Frank Pallone,Hillary Herzig,Frank Pallone,D,Frank Pallone,D,,2,559,0.9985,219307,-0.407,,
-2026-NJ-house-7,house,NJ,7,0,3407,NJ-07,contested,3,Rebecca Bennett,Thomas Kean Jr.,Rebecca Bennett,D,Rebecca Bennett,D,,6,687,0.9975,337674,-0.062,,
+2026-NJ-house-7,house,NJ,7,0,3407,NJ-07,contested,3,Rebecca Bennett,Thomas Kean Jr.,Rebecca Bennett,D,Rebecca Bennett,D,,6,687,1.0,337674,-0.062,,
 2026-NJ-house-8,house,NJ,8,0,3408,NJ-08,contested,4,Rob Menendez,,Rob Menendez,D,Rob Menendez,D,,3,446,1.0,127755,-0.652,,
 2026-NJ-house-9,house,NJ,9,0,3409,NJ-09,contested,3,Nellie Pou,Rosie Pino,Nellie Pou,D,Nellie Pou,D,,3,439,0.9999,190313,-0.136,,
 2026-NJ-house-10,house,NJ,10,0,3410,NJ-10,contested,2,LaMonica McIver,Carmen Bucco,LaMonica McIver,D,LaMonica McIver,D,,3,547,1.0,185068,-0.05,,
@@ -388,29 +388,29 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-OK-house-3,house,OK,3,0,4003,OK-03,contested,2,Suzie Byrd,Frank Lucas,Frank Lucas,R,Frank Lucas,R,,32,0,,191013,0.0,,
 2026-OK-house-4,house,OK,4,0,4004,OK-04,contested,3,Mitchell Jacob,Tom Cole,Tom Cole,R,Tom Cole,R,,14,0,,218128,0.0,,
 2026-OK-house-5,house,OK,5,0,4005,OK-05,contested,4,Jena Nelson,Stephanie Bice,Stephanie Bice,R,Stephanie Bice,R,,6,0,,264784,0.0,,
-2026-OR-house-1,house,OR,1,0,4101,OR-01,contested,2,Suzanne Bonamici,Barbara Kahl,Suzanne Bonamici,D,Suzanne Bonamici,D,,5,21,0.2611,326253,0.543,,
-2026-OR-house-2,house,OR,2,0,4102,OR-02,contested,2,Chris Beck,Cliff Bentz,Cliff Bentz,R,Cliff Bentz,R,,22,2,0.0,309279,0.494,,
+2026-OR-house-1,house,OR,1,0,4101,OR-01,contested,2,Suzanne Bonamici,Barbara Kahl,Suzanne Bonamici,D,Suzanne Bonamici,D,,5,185,0.9171,326253,0.543,,
+2026-OR-house-2,house,OR,2,0,4102,OR-02,contested,2,Chris Beck,Cliff Bentz,Cliff Bentz,R,Cliff Bentz,R,,22,224,0.7018,309279,0.494,,
 2026-OR-house-3,house,OR,3,0,4103,OR-03,contested,2,Maxine Dexter,Loran Ayles,Maxine Dexter,D,Maxine Dexter,D,,3,104,0.9611,305908,0.912,,
-2026-OR-house-4,house,OR,4,0,4104,OR-04,contested,3,Val Hoyle,Monique DeSpain,Val Hoyle,D,Val Hoyle,D,,7,0,,341425,0.749,,
-2026-OR-house-5,house,OR,5,0,4105,OR-05,contested,3,Janelle Bynum,Patti Adair,Janelle Bynum,D,Janelle Bynum,D,,6,123,0.5596,363860,0.441,,
-2026-OR-house-6,house,OR,6,0,4106,OR-06,contested,2,Andrea Salinas,David Russ,Andrea Salinas,D,Andrea Salinas,D,,5,121,0.5922,306637,0.647,,
-2026-PA-house-1,house,PA,1,0,4201,PA-01,contested,2,Bob Harvie,Brian Fitzpatrick,Bob Harvie,D,Bob Harvie,D,,2,55,0.1544,359181,0.0,,
+2026-OR-house-4,house,OR,4,0,4104,OR-04,contested,3,Val Hoyle,Monique DeSpain,Val Hoyle,D,Val Hoyle,D,,7,107,0.7592,341425,0.749,,
+2026-OR-house-5,house,OR,5,0,4105,OR-05,contested,3,Janelle Bynum,Patti Adair,Janelle Bynum,D,Janelle Bynum,D,,6,247,0.9992,363860,0.441,,
+2026-OR-house-6,house,OR,6,0,4106,OR-06,contested,2,Andrea Salinas,David Russ,Andrea Salinas,D,Andrea Salinas,D,,5,183,0.9988,306637,0.647,,
+2026-PA-house-1,house,PA,1,0,4201,PA-01,contested,2,Bob Harvie,Brian Fitzpatrick,Bob Harvie,D,Bob Harvie,D,,2,359,1.0,359181,0.0,,
 2026-PA-house-2,house,PA,2,0,4202,PA-02,contested,2,Brendan Boyle,Jessica Arriaga,Brendan Boyle,D,Brendan Boyle,D,,1,740,1.0,186447,0.0,,
 2026-PA-house-3,house,PA,3,0,4203,PA-03,contested,2,Chris Rabb,,Chris Rabb,D,Chris Rabb,D,,1,887,1.0,276065,0.0,,
 2026-PA-house-4,house,PA,4,0,4204,PA-04,contested,2,Madeleine Dean,Aurora Stuski,Madeleine Dean,D,Madeleine Dean,D,,2,386,1.0,348283,0.0,,
 2026-PA-house-5,house,PA,5,0,4205,PA-05,contested,2,Mary Gay Scanlon,Nicholas Manganaro,Mary Gay Scanlon,D,Mary Gay Scanlon,D,,4,527,1.0,299060,0.0,,
 2026-PA-house-6,house,PA,6,0,4206,PA-06,contested,2,Chrissy Houlahan,Marty Young,Chrissy Houlahan,D,Chrissy Houlahan,D,,2,336,1.0,312087,0.0,,
-2026-PA-house-7,house,PA,7,0,4207,PA-07,contested,2,Bob Brooks,Ryan Mackenzie,Bob Brooks,D,Bob Brooks,D,,4,0,,296102,-0.001,,
-2026-PA-house-8,house,PA,8,0,4208,PA-08,contested,2,Paige Cognetti,Rob Bresnahan,Paige Cognetti,D,Paige Cognetti,D,,5,159,0.3345,282799,0.0,,
-2026-PA-house-9,house,PA,9,0,4209,PA-09,contested,2,Rachel Wallace,Dan Meuser,Dan Meuser,R,Dan Meuser,R,,12,56,0.1442,269779,0.08,,
-2026-PA-house-10,house,PA,10,0,4210,PA-10,contested,2,Janelle Stelson,Scott Perry,Janelle Stelson,D,Janelle Stelson,D,,3,75,0.2957,317428,0.0,,
-2026-PA-house-11,house,PA,11,0,4211,PA-11,contested,2,Nancy Mannion,Lloyd Smucker,Lloyd Smucker,R,Lloyd Smucker,R,,2,87,0.2865,303119,0.0,,
-2026-PA-house-12,house,PA,12,0,4212,PA-12,contested,2,Summer Lee,James Hayes,Summer Lee,D,Summer Lee,D,,2,0,,300095,0.0,,
-2026-PA-house-13,house,PA,13,0,4213,PA-13,contested,2,Beth Farnham,John Joyce,John Joyce,R,John Joyce,R,,12,0,,281646,0.0,,
-2026-PA-house-14,house,PA,14,0,4214,PA-14,contested,2,Alan Bradstock,Guy Reschenthaler,Guy Reschenthaler,R,Guy Reschenthaler,R,,6,0,,277670,0.0,,
-2026-PA-house-15,house,PA,15,0,4215,PA-15,contested,2,Ray Bilger,Glenn Thompson,Glenn Thompson,R,Glenn Thompson,R,,18,0,,268550,0.0,,
-2026-PA-house-16,house,PA,16,0,4216,PA-16,contested,2,Justin Wagner,Mike Kelly,Mike Kelly,R,Mike Kelly,R,,6,0,,287383,0.0,,
-2026-PA-house-17,house,PA,17,0,4217,PA-17,contested,2,Chris Deluzio,Tony Guy,Chris Deluzio,D,Chris Deluzio,D,,2,129,0.1961,333258,0.0,,
+2026-PA-house-7,house,PA,7,0,4207,PA-07,contested,2,Bob Brooks,Ryan Mackenzie,Bob Brooks,D,Bob Brooks,D,,4,158,0.4519,296102,-0.001,,
+2026-PA-house-8,house,PA,8,0,4208,PA-08,contested,2,Paige Cognetti,Rob Bresnahan,Paige Cognetti,D,Paige Cognetti,D,,5,391,0.9237,282799,0.0,,
+2026-PA-house-9,house,PA,9,0,4209,PA-09,contested,2,Rachel Wallace,Dan Meuser,Dan Meuser,R,Dan Meuser,R,,12,156,0.3904,269779,0.08,,
+2026-PA-house-10,house,PA,10,0,4210,PA-10,contested,2,Janelle Stelson,Scott Perry,Janelle Stelson,D,Janelle Stelson,D,,3,340,1.0,317428,0.0,,
+2026-PA-house-11,house,PA,11,0,4211,PA-11,contested,2,Nancy Mannion,Lloyd Smucker,Lloyd Smucker,R,Lloyd Smucker,R,,2,328,1.0,303119,0.0,,
+2026-PA-house-12,house,PA,12,0,4212,PA-12,contested,2,Summer Lee,James Hayes,Summer Lee,D,Summer Lee,D,,2,780,0.8393,300095,0.0,,
+2026-PA-house-13,house,PA,13,0,4213,PA-13,contested,2,Beth Farnham,John Joyce,John Joyce,R,John Joyce,R,,12,222,0.4913,281646,0.0,,
+2026-PA-house-14,house,PA,14,0,4214,PA-14,contested,2,Alan Bradstock,Guy Reschenthaler,Guy Reschenthaler,R,Guy Reschenthaler,R,,6,215,0.3842,277670,0.0,,
+2026-PA-house-15,house,PA,15,0,4215,PA-15,contested,2,Ray Bilger,Glenn Thompson,Glenn Thompson,R,Glenn Thompson,R,,18,289,0.5176,268550,0.0,,
+2026-PA-house-16,house,PA,16,0,4216,PA-16,contested,2,Justin Wagner,Mike Kelly,Mike Kelly,R,Mike Kelly,R,,6,469,0.9753,287383,0.0,,
+2026-PA-house-17,house,PA,17,0,4217,PA-17,contested,2,Chris Deluzio,Tony Guy,Chris Deluzio,D,Chris Deluzio,D,,2,677,1.0,333258,0.0,,
 2026-RI-house-1,house,RI,1,0,4401,RI-01,contested,3,Gabriel Amo,Kellie Keenan,Gabriel Amo,D,Gabriel Amo,D,,3,216,1.0,163455,0.0,,
 2026-RI-house-2,house,RI,2,0,4402,RI-02,contested,2,Seth Magaziner,Victor Mellor,Seth Magaziner,D,Seth Magaziner,D,,3,242,1.0,195447,0.0,,
 2026-SC-house-1,house,SC,1,0,4501,SC-01,contested,3,Nancy Lacore,Jenny Costa Honeycutt,Nancy Lacore,D,Nancy Lacore,D,,6,392,1.0,326423,0.0,,
@@ -1857,131 +1857,131 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-IN-state_house-98,state_house,IN,98,0,IN-H-98,IN House District 98,uncontested,1,Robin Shackleford,,Robin Shackleford,D,Robin Shackleford,D,,1,0,,12019,0.0,0,
 2026-IN-state_house-99,state_house,IN,99,0,IN-H-99,IN House District 99,uncontested,1,Vanessa J Summers,,Vanessa J Summers,D,Vanessa J Summers,D,,1,0,,11806,0.0,0,
 2026-IN-state_house-100,state_house,IN,100,0,IN-H-100,IN House District 100,uncontested,1,Blake Johnson,,Blake Johnson,D,Blake Johnson,D,,1,0,,15115,0.0,0,
-2026-KS-state_house-1,state_house,KS,1,0,KS-H-1,KS House District 1,uncontested,1,,Dale Helwig,Dale Helwig,R,Dale Helwig,R,,0,0,,0,,0,
-2026-KS-state_house-2,state_house,KS,2,0,KS-H-2,KS House District 2,contested,2,Avery Rowland,Dan Muter,Dan Muter,R,Dan Muter,R,,0,0,,8036,1.22,8134,0.0
-2026-KS-state_house-3,state_house,KS,3,0,KS-H-3,KS House District 3,contested,2,Isaiah Harris,D J Perry,D J Perry,R,D J Perry,R,,0,0,,6776,2.155,6922,0.0
-2026-KS-state_house-4,state_house,KS,4,0,KS-H-4,KS House District 4,contested,2,,Rick James,Rick James,R,Rick James,R,,0,0,,7591,1.686,7591,1.686
-2026-KS-state_house-5,state_house,KS,5,0,KS-H-5,KS House District 5,contested,2,Henry Johns,Courtney Sappington,Courtney Sappington,R,Courtney Sappington,R,,0,0,,10117,1.305,10235,0.137
-2026-KS-state_house-6,state_house,KS,6,0,KS-H-6,KS House District 6,contested,2,Frank Henderson,Samantha M. Poetter Parshall,Samantha M. Poetter Parshall,R,Samantha M. Poetter Parshall,R,,0,0,,9453,1.164,9563,0.0
-2026-KS-state_house-7,state_house,KS,7,0,KS-H-7,KS House District 7,contested,2,Taylor Moreland,Thomas Douglas Allen,Thomas Douglas Allen,R,Thomas Douglas Allen,R,,0,0,,6772,1.122,6807,0.602
-2026-KS-state_house-8,state_house,KS,8,0,KS-H-8,KS House District 8,contested,2,Megan Phillips,Chris Croft,Megan Phillips,D,,,,0,0,,11391,1.22,11530,0.0
-2026-KS-state_house-9,state_house,KS,9,0,KS-H-9,KS House District 9,uncontested,1,,Fred Gardner,Fred Gardner,R,Fred Gardner,R,,0,0,,0,,0,
-2026-KS-state_house-10,state_house,KS,10,0,KS-H-10,KS House District 10,uncontested,1,Suzanne Wikle,,Suzanne Wikle,D,Suzanne Wikle,D,,0,0,,0,,0,
-2026-KS-state_house-11,state_house,KS,11,0,KS-H-11,KS House District 11,contested,2,William Kendall,Ron Bryce,Ron Bryce,R,Ron Bryce,R,,0,0,,6502,1.538,6502,1.538
-2026-KS-state_house-12,state_house,KS,12,0,KS-H-12,KS House District 12,contested,2,Pete Ferrell,Marci Laffen,Marci Laffen,R,Marci Laffen,R,,0,0,,8357,1.017,8380,0.74
-2026-KS-state_house-13,state_house,KS,13,0,KS-H-13,KS House District 13,contested,2,Mark Remmert,Duane Droge,Duane Droge,R,Duane Droge,R,,0,0,,8079,0.891,8120,0.382
-2026-KS-state_house-14,state_house,KS,14,0,KS-H-14,KS House District 14,contested,2,Sherry Giebler,Charlotte Esau,Sherry Giebler,D,Sherry Giebler,D,,0,0,,13349,1.423,13539,0.0
-2026-KS-state_house-15,state_house,KS,15,0,KS-H-15,KS House District 15,contested,2,Allison Hougland,Lauren N. Bohi,Allison Hougland,D,Allison Hougland,D,,0,0,,6625,2.038,6760,0.0
-2026-KS-state_house-16,state_house,KS,16,0,KS-H-16,KS House District 16,uncontested,1,Linda Featherston,,Linda Featherston,D,Linda Featherston,D,,0,0,,0,,0,
-2026-KS-state_house-17,state_house,KS,17,0,KS-H-17,KS House District 17,contested,2,Jo Ella Hoye,Jim Eschrich,Jo Ella Hoye,D,Jo Ella Hoye,D,,0,0,,12360,1.537,12550,0.0
-2026-KS-state_house-18,state_house,KS,18,0,KS-H-18,KS House District 18,contested,2,Cindy Neighbor,Robert Whitman,Cindy Neighbor,D,Cindy Neighbor,D,,0,0,,10916,1.127,11039,0.0
-2026-KS-state_house-19,state_house,KS,19,0,KS-H-19,KS House District 19,contested,2,Stephanie Sawyer Clayton,Mark Hermes,Stephanie Sawyer Clayton,D,Stephanie Sawyer Clayton,D,,0,0,,13985,1.194,14152,0.0
-2026-KS-state_house-20,state_house,KS,20,0,KS-H-20,KS House District 20,uncontested,1,Mari-Lynn Poskin,,Mari-Lynn Poskin,D,Mari-Lynn Poskin,D,,0,0,,0,,0,
-2026-KS-state_house-21,state_house,KS,21,0,KS-H-21,KS House District 21,uncontested,1,Jerry Stogsdill,,Jerry Stogsdill,D,Jerry Stogsdill,D,,0,0,,0,,0,
-2026-KS-state_house-22,state_house,KS,22,0,KS-H-22,KS House District 22,uncontested,1,Reed Krewson,,Reed Krewson,D,Reed Krewson,D,,0,0,,0,,0,
-2026-KS-state_house-23,state_house,KS,23,0,KS-H-23,KS House District 23,uncontested,1,Susan Ruiz,,Susan Ruiz,D,Susan Ruiz,D,,0,0,,0,,0,
-2026-KS-state_house-24,state_house,KS,24,0,KS-H-24,KS House District 24,contested,2,Jarrod Ousley,Scott Speicker,Jarrod Ousley,D,Jarrod Ousley,D,,0,0,,9701,2.0,9895,0.0
-2026-KS-state_house-25,state_house,KS,25,0,KS-H-25,KS House District 25,uncontested,1,Rui Xu,,Rui Xu,D,Rui Xu,D,,0,0,,0,,0,
-2026-KS-state_house-26,state_house,KS,26,0,KS-H-26,KS House District 26,contested,2,Laura Johnson,Chip VanHouden,Chip VanHouden,R,,,,0,0,,12758,1.583,12948,0.093
-2026-KS-state_house-27,state_house,KS,27,0,KS-H-27,KS House District 27,contested,2,Sara Kiewiet,Sean E. Tarwater,Sara Kiewiet,D,,,,0,0,,13709,1.466,13910,0.0
-2026-KS-state_house-28,state_house,KS,28,0,KS-H-28,KS House District 28,contested,2,Bryan Mouber,Alex. N Bergman,Bryan Mouber,D,Bryan Mouber,D,,0,0,,11288,1.453,11452,0.0
-2026-KS-state_house-29,state_house,KS,29,0,KS-H-29,KS House District 29,uncontested,1,Heather Meyer,,Heather Meyer,D,Heather Meyer,D,,0,0,,0,,0,
-2026-KS-state_house-30,state_house,KS,30,0,KS-H-30,KS House District 30,contested,2,Amelia Wiederaenders,Laura Williams,Amelia Wiederaenders,D,Amelia Wiederaenders,D,,0,0,,10440,1.667,10614,0.0
-2026-KS-state_house-31,state_house,KS,31,0,KS-H-31,KS House District 31,contested,2,Emily Hane,Dennis Grindel,Emily Hane,D,Emily Hane,D,,0,0,,5508,1.507,5591,0.0
-2026-KS-state_house-32,state_house,KS,32,0,KS-H-32,KS House District 32,uncontested,1,Pam Curtis,,Pam Curtis,D,Pam Curtis,D,,0,0,,0,,0,
-2026-KS-state_house-33,state_house,KS,33,0,KS-H-33,KS House District 33,contested,2,Emily Blanks,Carolyn Caiharr,Emily Blanks,D,Emily Blanks,D,,0,0,,7695,1.845,7837,0.0
-2026-KS-state_house-34,state_house,KS,34,0,KS-H-34,KS House District 34,contested,2,Valdenia C. Winn,CeCe Harlin,Valdenia C. Winn,D,Valdenia C. Winn,D,,0,0,,4340,2.742,4459,0.0
-2026-KS-state_house-35,state_house,KS,35,0,KS-H-35,KS House District 35,contested,2,Wanda Brownlee Paige,Alex Sanchez,Wanda Brownlee Paige,D,Wanda Brownlee Paige,D,,0,0,,5223,2.298,5343,0.0
-2026-KS-state_house-36,state_house,KS,36,0,KS-H-36,KS House District 36,contested,2,Lynn Melton,Brian Dickason,Lynn Melton,D,Lynn Melton,D,,0,0,,9319,1.095,9421,0.0
-2026-KS-state_house-37,state_house,KS,37,0,KS-H-37,KS House District 37,contested,2,Melissa M Oropeza,Connie Jo Henry,Melissa M Oropeza,D,Melissa M Oropeza,D,,0,0,,5991,1.986,6110,0.0
-2026-KS-state_house-38,state_house,KS,38,0,KS-H-38,KS House District 38,contested,2,Richard Paz,Timothy H. Johnson,Timothy H. Johnson,R,Timothy H. Johnson,R,,0,0,,11093,0.694,11170,0.0
-2026-KS-state_house-39,state_house,KS,39,0,KS-H-39,KS House District 39,contested,2,Zach Maier,Angela Stiens,Zach Maier,D,Zach Maier,D,,0,0,,11486,1.001,11601,0.0
-2026-KS-state_house-40,state_house,KS,40,0,KS-H-40,KS House District 40,contested,2,Mika Stilwell,David Buehler,David Buehler,R,,,,0,0,,7557,0.728,7612,0.0
-2026-KS-state_house-41,state_house,KS,41,0,KS-H-41,KS House District 41,contested,2,Jeff Pittman,Ann Reinhart,Jeff Pittman,D,Jeff Pittman,D,,0,0,,4740,1.266,4800,0.0
-2026-KS-state_house-42,state_house,KS,42,0,KS-H-42,KS House District 42,contested,2,Brandon Wendt,Lance W. Neelly,Lance W. Neelly,R,Lance W. Neelly,R,,0,0,,9467,1.595,9618,0.0
-2026-KS-state_house-43,state_house,KS,43,0,KS-H-43,KS House District 43,contested,2,Kristen Schultz,William (Bill) Sutton,Kristen Schultz,D,,,,0,0,,8579,1.609,8717,0.0
-2026-KS-state_house-44,state_house,KS,44,0,KS-H-44,KS House District 44,uncontested,1,Barbara W. Ballard,,Barbara W. Ballard,D,Barbara W. Ballard,D,,0,0,,0,,0,
-2026-KS-state_house-45,state_house,KS,45,0,KS-H-45,KS House District 45,uncontested,1,Mike Amyx,,Mike Amyx,D,Mike Amyx,D,,0,0,,0,,0,
-2026-KS-state_house-46,state_house,KS,46,0,KS-H-46,KS House District 46,uncontested,1,Brooklynne Mosley,,Brooklynne Mosley,D,Brooklynne Mosley,D,,0,0,,0,,0,
-2026-KS-state_house-47,state_house,KS,47,0,KS-H-47,KS House District 47,contested,2,Mary T. Williams,Paula Newell Ellis,Paula Newell Ellis,R,Paula Newell Ellis,R,,0,0,,10357,1.197,10468,0.124
-2026-KS-state_house-48,state_house,KS,48,0,KS-H-48,KS House District 48,uncontested,1,Dan Osman,,Dan Osman,D,Dan Osman,D,,0,0,,0,,0,
-2026-KS-state_house-49,state_house,KS,49,0,KS-H-49,KS House District 49,contested,2,Nikki McDonald,Tricia Sinclair,Nikki McDonald,D,Nikki McDonald,D,,0,0,,10706,1.485,10865,0.0
-2026-KS-state_house-50,state_house,KS,50,0,KS-H-50,KS House District 50,uncontested,1,,Kyle McNorton,Kyle McNorton,R,Kyle McNorton,R,,0,0,,0,,0,
-2026-KS-state_house-51,state_house,KS,51,0,KS-H-51,KS House District 51,uncontested,1,,Megan D. Steele,Megan D. Steele,R,Megan D. Steele,R,,0,0,,0,,0,
-2026-KS-state_house-52,state_house,KS,52,0,KS-H-52,KS House District 52,contested,2,Toni Scalia,Jesse Borjon,Jesse Borjon,R,Jesse Borjon,R,,0,0,,12207,0.655,12287,0.0
-2026-KS-state_house-53,state_house,KS,53,0,KS-H-53,KS House District 53,uncontested,1,Kirk Haskins,,Kirk Haskins,D,Kirk Haskins,D,,0,0,,0,,0,
-2026-KS-state_house-54,state_house,KS,54,0,KS-H-54,KS House District 54,contested,2,Chris Tanner,Ken Corbet,Ken Corbet,R,Ken Corbet,R,,0,0,,9901,0.596,9960,0.0
-2026-KS-state_house-55,state_house,KS,55,0,KS-H-55,KS House District 55,contested,2,Tobias Schlingensiepen,Lanell Griffith,Tobias Schlingensiepen,D,Tobias Schlingensiepen,D,,0,0,,7751,1.406,7860,0.0
-2026-KS-state_house-56,state_house,KS,56,0,KS-H-56,KS House District 56,contested,2,Virgil Weigel,Elvin Fajardo,Virgil Weigel,D,Virgil Weigel,D,,0,0,,9470,1.362,9599,0.0
-2026-KS-state_house-57,state_house,KS,57,0,KS-H-57,KS House District 57,uncontested,1,John Alcala,,John Alcala,D,John Alcala,D,,0,0,,0,,0,
-2026-KS-state_house-58,state_house,KS,58,0,KS-H-58,KS House District 58,contested,2,Alexis Simmons,Michael H Mathewson,Alexis Simmons,D,Alexis Simmons,D,,0,0,,6506,1.952,6633,0.0
-2026-KS-state_house-59,state_house,KS,59,0,KS-H-59,KS House District 59,contested,2,Michael Lewis,Rebecca Schmoe,Rebecca Schmoe,R,Rebecca Schmoe,R,,0,0,,8657,1.421,8657,1.421
-2026-KS-state_house-60,state_house,KS,60,0,KS-H-60,KS House District 60,contested,2,Maddison D. Glover,Mark Schreiber,Mark Schreiber,R,Mark Schreiber,R,,0,0,,7473,1.659,7597,0.0
-2026-KS-state_house-61,state_house,KS,61,0,KS-H-61,KS House District 61,uncontested,1,,Francis Awerkamp,Francis Awerkamp,R,Francis Awerkamp,R,,0,0,,0,,0,
-2026-KS-state_house-62,state_house,KS,62,0,KS-H-62,KS House District 62,contested,2,,Sean M. Willcott,Sean M. Willcott,R,Sean M. Willcott,R,,0,0,,9211,0.89,9237,0.606
-2026-KS-state_house-63,state_house,KS,63,0,KS-H-63,KS House District 63,contested,2,Adam Booth,Allen Reavis,Allen Reavis,R,Allen Reavis,R,,0,0,,7608,0.67,7616,0.565
-2026-KS-state_house-64,state_house,KS,64,0,KS-H-64,KS House District 64,uncontested,1,,Lewis (Bill) Bloom,Lewis (Bill) Bloom,R,Lewis (Bill) Bloom,R,,0,0,,0,,0,
-2026-KS-state_house-65,state_house,KS,65,0,KS-H-65,KS House District 65,uncontested,1,,Shawn Chauncey,Shawn Chauncey,R,Shawn Chauncey,R,,0,0,,0,,0,
-2026-KS-state_house-66,state_house,KS,66,0,KS-H-66,KS House District 66,contested,3,Sydney Carlin,Noah Perry,Sydney Carlin,D,Sydney Carlin,D,,0,0,,4512,2.881,4571,1.553
-2026-KS-state_house-67,state_house,KS,67,0,KS-H-67,KS House District 67,contested,2,Brenda Bandy,Stacy Kohlmeier,Brenda Bandy,D,Brenda Bandy,D,,0,0,,9403,1.925,9512,0.757
-2026-KS-state_house-68,state_house,KS,68,0,KS-H-68,KS House District 68,uncontested,1,,Nathan (Nate) Butler,Nathan (Nate) Butler,R,Nathan (Nate) Butler,R,,0,0,,0,,0,
-2026-KS-state_house-69,state_house,KS,69,0,KS-H-69,KS House District 69,contested,2,Miranda Bachman,Luci Larson,Luci Larson,R,Luci Larson,R,,0,0,,8068,1.376,8070,1.351
-2026-KS-state_house-70,state_house,KS,70,0,KS-H-70,KS House District 70,contested,2,Kylie Christine Kilmer,Greg H Wilson,Greg H Wilson,R,Greg H Wilson,R,,0,0,,9029,1.163,9056,0.861
-2026-KS-state_house-71,state_house,KS,71,0,KS-H-71,KS House District 71,contested,2,Jerry Lonergan,Steven K. Howe,Steven K. Howe,R,Steven K. Howe,R,,0,0,,9539,1.09,9543,1.048
-2026-KS-state_house-72,state_house,KS,72,0,KS-H-72,KS House District 72,contested,2,Matthew L Smith,Avery Anderson,Avery Anderson,R,Avery Anderson,R,,0,0,,8914,1.402,9039,0.0
-2026-KS-state_house-73,state_house,KS,73,0,KS-H-73,KS House District 73,contested,2,Bobby Joe Robertson Jr,Lori Shultz,Lori Shultz,R,Lori Shultz,R,,0,0,,8880,2.387,8880,2.387
-2026-KS-state_house-74,state_house,KS,74,0,KS-H-74,KS House District 74,contested,2,Michele L. Ediger,Mike King,Mike King,R,Mike King,R,,0,0,,9392,1.193,9483,0.221
-2026-KS-state_house-75,state_house,KS,75,0,KS-H-75,KS House District 75,contested,2,Randy Quinn,Tyler Coats,Tyler Coats,R,Tyler Coats,R,,0,0,,8414,1.165,8522,-0.117
-2026-KS-state_house-76,state_house,KS,76,0,KS-H-76,KS House District 76,contested,2,David A. Claridge,Russel Stukey,Russel Stukey,R,Russel Stukey,R,,0,0,,9058,0.927,9142,0.0
-2026-KS-state_house-77,state_house,KS,77,0,KS-H-77,KS House District 77,contested,2,Troy Nicks,Kristey S. Williams,Kristey S. Williams,R,Kristey S. Williams,R,,0,0,,9124,0.778,9195,0.0
-2026-KS-state_house-78,state_house,KS,78,0,KS-H-78,KS House District 78,contested,2,Tim Lundberg,Robyn R. Essex,Tim Lundberg,D,Tim Lundberg,D,,0,0,,10758,1.004,10866,0.0
-2026-KS-state_house-79,state_house,KS,79,0,KS-H-79,KS House District 79,contested,2,Siobhan McIntyre,Webster T Roth,Webster T Roth,R,Webster T Roth,R,,0,0,,8152,0.785,8216,0.0
-2026-KS-state_house-80,state_house,KS,80,0,KS-H-80,KS House District 80,contested,2,,Bill Rhiley,Bill Rhiley,R,Bill Rhiley,R,,0,0,,6607,1.271,6691,0.0
-2026-KS-state_house-81,state_house,KS,81,0,KS-H-81,KS House District 81,contested,2,Kayden Bennett,Blake Carpenter,Blake Carpenter,R,Blake Carpenter,R,,0,0,,6574,1.491,6672,0.0
-2026-KS-state_house-82,state_house,KS,82,0,KS-H-82,KS House District 82,contested,3,Kyle Beauchamp,Leah Howell,Leah Howell,R,Leah Howell,R,,0,0,,9122,1.162,9228,0.0
-2026-KS-state_house-83,state_house,KS,83,0,KS-H-83,KS House District 83,contested,2,Brandon J. Whipple,Zachary Werhan,Brandon J. Whipple,D,Brandon J. Whipple,D,,0,0,,6416,1.948,6541,0.0
-2026-KS-state_house-84,state_house,KS,84,0,KS-H-84,KS House District 84,uncontested,1,Bonita Gooch,,Bonita Gooch,D,Bonita Gooch,D,,0,0,,0,,0,
-2026-KS-state_house-85,state_house,KS,85,0,KS-H-85,KS House District 85,contested,2,Mackenzi Truelove,Steven Brunk,Mackenzi Truelove,D,Mackenzi Truelove,D,,0,0,,10749,1.628,10924,0.0
-2026-KS-state_house-86,state_house,KS,86,0,KS-H-86,KS House District 86,contested,2,Abi Boatman,Kevin Thompson,Abi Boatman,D,Abi Boatman,D,,0,0,,5498,2.401,5630,0.0
-2026-KS-state_house-87,state_house,KS,87,0,KS-H-87,KS House District 87,uncontested,1,,Susan O Estes,Susan O Estes,R,Susan O Estes,R,,0,0,,0,,0,
-2026-KS-state_house-88,state_house,KS,88,0,KS-H-88,KS House District 88,contested,2,Candace Landers,Sandy Pickert,Candace Landers,D,Candace Landers,D,,0,0,,7874,2.362,8060,0.0
-2026-KS-state_house-89,state_house,KS,89,0,KS-H-89,KS House District 89,uncontested,1,Carol Brewer,,Carol Brewer,D,Carol Brewer,D,,0,0,,0,,0,
-2026-KS-state_house-90,state_house,KS,90,0,KS-H-90,KS House District 90,contested,2,Amy Warhurst,Steve Huebert,Steve Huebert,R,Steve Huebert,R,,0,0,,10602,1.537,10765,0.0
-2026-KS-state_house-91,state_house,KS,91,0,KS-H-91,KS House District 91,contested,2,Velma Davis,Emil M. Bergquist,Emil M. Bergquist,R,Emil M. Bergquist,R,,0,0,,11140,1.293,11284,0.0
-2026-KS-state_house-92,state_house,KS,92,0,KS-H-92,KS House District 92,contested,2,John Carmichael,Vail Fruechting,John Carmichael,D,John Carmichael,D,,0,0,,8278,1.764,8424,0.0
-2026-KS-state_house-93,state_house,KS,93,0,KS-H-93,KS House District 93,contested,2,Eli Rueda-Vega,Brian Bergkamp,Brian Bergkamp,R,Brian Bergkamp,R,,0,0,,9127,1.26,9242,0.0
-2026-KS-state_house-94,state_house,KS,94,0,KS-H-94,KS House District 94,uncontested,1,,Leo Delperdang,Leo Delperdang,R,Leo Delperdang,R,,0,0,,0,,0,
-2026-KS-state_house-95,state_house,KS,95,0,KS-H-95,KS House District 95,uncontested,1,Tom Sawyer,,Tom Sawyer,D,Tom Sawyer,D,,0,0,,0,,0,
-2026-KS-state_house-96,state_house,KS,96,0,KS-H-96,KS House District 96,contested,3,Jessica Maldonado,Tom Kessler,Jessica Maldonado,D,Jessica Maldonado,D,,0,0,,4790,2.38,4904,0.0
-2026-KS-state_house-97,state_house,KS,97,0,KS-H-97,KS House District 97,contested,2,Rhashanna Grant,Nick Hoheisel,Nick Hoheisel,R,Nick Hoheisel,R,,0,0,,7370,1.493,7480,0.0
-2026-KS-state_house-98,state_house,KS,98,0,KS-H-98,KS House District 98,contested,2,Erika L. Lewis,Cyndi Howerton,Cyndi Howerton,R,Cyndi Howerton,R,,0,0,,5735,1.639,5829,0.0
-2026-KS-state_house-99,state_house,KS,99,0,KS-H-99,KS House District 99,contested,2,Mark B Barlow,Susan Humphries,Susan Humphries,R,Susan Humphries,R,,0,0,,10927,0.879,11023,0.0
-2026-KS-state_house-100,state_house,KS,100,0,KS-H-100,KS House District 100,contested,2,Amanda Mogoi,Al Jirak,Al Jirak,R,Al Jirak,R,,0,0,,10497,0.81,10582,0.0
-2026-KS-state_house-101,state_house,KS,101,0,KS-H-101,KS House District 101,contested,2,Mary Ann Harmon,Kevin D. O'Brien,Kevin D. O'Brien,R,Kevin D. O'Brien,R,,0,0,,10543,1.053,10654,0.0
-2026-KS-state_house-102,state_house,KS,102,0,KS-H-102,KS House District 102,contested,2,Jason Probst,Kyler Sweely,Jason Probst,D,Jason Probst,D,,0,0,,5737,2.144,5860,0.0
-2026-KS-state_house-103,state_house,KS,103,0,KS-H-103,KS House District 103,contested,2,Angela Martinez,Jordan Chessher,Angela Martinez,D,Angela Martinez,D,,0,0,,3742,2.672,3842,0.0
-2026-KS-state_house-104,state_house,KS,104,0,KS-H-104,KS House District 104,contested,2,Lynnette Krieger-Zook,Randy Parks,Randy Parks,R,Randy Parks,R,,0,0,,10325,1.191,10426,0.211
-2026-KS-state_house-105,state_house,KS,105,0,KS-H-105,KS House District 105,contested,2,John Burke,Jill Ann Ward,John Burke,D,,,,0,0,,7539,1.486,7651,0.0
-2026-KS-state_house-106,state_house,KS,106,0,KS-H-106,KS House District 106,uncontested,1,,Lisa M. Moser,Lisa M. Moser,R,Lisa M. Moser,R,,0,0,,0,,0,
-2026-KS-state_house-107,state_house,KS,107,0,KS-H-107,KS House District 107,contested,2,Cheri Koochel,Dawn Wolf,Dawn Wolf,R,Dawn Wolf,R,,0,0,,8884,1.182,8932,0.638
-2026-KS-state_house-108,state_house,KS,108,0,KS-H-108,KS House District 108,uncontested,1,Brandon Woodard,,Brandon Woodard,D,Brandon Woodard,D,,0,0,,0,,0,
-2026-KS-state_house-109,state_house,KS,109,0,KS-H-109,KS House District 109,uncontested,1,,Troy L. Waymaster,Troy L. Waymaster,R,Troy L. Waymaster,R,,0,0,,0,,0,
-2026-KS-state_house-110,state_house,KS,110,0,KS-H-110,KS House District 110,contested,2,Mark Schaukowitch,Ken Rahjes,Ken Rahjes,R,Ken Rahjes,R,,0,0,,8537,1.066,8572,0.653
-2026-KS-state_house-111,state_house,KS,111,0,KS-H-111,KS House District 111,contested,2,Melanie McMillan,Barb Wasinger,Barb Wasinger,R,Barb Wasinger,R,,0,0,,8425,1.436,8542,0.047
-2026-KS-state_house-112,state_house,KS,112,0,KS-H-112,KS House District 112,contested,2,Rhys Froetschner,Sherri Brantley,Sherri Brantley,R,Sherri Brantley,R,,0,0,,7249,0.773,7305,0.0
-2026-KS-state_house-113,state_house,KS,113,0,KS-H-113,KS House District 113,contested,2,Jo Ann Roth,Brett Fairchild,Brett Fairchild,R,Brett Fairchild,R,,0,0,,8684,0.668,8716,0.298
-2026-KS-state_house-114,state_house,KS,114,0,KS-H-114,KS House District 114,contested,2,Alan Albers,Kevin D. Schwertfeger,Kevin D. Schwertfeger,R,Kevin D. Schwertfeger,R,,0,0,,9207,0.956,9295,0.0
-2026-KS-state_house-115,state_house,KS,115,0,KS-H-115,KS House District 115,uncontested,1,,Gary L. White,Gary L. White,R,Gary L. White,R,,0,0,,0,,0,
-2026-KS-state_house-116,state_house,KS,116,0,KS-H-116,KS House District 116,contested,2,Nathan Bales,Kyle D. Hoffman,Kyle D. Hoffman,R,Kyle D. Hoffman,R,,0,0,,8621,0.708,8646,0.416
-2026-KS-state_house-117,state_house,KS,117,0,KS-H-117,KS House District 117,contested,2,Brandon Holland,Adam Turk,Brandon Holland,D,,,,0,0,,13080,1.009,13212,0.0
-2026-KS-state_house-118,state_house,KS,118,0,KS-H-118,KS House District 118,uncontested,1,,Jim Minnix,Jim Minnix,R,Jim Minnix,R,,0,0,,0,,0,
-2026-KS-state_house-119,state_house,KS,119,0,KS-H-119,KS House District 119,uncontested,1,,Jason W. Goetz,Jason W. Goetz,R,Jason W. Goetz,R,,0,0,,0,,0,
-2026-KS-state_house-120,state_house,KS,120,0,KS-H-120,KS House District 120,uncontested,1,,Adam Smith,Adam Smith,R,Adam Smith,R,,0,0,,0,,0,
-2026-KS-state_house-121,state_house,KS,121,0,KS-H-121,KS House District 121,contested,2,Kelsey Stock,Thomas Palenske,Kelsey Stock,D,Kelsey Stock,D,,0,0,,10879,1.416,11033,0.0
-2026-KS-state_house-122,state_house,KS,122,0,KS-H-122,KS House District 122,uncontested,1,,Lon E. Pishny,Lon E. Pishny,R,Lon E. Pishny,R,,0,0,,0,,0,
-2026-KS-state_house-123,state_house,KS,123,0,KS-H-123,KS House District 123,contested,2,Becca Burnfin,Bob Lewis,Becca Burnfin,D,,,,0,0,,5751,2.713,5907,0.0
-2026-KS-state_house-124,state_house,KS,124,0,KS-H-124,KS House District 124,uncontested,1,,Marty Long,Marty Long,R,Marty Long,R,,0,0,,0,,0,
-2026-KS-state_house-125,state_house,KS,125,0,KS-H-125,KS House District 125,uncontested,1,,Shannon G Francis,Shannon G Francis,R,Shannon G Francis,R,,0,0,,0,,0,
+2026-KS-state_house-1,state_house,KS,1,0,KS-H-1,KS House District 1,uncontested,1,,Dale Helwig,Dale Helwig,R,Dale Helwig,R,,2,63,1.0,0,,0,
+2026-KS-state_house-2,state_house,KS,2,0,KS-H-2,KS House District 2,contested,2,Avery Rowland,Dan Muter,Dan Muter,R,Dan Muter,R,,2,71,1.0,8036,1.22,8134,0.0
+2026-KS-state_house-3,state_house,KS,3,0,KS-H-3,KS House District 3,contested,2,Isaiah Harris,D J Perry,D J Perry,R,D J Perry,R,,1,25,1.0,6776,2.155,6922,0.0
+2026-KS-state_house-4,state_house,KS,4,0,KS-H-4,KS House District 4,contested,2,,Rick James,Rick James,R,Rick James,R,,2,48,1.0,7591,1.686,7591,1.686
+2026-KS-state_house-5,state_house,KS,5,0,KS-H-5,KS House District 5,contested,2,Henry Johns,Courtney Sappington,Courtney Sappington,R,Courtney Sappington,R,,4,619,0.9937,10117,1.305,10235,0.137
+2026-KS-state_house-6,state_house,KS,6,0,KS-H-6,KS House District 6,contested,2,Frank Henderson,Samantha M. Poetter Parshall,Samantha M. Poetter Parshall,R,Samantha M. Poetter Parshall,R,,1,64,1.0,9453,1.164,9563,0.0
+2026-KS-state_house-7,state_house,KS,7,0,KS-H-7,KS House District 7,contested,2,Taylor Moreland,Thomas Douglas Allen,Thomas Douglas Allen,R,Thomas Douglas Allen,R,,2,46,1.0,6772,1.122,6807,0.602
+2026-KS-state_house-8,state_house,KS,8,0,KS-H-8,KS House District 8,contested,2,Megan Phillips,Chris Croft,Megan Phillips,D,,,,1,591,1.0,11391,1.22,11530,0.0
+2026-KS-state_house-9,state_house,KS,9,0,KS-H-9,KS House District 9,uncontested,1,,Fred Gardner,Fred Gardner,R,Fred Gardner,R,,4,65,1.0,0,,0,
+2026-KS-state_house-10,state_house,KS,10,0,KS-H-10,KS House District 10,uncontested,1,Suzanne Wikle,,Suzanne Wikle,D,Suzanne Wikle,D,,1,21,1.0,0,,0,
+2026-KS-state_house-11,state_house,KS,11,0,KS-H-11,KS House District 11,contested,2,William Kendall,Ron Bryce,Ron Bryce,R,Ron Bryce,R,,1,57,1.0,6502,1.538,6502,1.538
+2026-KS-state_house-12,state_house,KS,12,0,KS-H-12,KS House District 12,contested,2,Pete Ferrell,Marci Laffen,Marci Laffen,R,Marci Laffen,R,,5,90,1.0,8357,1.017,8380,0.74
+2026-KS-state_house-13,state_house,KS,13,0,KS-H-13,KS House District 13,contested,2,Mark Remmert,Duane Droge,Duane Droge,R,Duane Droge,R,,5,79,1.0,8079,0.891,8120,0.382
+2026-KS-state_house-14,state_house,KS,14,0,KS-H-14,KS House District 14,contested,2,Sherry Giebler,Charlotte Esau,Sherry Giebler,D,Sherry Giebler,D,,1,591,0.9985,13349,1.423,13539,0.0
+2026-KS-state_house-15,state_house,KS,15,0,KS-H-15,KS House District 15,contested,2,Allison Hougland,Lauren N. Bohi,Allison Hougland,D,Allison Hougland,D,,1,591,0.9956,6625,2.038,6760,0.0
+2026-KS-state_house-16,state_house,KS,16,0,KS-H-16,KS House District 16,uncontested,1,Linda Featherston,,Linda Featherston,D,Linda Featherston,D,,1,591,1.0,0,,0,
+2026-KS-state_house-17,state_house,KS,17,0,KS-H-17,KS House District 17,contested,2,Jo Ella Hoye,Jim Eschrich,Jo Ella Hoye,D,Jo Ella Hoye,D,,1,591,1.0,12360,1.537,12550,0.0
+2026-KS-state_house-18,state_house,KS,18,0,KS-H-18,KS House District 18,contested,2,Cindy Neighbor,Robert Whitman,Cindy Neighbor,D,Cindy Neighbor,D,,1,591,1.0,10916,1.127,11039,0.0
+2026-KS-state_house-19,state_house,KS,19,0,KS-H-19,KS House District 19,contested,2,Stephanie Sawyer Clayton,Mark Hermes,Stephanie Sawyer Clayton,D,Stephanie Sawyer Clayton,D,,1,591,1.0,13985,1.194,14152,0.0
+2026-KS-state_house-20,state_house,KS,20,0,KS-H-20,KS House District 20,uncontested,1,Mari-Lynn Poskin,,Mari-Lynn Poskin,D,Mari-Lynn Poskin,D,,1,591,1.0,0,,0,
+2026-KS-state_house-21,state_house,KS,21,0,KS-H-21,KS House District 21,uncontested,1,Jerry Stogsdill,,Jerry Stogsdill,D,Jerry Stogsdill,D,,1,591,1.0,0,,0,
+2026-KS-state_house-22,state_house,KS,22,0,KS-H-22,KS House District 22,uncontested,1,Reed Krewson,,Reed Krewson,D,Reed Krewson,D,,1,591,1.0,0,,0,
+2026-KS-state_house-23,state_house,KS,23,0,KS-H-23,KS House District 23,uncontested,1,Susan Ruiz,,Susan Ruiz,D,Susan Ruiz,D,,1,591,1.0,0,,0,
+2026-KS-state_house-24,state_house,KS,24,0,KS-H-24,KS House District 24,contested,2,Jarrod Ousley,Scott Speicker,Jarrod Ousley,D,Jarrod Ousley,D,,1,591,0.9999,9701,2.0,9895,0.0
+2026-KS-state_house-25,state_house,KS,25,0,KS-H-25,KS House District 25,uncontested,1,Rui Xu,,Rui Xu,D,Rui Xu,D,,1,591,1.0,0,,0,
+2026-KS-state_house-26,state_house,KS,26,0,KS-H-26,KS House District 26,contested,2,Laura Johnson,Chip VanHouden,Chip VanHouden,R,,,,2,593,0.9891,12758,1.583,12948,0.093
+2026-KS-state_house-27,state_house,KS,27,0,KS-H-27,KS House District 27,contested,2,Sara Kiewiet,Sean E. Tarwater,Sara Kiewiet,D,,,,1,591,0.9988,13709,1.466,13910,0.0
+2026-KS-state_house-28,state_house,KS,28,0,KS-H-28,KS House District 28,contested,2,Bryan Mouber,Alex. N Bergman,Bryan Mouber,D,Bryan Mouber,D,,1,591,0.9984,11288,1.453,11452,0.0
+2026-KS-state_house-29,state_house,KS,29,0,KS-H-29,KS House District 29,uncontested,1,Heather Meyer,,Heather Meyer,D,Heather Meyer,D,,1,591,1.0,0,,0,
+2026-KS-state_house-30,state_house,KS,30,0,KS-H-30,KS House District 30,contested,2,Amelia Wiederaenders,Laura Williams,Amelia Wiederaenders,D,Amelia Wiederaenders,D,,1,591,0.9998,10440,1.667,10614,0.0
+2026-KS-state_house-31,state_house,KS,31,0,KS-H-31,KS House District 31,contested,2,Emily Hane,Dennis Grindel,Emily Hane,D,Emily Hane,D,,1,148,1.0,5508,1.507,5591,0.0
+2026-KS-state_house-32,state_house,KS,32,0,KS-H-32,KS House District 32,uncontested,1,Pam Curtis,,Pam Curtis,D,Pam Curtis,D,,1,148,1.0,0,,0,
+2026-KS-state_house-33,state_house,KS,33,0,KS-H-33,KS House District 33,contested,2,Emily Blanks,Carolyn Caiharr,Emily Blanks,D,Emily Blanks,D,,1,148,1.0,7695,1.845,7837,0.0
+2026-KS-state_house-34,state_house,KS,34,0,KS-H-34,KS House District 34,contested,2,Valdenia C. Winn,CeCe Harlin,Valdenia C. Winn,D,Valdenia C. Winn,D,,1,148,1.0,4340,2.742,4459,0.0
+2026-KS-state_house-35,state_house,KS,35,0,KS-H-35,KS House District 35,contested,2,Wanda Brownlee Paige,Alex Sanchez,Wanda Brownlee Paige,D,Wanda Brownlee Paige,D,,1,148,1.0,5223,2.298,5343,0.0
+2026-KS-state_house-36,state_house,KS,36,0,KS-H-36,KS House District 36,contested,2,Lynn Melton,Brian Dickason,Lynn Melton,D,Lynn Melton,D,,1,148,1.0001,9319,1.095,9421,0.0
+2026-KS-state_house-37,state_house,KS,37,0,KS-H-37,KS House District 37,contested,2,Melissa M Oropeza,Connie Jo Henry,Melissa M Oropeza,D,Melissa M Oropeza,D,,1,148,1.0,5991,1.986,6110,0.0
+2026-KS-state_house-38,state_house,KS,38,0,KS-H-38,KS House District 38,contested,2,Richard Paz,Timothy H. Johnson,Timothy H. Johnson,R,Timothy H. Johnson,R,,2,171,1.0,11093,0.694,11170,0.0
+2026-KS-state_house-39,state_house,KS,39,0,KS-H-39,KS House District 39,contested,2,Zach Maier,Angela Stiens,Zach Maier,D,Zach Maier,D,,1,591,0.9997,11486,1.001,11601,0.0
+2026-KS-state_house-40,state_house,KS,40,0,KS-H-40,KS House District 40,contested,2,Mika Stilwell,David Buehler,David Buehler,R,,,,1,13,1.0,7557,0.728,7612,0.0
+2026-KS-state_house-41,state_house,KS,41,0,KS-H-41,KS House District 41,contested,2,Jeff Pittman,Ann Reinhart,Jeff Pittman,D,Jeff Pittman,D,,1,16,1.0,4740,1.266,4800,0.0
+2026-KS-state_house-42,state_house,KS,42,0,KS-H-42,KS House District 42,contested,2,Brandon Wendt,Lance W. Neelly,Lance W. Neelly,R,Lance W. Neelly,R,,3,41,1.0,9467,1.595,9618,0.0
+2026-KS-state_house-43,state_house,KS,43,0,KS-H-43,KS House District 43,contested,2,Kristen Schultz,William (Bill) Sutton,Kristen Schultz,D,,,,2,593,0.9925,8579,1.609,8717,0.0
+2026-KS-state_house-44,state_house,KS,44,0,KS-H-44,KS House District 44,uncontested,1,Barbara W. Ballard,,Barbara W. Ballard,D,Barbara W. Ballard,D,,1,17,1.0,0,,0,
+2026-KS-state_house-45,state_house,KS,45,0,KS-H-45,KS House District 45,uncontested,1,Mike Amyx,,Mike Amyx,D,Mike Amyx,D,,1,29,1.0,0,,0,
+2026-KS-state_house-46,state_house,KS,46,0,KS-H-46,KS House District 46,uncontested,1,Brooklynne Mosley,,Brooklynne Mosley,D,Brooklynne Mosley,D,,1,18,1.0,0,,0,
+2026-KS-state_house-47,state_house,KS,47,0,KS-H-47,KS House District 47,contested,2,Mary T. Williams,Paula Newell Ellis,Paula Newell Ellis,R,Paula Newell Ellis,R,,3,30,1.0,10357,1.197,10468,0.124
+2026-KS-state_house-48,state_house,KS,48,0,KS-H-48,KS House District 48,uncontested,1,Dan Osman,,Dan Osman,D,Dan Osman,D,,1,591,1.0,0,,0,
+2026-KS-state_house-49,state_house,KS,49,0,KS-H-49,KS House District 49,contested,2,Nikki McDonald,Tricia Sinclair,Nikki McDonald,D,Nikki McDonald,D,,1,591,0.9998,10706,1.485,10865,0.0
+2026-KS-state_house-50,state_house,KS,50,0,KS-H-50,KS House District 50,uncontested,1,,Kyle McNorton,Kyle McNorton,R,Kyle McNorton,R,,1,247,0.999,0,,0,
+2026-KS-state_house-51,state_house,KS,51,0,KS-H-51,KS House District 51,uncontested,1,,Megan D. Steele,Megan D. Steele,R,Megan D. Steele,R,,3,25,1.0,0,,0,
+2026-KS-state_house-52,state_house,KS,52,0,KS-H-52,KS House District 52,contested,2,Toni Scalia,Jesse Borjon,Jesse Borjon,R,Jesse Borjon,R,,1,247,0.9987,12207,0.655,12287,0.0
+2026-KS-state_house-53,state_house,KS,53,0,KS-H-53,KS House District 53,uncontested,1,Kirk Haskins,,Kirk Haskins,D,Kirk Haskins,D,,1,247,0.9997,0,,0,
+2026-KS-state_house-54,state_house,KS,54,0,KS-H-54,KS House District 54,contested,2,Chris Tanner,Ken Corbet,Ken Corbet,R,Ken Corbet,R,,2,258,1.0,9901,0.596,9960,0.0
+2026-KS-state_house-55,state_house,KS,55,0,KS-H-55,KS House District 55,contested,2,Tobias Schlingensiepen,Lanell Griffith,Tobias Schlingensiepen,D,Tobias Schlingensiepen,D,,1,247,1.0,7751,1.406,7860,0.0
+2026-KS-state_house-56,state_house,KS,56,0,KS-H-56,KS House District 56,contested,2,Virgil Weigel,Elvin Fajardo,Virgil Weigel,D,Virgil Weigel,D,,1,247,1.0,9470,1.362,9599,0.0
+2026-KS-state_house-57,state_house,KS,57,0,KS-H-57,KS House District 57,uncontested,1,John Alcala,,John Alcala,D,John Alcala,D,,1,247,1.0,0,,0,
+2026-KS-state_house-58,state_house,KS,58,0,KS-H-58,KS House District 58,contested,2,Alexis Simmons,Michael H Mathewson,Alexis Simmons,D,Alexis Simmons,D,,1,247,1.0,6506,1.952,6633,0.0
+2026-KS-state_house-59,state_house,KS,59,0,KS-H-59,KS House District 59,contested,2,Michael Lewis,Rebecca Schmoe,Rebecca Schmoe,R,Rebecca Schmoe,R,,1,26,1.0,8657,1.421,8657,1.421
+2026-KS-state_house-60,state_house,KS,60,0,KS-H-60,KS House District 60,contested,2,Maddison D. Glover,Mark Schreiber,Mark Schreiber,R,Mark Schreiber,R,,1,26,1.0,7473,1.659,7597,0.0
+2026-KS-state_house-61,state_house,KS,61,0,KS-H-61,KS House District 61,uncontested,1,,Francis Awerkamp,Francis Awerkamp,R,Francis Awerkamp,R,,3,44,1.0,0,,0,
+2026-KS-state_house-62,state_house,KS,62,0,KS-H-62,KS House District 62,contested,2,,Sean M. Willcott,Sean M. Willcott,R,Sean M. Willcott,R,,3,71,1.0,9211,0.89,9237,0.606
+2026-KS-state_house-63,state_house,KS,63,0,KS-H-63,KS House District 63,contested,2,Adam Booth,Allen Reavis,Allen Reavis,R,Allen Reavis,R,,2,40,1.0,7608,0.67,7616,0.565
+2026-KS-state_house-64,state_house,KS,64,0,KS-H-64,KS House District 64,uncontested,1,,Lewis (Bill) Bloom,Lewis (Bill) Bloom,R,Lewis (Bill) Bloom,R,,4,72,1.0,0,,0,
+2026-KS-state_house-65,state_house,KS,65,0,KS-H-65,KS House District 65,uncontested,1,,Shawn Chauncey,Shawn Chauncey,R,Shawn Chauncey,R,,1,37,1.0,0,,0,
+2026-KS-state_house-66,state_house,KS,66,0,KS-H-66,KS House District 66,contested,3,Sydney Carlin,Noah Perry,Sydney Carlin,D,Sydney Carlin,D,,1,15,1.0,4512,2.881,4571,1.553
+2026-KS-state_house-67,state_house,KS,67,0,KS-H-67,KS House District 67,contested,2,Brenda Bandy,Stacy Kohlmeier,Brenda Bandy,D,Brenda Bandy,D,,1,36,1.0,9403,1.925,9512,0.757
+2026-KS-state_house-68,state_house,KS,68,0,KS-H-68,KS House District 68,uncontested,1,,Nathan (Nate) Butler,Nathan (Nate) Butler,R,Nathan (Nate) Butler,R,,3,56,1.0,0,,0,
+2026-KS-state_house-69,state_house,KS,69,0,KS-H-69,KS House District 69,contested,2,Miranda Bachman,Luci Larson,Luci Larson,R,Luci Larson,R,,1,30,1.0,8068,1.376,8070,1.351
+2026-KS-state_house-70,state_house,KS,70,0,KS-H-70,KS House District 70,contested,2,Kylie Christine Kilmer,Greg H Wilson,Greg H Wilson,R,Greg H Wilson,R,,3,57,1.0,9029,1.163,9056,0.861
+2026-KS-state_house-71,state_house,KS,71,0,KS-H-71,KS House District 71,contested,2,Jerry Lonergan,Steven K. Howe,Steven K. Howe,R,Steven K. Howe,R,,1,32,1.0,9539,1.09,9543,1.048
+2026-KS-state_house-72,state_house,KS,72,0,KS-H-72,KS House District 72,contested,2,Matthew L Smith,Avery Anderson,Avery Anderson,R,Avery Anderson,R,,3,590,1.0,8914,1.402,9039,0.0
+2026-KS-state_house-73,state_house,KS,73,0,KS-H-73,KS House District 73,contested,2,Bobby Joe Robertson Jr,Lori Shultz,Lori Shultz,R,Lori Shultz,R,,1,28,1.0,8880,2.387,8880,2.387
+2026-KS-state_house-74,state_house,KS,74,0,KS-H-74,KS House District 74,contested,2,Michele L. Ediger,Mike King,Mike King,R,Mike King,R,,3,46,1.0,9392,1.193,9483,0.221
+2026-KS-state_house-75,state_house,KS,75,0,KS-H-75,KS House District 75,contested,2,Randy Quinn,Tyler Coats,Tyler Coats,R,Tyler Coats,R,,1,22,1.0,8414,1.165,8522,-0.117
+2026-KS-state_house-76,state_house,KS,76,0,KS-H-76,KS House District 76,contested,2,David A. Claridge,Russel Stukey,Russel Stukey,R,Russel Stukey,R,,3,56,1.0,9058,0.927,9142,0.0
+2026-KS-state_house-77,state_house,KS,77,0,KS-H-77,KS House District 77,contested,2,Troy Nicks,Kristey S. Williams,Kristey S. Williams,R,Kristey S. Williams,R,,1,36,1.0,9124,0.778,9195,0.0
+2026-KS-state_house-78,state_house,KS,78,0,KS-H-78,KS House District 78,contested,2,Tim Lundberg,Robyn R. Essex,Tim Lundberg,D,Tim Lundberg,D,,1,591,0.9997,10758,1.004,10866,0.0
+2026-KS-state_house-79,state_house,KS,79,0,KS-H-79,KS House District 79,contested,2,Siobhan McIntyre,Webster T Roth,Webster T Roth,R,Webster T Roth,R,,2,41,1.0,8152,0.785,8216,0.0
+2026-KS-state_house-80,state_house,KS,80,0,KS-H-80,KS House District 80,contested,2,,Bill Rhiley,Bill Rhiley,R,Bill Rhiley,R,,2,35,1.0,6607,1.271,6691,0.0
+2026-KS-state_house-81,state_house,KS,81,0,KS-H-81,KS House District 81,contested,2,Kayden Bennett,Blake Carpenter,Blake Carpenter,R,Blake Carpenter,R,,1,558,1.0,6574,1.491,6672,0.0
+2026-KS-state_house-82,state_house,KS,82,0,KS-H-82,KS House District 82,contested,3,Kyle Beauchamp,Leah Howell,Leah Howell,R,Leah Howell,R,,2,565,1.0,9122,1.162,9228,0.0
+2026-KS-state_house-83,state_house,KS,83,0,KS-H-83,KS House District 83,contested,2,Brandon J. Whipple,Zachary Werhan,Brandon J. Whipple,D,Brandon J. Whipple,D,,1,558,1.0,6416,1.948,6541,0.0
+2026-KS-state_house-84,state_house,KS,84,0,KS-H-84,KS House District 84,uncontested,1,Bonita Gooch,,Bonita Gooch,D,Bonita Gooch,D,,1,558,1.0,0,,0,
+2026-KS-state_house-85,state_house,KS,85,0,KS-H-85,KS House District 85,contested,2,Mackenzi Truelove,Steven Brunk,Mackenzi Truelove,D,Mackenzi Truelove,D,,2,559,1.0,10749,1.628,10924,0.0
+2026-KS-state_house-86,state_house,KS,86,0,KS-H-86,KS House District 86,contested,2,Abi Boatman,Kevin Thompson,Abi Boatman,D,Abi Boatman,D,,1,558,1.0,5498,2.401,5630,0.0
+2026-KS-state_house-87,state_house,KS,87,0,KS-H-87,KS House District 87,uncontested,1,,Susan O Estes,Susan O Estes,R,Susan O Estes,R,,1,558,1.0,0,,0,
+2026-KS-state_house-88,state_house,KS,88,0,KS-H-88,KS House District 88,contested,2,Candace Landers,Sandy Pickert,Candace Landers,D,Candace Landers,D,,2,564,1.0,7874,2.362,8060,0.0
+2026-KS-state_house-89,state_house,KS,89,0,KS-H-89,KS House District 89,uncontested,1,Carol Brewer,,Carol Brewer,D,Carol Brewer,D,,1,558,1.0,0,,0,
+2026-KS-state_house-90,state_house,KS,90,0,KS-H-90,KS House District 90,contested,2,Amy Warhurst,Steve Huebert,Steve Huebert,R,Steve Huebert,R,,1,558,1.0,10602,1.537,10765,0.0
+2026-KS-state_house-91,state_house,KS,91,0,KS-H-91,KS House District 91,contested,2,Velma Davis,Emil M. Bergquist,Emil M. Bergquist,R,Emil M. Bergquist,R,,1,558,1.0,11140,1.293,11284,0.0
+2026-KS-state_house-92,state_house,KS,92,0,KS-H-92,KS House District 92,contested,2,John Carmichael,Vail Fruechting,John Carmichael,D,John Carmichael,D,,1,558,1.0,8278,1.764,8424,0.0
+2026-KS-state_house-93,state_house,KS,93,0,KS-H-93,KS House District 93,contested,2,Eli Rueda-Vega,Brian Bergkamp,Brian Bergkamp,R,Brian Bergkamp,R,,1,558,1.0,9127,1.26,9242,0.0
+2026-KS-state_house-94,state_house,KS,94,0,KS-H-94,KS House District 94,uncontested,1,,Leo Delperdang,Leo Delperdang,R,Leo Delperdang,R,,1,558,1.0,0,,0,
+2026-KS-state_house-95,state_house,KS,95,0,KS-H-95,KS House District 95,uncontested,1,Tom Sawyer,,Tom Sawyer,D,Tom Sawyer,D,,1,558,1.0,0,,0,
+2026-KS-state_house-96,state_house,KS,96,0,KS-H-96,KS House District 96,contested,3,Jessica Maldonado,Tom Kessler,Jessica Maldonado,D,Jessica Maldonado,D,,1,558,1.0,4790,2.38,4904,0.0
+2026-KS-state_house-97,state_house,KS,97,0,KS-H-97,KS House District 97,contested,2,Rhashanna Grant,Nick Hoheisel,Nick Hoheisel,R,Nick Hoheisel,R,,1,558,1.0,7370,1.493,7480,0.0
+2026-KS-state_house-98,state_house,KS,98,0,KS-H-98,KS House District 98,contested,2,Erika L. Lewis,Cyndi Howerton,Cyndi Howerton,R,Cyndi Howerton,R,,1,558,1.0,5735,1.639,5829,0.0
+2026-KS-state_house-99,state_house,KS,99,0,KS-H-99,KS House District 99,contested,2,Mark B Barlow,Susan Humphries,Susan Humphries,R,Susan Humphries,R,,2,566,1.0,10927,0.879,11023,0.0
+2026-KS-state_house-100,state_house,KS,100,0,KS-H-100,KS House District 100,contested,2,Amanda Mogoi,Al Jirak,Al Jirak,R,Al Jirak,R,,1,558,1.0,10497,0.81,10582,0.0
+2026-KS-state_house-101,state_house,KS,101,0,KS-H-101,KS House District 101,contested,2,Mary Ann Harmon,Kevin D. O'Brien,Kevin D. O'Brien,R,Kevin D. O'Brien,R,,2,564,1.0,10543,1.053,10654,0.0
+2026-KS-state_house-102,state_house,KS,102,0,KS-H-102,KS House District 102,contested,2,Jason Probst,Kyler Sweely,Jason Probst,D,Jason Probst,D,,1,31,1.0,5737,2.144,5860,0.0
+2026-KS-state_house-103,state_house,KS,103,0,KS-H-103,KS House District 103,contested,2,Angela Martinez,Jordan Chessher,Angela Martinez,D,Angela Martinez,D,,1,558,1.0,3742,2.672,3842,0.0
+2026-KS-state_house-104,state_house,KS,104,0,KS-H-104,KS House District 104,contested,2,Lynnette Krieger-Zook,Randy Parks,Randy Parks,R,Randy Parks,R,,2,25,1.0,10325,1.191,10426,0.211
+2026-KS-state_house-105,state_house,KS,105,0,KS-H-105,KS House District 105,contested,2,John Burke,Jill Ann Ward,John Burke,D,,,,1,558,1.0,7539,1.486,7651,0.0
+2026-KS-state_house-106,state_house,KS,106,0,KS-H-106,KS House District 106,uncontested,1,,Lisa M. Moser,Lisa M. Moser,R,Lisa M. Moser,R,,4,117,1.0,0,,0,
+2026-KS-state_house-107,state_house,KS,107,0,KS-H-107,KS House District 107,contested,2,Cheri Koochel,Dawn Wolf,Dawn Wolf,R,Dawn Wolf,R,,4,90,1.0,8884,1.182,8932,0.638
+2026-KS-state_house-108,state_house,KS,108,0,KS-H-108,KS House District 108,uncontested,1,Brandon Woodard,,Brandon Woodard,D,Brandon Woodard,D,,1,591,1.0,0,,0,
+2026-KS-state_house-109,state_house,KS,109,0,KS-H-109,KS House District 109,uncontested,1,,Troy L. Waymaster,Troy L. Waymaster,R,Troy L. Waymaster,R,,5,140,1.0,0,,0,
+2026-KS-state_house-110,state_house,KS,110,0,KS-H-110,KS House District 110,contested,2,Mark Schaukowitch,Ken Rahjes,Ken Rahjes,R,Ken Rahjes,R,,5,90,1.0,8537,1.066,8572,0.653
+2026-KS-state_house-111,state_house,KS,111,0,KS-H-111,KS House District 111,contested,2,Melanie McMillan,Barb Wasinger,Barb Wasinger,R,Barb Wasinger,R,,1,31,1.0,8425,1.436,8542,0.047
+2026-KS-state_house-112,state_house,KS,112,0,KS-H-112,KS House District 112,contested,2,Rhys Froetschner,Sherri Brantley,Sherri Brantley,R,Sherri Brantley,R,,1,39,1.0,7249,0.773,7305,0.0
+2026-KS-state_house-113,state_house,KS,113,0,KS-H-113,KS House District 113,contested,2,Jo Ann Roth,Brett Fairchild,Brett Fairchild,R,Brett Fairchild,R,,5,87,1.0,8684,0.668,8716,0.298
+2026-KS-state_house-114,state_house,KS,114,0,KS-H-114,KS House District 114,contested,2,Alan Albers,Kevin D. Schwertfeger,Kevin D. Schwertfeger,R,Kevin D. Schwertfeger,R,,3,71,1.0,9207,0.956,9295,0.0
+2026-KS-state_house-115,state_house,KS,115,0,KS-H-115,KS House District 115,uncontested,1,,Gary L. White,Gary L. White,R,Gary L. White,R,,5,64,1.0,0,,0,
+2026-KS-state_house-116,state_house,KS,116,0,KS-H-116,KS House District 116,contested,2,Nathan Bales,Kyle D. Hoffman,Kyle D. Hoffman,R,Kyle D. Hoffman,R,,6,79,1.0,8621,0.708,8646,0.416
+2026-KS-state_house-117,state_house,KS,117,0,KS-H-117,KS House District 117,contested,2,Brandon Holland,Adam Turk,Brandon Holland,D,,,,2,598,0.9998,13080,1.009,13212,0.0
+2026-KS-state_house-118,state_house,KS,118,0,KS-H-118,KS House District 118,uncontested,1,,Jim Minnix,Jim Minnix,R,Jim Minnix,R,,9,88,1.0,0,,0,
+2026-KS-state_house-119,state_house,KS,119,0,KS-H-119,KS House District 119,uncontested,1,,Jason W. Goetz,Jason W. Goetz,R,Jason W. Goetz,R,,1,23,1.0,0,,0,
+2026-KS-state_house-120,state_house,KS,120,0,KS-H-120,KS House District 120,uncontested,1,,Adam Smith,Adam Smith,R,Adam Smith,R,,6,105,1.0,0,,0,
+2026-KS-state_house-121,state_house,KS,121,0,KS-H-121,KS House District 121,contested,2,Kelsey Stock,Thomas Palenske,Kelsey Stock,D,Kelsey Stock,D,,1,591,0.9969,10879,1.416,11033,0.0
+2026-KS-state_house-122,state_house,KS,122,0,KS-H-122,KS House District 122,uncontested,1,,Lon E. Pishny,Lon E. Pishny,R,Lon E. Pishny,R,,5,62,1.0,0,,0,
+2026-KS-state_house-123,state_house,KS,123,0,KS-H-123,KS House District 123,contested,2,Becca Burnfin,Bob Lewis,Becca Burnfin,D,,,,1,45,1.0,5751,2.713,5907,0.0
+2026-KS-state_house-124,state_house,KS,124,0,KS-H-124,KS House District 124,uncontested,1,,Marty Long,Marty Long,R,Marty Long,R,,6,51,1.0,0,,0,
+2026-KS-state_house-125,state_house,KS,125,0,KS-H-125,KS House District 125,uncontested,1,,Shannon G Francis,Shannon G Francis,R,Shannon G Francis,R,,2,26,1.0,0,,0,
 2026-KY-state_house-1,state_house,KY,1,0,KY-H-1,KY House District 1,uncontested,1,,Steven Jack Rudy,Steven Jack Rudy,R,Steven Jack Rudy,R,,5,0,,0,,0,
 2026-KY-state_house-2,state_house,KY,2,0,KY-H-2,KY House District 2,uncontested,1,,Kim Holloway,Kim Holloway,R,Kim Holloway,R,,2,0,,0,,0,
 2026-KY-state_house-3,state_house,KY,3,0,KY-H-3,KY House District 3,contested,2,Michael McVicker,Randy Bridges,Randy Bridges,R,Randy Bridges,R,,2,0,,0,,13695,0.0
@@ -2559,11 +2559,11 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MI-state_house-92,state_house,MI,92,0,MI-H-92,MI House District 92,contested,2,Luke Del Castillo,Jerry Neyer,Jerry Neyer,R,Jerry Neyer,R,,2,35,1.0,35174,-0.293,35071,0.0
 2026-MI-state_house-93,state_house,MI,93,0,MI-H-93,MI House District 93,contested,2,Serenity Hope Salak,Tim Kelly,Tim Kelly,R,Tim Kelly,R,,5,47,1.0,41637,0.005,41639,0.0
 2026-MI-state_house-94,state_house,MI,94,0,MI-H-94,MI House District 94,contested,2,Amos O'Neal,Don Sugg,Amos O'Neal,D,Amos O'Neal,D,,1,33,1.0,33998,-0.306,33894,0.0
-2026-MI-state_house-95,state_house,MI,95,0,MI-H-95,MI House District 95,contested,2,AnnMarie Horseman,Bill G. Schuette,Bill G. Schuette,R,Bill G. Schuette,R,,3,37,0.9986,45313,0.126,45370,0.0
-2026-MI-state_house-96,state_house,MI,96,0,MI-H-96,MI House District 96,contested,2,Christopher R. Girard,Timothy Beson,Timothy Beson,R,Timothy Beson,R,,1,0,,0,,42726,0.0
-2026-MI-state_house-97,state_house,MI,97,0,MI-H-97,MI House District 97,contested,2,Jack Bader,Briar Bearss,Briar Bearss,R,Briar Bearss,R,,4,38,0.9174,43006,0.021,43015,0.0
+2026-MI-state_house-95,state_house,MI,95,0,MI-H-95,MI House District 95,contested,2,AnnMarie Horseman,Bill G. Schuette,Bill G. Schuette,R,Bill G. Schuette,R,,3,38,0.9997,45313,0.126,45370,0.0
+2026-MI-state_house-96,state_house,MI,96,0,MI-H-96,MI House District 96,contested,2,Christopher R. Girard,Timothy Beson,Timothy Beson,R,Timothy Beson,R,,1,28,1.0,0,,42726,0.0
+2026-MI-state_house-97,state_house,MI,97,0,MI-H-97,MI House District 97,contested,2,Jack Bader,Briar Bearss,Briar Bearss,R,Briar Bearss,R,,4,41,1.0,43006,0.021,43015,0.0
 2026-MI-state_house-98,state_house,MI,98,0,MI-H-98,MI House District 98,contested,2,Keith Brusseau,Gregory L. Alexander,Gregory L. Alexander,R,Gregory L. Alexander,R,,4,41,0.6387,0,,41690,0.0
-2026-MI-state_house-99,state_house,MI,99,0,MI-H-99,MI House District 99,contested,3,David Forgione,Mike Hoadley,Mike Hoadley,R,Mike Hoadley,R,,6,50,0.7663,43225,0.002,43226,0.0
+2026-MI-state_house-99,state_house,MI,99,0,MI-H-99,MI House District 99,contested,3,David Forgione,Mike Hoadley,Mike Hoadley,R,Mike Hoadley,R,,6,54,0.8293,43225,0.002,43226,0.0
 2026-MI-state_house-100,state_house,MI,100,0,MI-H-100,MI House District 100,contested,2,Tracy Ruell,Tom Kunse,Tom Kunse,R,Tom Kunse,R,,4,56,0.9999,41980,0.01,41984,0.0
 2026-MI-state_house-101,state_house,MI,101,0,MI-H-101,MI House District 101,contested,2,Christopher R. Crain,Jaxon Deur,Jaxon Deur,R,Jaxon Deur,R,,5,46,0.6896,42355,0.002,42356,0.0
 2026-MI-state_house-102,state_house,MI,102,0,MI-H-102,MI House District 102,contested,3,Angel Coon,Curt Vanderwall,Curt Vanderwall,R,Curt Vanderwall,R,,4,50,0.9944,0,,46115,0.0
@@ -2715,18 +2715,18 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MO-state_house-4,state_house,MO,4,0,MO-H-4,MO House District 4,contested,2,Tristan Sutton,Keith Gudehus,Keith Gudehus,R,Keith Gudehus,R,,8,0,,10676,0.094,10686,0.0
 2026-MO-state_house-5,state_house,MO,5,0,MO-H-5,MO House District 5,contested,2,John Paul Tomko,Roth Mcelvain,Roth Mcelvain,R,Roth Mcelvain,R,,2,0,,12017,2.288,12292,0.0
 2026-MO-state_house-6,state_house,MO,6,0,MO-H-6,MO House District 6,contested,3,Robert Johnson,Kelly Gatts,Kelly Gatts,R,Kelly Gatts,R,,2,0,,10792,0.0,10792,0.0
-2026-MO-state_house-7,state_house,MO,7,0,MO-H-7,MO House District 7,contested,2,Adrian Cooper,Jeremy Clevenger,Jeremy Clevenger,R,Jeremy Clevenger,R,,4,0,,11943,0.017,11945,0.0
-2026-MO-state_house-8,state_house,MO,8,0,MO-H-8,MO House District 8,contested,2,Amy Minich,Josh Hurlbert,Josh Hurlbert,R,Josh Hurlbert,R,,2,0,,15986,0.144,16009,0.0
+2026-MO-state_house-7,state_house,MO,7,0,MO-H-7,MO House District 7,contested,2,Adrian Cooper,Jeremy Clevenger,Jeremy Clevenger,R,Jeremy Clevenger,R,,4,5,0.0893,11943,0.017,11945,0.0
+2026-MO-state_house-8,state_house,MO,8,0,MO-H-8,MO House District 8,contested,2,Amy Minich,Josh Hurlbert,Josh Hurlbert,R,Josh Hurlbert,R,,2,9,0.6997,15986,0.144,16009,0.0
 2026-MO-state_house-9,state_house,MO,9,0,MO-H-9,MO House District 9,contested,2,Gena Puckett,Dean VanSchoiack,Dean VanSchoiack,R,Dean VanSchoiack,R,,3,0,,12320,-1.372,12151,0.0
-2026-MO-state_house-10,state_house,MO,10,0,MO-H-10,MO House District 10,contested,2,LaTonya T. Williams,Paul Gatewood,Paul Gatewood,R,Paul Gatewood,R,,1,0,,9062,0.066,9068,0.0
-2026-MO-state_house-11,state_house,MO,11,0,MO-H-11,MO House District 11,contested,2,Luke Rae,Taylor Crouse,Taylor Crouse,R,Taylor Crouse,R,,1,0,,11419,0.053,11425,0.0
-2026-MO-state_house-12,state_house,MO,12,0,MO-H-12,MO House District 12,contested,2,Tracey Steele,Jerry Hickey,Tracey Steele,D,Tracey Steele,D,,1,0,,15837,0.183,15866,0.0
-2026-MO-state_house-13,state_house,MO,13,0,MO-H-13,MO House District 13,contested,2,Jacoby Wynkoop,John Elliott,John Elliott,R,John Elliott,R,,2,0,,16035,0.225,16071,0.0
-2026-MO-state_house-14,state_house,MO,14,0,MO-H-14,MO House District 14,contested,2,Ashley Aune,Frank Pendleton,Ashley Aune,D,Ashley Aune,D,,1,0,,15973,0.269,16016,0.0
-2026-MO-state_house-15,state_house,MO,15,0,MO-H-15,MO House District 15,uncontested,1,Kenneth Jamison,,Kenneth Jamison,D,Kenneth Jamison,D,,1,0,,0,,0,
-2026-MO-state_house-16,state_house,MO,16,0,MO-H-16,MO House District 16,contested,2,Dan Kinate,Chris Brown,Dan Kinate,D,Dan Kinate,D,,1,0,,15303,0.176,15330,0.0
-2026-MO-state_house-17,state_house,MO,17,0,MO-H-17,MO House District 17,contested,2,Susan Hoisington,Bill Allen,Susan Hoisington,D,Susan Hoisington,D,,1,0,,12912,0.155,12932,0.0
-2026-MO-state_house-18,state_house,MO,18,0,MO-H-18,MO House District 18,uncontested,1,Eric Woods,,Eric Woods,D,Eric Woods,D,,1,0,,0,,0,
+2026-MO-state_house-10,state_house,MO,10,0,MO-H-10,MO House District 10,contested,2,LaTonya T. Williams,Paul Gatewood,Paul Gatewood,R,Paul Gatewood,R,,1,11,1.0,9062,0.066,9068,0.0
+2026-MO-state_house-11,state_house,MO,11,0,MO-H-11,MO House District 11,contested,2,Luke Rae,Taylor Crouse,Taylor Crouse,R,Taylor Crouse,R,,1,14,1.0,11419,0.053,11425,0.0
+2026-MO-state_house-12,state_house,MO,12,0,MO-H-12,MO House District 12,contested,2,Tracey Steele,Jerry Hickey,Tracey Steele,D,Tracey Steele,D,,1,11,1.0,15837,0.183,15866,0.0
+2026-MO-state_house-13,state_house,MO,13,0,MO-H-13,MO House District 13,contested,2,Jacoby Wynkoop,John Elliott,John Elliott,R,John Elliott,R,,2,24,1.0,16035,0.225,16071,0.0
+2026-MO-state_house-14,state_house,MO,14,0,MO-H-14,MO House District 14,contested,2,Ashley Aune,Frank Pendleton,Ashley Aune,D,Ashley Aune,D,,1,16,1.0,15973,0.269,16016,0.0
+2026-MO-state_house-15,state_house,MO,15,0,MO-H-15,MO House District 15,uncontested,1,Kenneth Jamison,,Kenneth Jamison,D,Kenneth Jamison,D,,1,15,1.0,0,,0,
+2026-MO-state_house-16,state_house,MO,16,0,MO-H-16,MO House District 16,contested,2,Dan Kinate,Chris Brown,Dan Kinate,D,Dan Kinate,D,,1,10,1.0,15303,0.176,15330,0.0
+2026-MO-state_house-17,state_house,MO,17,0,MO-H-17,MO House District 17,contested,2,Susan Hoisington,Bill Allen,Susan Hoisington,D,Susan Hoisington,D,,1,14,1.0,12912,0.155,12932,0.0
+2026-MO-state_house-18,state_house,MO,18,0,MO-H-18,MO House District 18,uncontested,1,Eric Woods,,Eric Woods,D,Eric Woods,D,,1,12,1.0,0,,0,
 2026-MO-state_house-19,state_house,MO,19,0,MO-H-19,MO House District 19,contested,2,Wick Thomas,Karen Irene Spalding,Wick Thomas,D,Wick Thomas,D,,1,17,0.9994,6953,1.956,7089,0.0
 2026-MO-state_house-20,state_house,MO,20,0,MO-H-20,MO House District 20,contested,2,Jeff Spicer,Mike Steinmeyer,Jeff Spicer,D,Jeff Spicer,D,,1,12,0.8059,11964,0.201,11988,0.0
 2026-MO-state_house-21,state_house,MO,21,0,MO-H-21,MO House District 21,contested,2,Will Jobe,Michael Young,Will Jobe,D,Will Jobe,D,,1,8,0.7808,8323,0.541,8368,0.0
@@ -2746,31 +2746,31 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MO-state_house-35,state_house,MO,35,0,MO-H-35,MO House District 35,contested,2,Michael Scott,Jacquie Aziere Stenger,Michael Scott,D,Michael Scott,D,,1,16,0.8668,17664,0.736,17794,0.0
 2026-MO-state_house-36,state_house,MO,36,0,MO-H-36,MO House District 36,contested,2,Anthony T. Ealy Jr,Dave Thomas,Anthony T. Ealy Jr,D,Anthony T. Ealy Jr,D,,1,13,0.9225,11632,0.395,11678,0.0
 2026-MO-state_house-37,state_house,MO,37,0,MO-H-37,MO House District 37,uncontested,1,Karissa Marie Varga,,Karissa Marie Varga,D,Karissa Marie Varga,D,,1,15,1.0,0,,0,
-2026-MO-state_house-38,state_house,MO,38,0,MO-H-38,MO House District 38,contested,2,Martin (Marty) Jacobs,Mary Hill,Martin (Marty) Jacobs,D,Martin (Marty) Jacobs,D,,1,0,,15555,0.199,15586,0.0
-2026-MO-state_house-39,state_house,MO,39,0,MO-H-39,MO House District 39,contested,2,Tanya Lakins,Mark Meirath,Mark Meirath,R,Mark Meirath,R,,1,0,,15233,0.138,15254,0.0
+2026-MO-state_house-38,state_house,MO,38,0,MO-H-38,MO House District 38,contested,2,Martin (Marty) Jacobs,Mary Hill,Martin (Marty) Jacobs,D,Martin (Marty) Jacobs,D,,1,13,1.0,15555,0.199,15586,0.0
+2026-MO-state_house-39,state_house,MO,39,0,MO-H-39,MO House District 39,contested,2,Tanya Lakins,Mark Meirath,Mark Meirath,R,Mark Meirath,R,,1,16,1.0,15233,0.138,15254,0.0
 2026-MO-state_house-40,state_house,MO,40,0,MO-H-40,MO House District 40,contested,3,Thomas D McBeth,Chad Perkins,Chad Perkins,R,Chad Perkins,R,,2,0,,11917,0.025,11920,0.0
 2026-MO-state_house-41,state_house,MO,41,0,MO-H-41,MO House District 41,contested,3,Matthew Beger,Doyle Justus,Doyle Justus,R,Doyle Justus,R,,1,0,,12764,0.055,12771,0.0
 2026-MO-state_house-42,state_house,MO,42,0,MO-H-42,MO House District 42,contested,2,Amy Pritchard,Jeff Myers,Jeff Myers,R,Jeff Myers,R,,2,0,,14510,0.034,14515,0.0
-2026-MO-state_house-43,state_house,MO,43,0,MO-H-43,MO House District 43,contested,2,Rich Gold,Brendan Webber,Brendan Webber,R,Brendan Webber,R,,3,0,,10566,0.009,10567,0.0
+2026-MO-state_house-43,state_house,MO,43,0,MO-H-43,MO House District 43,contested,2,Rich Gold,Brendan Webber,Brendan Webber,R,Brendan Webber,R,,3,9,0.1704,10566,0.009,10567,0.0
 2026-MO-state_house-44,state_house,MO,44,0,MO-H-44,MO House District 44,contested,2,Bekki Brewer,John Martin,John Martin,R,John Martin,R,,1,61,1.0,14807,0.25,14844,0.0
 2026-MO-state_house-45,state_house,MO,45,0,MO-H-45,MO House District 45,uncontested,1,Kathy Steinhoff,,Kathy Steinhoff,D,Kathy Steinhoff,D,,1,61,1.0,0,,0,
 2026-MO-state_house-46,state_house,MO,46,0,MO-H-46,MO House District 46,uncontested,1,David Tyson Smith,,David Tyson Smith,D,David Tyson Smith,D,,1,61,1.0,0,,0,
 2026-MO-state_house-47,state_house,MO,47,0,MO-H-47,MO House District 47,uncontested,1,Adrian Plank,,Adrian Plank,D,Adrian Plank,D,,1,61,1.0,0,,0,
 2026-MO-state_house-48,state_house,MO,48,0,MO-H-48,MO House District 48,contested,2,Hope Tinker,Tim Taylor,Tim Taylor,R,Tim Taylor,R,,4,0,,12601,0.048,12607,0.0
-2026-MO-state_house-49,state_house,MO,49,0,MO-H-49,MO House District 49,contested,2,Jessica O’Neal-Slisz,Jim Schulte,Jim Schulte,R,Jim Schulte,R,,1,0,,12231,0.0,12231,0.0
+2026-MO-state_house-49,state_house,MO,49,0,MO-H-49,MO House District 49,contested,2,Jessica O’Neal-Slisz,Jim Schulte,Jim Schulte,R,Jim Schulte,R,,1,17,0.9971,12231,0.0,12231,0.0
 2026-MO-state_house-50,state_house,MO,50,0,MO-H-50,MO House District 50,uncontested,1,Gregg Bush,,Gregg Bush,D,Gregg Bush,D,,1,61,1.0,0,,0,
-2026-MO-state_house-51,state_house,MO,51,0,MO-H-51,MO House District 51,contested,2,Ron Fauss,Stephanie Gooden,Stephanie Gooden,R,Stephanie Gooden,R,,2,0,,11018,0.118,11031,0.0
+2026-MO-state_house-51,state_house,MO,51,0,MO-H-51,MO House District 51,contested,2,Ron Fauss,Stephanie Gooden,Stephanie Gooden,R,Stephanie Gooden,R,,2,14,0.4718,11018,0.118,11031,0.0
 2026-MO-state_house-52,state_house,MO,52,0,MO-H-52,MO House District 52,contested,2,Rene Vance,Israel Baeza,Israel Baeza,R,Israel Baeza,R,,1,0,,9447,0.275,9473,0.0
-2026-MO-state_house-53,state_house,MO,53,0,MO-H-53,MO House District 53,contested,2,Beth Grubb,Terry Thompson,Terry Thompson,R,Terry Thompson,R,,2,0,,12832,0.078,12842,0.0
-2026-MO-state_house-54,state_house,MO,54,0,MO-H-54,MO House District 54,contested,2,Taigan Rayne Plummer,Brandon Phelps,Brandon Phelps,R,Brandon Phelps,R,,1,0,,11556,0.26,11586,0.0
-2026-MO-state_house-55,state_house,MO,55,0,MO-H-55,MO House District 55,contested,2,Jon Pennell,William (Bill) Irwin,William (Bill) Irwin,R,William (Bill) Irwin,R,,1,0,,15351,0.072,15362,0.0
-2026-MO-state_house-56,state_house,MO,56,0,MO-H-56,MO House District 56,contested,2,Staci Czar,Steve Baker,Staci Czar,D,Staci Czar,D,,1,0,,13200,0.121,13216,0.0
-2026-MO-state_house-57,state_house,MO,57,0,MO-H-57,MO House District 57,contested,2,Michael D. Walbom,Matt Sergent,Matt Sergent,R,Matt Sergent,R,,3,0,,12362,0.049,12368,0.0
+2026-MO-state_house-53,state_house,MO,53,0,MO-H-53,MO House District 53,contested,2,Beth Grubb,Terry Thompson,Terry Thompson,R,Terry Thompson,R,,2,16,0.9156,12832,0.078,12842,0.0
+2026-MO-state_house-54,state_house,MO,54,0,MO-H-54,MO House District 54,contested,2,Taigan Rayne Plummer,Brandon Phelps,Brandon Phelps,R,Brandon Phelps,R,,1,9,1.0,11556,0.26,11586,0.0
+2026-MO-state_house-55,state_house,MO,55,0,MO-H-55,MO House District 55,contested,2,Jon Pennell,William (Bill) Irwin,William (Bill) Irwin,R,William (Bill) Irwin,R,,1,21,1.0,15351,0.072,15362,0.0
+2026-MO-state_house-56,state_house,MO,56,0,MO-H-56,MO House District 56,contested,2,Staci Czar,Steve Baker,Staci Czar,D,Staci Czar,D,,1,16,1.0,13200,0.121,13216,0.0
+2026-MO-state_house-57,state_house,MO,57,0,MO-H-57,MO House District 57,contested,2,Michael D. Walbom,Matt Sergent,Matt Sergent,R,Matt Sergent,R,,3,6,0.3473,12362,0.049,12368,0.0
 2026-MO-state_house-58,state_house,MO,58,0,MO-H-58,MO House District 58,contested,2,Roger Korenberg,Willard Haley,Willard Haley,R,Willard Haley,R,,3,0,,10867,0.037,10871,0.0
 2026-MO-state_house-59,state_house,MO,59,0,MO-H-59,MO House District 59,contested,2,Becky Kroll,Carrie Tergin,Carrie Tergin,R,Carrie Tergin,R,,1,0,,15757,0.044,15764,0.0
 2026-MO-state_house-60,state_house,MO,60,0,MO-H-60,MO House District 60,contested,2,Suzanne Luther,Shane Kampeter,Suzanne Luther,D,Suzanne Luther,D,,1,0,,12469,0.136,12486,0.0
 2026-MO-state_house-61,state_house,MO,61,0,MO-H-61,MO House District 61,contested,2,Stacy Bax,Bruce Sassmann,Bruce Sassmann,R,Bruce Sassmann,R,,4,0,,13167,0.319,13209,0.0
-2026-MO-state_house-62,state_house,MO,62,0,MO-H-62,MO House District 62,contested,2,Liz Davenport,Sherri Gallick,Sherri Gallick,R,Sherri Gallick,R,,2,0,,14851,0.101,14866,0.0
+2026-MO-state_house-62,state_house,MO,62,0,MO-H-62,MO House District 62,contested,2,Liz Davenport,Sherri Gallick,Sherri Gallick,R,Sherri Gallick,R,,2,17,0.8525,14851,0.101,14866,0.0
 2026-MO-state_house-63,state_house,MO,63,0,MO-H-63,MO House District 63,contested,2,Donald R Looney Jr,Tony Lovasco,Tony Lovasco,R,Tony Lovasco,R,,1,14,1.0,13023,0.0,13023,0.0
 2026-MO-state_house-64,state_house,MO,64,0,MO-H-64,MO House District 64,contested,2,Amber Teson,Deanna Self,Deanna Self,R,Deanna Self,R,,1,18,0.9998,15223,0.02,15226,0.0
 2026-MO-state_house-65,state_house,MO,65,0,MO-H-65,MO House District 65,contested,2,Dale Conoyer,Wendy L. Hausman,Wendy L. Hausman,R,Wendy L. Hausman,R,,1,22,1.0,14317,0.0,14317,0.0
@@ -2817,17 +2817,17 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MO-state_house-106,state_house,MO,106,0,MO-H-106,MO House District 106,contested,2,Jewel Kelly,Travis Wilson,Jewel Kelly,D,Jewel Kelly,D,,1,17,1.0,15739,0.0,15739,0.0
 2026-MO-state_house-107,state_house,MO,107,0,MO-H-107,MO House District 107,contested,2,Gary Wester,Mark Matthiesen,Mark Matthiesen,R,Mark Matthiesen,R,,1,20,1.0,14998,0.0,14998,0.0
 2026-MO-state_house-108,state_house,MO,108,0,MO-H-108,MO House District 108,contested,2,Stephen Scott,Mike Costlow,Mike Costlow,R,Mike Costlow,R,,1,16,1.0,15307,0.0,15307,0.0
-2026-MO-state_house-109,state_house,MO,109,0,MO-H-109,MO House District 109,contested,2,Trent Leslie,John Simmons,John Simmons,R,John Simmons,R,,1,0,,16471,0.243,16511,0.0
+2026-MO-state_house-109,state_house,MO,109,0,MO-H-109,MO House District 109,contested,2,Trent Leslie,John Simmons,John Simmons,R,John Simmons,R,,1,20,0.9976,16471,0.243,16511,0.0
 2026-MO-state_house-110,state_house,MO,110,0,MO-H-110,MO House District 110,contested,2,Claire Heinrich,Niles Stephens,Niles Stephens,R,Niles Stephens,R,,1,43,1.0,18207,0.132,18231,0.0
 2026-MO-state_house-111,state_house,MO,111,0,MO-H-111,MO House District 111,contested,2,Stacey Hagen,Cecelie Williams,Cecelie Williams,R,Cecelie Williams,R,,1,12,1.0,13877,0.065,13886,0.0
 2026-MO-state_house-112,state_house,MO,112,0,MO-H-112,MO House District 112,contested,2,Dave Rekosh,Ed Callahan,Ed Callahan,R,Ed Callahan,R,,1,11,1.0,13521,0.059,13529,0.0
 2026-MO-state_house-113,state_house,MO,113,0,MO-H-113,MO House District 113,contested,2,Ashley Drury,Phil Amato,Phil Amato,R,Phil Amato,R,,1,11,1.0,12786,0.047,12792,0.0
 2026-MO-state_house-114,state_house,MO,114,0,MO-H-114,MO House District 114,contested,2,Jessie Shepherd,Ann Moloney,Ann Moloney,R,Ann Moloney,R,,1,11,1.0,12404,0.04,12409,0.0
 2026-MO-state_house-115,state_house,MO,115,0,MO-H-115,MO House District 115,contested,2,David George,Bill Lucas,Bill Lucas,R,Bill Lucas,R,,1,15,1.0,11958,0.025,11961,0.0
-2026-MO-state_house-116,state_house,MO,116,0,MO-H-116,MO House District 116,contested,2,Whitney Wisker-Brooks,Jason Green,Jason Green,R,Jason Green,R,,2,0,,9692,0.01,9693,0.0
-2026-MO-state_house-117,state_house,MO,117,0,MO-H-117,MO House District 117,contested,2,Eli Flowers,Becky Laubinger,Becky Laubinger,R,Becky Laubinger,R,,1,0,,9302,0.011,9303,0.0
-2026-MO-state_house-118,state_house,MO,118,0,MO-H-118,MO House District 118,contested,2,Sarah Rachel Puckett,Amy DeClue,Amy DeClue,R,Amy DeClue,R,,2,0,,11848,0.228,11875,0.0
-2026-MO-state_house-119,state_house,MO,119,0,MO-H-119,MO House District 119,contested,2,Amy Thompson,Brad Banderman,Brad Banderman,R,Brad Banderman,R,,1,0,,12454,0.104,12467,0.0
+2026-MO-state_house-116,state_house,MO,116,0,MO-H-116,MO House District 116,contested,2,Whitney Wisker-Brooks,Jason Green,Jason Green,R,Jason Green,R,,2,10,0.7328,9692,0.01,9693,0.0
+2026-MO-state_house-117,state_house,MO,117,0,MO-H-117,MO House District 117,contested,2,Eli Flowers,Becky Laubinger,Becky Laubinger,R,Becky Laubinger,R,,1,17,1.0,9302,0.011,9303,0.0
+2026-MO-state_house-118,state_house,MO,118,0,MO-H-118,MO House District 118,contested,2,Sarah Rachel Puckett,Amy DeClue,Amy DeClue,R,Amy DeClue,R,,2,17,0.7908,11848,0.228,11875,0.0
+2026-MO-state_house-119,state_house,MO,119,0,MO-H-119,MO House District 119,contested,2,Amy Thompson,Brad Banderman,Brad Banderman,R,Brad Banderman,R,,1,12,0.999,12454,0.104,12467,0.0
 2026-MO-state_house-120,state_house,MO,120,0,MO-H-120,MO House District 120,contested,2,Ray Bruno,John W Hewkin,John W Hewkin,R,John W Hewkin,R,,2,0,,11152,0.0,11152,0.0
 2026-MO-state_house-121,state_house,MO,121,0,MO-H-121,MO House District 121,contested,2,Miguel Arellanes,Keith Pritchard,Keith Pritchard,R,Keith Pritchard,R,,2,0,,4784,0.125,4790,0.0
 2026-MO-state_house-122,state_house,MO,122,0,MO-H-122,MO House District 122,contested,2,Dan Victor,Tara J Peters,Tara J Peters,R,Tara J Peters,R,,1,0,,10557,2.491,10820,0.0
@@ -2835,9 +2835,9 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MO-state_house-124,state_house,MO,124,0,MO-H-124,MO House District 124,contested,2,Tara Hallmark,Kevin Onstott,Kevin Onstott,R,Kevin Onstott,R,,2,0,,11565,0.086,11575,0.0
 2026-MO-state_house-125,state_house,MO,125,0,MO-H-125,MO House District 125,contested,2,Lynda C Jones,Dane Diehl,Dane Diehl,R,Dane Diehl,R,,3,0,,11132,0.198,11154,0.0
 2026-MO-state_house-126,state_house,MO,126,0,MO-H-126,MO House District 126,contested,2,Melissa Perry,Jim Kalberloh,Jim Kalberloh,R,Jim Kalberloh,R,,4,0,,12607,0.079,12617,0.0
-2026-MO-state_house-127,state_house,MO,127,0,MO-H-127,MO House District 127,contested,3,Marvin Manring,Brenden J. Kelley,Brenden J. Kelley,R,Brenden J. Kelley,R,,4,0,,12082,0.008,12083,0.0
+2026-MO-state_house-127,state_house,MO,127,0,MO-H-127,MO House District 127,contested,3,Marvin Manring,Brenden J. Kelley,Brenden J. Kelley,R,Brenden J. Kelley,R,,4,14,0.3126,12082,0.008,12083,0.0
 2026-MO-state_house-128,state_house,MO,128,0,MO-H-128,MO House District 128,contested,3,Michael L. Martin,Christopher D. Warwick,Christopher D. Warwick,R,Christopher D. Warwick,R,,2,0,,13255,0.189,13280,0.0
-2026-MO-state_house-129,state_house,MO,129,0,MO-H-129,MO House District 129,contested,2,John Gray,Will Worsham,Will Worsham,R,Will Worsham,R,,1,0,,12913,0.101,12926,0.0
+2026-MO-state_house-129,state_house,MO,129,0,MO-H-129,MO House District 129,contested,2,John Gray,Will Worsham,Will Worsham,R,Will Worsham,R,,1,12,1.0,12913,0.101,12926,0.0
 2026-MO-state_house-130,state_house,MO,130,0,MO-H-130,MO House District 130,contested,2,Leslie Jones,Bishop Davidson,Bishop Davidson,R,Bishop Davidson,R,,1,14,1.0,12766,0.063,12774,0.0
 2026-MO-state_house-131,state_house,MO,131,0,MO-H-131,MO House District 131,contested,2,Ashley Cossins,Bill Owen,Bill Owen,R,Bill Owen,R,,1,22,1.0,14916,0.134,14936,0.0
 2026-MO-state_house-132,state_house,MO,132,0,MO-H-132,MO House District 132,contested,2,Jeremy Dean,Russ Gosselin,Jeremy Dean,D,Jeremy Dean,D,,1,16,1.0,7276,0.302,7298,0.0
@@ -2846,32 +2846,32 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MO-state_house-135,state_house,MO,135,0,MO-H-135,MO House District 135,contested,2,John Michael (Johnny) Chiles,Michael Hasty,John Michael (Johnny) Chiles,D,John Michael (Johnny) Chiles,D,,1,18,1.0,11520,0.286,11553,0.0
 2026-MO-state_house-136,state_house,MO,136,0,MO-H-136,MO House District 136,contested,2,Stephanie Hein,Jacey Buckles,Stephanie Hein,D,Stephanie Hein,D,,1,19,1.0,14083,0.249,14118,0.0
 2026-MO-state_house-137,state_house,MO,137,0,MO-H-137,MO House District 137,contested,2,Bryce F. Lockwood,Darin Chappell,Darin Chappell,R,Darin Chappell,R,,1,16,1.0,18127,0.094,18144,0.0
-2026-MO-state_house-138,state_house,MO,138,0,MO-H-138,MO House District 138,contested,2,Chris Daugherty,Burt Whaley,Burt Whaley,R,Burt Whaley,R,,2,0,,16067,0.006,16068,0.0
-2026-MO-state_house-139,state_house,MO,139,0,MO-H-139,MO House District 139,uncontested,1,,Bob Titus,Bob Titus,R,Bob Titus,R,,1,0,,0,,0,
-2026-MO-state_house-140,state_house,MO,140,0,MO-H-140,MO House District 140,contested,2,Julia E. Curran,Jamie Ray Gragg,Jamie Ray Gragg,R,Jamie Ray Gragg,R,,1,0,,14439,0.076,14450,0.0
-2026-MO-state_house-141,state_house,MO,141,0,MO-H-141,MO House District 141,contested,2,Darrel (Mike) Swofford,Melissa Schmidt,Melissa Schmidt,R,Melissa Schmidt,R,,4,0,,13143,0.114,13158,0.0
+2026-MO-state_house-138,state_house,MO,138,0,MO-H-138,MO House District 138,contested,2,Chris Daugherty,Burt Whaley,Burt Whaley,R,Burt Whaley,R,,2,29,1.0,16067,0.006,16068,0.0
+2026-MO-state_house-139,state_house,MO,139,0,MO-H-139,MO House District 139,uncontested,1,,Bob Titus,Bob Titus,R,Bob Titus,R,,1,14,1.0,0,,0,
+2026-MO-state_house-140,state_house,MO,140,0,MO-H-140,MO House District 140,contested,2,Julia E. Curran,Jamie Ray Gragg,Jamie Ray Gragg,R,Jamie Ray Gragg,R,,1,14,1.0,14439,0.076,14450,0.0
+2026-MO-state_house-141,state_house,MO,141,0,MO-H-141,MO House District 141,contested,2,Darrel (Mike) Swofford,Melissa Schmidt,Melissa Schmidt,R,Melissa Schmidt,R,,4,2,0.0057,13143,0.114,13158,0.0
 2026-MO-state_house-142,state_house,MO,142,0,MO-H-142,MO House District 142,contested,2,Josh Ray,Jeff Brown,Jeff Brown,R,Jeff Brown,R,,3,0,,10952,0.082,10961,0.0
 2026-MO-state_house-143,state_house,MO,143,0,MO-H-143,MO House District 143,contested,2,Marsha Snodgrass,Bennie Cook,Bennie Cook,R,Bennie Cook,R,,3,0,,12577,0.08,12587,0.0
 2026-MO-state_house-144,state_house,MO,144,0,MO-H-144,MO House District 144,contested,2,Andrew J Eye,Chris Dodson Dinkins,Chris Dodson Dinkins,R,Chris Dodson Dinkins,R,,7,0,,11566,0.035,11570,0.0
-2026-MO-state_house-145,state_house,MO,145,0,MO-H-145,MO House District 145,contested,2,Carl Kinsky,Bryant Wolfin,Bryant Wolfin,R,Bryant Wolfin,R,,2,0,,11770,0.085,11780,0.0
-2026-MO-state_house-146,state_house,MO,146,0,MO-H-146,MO House District 146,contested,2,Mary Harriet Talbut,Lucas Green,Lucas Green,R,Lucas Green,R,,1,0,,15570,-9.518,14088,0.0
-2026-MO-state_house-147,state_house,MO,147,0,MO-H-147,MO House District 147,contested,3,Tim Palmer,John Voss,John Voss,R,John Voss,R,,1,0,,10540,0.0,10540,0.0
-2026-MO-state_house-148,state_house,MO,148,0,MO-H-148,MO House District 148,contested,2,Casey Carlisle,David A. Dolan,David A. Dolan,R,David A. Dolan,R,,1,0,,9969,0.0,9969,0.0
+2026-MO-state_house-145,state_house,MO,145,0,MO-H-145,MO House District 145,contested,2,Carl Kinsky,Bryant Wolfin,Bryant Wolfin,R,Bryant Wolfin,R,,2,13,0.5199,11770,0.085,11780,0.0
+2026-MO-state_house-146,state_house,MO,146,0,MO-H-146,MO House District 146,contested,2,Mary Harriet Talbut,Lucas Green,Lucas Green,R,Lucas Green,R,,1,20,1.0,15570,-9.518,14088,0.0
+2026-MO-state_house-147,state_house,MO,147,0,MO-H-147,MO House District 147,contested,3,Tim Palmer,John Voss,John Voss,R,John Voss,R,,1,11,1.0,10540,0.0,10540,0.0
+2026-MO-state_house-148,state_house,MO,148,0,MO-H-148,MO House District 148,contested,2,Casey Carlisle,David A. Dolan,David A. Dolan,R,David A. Dolan,R,,1,21,1.0,9969,0.0,9969,0.0
 2026-MO-state_house-149,state_house,MO,149,0,MO-H-149,MO House District 149,contested,2,John Armbruster,Scott Crumpecker,Scott Crumpecker,R,Scott Crumpecker,R,,3,0,,8311,0.0,8311,0.0
-2026-MO-state_house-150,state_house,MO,150,0,MO-H-150,MO House District 150,uncontested,1,,Cameron Bunting Parker,Cameron Bunting Parker,R,Cameron Bunting Parker,R,,3,0,,0,,0,
-2026-MO-state_house-151,state_house,MO,151,0,MO-H-151,MO House District 151,contested,2,Pam Proffitt-Rowland,Steve W Jordan,Steve W Jordan,R,Steve W Jordan,R,,3,0,,11047,0.109,11059,0.0
-2026-MO-state_house-152,state_house,MO,152,0,MO-H-152,MO House District 152,contested,2,Corretta Bishop,Jeff Shawan,Jeff Shawan,R,Jeff Shawan,R,,1,0,,8729,0.0,8729,0.0
+2026-MO-state_house-150,state_house,MO,150,0,MO-H-150,MO House District 150,uncontested,1,,Cameron Bunting Parker,Cameron Bunting Parker,R,Cameron Bunting Parker,R,,3,9,0.1905,0,,0,
+2026-MO-state_house-151,state_house,MO,151,0,MO-H-151,MO House District 151,contested,2,Pam Proffitt-Rowland,Steve W Jordan,Steve W Jordan,R,Steve W Jordan,R,,3,5,0.1257,11047,0.109,11059,0.0
+2026-MO-state_house-152,state_house,MO,152,0,MO-H-152,MO House District 152,contested,2,Corretta Bishop,Jeff Shawan,Jeff Shawan,R,Jeff Shawan,R,,1,21,1.0,8729,0.0,8729,0.0
 2026-MO-state_house-153,state_house,MO,153,0,MO-H-153,MO House District 153,contested,2,Les Majors,Keith Wayne Elliott,Keith Wayne Elliott,R,Keith Wayne Elliott,R,,6,0,,12081,0.074,12090,0.0
 2026-MO-state_house-154,state_house,MO,154,0,MO-H-154,MO House District 154,contested,2,Jojo Stewart,Lisa K Durnell,Lisa K Durnell,R,Lisa K Durnell,R,,1,0,,10727,0.158,10744,0.0
-2026-MO-state_house-155,state_house,MO,155,0,MO-H-155,MO House District 155,contested,2,Joshua Berzins,Matthew Overcast,Matthew Overcast,R,Matthew Overcast,R,,4,0,,14098,0.121,14115,0.0
+2026-MO-state_house-155,state_house,MO,155,0,MO-H-155,MO House District 155,contested,2,Joshua Berzins,Matthew Overcast,Matthew Overcast,R,Matthew Overcast,R,,4,4,0.113,14098,0.121,14115,0.0
 2026-MO-state_house-156,state_house,MO,156,0,MO-H-156,MO House District 156,contested,2,Trent Davis,Brian H. Seitz,Brian H. Seitz,R,Brian H. Seitz,R,,1,0,,11577,0.225,11603,0.0
-2026-MO-state_house-157,state_house,MO,157,0,MO-H-157,MO House District 157,contested,2,Bradley Bos,Mitch Boggs,Mitch Boggs,R,Mitch Boggs,R,,1,0,,11578,0.078,11587,0.0
+2026-MO-state_house-157,state_house,MO,157,0,MO-H-157,MO House District 157,contested,2,Bradley Bos,Mitch Boggs,Mitch Boggs,R,Mitch Boggs,R,,1,20,1.0,11578,0.078,11587,0.0
 2026-MO-state_house-158,state_house,MO,158,0,MO-H-158,MO House District 158,contested,2,Chris Foster,Scott Cupps,Scott Cupps,R,Scott Cupps,R,,2,0,,11625,0.069,11633,0.0
 2026-MO-state_house-159,state_house,MO,159,0,MO-H-159,MO House District 159,uncontested,1,,Joel Mace,Joel Mace,R,Joel Mace,R,,2,0,,0,,0,
 2026-MO-state_house-160,state_house,MO,160,0,MO-H-160,MO House District 160,contested,2,Angela Thomas,Cheryle Perkins,Cheryle Perkins,R,Cheryle Perkins,R,,1,0,,12198,0.0,12198,0.0
-2026-MO-state_house-161,state_house,MO,161,0,MO-H-161,MO House District 161,contested,2,Aaron Joseph Metzger,Louise Secker,Louise Secker,R,Louise Secker,R,,1,0,,8536,0.0,8536,0.0
-2026-MO-state_house-162,state_house,MO,162,0,MO-H-162,MO House District 162,uncontested,1,,Roger Koch,Roger Koch,R,Roger Koch,R,,1,0,,0,,0,
-2026-MO-state_house-163,state_house,MO,163,0,MO-H-163,MO House District 163,contested,2,Brenna Barksdale,Cathy Jo Loy,Cathy Jo Loy,R,Cathy Jo Loy,R,,1,0,,10036,0.0,10036,0.0
+2026-MO-state_house-161,state_house,MO,161,0,MO-H-161,MO House District 161,contested,2,Aaron Joseph Metzger,Louise Secker,Louise Secker,R,Louise Secker,R,,1,15,1.0,8536,0.0,8536,0.0
+2026-MO-state_house-162,state_house,MO,162,0,MO-H-162,MO House District 162,uncontested,1,,Roger Koch,Roger Koch,R,Roger Koch,R,,1,18,1.0,0,,0,
+2026-MO-state_house-163,state_house,MO,163,0,MO-H-163,MO House District 163,contested,2,Brenna Barksdale,Cathy Jo Loy,Cathy Jo Loy,R,Cathy Jo Loy,R,,1,24,1.0,10036,0.0,10036,0.0
 2026-MS-state_house-70-special,state_house,MS,70,1,MS-H-70-SP,MS House District 70 (special),contested,3,Marcus A. Cheatham,,Marcus A. Cheatham,D,Marcus A. Cheatham,D,,1,0,,7682,0.0,7682,0.0
 2026-MS-state_house-77-special,state_house,MS,77,1,MS-H-77-SP,MS House District 77 (special),contested,4,,Melissa C Sullivan,Melissa C Sullivan,R,Melissa C Sullivan,R,,2,0,,8372,0.0,8372,0.0
 2026-MT-state_house-1,state_house,MT,1,0,MT-H-1,MT House District 1,contested,2,Dakota V Adams,Michelle Bianco,Michelle Bianco,R,,,,1,12,1.0,,,5971,0.0
@@ -3786,43 +3786,43 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-OK-state_house-99,state_house,OK,99,0,OK-H-99,OK House District 99,contested,2,Herschel L. Brown,Melvin Latham,Herschel L. Brown,D,Herschel L. Brown,D,,1,0,,9872,0.0,9872,0.0
 2026-OK-state_house-100,state_house,OK,100,0,OK-H-100,OK House District 100,contested,2,Chaunté Gilmore,Marilyn Stark,Chaunté Gilmore,D,Chaunté Gilmore,D,,1,0,,12242,0.0,12242,0.0
 2026-OK-state_house-101,state_house,OK,101,0,OK-H-101,OK House District 101,not_on_ballot,1,,,Robert Manger (R),,Robert Manger (R),,,,,,,,,
-2026-OR-state_house-1,state_house,OR,1,0,OR-H-1,OR House District 1,contested,2,Bret Cecil,Court Boice,Court Boice,R,Court Boice,R,,3,0,,34966,1.07,35340,0.0
-2026-OR-state_house-2,state_house,OR,2,0,OR-H-2,OR House District 2,uncontested,1,,Virgle J Osborne,Virgle J Osborne,R,Virgle J Osborne,R,,2,0,,24977,0.773,0,
+2026-OR-state_house-1,state_house,OR,1,0,OR-H-1,OR House District 1,contested,2,Bret Cecil,Court Boice,Court Boice,R,Court Boice,R,,3,16,0.6653,34966,1.07,35340,0.0
+2026-OR-state_house-2,state_house,OR,2,0,OR-H-2,OR House District 2,uncontested,1,,Virgle J Osborne,Virgle J Osborne,R,Virgle J Osborne,R,,2,18,0.9444,24977,0.773,0,
 2026-OR-state_house-3,state_house,OR,3,0,OR-H-3,OR House District 3,contested,2,Susan Fischer-Maki,Dwayne Yunker,Dwayne Yunker,R,Dwayne Yunker,R,,1,0,,31067,0.145,31112,0.0
-2026-OR-state_house-4,state_house,OR,4,0,OR-H-4,OR House District 4,uncontested,1,,Alek Skarlatos,Alek Skarlatos,R,Alek Skarlatos,R,,3,0,,25305,0.099,0,
-2026-OR-state_house-5,state_house,OR,5,0,OR-H-5,OR House District 5,contested,2,Pam Marsh,Alexander Krigsvold,Pam Marsh,D,Pam Marsh,D,,1,0,,36589,0.251,36681,0.0
-2026-OR-state_house-6,state_house,OR,6,0,OR-H-6,OR House District 6,contested,2,John P Holm,Kim Wallan,Kim Wallan,R,Kim Wallan,R,,1,0,,27558,0.2,27613,0.0
-2026-OR-state_house-7,state_house,OR,7,0,OR-H-7,OR House District 7,contested,2,Kori Rodley,Adam Wilson,Kori Rodley,D,Kori Rodley,D,,1,0,,29777,0.749,30000,0.0
-2026-OR-state_house-8,state_house,OR,8,0,OR-H-8,OR House District 8,contested,2,Lisa Fragala,Bill Vivian,Lisa Fragala,D,Lisa Fragala,D,,1,0,,29959,0.621,30145,0.0
-2026-OR-state_house-9,state_house,OR,9,0,OR-H-9,OR House District 9,contested,2,John Ezra Scheirman,Claire Lynn,Claire Lynn,R,Claire Lynn,R,,3,0,,33312,0.973,33636,0.0
-2026-OR-state_house-10,state_house,OR,10,0,OR-H-10,OR House District 10,uncontested,1,David Gomberg,,David Gomberg,D,David Gomberg,D,,3,0,,27194,1.063,0,
-2026-OR-state_house-11,state_house,OR,11,0,OR-H-11,OR House District 11,contested,2,Ivan Maluski,Ken Jackola,Ken Jackola,R,Ken Jackola,R,,2,2,0.0417,33761,0.098,33794,0.0
-2026-OR-state_house-12,state_house,OR,12,0,OR-H-12,OR House District 12,contested,2,Amber Smith,Darin Harbick,Darin Harbick,R,Darin Harbick,R,,2,0,,36383,0.728,36648,0.0
-2026-OR-state_house-13,state_house,OR,13,0,OR-H-13,OR House District 13,contested,2,Nancy Nathanson,Jonathan T Abrahamsen,Nancy Nathanson,D,Nancy Nathanson,D,,1,0,,37210,0.47,37385,0.0
-2026-OR-state_house-14,state_house,OR,14,0,OR-H-14,OR House District 14,contested,2,Julie Fahey,Kevin T Burton,Julie Fahey,D,Julie Fahey,D,,1,0,,31298,0.534,31465,0.0
-2026-OR-state_house-15,state_house,OR,15,0,OR-H-15,OR House District 15,contested,2,Joanna Robinson,Shelly Boshart Davis,Shelly Boshart Davis,R,Shelly Boshart Davis,R,,3,3,0.0473,35147,0.131,35193,0.0
+2026-OR-state_house-4,state_house,OR,4,0,OR-H-4,OR House District 4,uncontested,1,,Alek Skarlatos,Alek Skarlatos,R,Alek Skarlatos,R,,3,16,0.7056,25305,0.099,0,
+2026-OR-state_house-5,state_house,OR,5,0,OR-H-5,OR House District 5,contested,2,Pam Marsh,Alexander Krigsvold,Pam Marsh,D,Pam Marsh,D,,1,16,0.9991,36589,0.251,36681,0.0
+2026-OR-state_house-6,state_house,OR,6,0,OR-H-6,OR House District 6,contested,2,John P Holm,Kim Wallan,Kim Wallan,R,Kim Wallan,R,,1,11,0.9971,27558,0.2,27613,0.0
+2026-OR-state_house-7,state_house,OR,7,0,OR-H-7,OR House District 7,contested,2,Kori Rodley,Adam Wilson,Kori Rodley,D,Kori Rodley,D,,1,8,0.9943,29777,0.749,30000,0.0
+2026-OR-state_house-8,state_house,OR,8,0,OR-H-8,OR House District 8,contested,2,Lisa Fragala,Bill Vivian,Lisa Fragala,D,Lisa Fragala,D,,1,12,0.9973,29959,0.621,30145,0.0
+2026-OR-state_house-9,state_house,OR,9,0,OR-H-9,OR House District 9,contested,2,John Ezra Scheirman,Claire Lynn,Claire Lynn,R,Claire Lynn,R,,3,17,0.9985,33312,0.973,33636,0.0
+2026-OR-state_house-10,state_house,OR,10,0,OR-H-10,OR House District 10,uncontested,1,David Gomberg,,David Gomberg,D,David Gomberg,D,,3,3,0.0519,27194,1.063,0,
+2026-OR-state_house-11,state_house,OR,11,0,OR-H-11,OR House District 11,contested,2,Ivan Maluski,Ken Jackola,Ken Jackola,R,Ken Jackola,R,,2,53,0.9983,33761,0.098,33794,0.0
+2026-OR-state_house-12,state_house,OR,12,0,OR-H-12,OR House District 12,contested,2,Amber Smith,Darin Harbick,Darin Harbick,R,Darin Harbick,R,,2,18,0.9888,36383,0.728,36648,0.0
+2026-OR-state_house-13,state_house,OR,13,0,OR-H-13,OR House District 13,contested,2,Nancy Nathanson,Jonathan T Abrahamsen,Nancy Nathanson,D,Nancy Nathanson,D,,1,11,0.9983,37210,0.47,37385,0.0
+2026-OR-state_house-14,state_house,OR,14,0,OR-H-14,OR House District 14,contested,2,Julie Fahey,Kevin T Burton,Julie Fahey,D,Julie Fahey,D,,1,13,0.9985,31298,0.534,31465,0.0
+2026-OR-state_house-15,state_house,OR,15,0,OR-H-15,OR House District 15,contested,2,Joanna Robinson,Shelly Boshart Davis,Shelly Boshart Davis,R,Shelly Boshart Davis,R,,3,28,0.8435,35147,0.131,35193,0.0
 2026-OR-state_house-16,state_house,OR,16,0,OR-H-16,OR House District 16,uncontested,1,Sarah Finger McDonald,,Sarah Finger McDonald,D,Sarah Finger McDonald,D,,1,0,,23056,0.455,0,
-2026-OR-state_house-17,state_house,OR,17,0,OR-H-17,OR House District 17,contested,2,David Nelson,Dan Farrington,Dan Farrington,R,Dan Farrington,R,,2,37,0.9055,32626,0.769,32877,0.0
+2026-OR-state_house-17,state_house,OR,17,0,OR-H-17,OR House District 17,contested,2,David Nelson,Dan Farrington,Dan Farrington,R,Dan Farrington,R,,2,45,0.9988,32626,0.769,32877,0.0
 2026-OR-state_house-18,state_house,OR,18,0,OR-H-18,OR House District 18,contested,3,,Amanda Staehely,Amanda Staehely,R,Amanda Staehely,R,,2,33,0.9995,34846,0.585,35050,0.0
-2026-OR-state_house-19,state_house,OR,19,0,OR-H-19,OR House District 19,contested,2,Tom Andersen,Anna Munson,Tom Andersen,D,Tom Andersen,D,,1,12,0.395,29343,0.702,29549,0.0
-2026-OR-state_house-20,state_house,OR,20,0,OR-H-20,OR House District 20,contested,3,Paul Evans,Andrew Fudge,Paul Evans,D,Paul Evans,D,,2,7,0.3074,32612,1.288,33032,0.0
+2026-OR-state_house-19,state_house,OR,19,0,OR-H-19,OR House District 19,contested,2,Tom Andersen,Anna Munson,Tom Andersen,D,Tom Andersen,D,,1,12,0.9991,29343,0.702,29549,0.0
+2026-OR-state_house-20,state_house,OR,20,0,OR-H-20,OR House District 20,contested,3,Paul Evans,Andrew Fudge,Paul Evans,D,Paul Evans,D,,2,14,0.9979,32612,1.288,33032,0.0
 2026-OR-state_house-21,state_house,OR,21,0,OR-H-21,OR House District 21,contested,2,Michael Welsh,Kevin L Mannix,Michael Welsh,D,Michael Welsh,D,,1,15,0.9985,26492,0.793,26702,0.0
-2026-OR-state_house-22,state_house,OR,22,0,OR-H-22,OR House District 22,contested,2,Lesly M Munoz,Noemi Legaspi,Lesly M Munoz,D,Lesly M Munoz,D,,1,19,0.3808,20338,1.037,20549,0.0
-2026-OR-state_house-23,state_house,OR,23,0,OR-H-23,OR House District 23,contested,2,Kriss Wright,Anna M Scharf,Anna M Scharf,R,Anna M Scharf,R,,2,7,0.5201,36052,0.835,36353,0.0
-2026-OR-state_house-24,state_house,OR,24,0,OR-H-24,OR House District 24,uncontested,1,,Lucetta A Elmer,Lucetta A Elmer,R,Lucetta A Elmer,R,,2,14,0.8685,20795,0.284,0,
-2026-OR-state_house-25,state_house,OR,25,0,OR-H-25,OR House District 25,contested,2,Ben Bowman,Bob Niemeyer,Ben Bowman,D,Ben Bowman,D,,1,0,,32298,0.173,32354,0.0
-2026-OR-state_house-26,state_house,OR,26,0,OR-H-26,OR House District 26,contested,3,Sue R Rieke Smith,Stephanie Carkin,Sue R Rieke Smith,D,Sue R Rieke Smith,D,,3,7,0.4141,34199,0.284,34296,0.0
-2026-OR-state_house-27,state_house,OR,27,0,OR-H-27,OR House District 27,contested,2,Tammy Carpenter,G Mark Norman,Tammy Carpenter,D,Tammy Carpenter,D,,1,0,,32109,0.24,32186,0.0
-2026-OR-state_house-28,state_house,OR,28,0,OR-H-28,OR House District 28,contested,2,Dacia Grayber,Randall Fryer,Dacia Grayber,D,Dacia Grayber,D,,2,6,0.7526,37153,0.689,37409,0.0
-2026-OR-state_house-29,state_house,OR,29,0,OR-H-29,OR House District 29,contested,2,Susan McLain,,Susan McLain,D,Susan McLain,D,,1,0,,27117,0.21,27174,0.0
-2026-OR-state_house-30,state_house,OR,30,0,OR-H-30,OR House District 30,contested,2,Nathan Sosa,Charles A Ross,Nathan Sosa,D,Nathan Sosa,D,,1,0,,26604,0.233,26666,0.0
-2026-OR-state_house-31,state_house,OR,31,0,OR-H-31,OR House District 31,contested,2,Tom L Forest,Darcey Edwards,Darcey Edwards,R,Darcey Edwards,R,,4,2,0.0428,37085,0.221,37167,0.0
-2026-OR-state_house-32,state_house,OR,32,0,OR-H-32,OR House District 32,contested,2,Cyrus Javadi,Max Sherman,Cyrus Javadi,D,Cyrus Javadi,D,,3,0,,35666,0.524,35853,0.0
-2026-OR-state_house-33,state_house,OR,33,0,OR-H-33,OR House District 33,contested,2,Shannon Jones Isadore,Ciatta R Thompson,Shannon Jones Isadore,D,Shannon Jones Isadore,D,,2,8,0.9314,32034,0.94,32335,0.0
-2026-OR-state_house-34,state_house,OR,34,0,OR-H-34,OR House District 34,contested,2,Mari Watanabe,Shaunie Cousins,Mari Watanabe,D,Mari Watanabe,D,,2,2,0.0228,29161,0.213,29223,0.0
-2026-OR-state_house-35,state_house,OR,35,0,OR-H-35,OR House District 35,contested,2,Farrah Chaichi,Dan Martin,Farrah Chaichi,D,Farrah Chaichi,D,,1,0,,23096,0.351,23177,0.0
-2026-OR-state_house-36,state_house,OR,36,0,OR-H-36,OR House District 36,contested,2,Hai Pham,Michael Orth,Hai Pham,D,Hai Pham,D,,1,0,,35369,0.187,35435,0.0
-2026-OR-state_house-37,state_house,OR,37,0,OR-H-37,OR House District 37,contested,2,Jules Walters,Chad Parker,Jules Walters,D,Jules Walters,D,,2,16,0.6618,35341,0.28,35440,0.0
+2026-OR-state_house-22,state_house,OR,22,0,OR-H-22,OR House District 22,contested,2,Lesly M Munoz,Noemi Legaspi,Lesly M Munoz,D,Lesly M Munoz,D,,1,19,0.9982,20338,1.037,20549,0.0
+2026-OR-state_house-23,state_house,OR,23,0,OR-H-23,OR House District 23,contested,2,Kriss Wright,Anna M Scharf,Anna M Scharf,R,Anna M Scharf,R,,2,14,0.999,36052,0.835,36353,0.0
+2026-OR-state_house-24,state_house,OR,24,0,OR-H-24,OR House District 24,uncontested,1,,Lucetta A Elmer,Lucetta A Elmer,R,Lucetta A Elmer,R,,2,16,0.9216,20795,0.284,0,
+2026-OR-state_house-25,state_house,OR,25,0,OR-H-25,OR House District 25,contested,2,Ben Bowman,Bob Niemeyer,Ben Bowman,D,Ben Bowman,D,,1,12,0.9985,32298,0.173,32354,0.0
+2026-OR-state_house-26,state_house,OR,26,0,OR-H-26,OR House District 26,contested,3,Sue R Rieke Smith,Stephanie Carkin,Sue R Rieke Smith,D,Sue R Rieke Smith,D,,3,22,0.9992,34199,0.284,34296,0.0
+2026-OR-state_house-27,state_house,OR,27,0,OR-H-27,OR House District 27,contested,2,Tammy Carpenter,G Mark Norman,Tammy Carpenter,D,Tammy Carpenter,D,,1,15,0.998,32109,0.24,32186,0.0
+2026-OR-state_house-28,state_house,OR,28,0,OR-H-28,OR House District 28,contested,2,Dacia Grayber,Randall Fryer,Dacia Grayber,D,Dacia Grayber,D,,2,14,0.9993,37153,0.689,37409,0.0
+2026-OR-state_house-29,state_house,OR,29,0,OR-H-29,OR House District 29,contested,2,Susan McLain,,Susan McLain,D,Susan McLain,D,,1,17,0.9975,27117,0.21,27174,0.0
+2026-OR-state_house-30,state_house,OR,30,0,OR-H-30,OR House District 30,contested,2,Nathan Sosa,Charles A Ross,Nathan Sosa,D,Nathan Sosa,D,,1,14,0.9983,26604,0.233,26666,0.0
+2026-OR-state_house-31,state_house,OR,31,0,OR-H-31,OR House District 31,contested,2,Tom L Forest,Darcey Edwards,Darcey Edwards,R,Darcey Edwards,R,,4,14,0.327,37085,0.221,37167,0.0
+2026-OR-state_house-32,state_house,OR,32,0,OR-H-32,OR House District 32,contested,2,Cyrus Javadi,Max Sherman,Cyrus Javadi,D,Cyrus Javadi,D,,3,54,0.9639,35666,0.524,35853,0.0
+2026-OR-state_house-33,state_house,OR,33,0,OR-H-33,OR House District 33,contested,2,Shannon Jones Isadore,Ciatta R Thompson,Shannon Jones Isadore,D,Shannon Jones Isadore,D,,2,10,0.9985,32034,0.94,32335,0.0
+2026-OR-state_house-34,state_house,OR,34,0,OR-H-34,OR House District 34,contested,2,Mari Watanabe,Shaunie Cousins,Mari Watanabe,D,Mari Watanabe,D,,2,18,0.9987,29161,0.213,29223,0.0
+2026-OR-state_house-35,state_house,OR,35,0,OR-H-35,OR House District 35,contested,2,Farrah Chaichi,Dan Martin,Farrah Chaichi,D,Farrah Chaichi,D,,1,12,0.9976,23096,0.351,23177,0.0
+2026-OR-state_house-36,state_house,OR,36,0,OR-H-36,OR House District 36,contested,2,Hai Pham,Michael Orth,Hai Pham,D,Hai Pham,D,,1,21,0.999,35369,0.187,35435,0.0
+2026-OR-state_house-37,state_house,OR,37,0,OR-H-37,OR House District 37,contested,2,Jules Walters,Chad Parker,Jules Walters,D,Jules Walters,D,,2,27,0.9994,35341,0.28,35440,0.0
 2026-OR-state_house-38,state_house,OR,38,0,OR-H-38,OR House District 38,uncontested,1,Daniel Loc Nguyen,,Daniel Loc Nguyen,D,Daniel Loc Nguyen,D,,2,18,0.9793,27942,0.569,0,
 2026-OR-state_house-39,state_house,OR,39,0,OR-H-39,OR House District 39,uncontested,1,April Dobson,,April Dobson,D,April Dobson,D,,1,15,0.9616,19028,0.431,0,
 2026-OR-state_house-40,state_house,OR,40,0,OR-H-40,OR House District 40,contested,3,Michael W Sugar,Adam Baker,Michael W Sugar,D,Michael W Sugar,D,,1,14,0.9994,33754,0.681,33984,0.0
@@ -3838,64 +3838,64 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-OR-state_house-50,state_house,OR,50,0,OR-H-50,OR House District 50,contested,2,Ricki Ruiz,Brian Gray,Ricki Ruiz,D,Ricki Ruiz,D,,1,9,0.9985,23950,0.793,24140,0.0
 2026-OR-state_house-51,state_house,OR,51,0,OR-H-51,OR House District 51,contested,2,Darla Mead,Matt Bunch,Matt Bunch,R,Matt Bunch,R,,1,19,0.9993,37483,0.36,37618,0.0
 2026-OR-state_house-52,state_house,OR,52,0,OR-H-52,OR House District 52,contested,2,Hank Sanders,Scott C Hege,Hank Sanders,D,Hank Sanders,D,,4,9,0.403,33551,0.99,33883,0.0
-2026-OR-state_house-53,state_house,OR,53,0,OR-H-53,OR House District 53,contested,2,Emerson Levy,Michael Summers,Emerson Levy,D,Emerson Levy,D,,1,0,,40551,0.375,40703,0.0
-2026-OR-state_house-54,state_house,OR,54,0,OR-H-54,OR House District 54,uncontested,1,Jason Kropf,,Jason Kropf,D,Jason Kropf,D,,1,0,,28103,0.48,0,
-2026-OR-state_house-55,state_house,OR,55,0,OR-H-55,OR House District 55,contested,2,Colby M Simmons,E Werner Reschke,E Werner Reschke,R,E Werner Reschke,R,,2,0,,34826,0.175,34887,0.0
-2026-OR-state_house-56,state_house,OR,56,0,OR-H-56,OR House District 56,uncontested,1,,Emily G McIntire,Emily G McIntire,R,Emily G McIntire,R,,2,0,,21604,0.162,0,
-2026-OR-state_house-57,state_house,OR,57,0,OR-H-57,OR House District 57,contested,2,,Greg Smith,Greg Smith,R,Greg Smith,R,,9,3,0.0,21132,1.401,21428,0.0
-2026-OR-state_house-58,state_house,OR,58,0,OR-H-58,OR House District 58,contested,2,Brian Campbell,Bobby Levy,Bobby Levy,R,Bobby Levy,R,,3,0,,30648,0.901,30924,0.0
-2026-OR-state_house-59,state_house,OR,59,0,OR-H-59,OR House District 59,contested,2,Lawrence Jones,Vikki Breese-Iverson,Vikki Breese-Iverson,R,Vikki Breese-Iverson,R,,3,0,,37757,0.347,37888,0.0
-2026-OR-state_house-60,state_house,OR,60,0,OR-H-60,OR House District 60,contested,2,Beth Spell,Mark Owens,Mark Owens,R,Mark Owens,R,,6,0,,27824,0.809,28049,0.0
-2026-PA-state_house-1,state_house,PA,1,0,PA-H-1,PA House District 1,uncontested,1,Patrick J Harkins,,Patrick J Harkins,D,Patrick J Harkins,D,,1,0,,13875,0.0,0,
-2026-PA-state_house-2,state_house,PA,2,0,PA-H-2,PA House District 2,uncontested,1,Bob Merski,,Bob Merski,D,Bob Merski,D,,1,0,,20214,0.0,0,
-2026-PA-state_house-3,state_house,PA,3,0,PA-H-3,PA House District 3,contested,2,Ryan A Bizzarro,Donna Reese,Ryan A Bizzarro,D,Ryan A Bizzarro,D,,1,0,,27960,0.0,27960,0.0
-2026-PA-state_house-4,state_house,PA,4,0,PA-H-4,PA House District 4,contested,2,Kathryn Divittorio,Jake Banta,Jake Banta,R,Jake Banta,R,,1,0,,23925,0.0,23925,0.0
+2026-OR-state_house-53,state_house,OR,53,0,OR-H-53,OR House District 53,contested,2,Emerson Levy,Michael Summers,Emerson Levy,D,Emerson Levy,D,,1,19,0.9996,40551,0.375,40703,0.0
+2026-OR-state_house-54,state_house,OR,54,0,OR-H-54,OR House District 54,uncontested,1,Jason Kropf,,Jason Kropf,D,Jason Kropf,D,,1,14,0.9607,28103,0.48,0,
+2026-OR-state_house-55,state_house,OR,55,0,OR-H-55,OR House District 55,contested,2,Colby M Simmons,E Werner Reschke,E Werner Reschke,R,E Werner Reschke,R,,2,33,0.998,34826,0.175,34887,0.0
+2026-OR-state_house-56,state_house,OR,56,0,OR-H-56,OR House District 56,uncontested,1,,Emily G McIntire,Emily G McIntire,R,Emily G McIntire,R,,2,34,0.9657,21604,0.162,0,
+2026-OR-state_house-57,state_house,OR,57,0,OR-H-57,OR House District 57,contested,2,,Greg Smith,Greg Smith,R,Greg Smith,R,,9,37,0.784,21132,1.401,21428,0.0
+2026-OR-state_house-58,state_house,OR,58,0,OR-H-58,OR House District 58,contested,2,Brian Campbell,Bobby Levy,Bobby Levy,R,Bobby Levy,R,,3,64,0.999,30648,0.901,30924,0.0
+2026-OR-state_house-59,state_house,OR,59,0,OR-H-59,OR House District 59,contested,2,Lawrence Jones,Vikki Breese-Iverson,Vikki Breese-Iverson,R,Vikki Breese-Iverson,R,,3,19,0.6268,37757,0.347,37888,0.0
+2026-OR-state_house-60,state_house,OR,60,0,OR-H-60,OR House District 60,contested,2,Beth Spell,Mark Owens,Mark Owens,R,Mark Owens,R,,6,6,0.1321,27824,0.809,28049,0.0
+2026-PA-state_house-1,state_house,PA,1,0,PA-H-1,PA House District 1,uncontested,1,Patrick J Harkins,,Patrick J Harkins,D,Patrick J Harkins,D,,1,45,1.0001,13875,0.0,0,
+2026-PA-state_house-2,state_house,PA,2,0,PA-H-2,PA House District 2,uncontested,1,Bob Merski,,Bob Merski,D,Bob Merski,D,,1,34,1.0,20214,0.0,0,
+2026-PA-state_house-3,state_house,PA,3,0,PA-H-3,PA House District 3,contested,2,Ryan A Bizzarro,Donna Reese,Ryan A Bizzarro,D,Ryan A Bizzarro,D,,1,30,1.0,27960,0.0,27960,0.0
+2026-PA-state_house-4,state_house,PA,4,0,PA-H-4,PA House District 4,contested,2,Kathryn Divittorio,Jake Banta,Jake Banta,R,Jake Banta,R,,1,35,1.0,23925,0.0,23925,0.0
 2026-PA-state_house-5,state_house,PA,5,0,PA-H-5,PA House District 5,contested,2,Andres R F Santiago,Eric Weaknecht,Eric Weaknecht,R,Eric Weaknecht,R,,1,31,1.0,25512,0.0,25512,0.0
-2026-PA-state_house-6,state_house,PA,6,0,PA-H-6,PA House District 6,contested,2,Michael Walker,Brad Roae,Brad Roae,R,Brad Roae,R,,2,0,,22678,0.0,22678,0.0
-2026-PA-state_house-7,state_house,PA,7,0,PA-H-7,PA House District 7,contested,2,Christopher A Crumby-Ford,Parke Wentling,Parke Wentling,R,Parke Wentling,R,,1,0,,22431,0.0,22431,0.0
-2026-PA-state_house-8,state_house,PA,8,0,PA-H-8,PA House District 8,contested,2,Rick Telesz,Aaron Bernstine,Aaron Bernstine,R,Aaron Bernstine,R,,2,0,,29334,0.0,29334,0.0
-2026-PA-state_house-9,state_house,PA,9,0,PA-H-9,PA House District 9,contested,2,Shay Micco,Marla Gallo Brown,Marla Gallo Brown,R,Marla Gallo Brown,R,,1,0,,22335,0.0,22335,0.0
+2026-PA-state_house-6,state_house,PA,6,0,PA-H-6,PA House District 6,contested,2,Michael Walker,Brad Roae,Brad Roae,R,Brad Roae,R,,2,41,1.0,22678,0.0,22678,0.0
+2026-PA-state_house-7,state_house,PA,7,0,PA-H-7,PA House District 7,contested,2,Christopher A Crumby-Ford,Parke Wentling,Parke Wentling,R,Parke Wentling,R,,1,51,1.0,22431,0.0,22431,0.0
+2026-PA-state_house-8,state_house,PA,8,0,PA-H-8,PA House District 8,contested,2,Rick Telesz,Aaron Bernstine,Aaron Bernstine,R,Aaron Bernstine,R,,2,45,1.0,29334,0.0,29334,0.0
+2026-PA-state_house-9,state_house,PA,9,0,PA-H-9,PA House District 9,contested,2,Shay Micco,Marla Gallo Brown,Marla Gallo Brown,R,Marla Gallo Brown,R,,1,51,1.0,22335,0.0,22335,0.0
 2026-PA-state_house-10,state_house,PA,10,0,PA-H-10,PA House District 10,uncontested,1,Amen Brown,,Amen Brown,D,Amen Brown,D,,1,69,1.0,17442,0.0,0,
-2026-PA-state_house-11,state_house,PA,11,0,PA-H-11,PA House District 11,uncontested,1,,Marci Mustello,Marci Mustello,R,Marci Mustello,R,,1,0,,19427,0.0,0,
-2026-PA-state_house-12,state_house,PA,12,0,PA-H-12,PA House District 12,contested,2,Brandon Dukes,Scott Timko,Scott Timko,R,Scott Timko,R,,1,0,,32722,0.0,32722,0.0
+2026-PA-state_house-11,state_house,PA,11,0,PA-H-11,PA House District 11,uncontested,1,,Marci Mustello,Marci Mustello,R,Marci Mustello,R,,1,28,1.0,19427,0.0,0,
+2026-PA-state_house-12,state_house,PA,12,0,PA-H-12,PA House District 12,contested,2,Brandon Dukes,Scott Timko,Scott Timko,R,Scott Timko,R,,1,27,1.0,32722,0.0,32722,0.0
 2026-PA-state_house-13,state_house,PA,13,0,PA-H-13,PA House District 13,contested,2,Madelyn Alvarino,John Lawrence,Madelyn Alvarino,D,Madelyn Alvarino,D,,1,20,1.0,27094,0.0,27094,0.0
 2026-PA-state_house-14,state_house,PA,14,0,PA-H-14,PA House District 14,contested,2,Jake Young,Roman Kozak,Roman Kozak,R,Roman Kozak,R,,1,48,1.0,25784,0.0,25784,0.0
-2026-PA-state_house-15,state_house,PA,15,0,PA-H-15,PA House District 15,contested,2,Sydney Speicher,Joshua D Kail,Joshua D Kail,R,Joshua D Kail,R,,2,28,0.5975,25728,0.0,25728,0.0
+2026-PA-state_house-15,state_house,PA,15,0,PA-H-15,PA House District 15,contested,2,Sydney Speicher,Joshua D Kail,Joshua D Kail,R,Joshua D Kail,R,,2,50,1.0,25728,0.0,25728,0.0
 2026-PA-state_house-16,state_house,PA,16,0,PA-H-16,PA House District 16,contested,2,Robert F Matzie,John Costanza,Robert F Matzie,D,Robert F Matzie,D,,1,53,1.0,24034,0.0,24034,0.0
-2026-PA-state_house-17,state_house,PA,17,0,PA-H-17,PA House District 17,uncontested,1,,Tim Bonner,Tim Bonner,R,Tim Bonner,R,,2,0,,18266,0.0,0,
-2026-PA-state_house-18,state_house,PA,18,0,PA-H-18,PA House District 18,contested,2,Bryan Allen,Kathleen KC Tomlinson,Bryan Allen,D,Bryan Allen,D,,1,0,,24066,0.0,24066,0.0
-2026-PA-state_house-19,state_house,PA,19,0,PA-H-19,PA House District 19,uncontested,1,Aerion Andrew Abney,,Aerion Andrew Abney,D,Aerion Andrew Abney,D,,1,0,,16523,0.0,0,
-2026-PA-state_house-20,state_house,PA,20,0,PA-H-20,PA House District 20,contested,2,Emily Kinkead,Joseph Aguglia,Emily Kinkead,D,Emily Kinkead,D,,1,0,,27033,0.0,27033,0.0
-2026-PA-state_house-21,state_house,PA,21,0,PA-H-21,PA House District 21,uncontested,1,Lindsay Powell,,Lindsay Powell,D,Lindsay Powell,D,,1,0,,23188,0.0,0,
+2026-PA-state_house-17,state_house,PA,17,0,PA-H-17,PA House District 17,uncontested,1,,Tim Bonner,Tim Bonner,R,Tim Bonner,R,,2,57,1.0,18266,0.0,0,
+2026-PA-state_house-18,state_house,PA,18,0,PA-H-18,PA House District 18,contested,2,Bryan Allen,Kathleen KC Tomlinson,Bryan Allen,D,Bryan Allen,D,,1,28,1.0,24066,0.0,24066,0.0
+2026-PA-state_house-19,state_house,PA,19,0,PA-H-19,PA House District 19,uncontested,1,Aerion Andrew Abney,,Aerion Andrew Abney,D,Aerion Andrew Abney,D,,1,80,1.0,16523,0.0,0,
+2026-PA-state_house-20,state_house,PA,20,0,PA-H-20,PA House District 20,contested,2,Emily Kinkead,Joseph Aguglia,Emily Kinkead,D,Emily Kinkead,D,,1,62,1.0,27033,0.0,27033,0.0
+2026-PA-state_house-21,state_house,PA,21,0,PA-H-21,PA House District 21,uncontested,1,Lindsay Powell,,Lindsay Powell,D,Lindsay Powell,D,,1,79,1.0,23188,0.0,0,
 2026-PA-state_house-22,state_house,PA,22,0,PA-H-22,PA House District 22,contested,2,Ce-Ce Gerlach,Robert E Smith Jr,Ce-Ce Gerlach,D,Ce-Ce Gerlach,D,,1,0,,11402,0.035,11406,0.0
-2026-PA-state_house-23,state_house,PA,23,0,PA-H-23,PA House District 23,uncontested,1,Dan Frankel,,Dan Frankel,D,Dan Frankel,D,,1,0,,23336,0.0,0,
-2026-PA-state_house-24,state_house,PA,24,0,PA-H-24,PA House District 24,uncontested,1,La'Tasha D Mayes,,La'Tasha D Mayes,D,La'Tasha D Mayes,D,,1,0,,21764,0.0,0,
-2026-PA-state_house-25,state_house,PA,25,0,PA-H-25,PA House District 25,contested,2,Brandon J Markosek,Amy Noone,Brandon J Markosek,D,Brandon J Markosek,D,,1,0,,25099,0.0,25099,0.0
+2026-PA-state_house-23,state_house,PA,23,0,PA-H-23,PA House District 23,uncontested,1,Dan Frankel,,Dan Frankel,D,Dan Frankel,D,,1,64,1.0,23336,0.0,0,
+2026-PA-state_house-24,state_house,PA,24,0,PA-H-24,PA House District 24,uncontested,1,La'Tasha D Mayes,,La'Tasha D Mayes,D,La'Tasha D Mayes,D,,1,98,1.0,21764,0.0,0,
+2026-PA-state_house-25,state_house,PA,25,0,PA-H-25,PA House District 25,contested,2,Brandon J Markosek,Amy Noone,Brandon J Markosek,D,Brandon J Markosek,D,,1,66,1.0,25099,0.0,25099,0.0
 2026-PA-state_house-26,state_house,PA,26,0,PA-H-26,PA House District 26,contested,2,Paul Friel,Samantha Horosky,Paul Friel,D,Paul Friel,D,,1,35,1.0,30027,0.0,30027,0.0
-2026-PA-state_house-27,state_house,PA,27,0,PA-H-27,PA House District 27,uncontested,1,Dan Deasy,,Dan Deasy,D,Dan Deasy,D,,1,0,,20091,0.0,0,
-2026-PA-state_house-28,state_house,PA,28,0,PA-H-28,PA House District 28,contested,2,Jeremy Ferderber,Jeremy Shaffer,Jeremy Shaffer,R,Jeremy Shaffer,R,,1,0,,31142,0.0,31142,0.0
-2026-PA-state_house-29,state_house,PA,29,0,PA-H-29,PA House District 29,contested,2,Tim Brennan,Sean Duffy,Tim Brennan,D,Tim Brennan,D,,1,0,,37111,0.0,37111,0.0
-2026-PA-state_house-30,state_house,PA,30,0,PA-H-30,PA House District 30,contested,2,Arvind Venkat,Libby Blackburn,Arvind Venkat,D,Arvind Venkat,D,,1,0,,30969,0.0,30969,0.0
-2026-PA-state_house-31,state_house,PA,31,0,PA-H-31,PA House District 31,uncontested,1,Perry Warren,,Perry Warren,D,Perry Warren,D,,1,0,,28113,0.0,0,
-2026-PA-state_house-32,state_house,PA,32,0,PA-H-32,PA House District 32,contested,2,Joe McAndrew,Gary Motor,Joe McAndrew,D,Joe McAndrew,D,,1,0,,26691,0.0,26691,0.0
-2026-PA-state_house-33,state_house,PA,33,0,PA-H-33,PA House District 33,contested,2,Mandy Steele,Mike Hammill,Mandy Steele,D,Mandy Steele,D,,1,0,,26281,0.0,26281,0.0
-2026-PA-state_house-34,state_house,PA,34,0,PA-H-34,PA House District 34,uncontested,1,Abigail Salisbury,,Abigail Salisbury,D,Abigail Salisbury,D,,1,0,,24292,0.0,0,
-2026-PA-state_house-35,state_house,PA,35,0,PA-H-35,PA House District 35,contested,2,Dan Goughnour,Jim Edwards,Dan Goughnour,D,Dan Goughnour,D,,1,0,,20496,0.0,20496,0.0
-2026-PA-state_house-36,state_house,PA,36,0,PA-H-36,PA House District 36,contested,2,Jessica Benham,Timothy McCune,Jessica Benham,D,Jessica Benham,D,,1,0,,21992,0.0,21992,0.0
-2026-PA-state_house-37,state_house,PA,37,0,PA-H-37,PA House District 37,contested,2,Chad Gleissl,Mindy Fee,Mindy Fee,R,Mindy Fee,R,,1,0,,31185,0.0,31185,0.0
-2026-PA-state_house-38,state_house,PA,38,0,PA-H-38,PA House District 38,contested,2,John Inglis,Stone Sobieralski,John Inglis,D,John Inglis,D,,1,0,,25095,0.0,25095,0.0
-2026-PA-state_house-39,state_house,PA,39,0,PA-H-39,PA House District 39,contested,2,Dylan Altemara,Andrew Kuzma,Andrew Kuzma,R,Andrew Kuzma,R,,2,0,,27283,0.0,27283,0.0
-2026-PA-state_house-40,state_house,PA,40,0,PA-H-40,PA House District 40,contested,2,Jon Lloyd,Natalie Mihalek,Natalie Mihalek,R,Natalie Mihalek,R,,2,0,,32702,0.0,32702,0.0
-2026-PA-state_house-41,state_house,PA,41,0,PA-H-41,PA House District 41,contested,2,Brad Chambers,Brett R Miller,Brad Chambers,D,,,,1,0,,28560,0.0,28560,0.0
-2026-PA-state_house-42,state_house,PA,42,0,PA-H-42,PA House District 42,uncontested,1,Jen Mazzocco,,Jen Mazzocco,D,Jen Mazzocco,D,,1,0,,24876,0.0,0,
-2026-PA-state_house-43,state_house,PA,43,0,PA-H-43,PA House District 43,contested,2,Bryan Peirson,Keith J Greiner,Keith J Greiner,R,Keith J Greiner,R,,1,0,,21472,0.0,21472,0.0
-2026-PA-state_house-44,state_house,PA,44,0,PA-H-44,PA House District 44,contested,2,Hadley Haas,Valerie Gaydos,Hadley Haas,D,Hadley Haas,D,,1,0,,28974,0.0,28974,0.0
-2026-PA-state_house-45,state_house,PA,45,0,PA-H-45,PA House District 45,contested,2,Brittany Bloam,James Julius,Brittany Bloam,D,Brittany Bloam,D,,1,0,,25918,0.0,25918,0.0
-2026-PA-state_house-46,state_house,PA,46,0,PA-H-46,PA House District 46,contested,2,Mike Crossey,Jason Ortitay,Jason Ortitay,R,Jason Ortitay,R,,2,0,,28444,0.0,28444,0.0
+2026-PA-state_house-27,state_house,PA,27,0,PA-H-27,PA House District 27,uncontested,1,Dan Deasy,,Dan Deasy,D,Dan Deasy,D,,1,69,1.0,20091,0.0,0,
+2026-PA-state_house-28,state_house,PA,28,0,PA-H-28,PA House District 28,contested,2,Jeremy Ferderber,Jeremy Shaffer,Jeremy Shaffer,R,Jeremy Shaffer,R,,1,40,1.0,31142,0.0,31142,0.0
+2026-PA-state_house-29,state_house,PA,29,0,PA-H-29,PA House District 29,contested,2,Tim Brennan,Sean Duffy,Tim Brennan,D,Tim Brennan,D,,1,29,1.0,37111,0.0,37111,0.0
+2026-PA-state_house-30,state_house,PA,30,0,PA-H-30,PA House District 30,contested,2,Arvind Venkat,Libby Blackburn,Arvind Venkat,D,Arvind Venkat,D,,1,44,1.0,30969,0.0,30969,0.0
+2026-PA-state_house-31,state_house,PA,31,0,PA-H-31,PA House District 31,uncontested,1,Perry Warren,,Perry Warren,D,Perry Warren,D,,1,30,1.0,28113,0.0,0,
+2026-PA-state_house-32,state_house,PA,32,0,PA-H-32,PA House District 32,contested,2,Joe McAndrew,Gary Motor,Joe McAndrew,D,Joe McAndrew,D,,1,68,1.0,26691,0.0,26691,0.0
+2026-PA-state_house-33,state_house,PA,33,0,PA-H-33,PA House District 33,contested,2,Mandy Steele,Mike Hammill,Mandy Steele,D,Mandy Steele,D,,1,61,1.0,26281,0.0,26281,0.0
+2026-PA-state_house-34,state_house,PA,34,0,PA-H-34,PA House District 34,uncontested,1,Abigail Salisbury,,Abigail Salisbury,D,Abigail Salisbury,D,,1,81,1.0,24292,0.0,0,
+2026-PA-state_house-35,state_house,PA,35,0,PA-H-35,PA House District 35,contested,2,Dan Goughnour,Jim Edwards,Dan Goughnour,D,Dan Goughnour,D,,1,97,1.0,20496,0.0,20496,0.0
+2026-PA-state_house-36,state_house,PA,36,0,PA-H-36,PA House District 36,contested,2,Jessica Benham,Timothy McCune,Jessica Benham,D,Jessica Benham,D,,1,77,1.0,21992,0.0,21992,0.0
+2026-PA-state_house-37,state_house,PA,37,0,PA-H-37,PA House District 37,contested,2,Chad Gleissl,Mindy Fee,Mindy Fee,R,Mindy Fee,R,,1,28,1.0,31185,0.0,31185,0.0
+2026-PA-state_house-38,state_house,PA,38,0,PA-H-38,PA House District 38,contested,2,John Inglis,Stone Sobieralski,John Inglis,D,John Inglis,D,,1,68,1.0,25095,0.0,25095,0.0
+2026-PA-state_house-39,state_house,PA,39,0,PA-H-39,PA House District 39,contested,2,Dylan Altemara,Andrew Kuzma,Andrew Kuzma,R,Andrew Kuzma,R,,2,62,1.0,27283,0.0,27283,0.0
+2026-PA-state_house-40,state_house,PA,40,0,PA-H-40,PA House District 40,contested,2,Jon Lloyd,Natalie Mihalek,Natalie Mihalek,R,Natalie Mihalek,R,,2,48,1.0,32702,0.0,32702,0.0
+2026-PA-state_house-41,state_house,PA,41,0,PA-H-41,PA House District 41,contested,2,Brad Chambers,Brett R Miller,Brad Chambers,D,,,,1,32,1.0,28560,0.0,28560,0.0
+2026-PA-state_house-42,state_house,PA,42,0,PA-H-42,PA House District 42,uncontested,1,Jen Mazzocco,,Jen Mazzocco,D,Jen Mazzocco,D,,1,68,1.0,24876,0.0,0,
+2026-PA-state_house-43,state_house,PA,43,0,PA-H-43,PA House District 43,contested,2,Bryan Peirson,Keith J Greiner,Keith J Greiner,R,Keith J Greiner,R,,1,21,1.0,21472,0.0,21472,0.0
+2026-PA-state_house-44,state_house,PA,44,0,PA-H-44,PA House District 44,contested,2,Hadley Haas,Valerie Gaydos,Hadley Haas,D,Hadley Haas,D,,1,42,1.0,28974,0.0,28974,0.0
+2026-PA-state_house-45,state_house,PA,45,0,PA-H-45,PA House District 45,contested,2,Brittany Bloam,James Julius,Brittany Bloam,D,Brittany Bloam,D,,1,63,1.0,25918,0.0,25918,0.0
+2026-PA-state_house-46,state_house,PA,46,0,PA-H-46,PA House District 46,contested,2,Mike Crossey,Jason Ortitay,Jason Ortitay,R,Jason Ortitay,R,,2,43,1.0,28444,0.0,28444,0.0
 2026-PA-state_house-47,state_house,PA,47,0,PA-H-47,PA House District 47,contested,2,Edward Ritter,Joe D'Orsie,Joe D'Orsie,R,Joe D'Orsie,R,,1,21,1.0,27021,0.0,27021,0.0
-2026-PA-state_house-48,state_house,PA,48,0,PA-H-48,PA House District 48,contested,2,Rebecca Mactaggart,Tim Oneal,Tim Oneal,R,Tim Oneal,R,,1,0,,25005,0.0,25005,0.0
-2026-PA-state_house-49,state_house,PA,49,0,PA-H-49,PA House District 49,contested,2,Izzy Smith-Wade-El,Vanessa Acosta,Izzy Smith-Wade-El,D,Izzy Smith-Wade-El,D,,1,0,,16573,0.0,16573,0.0
-2026-PA-state_house-50,state_house,PA,50,0,PA-H-50,PA House District 50,contested,2,Lois Bower-Bjornson,Ben Humble,Ben Humble,R,Ben Humble,R,,2,0,,20503,0.0,20503,0.0
+2026-PA-state_house-48,state_house,PA,48,0,PA-H-48,PA House District 48,contested,2,Rebecca Mactaggart,Tim Oneal,Tim Oneal,R,Tim Oneal,R,,1,44,1.0,25005,0.0,25005,0.0
+2026-PA-state_house-49,state_house,PA,49,0,PA-H-49,PA House District 49,contested,2,Izzy Smith-Wade-El,Vanessa Acosta,Izzy Smith-Wade-El,D,Izzy Smith-Wade-El,D,,1,36,1.0,16573,0.0,16573,0.0
+2026-PA-state_house-50,state_house,PA,50,0,PA-H-50,PA House District 50,contested,2,Lois Bower-Bjornson,Ben Humble,Ben Humble,R,Ben Humble,R,,2,37,0.4686,20503,0.0,20503,0.0
 2026-PA-state_house-51,state_house,PA,51,0,PA-H-51,PA House District 51,uncontested,1,,Charity Grimm Krupa,Charity Grimm Krupa,R,Charity Grimm Krupa,R,,1,0,,13434,0.0,0,
 2026-PA-state_house-52,state_house,PA,52,0,PA-H-52,PA House District 52,uncontested,1,,Ryan Warner,Ryan Warner,R,Ryan Warner,R,,1,0,,14885,0.0,0,
 2026-PA-state_house-53,state_house,PA,53,0,PA-H-53,PA House District 53,contested,2,Steve Malagari,Yanni Lambros,Steve Malagari,D,Steve Malagari,D,,1,30,1.0,27696,0.0,27696,0.0
@@ -3905,92 +3905,92 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-PA-state_house-57,state_house,PA,57,0,PA-H-57,PA House District 57,contested,2,Rob Francis,Eric Nelson,Eric Nelson,R,Eric Nelson,R,,1,0,,26504,0.0,26504,0.0
 2026-PA-state_house-58,state_house,PA,58,0,PA-H-58,PA House District 58,contested,2,Cherri Rogers,Eric Davanzo,Eric Davanzo,R,Eric Davanzo,R,,1,0,,24846,0.0,24846,0.0
 2026-PA-state_house-59,state_house,PA,59,0,PA-H-59,PA House District 59,contested,2,Jordan Omlor,Leslie Rossi,Leslie Rossi,R,Leslie Rossi,R,,1,0,,26856,0.0,26856,0.0
-2026-PA-state_house-60,state_house,PA,60,0,PA-H-60,PA House District 60,contested,2,Dustyn A Dorn,Abby Major,Abby Major,R,Abby Major,R,,2,0,,24049,0.0,24049,0.0
+2026-PA-state_house-60,state_house,PA,60,0,PA-H-60,PA House District 60,contested,2,Dustyn A Dorn,Abby Major,Abby Major,R,Abby Major,R,,2,32,0.5888,24049,0.0,24049,0.0
 2026-PA-state_house-61,state_house,PA,61,0,PA-H-61,PA House District 61,contested,2,Liz Hanbidge,Angela Illingworth,Liz Hanbidge,D,Liz Hanbidge,D,,1,33,1.0,32932,0.0,32932,0.0
-2026-PA-state_house-62,state_house,PA,62,0,PA-H-62,PA House District 62,contested,2,Trajan Jones,Jim Struzzi,Jim Struzzi,R,Jim Struzzi,R,,1,0,,22345,0.0,22345,0.0
-2026-PA-state_house-63,state_house,PA,63,0,PA-H-63,PA House District 63,contested,2,Andrew Harbaugh,Josh Bashline,Josh Bashline,R,Josh Bashline,R,,2,0,,22641,0.0,22641,0.0
-2026-PA-state_house-64,state_house,PA,64,0,PA-H-64,PA House District 64,contested,2,Amanda Shaffer,R Lee James,R Lee James,R,R Lee James,R,,2,0,,21433,0.0,21433,0.0
-2026-PA-state_house-65,state_house,PA,65,0,PA-H-65,PA House District 65,contested,2,Destiny Howard,Kathy L Rapp,Kathy L Rapp,R,Kathy L Rapp,R,,3,0,,21685,0.0,21685,0.0
-2026-PA-state_house-66,state_house,PA,66,0,PA-H-66,PA House District 66,contested,2,Lisa Gourley,Brian Smith,Brian Smith,R,Brian Smith,R,,2,0,,20679,0.0,20679,0.0
+2026-PA-state_house-62,state_house,PA,62,0,PA-H-62,PA House District 62,contested,2,Trajan Jones,Jim Struzzi,Jim Struzzi,R,Jim Struzzi,R,,1,51,1.0,22345,0.0,22345,0.0
+2026-PA-state_house-63,state_house,PA,63,0,PA-H-63,PA House District 63,contested,2,Andrew Harbaugh,Josh Bashline,Josh Bashline,R,Josh Bashline,R,,2,30,0.4317,22641,0.0,22641,0.0
+2026-PA-state_house-64,state_house,PA,64,0,PA-H-64,PA House District 64,contested,2,Amanda Shaffer,R Lee James,R Lee James,R,R Lee James,R,,2,9,0.1583,21433,0.0,21433,0.0
+2026-PA-state_house-65,state_house,PA,65,0,PA-H-65,PA House District 65,contested,2,Destiny Howard,Kathy L Rapp,Kathy L Rapp,R,Kathy L Rapp,R,,3,16,0.2823,21685,0.0,21685,0.0
+2026-PA-state_house-66,state_house,PA,66,0,PA-H-66,PA House District 66,contested,2,Lisa Gourley,Brian Smith,Brian Smith,R,Brian Smith,R,,2,18,0.2705,20679,0.0,20679,0.0
 2026-PA-state_house-67,state_house,PA,67,0,PA-H-67,PA House District 67,contested,2,Zachary Ware,Martin T Causer,Martin T Causer,R,Martin T Causer,R,,3,0,,20271,0.0,20271,0.0
-2026-PA-state_house-68,state_house,PA,68,0,PA-H-68,PA House District 68,contested,2,Quentin Gee,Clint Owlett,Clint Owlett,R,Clint Owlett,R,,2,0,,22644,0.0,22644,0.0
+2026-PA-state_house-68,state_house,PA,68,0,PA-H-68,PA House District 68,contested,2,Quentin Gee,Clint Owlett,Clint Owlett,R,Clint Owlett,R,,2,41,0.6516,22644,0.0,22644,0.0
 2026-PA-state_house-69,state_house,PA,69,0,PA-H-69,PA House District 69,uncontested,1,,Carl Walker Metzgar,Carl Walker Metzgar,R,Carl Walker Metzgar,R,,1,0,,20557,0.0,0,
 2026-PA-state_house-70,state_house,PA,70,0,PA-H-70,PA House District 70,uncontested,1,Matt Bradford,,Matt Bradford,D,Matt Bradford,D,,1,28,1.0,23870,0.0,0,
 2026-PA-state_house-71,state_house,PA,71,0,PA-H-71,PA House District 71,uncontested,1,,Jim Rigby,Jim Rigby,R,Jim Rigby,R,,2,0,,19129,0.0,0,
 2026-PA-state_house-72,state_house,PA,72,0,PA-H-72,PA House District 72,contested,2,Frank Burns,Phil Rice,Frank Burns,D,Frank Burns,D,,1,0,,22694,0.0,22694,0.0
-2026-PA-state_house-73,state_house,PA,73,0,PA-H-73,PA House District 73,uncontested,1,,Dallas Kephart,Dallas Kephart,R,Dallas Kephart,R,,2,0,,18714,0.0,0,
+2026-PA-state_house-73,state_house,PA,73,0,PA-H-73,PA House District 73,uncontested,1,,Dallas Kephart,Dallas Kephart,R,Dallas Kephart,R,,2,40,0.7415,18714,0.0,0,
 2026-PA-state_house-74,state_house,PA,74,0,PA-H-74,PA House District 74,contested,2,Dan Williams,Lorenzo Kelley,Dan Williams,D,Dan Williams,D,,1,26,1.0,23049,0.0,23049,0.0
-2026-PA-state_house-75,state_house,PA,75,0,PA-H-75,PA House District 75,contested,2,Kim Kohlhepp,Mike Armanini,Mike Armanini,R,Mike Armanini,R,,3,0,,22940,0.0,22927,0.057
+2026-PA-state_house-75,state_house,PA,75,0,PA-H-75,PA House District 75,contested,2,Kim Kohlhepp,Mike Armanini,Mike Armanini,R,Mike Armanini,R,,3,23,0.4897,22940,0.0,22927,0.057
 2026-PA-state_house-76,state_house,PA,76,0,PA-H-76,PA House District 76,contested,2,Sara Eggler,Stephanie Borowicz,Stephanie Borowicz,R,Stephanie Borowicz,R,,2,0,,21048,0.0,21048,0.0
-2026-PA-state_house-77,state_house,PA,77,0,PA-H-77,PA House District 77,contested,2,H Scott Conklin,Michelle Schellberg,H Scott Conklin,D,H Scott Conklin,D,,1,0,,21958,0.0,21958,0.0
+2026-PA-state_house-77,state_house,PA,77,0,PA-H-77,PA House District 77,contested,2,H Scott Conklin,Michelle Schellberg,H Scott Conklin,D,H Scott Conklin,D,,1,34,1.0,21958,0.0,21958,0.0
 2026-PA-state_house-78,state_house,PA,78,0,PA-H-78,PA House District 78,uncontested,1,,Jesse Topper,Jesse Topper,R,Jesse Topper,R,,2,0,,21433,0.0,0,
 2026-PA-state_house-79,state_house,PA,79,0,PA-H-79,PA House District 79,contested,2,Caleb McCoy,Andrea C Verobish,Andrea C Verobish,R,Andrea C Verobish,R,,1,0,,20563,0.0,20563,0.0
-2026-PA-state_house-80,state_house,PA,80,0,PA-H-80,PA House District 80,contested,2,Sarah Holland,Scott Barger,Scott Barger,R,Scott Barger,R,,2,0,,24445,0.0,24445,0.0
-2026-PA-state_house-81,state_house,PA,81,0,PA-H-81,PA House District 81,contested,2,Caleb J Donahue,Rich Irvin,Rich Irvin,R,Rich Irvin,R,,2,0,,23433,0.0,23433,0.0
-2026-PA-state_house-82,state_house,PA,82,0,PA-H-82,PA House District 82,contested,2,Paul Takac,Kirsten McTernan,Paul Takac,D,Paul Takac,D,,1,0,,21309,0.0,21309,0.0
+2026-PA-state_house-80,state_house,PA,80,0,PA-H-80,PA House District 80,contested,2,Sarah Holland,Scott Barger,Scott Barger,R,Scott Barger,R,,2,3,0.0465,24445,0.0,24445,0.0
+2026-PA-state_house-81,state_house,PA,81,0,PA-H-81,PA House District 81,contested,2,Caleb J Donahue,Rich Irvin,Rich Irvin,R,Rich Irvin,R,,2,72,1.0,23433,0.0,23433,0.0
+2026-PA-state_house-82,state_house,PA,82,0,PA-H-82,PA House District 82,contested,2,Paul Takac,Kirsten McTernan,Paul Takac,D,Paul Takac,D,,1,32,1.0,21309,0.0,21309,0.0
 2026-PA-state_house-83,state_house,PA,83,0,PA-H-83,PA House District 83,uncontested,1,,Jamie L Flick,Jamie L Flick,R,Jamie L Flick,R,,2,0,,14689,0.0,0,
 2026-PA-state_house-84,state_house,PA,84,0,PA-H-84,PA House District 84,uncontested,1,,Joe Hamm,Joe Hamm,R,Joe Hamm,R,,2,0,,22108,0.0,0,
-2026-PA-state_house-85,state_house,PA,85,0,PA-H-85,PA House District 85,uncontested,1,,David H Rowe,David H Rowe,R,David H Rowe,R,,4,0,,18355,0.0,0,
+2026-PA-state_house-85,state_house,PA,85,0,PA-H-85,PA House District 85,uncontested,1,,David H Rowe,David H Rowe,R,David H Rowe,R,,4,32,0.7888,18355,0.0,0,
 2026-PA-state_house-86,state_house,PA,86,0,PA-H-86,PA House District 86,contested,2,Wendy Morgan,Perry Stambaugh,Perry Stambaugh,R,Perry Stambaugh,R,,2,0,,24162,0.0,24162,0.0
-2026-PA-state_house-87,state_house,PA,87,0,PA-H-87,PA House District 87,contested,2,Jessica ST Clair,Thomas Kutz,Thomas Kutz,R,Thomas Kutz,R,,1,0,,33106,0.0,33106,0.0
-2026-PA-state_house-88,state_house,PA,88,0,PA-H-88,PA House District 88,contested,2,Sara Agerton,Jeff Clark,Sara Agerton,D,Sara Agerton,D,,1,0,,30631,0.0,30631,0.0
-2026-PA-state_house-89,state_house,PA,89,0,PA-H-89,PA House District 89,contested,2,Shannon Michael Jackson,Rob Kauffman,Rob Kauffman,R,Rob Kauffman,R,,1,0,,24500,0.0,24500,0.0
-2026-PA-state_house-90,state_house,PA,90,0,PA-H-90,PA House District 90,uncontested,1,,Chad G Reichard,Chad G Reichard,R,Chad G Reichard,R,,1,0,,19463,0.0,0,
-2026-PA-state_house-91,state_house,PA,91,0,PA-H-91,PA House District 91,contested,2,Kathleen Pratt,Dan Moul,Dan Moul,R,Dan Moul,R,,1,0,,27470,0.0,27470,0.0
+2026-PA-state_house-87,state_house,PA,87,0,PA-H-87,PA House District 87,contested,2,Jessica ST Clair,Thomas Kutz,Thomas Kutz,R,Thomas Kutz,R,,1,29,1.0,33106,0.0,33106,0.0
+2026-PA-state_house-88,state_house,PA,88,0,PA-H-88,PA House District 88,contested,2,Sara Agerton,Jeff Clark,Sara Agerton,D,Sara Agerton,D,,1,29,1.0,30631,0.0,30631,0.0
+2026-PA-state_house-89,state_house,PA,89,0,PA-H-89,PA House District 89,contested,2,Shannon Michael Jackson,Rob Kauffman,Rob Kauffman,R,Rob Kauffman,R,,1,24,1.0,24500,0.0,24500,0.0
+2026-PA-state_house-90,state_house,PA,90,0,PA-H-90,PA House District 90,uncontested,1,,Chad G Reichard,Chad G Reichard,R,Chad G Reichard,R,,1,32,1.0,19463,0.0,0,
+2026-PA-state_house-91,state_house,PA,91,0,PA-H-91,PA House District 91,contested,2,Kathleen Pratt,Dan Moul,Dan Moul,R,Dan Moul,R,,1,34,1.0,27470,0.0,27470,0.0
 2026-PA-state_house-92,state_house,PA,92,0,PA-H-92,PA House District 92,contested,2,Krista Jean Anderson,Marc Anderson,Marc Anderson,R,Marc Anderson,R,,1,19,1.0,30899,0.0,30899,0.0
 2026-PA-state_house-93,state_house,PA,93,0,PA-H-93,PA House District 93,contested,2,Missy Barnes,Mike Jones,Mike Jones,R,Mike Jones,R,,1,30,1.0,28565,0.0,28565,0.0
 2026-PA-state_house-94,state_house,PA,94,0,PA-H-94,PA House District 94,contested,2,Konnor John-Richard Grimek,Wendy Fink,Wendy Fink,R,Wendy Fink,R,,1,26,1.0,24683,0.0,24683,0.0
 2026-PA-state_house-95,state_house,PA,95,0,PA-H-95,PA House District 95,contested,2,Carol Hill-Evans,Jasmine Rivera,Carol Hill-Evans,D,Carol Hill-Evans,D,,1,25,1.0,16167,0.0,16167,0.0
-2026-PA-state_house-96,state_house,PA,96,0,PA-H-96,PA House District 96,contested,2,Nikki Rivera,Babita Rusyn,Nikki Rivera,D,Nikki Rivera,D,,1,0,,28500,0.0,28500,0.0
-2026-PA-state_house-97,state_house,PA,97,0,PA-H-97,PA House District 97,contested,2,Jess Branas,Steve Mentzer,Steve Mentzer,R,Steve Mentzer,R,,1,0,,30442,0.0,30442,0.0
-2026-PA-state_house-98,state_house,PA,98,0,PA-H-98,PA House District 98,contested,3,Hugh Darlington,Nicky Woods,Nicky Woods,R,Nicky Woods,R,,2,0,,29853,0.0,29853,0.0
-2026-PA-state_house-99,state_house,PA,99,0,PA-H-99,PA House District 99,contested,2,Ethan Gabrick,Dave Zimmerman,Dave Zimmerman,R,Dave Zimmerman,R,,2,7,0.2996,22536,0.0,22536,0.0
-2026-PA-state_house-100,state_house,PA,100,0,PA-H-100,PA House District 100,contested,2,,Dave Nissley,Dave Nissley,R,Dave Nissley,R,,1,0,,18651,0.0,18651,0.0
-2026-PA-state_house-101,state_house,PA,101,0,PA-H-101,PA House District 101,uncontested,1,,John Schlegel,John Schlegel,R,John Schlegel,R,,1,0,,14320,0.0,0,
-2026-PA-state_house-102,state_house,PA,102,0,PA-H-102,PA House District 102,contested,2,Matthew Duvall,Russ Diamond,Russ Diamond,R,Russ Diamond,R,,1,0,,24325,0.0,24325,0.0
-2026-PA-state_house-103,state_house,PA,103,0,PA-H-103,PA House District 103,contested,2,Nate Davidson,Cindi Ward,Nate Davidson,D,Nate Davidson,D,,2,0,,25039,0.0,25039,0.0
-2026-PA-state_house-104,state_house,PA,104,0,PA-H-104,PA House District 104,uncontested,1,Dave Madsen,,Dave Madsen,D,Dave Madsen,D,,1,0,,15060,0.0,0,
-2026-PA-state_house-105,state_house,PA,105,0,PA-H-105,PA House District 105,uncontested,1,Justin Fleming,,Justin Fleming,D,Justin Fleming,D,,1,0,,21858,0.0,0,
-2026-PA-state_house-106,state_house,PA,106,0,PA-H-106,PA House District 106,contested,2,Anju Singh,Tom Mehaffie,Tom Mehaffie,R,Tom Mehaffie,R,,1,0,,29266,0.0,29266,0.0
+2026-PA-state_house-96,state_house,PA,96,0,PA-H-96,PA House District 96,contested,2,Nikki Rivera,Babita Rusyn,Nikki Rivera,D,Nikki Rivera,D,,1,39,1.0,28500,0.0,28500,0.0
+2026-PA-state_house-97,state_house,PA,97,0,PA-H-97,PA House District 97,contested,2,Jess Branas,Steve Mentzer,Steve Mentzer,R,Steve Mentzer,R,,1,28,1.0,30442,0.0,30442,0.0
+2026-PA-state_house-98,state_house,PA,98,0,PA-H-98,PA House District 98,contested,3,Hugh Darlington,Nicky Woods,Nicky Woods,R,Nicky Woods,R,,2,27,1.0,29853,0.0,29853,0.0
+2026-PA-state_house-99,state_house,PA,99,0,PA-H-99,PA House District 99,contested,2,Ethan Gabrick,Dave Zimmerman,Dave Zimmerman,R,Dave Zimmerman,R,,2,22,1.0,22536,0.0,22536,0.0
+2026-PA-state_house-100,state_house,PA,100,0,PA-H-100,PA House District 100,contested,2,,Dave Nissley,Dave Nissley,R,Dave Nissley,R,,1,20,1.0,18651,0.0,18651,0.0
+2026-PA-state_house-101,state_house,PA,101,0,PA-H-101,PA House District 101,uncontested,1,,John Schlegel,John Schlegel,R,John Schlegel,R,,1,28,1.0,14320,0.0,0,
+2026-PA-state_house-102,state_house,PA,102,0,PA-H-102,PA House District 102,contested,2,Matthew Duvall,Russ Diamond,Russ Diamond,R,Russ Diamond,R,,1,27,1.0,24325,0.0,24325,0.0
+2026-PA-state_house-103,state_house,PA,103,0,PA-H-103,PA House District 103,contested,2,Nate Davidson,Cindi Ward,Nate Davidson,D,Nate Davidson,D,,2,38,1.0,25039,0.0,25039,0.0
+2026-PA-state_house-104,state_house,PA,104,0,PA-H-104,PA House District 104,uncontested,1,Dave Madsen,,Dave Madsen,D,Dave Madsen,D,,1,28,1.0,15060,0.0,0,
+2026-PA-state_house-105,state_house,PA,105,0,PA-H-105,PA House District 105,uncontested,1,Justin Fleming,,Justin Fleming,D,Justin Fleming,D,,1,30,1.0,21858,0.0,0,
+2026-PA-state_house-106,state_house,PA,106,0,PA-H-106,PA House District 106,contested,2,Anju Singh,Tom Mehaffie,Tom Mehaffie,R,Tom Mehaffie,R,,1,37,1.0,29266,0.0,29266,0.0
 2026-PA-state_house-107,state_house,PA,107,0,PA-H-107,PA House District 107,contested,2,Ryan T Coleman,Joanne Stehr,Joanne Stehr,R,Joanne Stehr,R,,2,0,,20665,1.036,20879,0.0
 2026-PA-state_house-108,state_house,PA,108,0,PA-H-108,PA House District 108,contested,2,Amber L Neidig,Michael Stender,Michael Stender,R,Michael Stender,R,,2,0,,22403,0.0,22403,0.0
 2026-PA-state_house-109,state_house,PA,109,0,PA-H-109,PA House District 109,contested,2,Justin C Hummel,Robert Leadbeter,Robert Leadbeter,R,Robert Leadbeter,R,,1,0,,22450,0.0,22450,0.0
 2026-PA-state_house-110,state_house,PA,110,0,PA-H-110,PA House District 110,contested,2,Pamela J Hemann,Tina Pickett,Tina Pickett,R,Tina Pickett,R,,2,0,,23411,0.0,23411,0.0
-2026-PA-state_house-111,state_house,PA,111,0,PA-H-111,PA House District 111,contested,2,Kyle Devlin,Jonathan Fritz,Jonathan Fritz,R,Jonathan Fritz,R,,2,0,,26144,0.0,26144,0.0
-2026-PA-state_house-112,state_house,PA,112,0,PA-H-112,PA House District 112,contested,2,Kyle J Mullins,Joseph J Sabia Jr,Kyle J Mullins,D,Kyle J Mullins,D,,1,0,,26973,0.0,26973,0.0
-2026-PA-state_house-113,state_house,PA,113,0,PA-H-113,PA House District 113,contested,2,Kyle T Donahue,Lucas O'Brien,Kyle T Donahue,D,Kyle T Donahue,D,,1,0,,20233,0.0,20233,0.0
-2026-PA-state_house-114,state_house,PA,114,0,PA-H-114,PA House District 114,contested,2,Bridget Malloy Kosierowski,Logan Lombardo,Bridget Malloy Kosierowski,D,Bridget Malloy Kosierowski,D,,1,0,,25899,0.0,25899,0.0
-2026-PA-state_house-115,state_house,PA,115,0,PA-H-115,PA House District 115,contested,2,Maureen Madden,Rich Szabo,Maureen Madden,D,Maureen Madden,D,,1,0,,21688,0.0,21688,0.0
+2026-PA-state_house-111,state_house,PA,111,0,PA-H-111,PA House District 111,contested,2,Kyle Devlin,Jonathan Fritz,Jonathan Fritz,R,Jonathan Fritz,R,,2,41,0.5835,26144,0.0,26144,0.0
+2026-PA-state_house-112,state_house,PA,112,0,PA-H-112,PA House District 112,contested,2,Kyle J Mullins,Joseph J Sabia Jr,Kyle J Mullins,D,Kyle J Mullins,D,,1,61,1.0,26973,0.0,26973,0.0
+2026-PA-state_house-113,state_house,PA,113,0,PA-H-113,PA House District 113,contested,2,Kyle T Donahue,Lucas O'Brien,Kyle T Donahue,D,Kyle T Donahue,D,,1,38,1.0,20233,0.0,20233,0.0
+2026-PA-state_house-114,state_house,PA,114,0,PA-H-114,PA House District 114,contested,2,Bridget Malloy Kosierowski,Logan Lombardo,Bridget Malloy Kosierowski,D,Bridget Malloy Kosierowski,D,,1,40,1.0,25899,0.0,25899,0.0
+2026-PA-state_house-115,state_house,PA,115,0,PA-H-115,PA House District 115,contested,2,Maureen Madden,Rich Szabo,Maureen Madden,D,Maureen Madden,D,,1,18,1.0,21688,0.0,21688,0.0
 2026-PA-state_house-116,state_house,PA,116,0,PA-H-116,PA House District 116,uncontested,1,,Dane Watro,Dane Watro,R,Dane Watro,R,,2,18,0.6106,10431,0.0,0,
 2026-PA-state_house-117,state_house,PA,117,0,PA-H-117,PA House District 117,contested,2,Jeremy Benscoter,Jamie Walsh,Jamie Walsh,R,Jamie Walsh,R,,1,40,1.0,24854,0.0,24854,0.0
-2026-PA-state_house-118,state_house,PA,118,0,PA-H-118,PA House District 118,contested,2,Jim Haddock,John Lombardo,Jim Haddock,D,Jim Haddock,D,,2,23,0.5277,27350,0.0,27350,0.0
+2026-PA-state_house-118,state_house,PA,118,0,PA-H-118,PA House District 118,contested,2,Jim Haddock,John Lombardo,Jim Haddock,D,Jim Haddock,D,,2,47,1.0,27350,0.0,27350,0.0
 2026-PA-state_house-119,state_house,PA,119,0,PA-H-119,PA House District 119,contested,2,Lauren McCurdy,Alec J Ryncavage,Alec J Ryncavage,R,Alec J Ryncavage,R,,1,35,1.0,21485,0.0,21485,0.0
 2026-PA-state_house-120,state_house,PA,120,0,PA-H-120,PA House District 120,contested,2,Fern Leard,Brenda Pugh,Brenda Pugh,R,Brenda Pugh,R,,1,37,1.0,25818,0.0,25818,0.0
 2026-PA-state_house-121,state_house,PA,121,0,PA-H-121,PA House District 121,contested,2,Jessica McClay,Mike Harostock,Jessica McClay,D,Jessica McClay,D,,1,33,1.0,16094,0.0,16094,0.0
 2026-PA-state_house-122,state_house,PA,122,0,PA-H-122,PA House District 122,contested,2,Christian Bartulovich,Doyle Heffley,Doyle Heffley,R,Doyle Heffley,R,,1,0,,24607,0.0,24607,0.0
 2026-PA-state_house-123,state_house,PA,123,0,PA-H-123,PA House District 123,contested,2,John Deatrich,Tim Twardzik,Tim Twardzik,R,Tim Twardzik,R,,1,0,,21998,0.0,21998,0.0
 2026-PA-state_house-124,state_house,PA,124,0,PA-H-124,PA House District 124,contested,2,Tina Burns,Jamie Barton,Jamie Barton,R,Jamie Barton,R,,2,15,0.4477,23696,0.0,23696,0.0
-2026-PA-state_house-125,state_house,PA,125,0,PA-H-125,PA House District 125,contested,2,Kathryn Waters,Joe Kerwin,Joe Kerwin,R,Joe Kerwin,R,,1,0,,30757,0.0,30757,0.0
+2026-PA-state_house-125,state_house,PA,125,0,PA-H-125,PA House District 125,contested,2,Kathryn Waters,Joe Kerwin,Joe Kerwin,R,Joe Kerwin,R,,1,46,1.0,30757,0.0,30757,0.0
 2026-PA-state_house-126,state_house,PA,126,0,PA-H-126,PA House District 126,contested,2,Jacklyn Rusnock,Miguel Vasquez,Jacklyn Rusnock,D,Jacklyn Rusnock,D,,1,30,1.0,17434,0.0,17434,0.0
 2026-PA-state_house-127,state_house,PA,127,0,PA-H-127,PA House District 127,uncontested,1,Manny Guzman,,Manny Guzman,D,Manny Guzman,D,,1,28,1.0,8434,0.0,0,
 2026-PA-state_house-128,state_house,PA,128,0,PA-H-128,PA House District 128,contested,2,Andy Wagner,Mark M Gillen,Mark M Gillen,R,Mark M Gillen,R,,1,30,1.0,26488,0.0,26488,0.0
 2026-PA-state_house-129,state_house,PA,129,0,PA-H-129,PA House District 129,uncontested,1,Johanny Cepeda-Freytiz,,Johanny Cepeda-Freytiz,D,Johanny Cepeda-Freytiz,D,,1,28,1.0,13963,0.0,0,
 2026-PA-state_house-130,state_house,PA,130,0,PA-H-130,PA House District 130,contested,2,Erik Bonnett,Melissa Brewer,Melissa Brewer,R,Melissa Brewer,R,,1,33,1.0,26784,0.0,26784,0.0
-2026-PA-state_house-131,state_house,PA,131,0,PA-H-131,PA House District 131,contested,2,Meriam Sabih,Milou Mackenzie,Meriam Sabih,D,Meriam Sabih,D,,3,9,0.3441,32242,0.0,32242,0.0
+2026-PA-state_house-131,state_house,PA,131,0,PA-H-131,PA House District 131,contested,2,Meriam Sabih,Milou Mackenzie,Meriam Sabih,D,Meriam Sabih,D,,3,13,0.4717,32242,0.0,32242,0.0
 2026-PA-state_house-132,state_house,PA,132,0,PA-H-132,PA House District 132,contested,2,Mike Schlossberg,Caren Lowrey,Mike Schlossberg,D,Mike Schlossberg,D,,1,0,,27094,0.011,27097,0.0
 2026-PA-state_house-133,state_house,PA,133,0,PA-H-133,PA House District 133,uncontested,1,Jeanne McNeill,,Jeanne McNeill,D,Jeanne McNeill,D,,1,0,,18021,-0.033,0,
 2026-PA-state_house-134,state_house,PA,134,0,PA-H-134,PA House District 134,contested,2,Peter Schweyer,Miriam Maldonado,Peter Schweyer,D,Peter Schweyer,D,,1,0,,18075,-0.039,18068,0.0
-2026-PA-state_house-135,state_house,PA,135,0,PA-H-135,PA House District 135,contested,2,Steve Samuelson,Joe Poplawski,Steve Samuelson,D,Steve Samuelson,D,,1,0,,24151,0.0,24151,0.0
-2026-PA-state_house-136,state_house,PA,136,0,PA-H-136,PA House District 136,contested,2,Robert Freeman,Pilar Cavallo-Campisi,Robert Freeman,D,Robert Freeman,D,,1,0,,21879,0.0,21879,0.0
-2026-PA-state_house-137,state_house,PA,137,0,PA-H-137,PA House District 137,contested,2,Jeff Warren,Joe Emrick,Jeff Warren,D,Jeff Warren,D,,1,0,,30763,0.0,30763,0.0
-2026-PA-state_house-138,state_house,PA,138,0,PA-H-138,PA House District 138,contested,2,Jared Bitting,Ann Flood,Ann Flood,R,Ann Flood,R,,1,0,,28889,0.0,28889,0.0
-2026-PA-state_house-139,state_house,PA,139,0,PA-H-139,PA House District 139,contested,2,Dominique Azzollini,Jeff Olsommer,Jeff Olsommer,R,Jeff Olsommer,R,,2,0,,28325,0.0,28325,0.0
-2026-PA-state_house-140,state_house,PA,140,0,PA-H-140,PA House District 140,contested,2,Jim Prokopiak,Michael J Gettis,Jim Prokopiak,D,Jim Prokopiak,D,,1,0,,24404,0.0,24404,0.0
-2026-PA-state_house-141,state_house,PA,141,0,PA-H-141,PA House District 141,contested,2,Tina Davis,Ken Velez,Tina Davis,D,Tina Davis,D,,1,0,,23409,0.0,23409,0.0
-2026-PA-state_house-142,state_house,PA,142,0,PA-H-142,PA House District 142,contested,2,Kristin Egan,Joe Hogan,Kristin Egan,D,Kristin Egan,D,,1,0,,29821,0.0,29821,0.0
-2026-PA-state_house-143,state_house,PA,143,0,PA-H-143,PA House District 143,contested,3,Tim Hayes,Shelby Labs,Tim Hayes,D,,,,1,0,,33872,0.0,33872,0.0
-2026-PA-state_house-144,state_house,PA,144,0,PA-H-144,PA House District 144,contested,2,Brian Munroe,Mike Murphy,Brian Munroe,D,Brian Munroe,D,,1,0,,30871,0.0,30871,0.0
-2026-PA-state_house-145,state_house,PA,145,0,PA-H-145,PA House District 145,contested,2,,Craig Staats,Craig Staats,R,Craig Staats,R,,1,0,,29105,0.0,29105,0.0
+2026-PA-state_house-135,state_house,PA,135,0,PA-H-135,PA House District 135,contested,2,Steve Samuelson,Joe Poplawski,Steve Samuelson,D,Steve Samuelson,D,,1,29,1.0,24151,0.0,24151,0.0
+2026-PA-state_house-136,state_house,PA,136,0,PA-H-136,PA House District 136,contested,2,Robert Freeman,Pilar Cavallo-Campisi,Robert Freeman,D,Robert Freeman,D,,1,30,1.0,21879,0.0,21879,0.0
+2026-PA-state_house-137,state_house,PA,137,0,PA-H-137,PA House District 137,contested,2,Jeff Warren,Joe Emrick,Jeff Warren,D,Jeff Warren,D,,1,36,1.0,30763,0.0,30763,0.0
+2026-PA-state_house-138,state_house,PA,138,0,PA-H-138,PA House District 138,contested,2,Jared Bitting,Ann Flood,Ann Flood,R,Ann Flood,R,,1,37,1.0,28889,0.0,28889,0.0
+2026-PA-state_house-139,state_house,PA,139,0,PA-H-139,PA House District 139,contested,2,Dominique Azzollini,Jeff Olsommer,Jeff Olsommer,R,Jeff Olsommer,R,,2,12,0.6257,28325,0.0,28325,0.0
+2026-PA-state_house-140,state_house,PA,140,0,PA-H-140,PA House District 140,contested,2,Jim Prokopiak,Michael J Gettis,Jim Prokopiak,D,Jim Prokopiak,D,,1,33,1.0,24404,0.0,24404,0.0
+2026-PA-state_house-141,state_house,PA,141,0,PA-H-141,PA House District 141,contested,2,Tina Davis,Ken Velez,Tina Davis,D,Tina Davis,D,,1,39,1.0,23409,0.0,23409,0.0
+2026-PA-state_house-142,state_house,PA,142,0,PA-H-142,PA House District 142,contested,2,Kristin Egan,Joe Hogan,Kristin Egan,D,Kristin Egan,D,,1,30,1.0,29821,0.0,29821,0.0
+2026-PA-state_house-143,state_house,PA,143,0,PA-H-143,PA House District 143,contested,3,Tim Hayes,Shelby Labs,Tim Hayes,D,,,,1,27,1.0,33872,0.0,33872,0.0
+2026-PA-state_house-144,state_house,PA,144,0,PA-H-144,PA House District 144,contested,2,Brian Munroe,Mike Murphy,Brian Munroe,D,Brian Munroe,D,,1,28,1.0,30871,0.0,30871,0.0
+2026-PA-state_house-145,state_house,PA,145,0,PA-H-145,PA House District 145,contested,2,,Craig Staats,Craig Staats,R,Craig Staats,R,,1,29,1.0,29105,0.0,29105,0.0
 2026-PA-state_house-146,state_house,PA,146,0,PA-H-146,PA House District 146,contested,2,Joe Ciresi,Jeffrey T Fartro,Joe Ciresi,D,Joe Ciresi,D,,1,23,1.0,25696,0.0,25696,0.0
 2026-PA-state_house-147,state_house,PA,147,0,PA-H-147,PA House District 147,contested,2,Margaret Burke,Donna M Scheuren,Margaret Burke,D,,,,1,23,1.0,31768,0.0,31768,0.0
 2026-PA-state_house-148,state_house,PA,148,0,PA-H-148,PA House District 148,uncontested,1,Megan Griffin-Shelley,,Megan Griffin-Shelley,D,Megan Griffin-Shelley,D,,1,39,1.0,27551,0.0,0,
@@ -4016,35 +4016,35 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-PA-state_house-168,state_house,PA,168,0,PA-H-168,PA House District 168,contested,2,Lisa A Borowski,Kathryn Buckley,Lisa A Borowski,D,Lisa A Borowski,D,,1,32,1.0,28883,0.0,28883,0.0
 2026-PA-state_house-169,state_house,PA,169,0,PA-H-169,PA House District 169,contested,2,Austin Graham,Kate A Klunk,Kate A Klunk,R,Kate A Klunk,R,,1,22,1.0,26027,0.0,26027,0.0
 2026-PA-state_house-170,state_house,PA,170,0,PA-H-170,PA House District 170,contested,2,Rob Gurtcheff,Martina White,Martina White,R,Martina White,R,,1,60,1.0,17929,0.0,17929,0.0
-2026-PA-state_house-171,state_house,PA,171,0,PA-H-171,PA House District 171,contested,2,John Zangari,Kerry A Benninghoff,Kerry A Benninghoff,R,Kerry A Benninghoff,R,,2,0,,23766,0.0,23766,0.0
+2026-PA-state_house-171,state_house,PA,171,0,PA-H-171,PA House District 171,contested,2,John Zangari,Kerry A Benninghoff,Kerry A Benninghoff,R,Kerry A Benninghoff,R,,2,40,1.0,23766,0.0,23766,0.0
 2026-PA-state_house-172,state_house,PA,172,0,PA-H-172,PA House District 172,uncontested,1,Sean M Dougherty,,Sean M Dougherty,D,Sean M Dougherty,D,,1,65,1.0,12349,0.0,0,
 2026-PA-state_house-173,state_house,PA,173,0,PA-H-173,PA House District 173,contested,2,Pat Gallagher,Bill Griffin,Pat Gallagher,D,Pat Gallagher,D,,1,62,1.0,14183,0.0,14183,0.0
 2026-PA-state_house-174,state_house,PA,174,0,PA-H-174,PA House District 174,uncontested,1,Ed Neilson,,Ed Neilson,D,Ed Neilson,D,,1,61,1.0,11624,0.0,0,
 2026-PA-state_house-175,state_house,PA,175,0,PA-H-175,PA House District 175,uncontested,1,Marylouise Isaacson,,Marylouise Isaacson,D,Marylouise Isaacson,D,,1,59,1.0,26756,0.0,0,
-2026-PA-state_house-176,state_house,PA,176,0,PA-H-176,PA House District 176,contested,2,Thomas Kucer,Jack Rader,Jack Rader,R,Jack Rader,R,,1,0,,24421,0.0,24421,0.0
+2026-PA-state_house-176,state_house,PA,176,0,PA-H-176,PA House District 176,contested,2,Thomas Kucer,Jack Rader,Jack Rader,R,Jack Rader,R,,1,16,1.0,24421,0.0,24421,0.0
 2026-PA-state_house-177,state_house,PA,177,0,PA-H-177,PA House District 177,contested,2,Joe Hohenstein,Robyn Bird,Joe Hohenstein,D,Joe Hohenstein,D,,1,67,1.0,17105,0.0,17105,0.0
-2026-PA-state_house-178,state_house,PA,178,0,PA-H-178,PA House District 178,contested,2,Monica Weninger,Kristin Marcell,Kristin Marcell,R,Kristin Marcell,R,,1,0,,33840,0.0,33840,0.0
+2026-PA-state_house-178,state_house,PA,178,0,PA-H-178,PA House District 178,contested,2,Monica Weninger,Kristin Marcell,Kristin Marcell,R,Kristin Marcell,R,,1,31,1.0,33840,0.0,33840,0.0
 2026-PA-state_house-179,state_house,PA,179,0,PA-H-179,PA House District 179,uncontested,1,Jason T Dawkins,,Jason T Dawkins,D,Jason T Dawkins,D,,1,56,1.0,10176,0.0,0,
 2026-PA-state_house-180,state_house,PA,180,0,PA-H-180,PA House District 180,uncontested,1,Jose A Giral,,Jose A Giral,D,Jose A Giral,D,,1,67,1.0,7920,0.0,0,
 2026-PA-state_house-181,state_house,PA,181,0,PA-H-181,PA House District 181,uncontested,1,Malcolm Kenyatta,,Malcolm Kenyatta,D,Malcolm Kenyatta,D,,1,65,1.0,18451,0.0,0,
 2026-PA-state_house-182,state_house,PA,182,0,PA-H-182,PA House District 182,uncontested,1,Ben Waxman,,Ben Waxman,D,Ben Waxman,D,,1,62,1.0,28097,0.0,0,
-2026-PA-state_house-183,state_house,PA,183,0,PA-H-183,PA House District 183,contested,2,Deirdre Kamber Todd,Zach Mako,Zach Mako,R,Zach Mako,R,,2,0,,28747,-0.003,28746,0.0
+2026-PA-state_house-183,state_house,PA,183,0,PA-H-183,PA House District 183,contested,2,Deirdre Kamber Todd,Zach Mako,Zach Mako,R,Zach Mako,R,,2,19,0.6596,28747,-0.003,28746,0.0
 2026-PA-state_house-184,state_house,PA,184,0,PA-H-184,PA House District 184,uncontested,1,Elizabeth Fiedler,,Elizabeth Fiedler,D,Elizabeth Fiedler,D,,1,70,1.0,17304,0.0,0,
 2026-PA-state_house-185,state_house,PA,185,0,PA-H-185,PA House District 185,uncontested,1,Regina Young,,Regina Young,D,Regina Young,D,,2,71,1.0,15065,0.0,0,
 2026-PA-state_house-186,state_house,PA,186,0,PA-H-186,PA House District 186,uncontested,1,Jordan A Harris,,Jordan A Harris,D,Jordan A Harris,D,,1,81,1.0,22320,0.0,0,
 2026-PA-state_house-187,state_house,PA,187,0,PA-H-187,PA House District 187,contested,2,Rachel Cuevas,Gary Day,Rachel Cuevas,D,Rachel Cuevas,D,,1,0,,30682,0.003,30683,0.0
 2026-PA-state_house-188,state_house,PA,188,0,PA-H-188,PA House District 188,uncontested,1,Rick Krajewski,,Rick Krajewski,D,Rick Krajewski,D,,1,67,1.0,20947,0.0,0,
-2026-PA-state_house-189,state_house,PA,189,0,PA-H-189,PA House District 189,contested,2,Tarah Probst,Danica Hartenfels,Tarah Probst,D,Tarah Probst,D,,2,0,,21549,0.0,21549,0.0
+2026-PA-state_house-189,state_house,PA,189,0,PA-H-189,PA House District 189,contested,2,Tarah Probst,Danica Hartenfels,Tarah Probst,D,Tarah Probst,D,,2,26,1.0,21549,0.0,21549,0.0
 2026-PA-state_house-190,state_house,PA,190,0,PA-H-190,PA House District 190,uncontested,1,Roni Green,,Roni Green,D,Roni Green,D,,1,89,1.0,17794,0.0,0,
 2026-PA-state_house-191,state_house,PA,191,0,PA-H-191,PA House District 191,uncontested,1,Joanna E McClinton,,Joanna E McClinton,D,Joanna E McClinton,D,,2,66,1.0,17994,0.0,0,
 2026-PA-state_house-192,state_house,PA,192,0,PA-H-192,PA House District 192,contested,2,Morgan Cephas,Tiffany Vann Brown,Morgan Cephas,D,Morgan Cephas,D,,1,72,1.0,21108,0.0,21108,0.0
-2026-PA-state_house-193,state_house,PA,193,0,PA-H-193,PA House District 193,contested,2,Todd Crawley,Catherine Wallen,Catherine Wallen,R,Catherine Wallen,R,,2,0,,24279,0.0,24279,0.0
+2026-PA-state_house-193,state_house,PA,193,0,PA-H-193,PA House District 193,contested,2,Todd Crawley,Catherine Wallen,Catherine Wallen,R,Catherine Wallen,R,,2,30,1.0,24279,0.0,24279,0.0
 2026-PA-state_house-194,state_house,PA,194,0,PA-H-194,PA House District 194,uncontested,1,Tarik Khan,,Tarik Khan,D,Tarik Khan,D,,1,65,1.0,25933,0.0,0,
 2026-PA-state_house-195,state_house,PA,195,0,PA-H-195,PA House District 195,uncontested,1,Sierra McNeil,,Sierra McNeil,D,Sierra McNeil,D,,1,92,1.0,21114,0.0,0,
 2026-PA-state_house-196,state_house,PA,196,0,PA-H-196,PA House District 196,contested,2,Ron Ruman,George Margetas,George Margetas,R,George Margetas,R,,1,19,1.0,26926,0.0,26926,0.0
 2026-PA-state_house-197,state_house,PA,197,0,PA-H-197,PA House District 197,uncontested,1,Danilo Burgos,,Danilo Burgos,D,Danilo Burgos,D,,1,77,1.0,12041,0.0,0,
 2026-PA-state_house-198,state_house,PA,198,0,PA-H-198,PA House District 198,uncontested,1,Darisha K Parker,,Darisha K Parker,D,Darisha K Parker,D,,1,70,1.0,17828,0.0,0,
-2026-PA-state_house-199,state_house,PA,199,0,PA-H-199,PA House District 199,contested,2,Tawanda Hunter Stallworth,Barb Gleim,Barb Gleim,R,Barb Gleim,R,,1,0,,26536,0.0,26536,0.0
+2026-PA-state_house-199,state_house,PA,199,0,PA-H-199,PA House District 199,contested,2,Tawanda Hunter Stallworth,Barb Gleim,Barb Gleim,R,Barb Gleim,R,,1,28,1.0,26536,0.0,26536,0.0
 2026-PA-state_house-200,state_house,PA,200,0,PA-H-200,PA House District 200,uncontested,1,Chris Johnson,,Chris Johnson,D,Chris Johnson,D,,1,84,1.0,30712,0.0,0,
 2026-PA-state_house-201,state_house,PA,201,0,PA-H-201,PA House District 201,uncontested,1,Andre D Carroll,,Andre D Carroll,D,Andre D Carroll,D,,1,82,1.0,20892,0.0,0,
 2026-PA-state_house-202,state_house,PA,202,0,PA-H-202,PA House District 202,uncontested,1,Jared Solomon,,Jared Solomon,D,Jared Solomon,D,,1,62,1.0,7819,0.0,0,
@@ -5476,8 +5476,8 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-IN-state_senate-47,state_senate,IN,47,0,IN-S-47,IN Senate District 47,contested,2,Ethan Sweetland-May,Gary Byrne,Gary Byrne,R,Gary Byrne,R,,3,0,,43458,0.0,43458,0.0
 2026-IN-state_senate-48,state_senate,IN,48,0,IN-S-48,IN Senate District 48,contested,2,Bradley (Brad) Hochgesang,Daryl Schmitt,Daryl Schmitt,R,Daryl Schmitt,R,,6,0,,43542,0.0,43542,0.0
 2026-IN-state_senate-49,state_senate,IN,49,0,IN-S-49,IN Senate District 49,contested,2,Cindi Clayton,Jim Tomes,Jim Tomes,R,Jim Tomes,R,,2,0,,36155,0.0,36155,0.0
-2026-KS-state_senate-24-special,state_senate,KS,24,1,KS-S-24-SP,KS Senate District 24 (special),uncontested,1,,Scott Hill,Scott Hill,R,Scott Hill,R,,0,0,,0,,0,
-2026-KS-state_senate-25-special,state_senate,KS,25,1,KS-S-25-SP,KS Senate District 25 (special),contested,2,Silas J. Miller,Christopher Parisho,Silas J. Miller,D,Silas J. Miller,D,,0,0,,18269,2.43,18713,0.0
+2026-KS-state_senate-24-special,state_senate,KS,24,1,KS-S-24-SP,KS Senate District 24 (special),uncontested,1,,Scott Hill,Scott Hill,R,Scott Hill,R,,2,117,1.0,0,,0,
+2026-KS-state_senate-25-special,state_senate,KS,25,1,KS-S-25-SP,KS Senate District 25 (special),contested,2,Silas J. Miller,Christopher Parisho,Silas J. Miller,D,Silas J. Miller,D,,1,558,1.0,18269,2.43,18713,0.0
 2026-KY-state_senate-2,state_senate,KY,2,0,KY-S-2,KY Senate District 2,uncontested,1,,Danny Carroll,Danny Carroll,R,Danny Carroll,R,,5,0,,0,,0,
 2026-KY-state_senate-4,state_senate,KY,4,0,KY-S-4,KY Senate District 4,uncontested,1,,"Robert M. ""Robby"" Mills","Robert M. ""Robby"" Mills",R,"Robert M. ""Robby"" Mills",R,,4,0,,0,,26098,0.0
 2026-KY-state_senate-6,state_senate,KY,6,0,KY-S-6,KY Senate District 6,contested,2,Christian Furman,Lindsey Tichenor,Christian Furman,D,Christian Furman,D,,3,0,,0,,48317,0.0
@@ -5652,9 +5652,9 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MI-state_senate-31,state_senate,MI,31,0,MI-S-31,MI Senate District 31,contested,2,Chris Kleinjans,John Wetzel,John Wetzel,R,John Wetzel,R,,2,108,1.0,0,,142259,0.0
 2026-MI-state_senate-32,state_senate,MI,32,0,MI-S-32,MI Senate District 32,contested,2,Rebecca Amidon,Kim Cole,Rebecca Amidon,D,Rebecca Amidon,D,,5,114,1.0,0,,123764,0.0
 2026-MI-state_senate-33,state_senate,MI,33,0,MI-S-33,MI Senate District 33,contested,2,Stan Opal,Gina Johnsen,Gina Johnsen,R,Gina Johnsen,R,,7,122,1.0,122096,0.088,122203,0.0
-2026-MI-state_senate-34,state_senate,MI,34,0,MI-S-34,MI Senate District 34,contested,2,Tyler Landgraf,Roger Hauck,Roger Hauck,R,Roger Hauck,R,,11,146,0.983,116811,0.001,116812,0.0
-2026-MI-state_senate-35,state_senate,MI,35,0,MI-S-35,MI Senate District 35,contested,3,Chedrick Greene,Jason Tunney,Chedrick Greene,D,Chedrick Greene,D,,3,61,0.6399,122845,0.075,122937,0.0
-2026-MI-state_senate-36,state_senate,MI,36,0,MI-S-36,MI Senate District 36,contested,2,Mark W. Yonkman,Michele Hoitenga,Michele Hoitenga,R,Michele Hoitenga,R,,16,119,0.5993,135722,0.01,135736,0.0
+2026-MI-state_senate-34,state_senate,MI,34,0,MI-S-34,MI Senate District 34,contested,2,Tyler Landgraf,Roger Hauck,Roger Hauck,R,Roger Hauck,R,,11,149,0.9999,116811,0.001,116812,0.0
+2026-MI-state_senate-35,state_senate,MI,35,0,MI-S-35,MI Senate District 35,contested,3,Chedrick Greene,Jason Tunney,Chedrick Greene,D,Chedrick Greene,D,,3,91,0.9999,122845,0.075,122937,0.0
+2026-MI-state_senate-36,state_senate,MI,36,0,MI-S-36,MI Senate District 36,contested,2,Mark W. Yonkman,Michele Hoitenga,Michele Hoitenga,R,Michele Hoitenga,R,,16,122,0.6217,135722,0.01,135736,0.0
 2026-MI-state_senate-37,state_senate,MI,37,0,MI-S-37,MI Senate District 37,contested,2,Kate Gallup,John Damoose,John Damoose,R,John Damoose,R,,8,134,0.9035,147545,0.023,147579,0.0
 2026-MI-state_senate-38,state_senate,MI,38,0,MI-S-38,MI Senate District 38,contested,3,Kelli J. Van Ginhoven,David Prestin,David Prestin,R,David Prestin,R,,15,162,0.8714,124915,0.011,124929,0.0
 2026-MN-state_senate-1,state_senate,MN,1,0,MN-S-1,MN Senate District 1,contested,2,Bjorn Solberg,Mark Johnson,Mark Johnson,R,,,,8,315,1.0,,,35311,0.0
@@ -5728,19 +5728,19 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MO-state_senate-4,state_senate,MO,4,0,MO-S-4,MO Senate District 4,uncontested,1,Gina Mitten,,Gina Mitten,D,Gina Mitten,D,,2,120,1.0,0,,0,
 2026-MO-state_senate-6,state_senate,MO,6,0,MO-S-6,MO Senate District 6,contested,2,J. Don Salcedo,Jake Vogel,Jake Vogel,R,Jake Vogel,R,,5,0,,63586,0.05,63618,0.0
 2026-MO-state_senate-8,state_senate,MO,8,0,MO-S-8,MO Senate District 8,contested,2,Keri Ingle,Jon Patterson,Keri Ingle,D,Keri Ingle,D,,1,57,0.8134,76863,0.215,77028,0.0
-2026-MO-state_senate-10,state_senate,MO,10,0,MO-S-10,MO Senate District 10,contested,2,John Wells,Mike Deering,Mike Deering,R,Mike Deering,R,,5,18,0.2969,60179,0.037,60201,0.0
-2026-MO-state_senate-12,state_senate,MO,12,0,MO-S-12,MO Senate District 12,contested,2,Judy McNeece,Rusty Black,Rusty Black,R,Rusty Black,R,,19,0,,58319,-0.243,58177,0.0
+2026-MO-state_senate-10,state_senate,MO,10,0,MO-S-10,MO Senate District 10,contested,2,John Wells,Mike Deering,Mike Deering,R,Mike Deering,R,,5,37,0.5294,60179,0.037,60201,0.0
+2026-MO-state_senate-12,state_senate,MO,12,0,MO-S-12,MO Senate District 12,contested,2,Judy McNeece,Rusty Black,Rusty Black,R,Rusty Black,R,,19,8,0.0414,58319,-0.243,58177,0.0
 2026-MO-state_senate-14,state_senate,MO,14,0,MO-S-14,MO Senate District 14,contested,2,Raychel Proudie,Vernon Norman,Raychel Proudie,D,Raychel Proudie,D,,1,215,1.0,54651,0.333,54833,0.0
 2026-MO-state_senate-16,state_senate,MO,16,0,MO-S-16,MO Senate District 16,contested,2,Virginia Staabs,Bill Hardwick,Bill Hardwick,R,Bill Hardwick,R,,6,0,,45848,0.661,46151,0.0
 2026-MO-state_senate-18,state_senate,MO,18,0,MO-S-18,MO Senate District 18,contested,2,Nick Miller,Greg Sharpe,Greg Sharpe,R,Greg Sharpe,R,,14,0,,50783,0.591,51083,0.0
-2026-MO-state_senate-20,state_senate,MO,20,0,MO-S-20,MO Senate District 20,contested,2,Sean Falconer,Lori Rook,Lori Rook,R,Lori Rook,R,,4,39,0.7161,67609,0.106,67681,0.0
+2026-MO-state_senate-20,state_senate,MO,20,0,MO-S-20,MO Senate District 20,contested,2,Sean Falconer,Lori Rook,Lori Rook,R,Lori Rook,R,,4,51,0.9046,67609,0.106,67681,0.0
 2026-MO-state_senate-22,state_senate,MO,22,0,MO-S-22,MO Senate District 22,contested,2,Jeff Abney,Jim Avery,Jim Avery,R,Jim Avery,R,,1,42,1.0,61790,0.06,61827,0.0
 2026-MO-state_senate-24,state_senate,MO,24,0,MO-S-24,MO Senate District 24,contested,2,Tracy McCreery,LaVanna Wrobley,Tracy McCreery,D,Tracy McCreery,D,,1,199,1.0,82681,0.154,82808,0.0
-2026-MO-state_senate-26,state_senate,MO,26,0,MO-S-26,MO Senate District 26,contested,2,Vicky Wors,Ben Brown,Ben Brown,R,Ben Brown,R,,5,11,0.077,66852,0.19,66979,0.0
+2026-MO-state_senate-26,state_senate,MO,26,0,MO-S-26,MO Senate District 26,contested,2,Vicky Wors,Ben Brown,Ben Brown,R,Ben Brown,R,,5,47,0.6481,66852,0.19,66979,0.0
 2026-MO-state_senate-28,state_senate,MO,28,0,MO-S-28,MO Senate District 28,contested,2,Mike McCaffree,Sam Alexander,Sam Alexander,R,Sam Alexander,R,,9,0,,58357,0.151,58445,0.0
-2026-MO-state_senate-30,state_senate,MO,30,0,MO-S-30,MO Senate District 30,contested,3,Betsy Fogle,Melanie Stinett,Betsy Fogle,D,Betsy Fogle,D,,1,58,0.6138,55806,0.211,55924,0.0
-2026-MO-state_senate-32,state_senate,MO,32,0,MO-S-32,MO Senate District 32,contested,2,Imma J Curl,Jill Carter,Jill Carter,R,Jill Carter,R,,2,0,,51551,0.0,51551,0.0
-2026-MO-state_senate-34,state_senate,MO,34,0,MO-S-34,MO Senate District 34,contested,2,Shereka Barnes,Mike Jones,Mike Jones,R,Mike Jones,R,,2,0,,66009,0.183,66130,0.0
+2026-MO-state_senate-30,state_senate,MO,30,0,MO-S-30,MO Senate District 30,contested,3,Betsy Fogle,Melanie Stinett,Betsy Fogle,D,Betsy Fogle,D,,1,58,1.0,55806,0.211,55924,0.0
+2026-MO-state_senate-32,state_senate,MO,32,0,MO-S-32,MO Senate District 32,contested,2,Imma J Curl,Jill Carter,Jill Carter,R,Jill Carter,R,,2,50,0.6434,51551,0.0,51551,0.0
+2026-MO-state_senate-34,state_senate,MO,34,0,MO-S-34,MO Senate District 34,contested,2,Shereka Barnes,Mike Jones,Mike Jones,R,Mike Jones,R,,2,50,1.0,66009,0.183,66130,0.0
 2026-MT-state_senate-1,state_senate,MT,1,0,MT-S-1,MT Senate District 1,contested,2,Jonathan Russell Jameson,Steve Gunderson,Steve Gunderson,R,,,,2,17,1.0,,,11015,0.0
 2026-MT-state_senate-4,state_senate,MT,4,0,MT-S-4,MT Senate District 4,contested,2,Kyle Waterman,Amy Regier,Amy Regier,R,,,,1,10,1.0,,,8665,0.0
 2026-MT-state_senate-6,state_senate,MT,6,0,MT-S-6,MT Senate District 6,contested,2,Patrick Fitzpatrick,Mark Noland,Mark Noland,R,,,,2,16,1.0,,,12394,0.0
@@ -6006,46 +6006,46 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-OK-state_senate-44,state_senate,OK,44,0,OK-S-44,OK Senate District 44,not_on_ballot,1,,,Michael Brooks (D),,Michael Brooks (D),,,,,,,,,
 2026-OK-state_senate-46,state_senate,OK,46,0,OK-S-46,OK Senate District 46,not_on_ballot,1,,,Mark Mann (D),,Mark Mann (D),,,,,,,,,
 2026-OK-state_senate-48,state_senate,OK,48,0,OK-S-48,OK Senate District 48,not_on_ballot,1,,,Nikki Nice (D),,Nikki Nice (D),,,,,,,,,
-2026-OR-state_senate-3,state_senate,OR,3,0,OR-S-3,OR Senate District 3,contested,3,Denise D Krause,Brad Hicks,Denise D Krause,D,Denise D Krause,D,,1,0,,65166,0.232,65317,0.0
-2026-OR-state_senate-4,state_senate,OR,4,0,OR-S-4,OR Senate District 4,uncontested,1,Floyd Prozanski,,Floyd Prozanski,D,Floyd Prozanski,D,,1,0,,41652,0.629,0,
-2026-OR-state_senate-6,state_senate,OR,6,0,OR-S-6,OR Senate District 6,contested,3,Sierrah Williams,Jack Tibbetts,Jack Tibbetts,R,Jack Tibbetts,R,,3,2,0.031,70604,0.415,70897,0.0
-2026-OR-state_senate-7,state_senate,OR,7,0,OR-S-7,OR Senate District 7,contested,2,James I Manning Jr,Jack (Jake) D Huff,James I Manning Jr,D,James I Manning Jr,D,,1,0,,68388,0.633,68821,0.0
-2026-OR-state_senate-8,state_senate,OR,8,0,OR-S-8,OR Senate District 8,contested,2,Sara Gelser Blouin,Valerie Draper Woldeit,Sara Gelser Blouin,D,Sara Gelser Blouin,D,,3,3,0.0391,64335,0.28,64515,0.0
-2026-OR-state_senate-10,state_senate,OR,10,0,OR-S-10,OR Senate District 10,contested,2,Deb Patterson,Angela Plowhead,Deb Patterson,D,Deb Patterson,D,,2,19,0.633,62498,1.034,63144,0.0
+2026-OR-state_senate-3,state_senate,OR,3,0,OR-S-3,OR Senate District 3,contested,3,Denise D Krause,Brad Hicks,Denise D Krause,D,Denise D Krause,D,,1,27,0.9994,65166,0.232,65317,0.0
+2026-OR-state_senate-4,state_senate,OR,4,0,OR-S-4,OR Senate District 4,uncontested,1,Floyd Prozanski,,Floyd Prozanski,D,Floyd Prozanski,D,,1,21,0.9688,41652,0.629,0,
+2026-OR-state_senate-6,state_senate,OR,6,0,OR-S-6,OR Senate District 6,contested,3,Sierrah Williams,Jack Tibbetts,Jack Tibbetts,R,Jack Tibbetts,R,,3,71,0.9992,70604,0.415,70897,0.0
+2026-OR-state_senate-7,state_senate,OR,7,0,OR-S-7,OR Senate District 7,contested,2,James I Manning Jr,Jack (Jake) D Huff,James I Manning Jr,D,James I Manning Jr,D,,1,24,0.9964,68388,0.633,68821,0.0
+2026-OR-state_senate-8,state_senate,OR,8,0,OR-S-8,OR Senate District 8,contested,2,Sara Gelser Blouin,Valerie Draper Woldeit,Sara Gelser Blouin,D,Sara Gelser Blouin,D,,3,28,0.4533,64335,0.28,64515,0.0
+2026-OR-state_senate-10,state_senate,OR,10,0,OR-S-10,OR Senate District 10,contested,2,Deb Patterson,Angela Plowhead,Deb Patterson,D,Deb Patterson,D,,2,26,0.9988,62498,1.034,63144,0.0
 2026-OR-state_senate-11,state_senate,OR,11,0,OR-S-11,OR Senate District 11,contested,2,Virginia Stapleton,Tracy M Cramer,Virginia Stapleton,D,Virginia Stapleton,D,,1,34,0.9981,47103,0.932,47542,0.0
-2026-OR-state_senate-13,state_senate,OR,13,0,OR-S-13,OR Senate District 13,contested,3,Courtney Neron Misslin,Glenn Lancaster,Courtney Neron Misslin,D,Courtney Neron Misslin,D,,3,7,0.2139,66676,0.229,66829,0.0
-2026-OR-state_senate-15,state_senate,OR,15,0,OR-S-15,OR Senate District 15,contested,2,Myrna A Munoz,Harold Hutchison,Myrna A Munoz,D,Myrna A Munoz,D,,1,0,,53924,0.226,54046,0.0
-2026-OR-state_senate-16,state_senate,OR,16,0,OR-S-16,OR Senate District 16,contested,3,Rachel Armitage,Courtney Bangs,Courtney Bangs,R,Courtney Bangs,R,,6,2,0.0219,73231,0.369,73501,0.0
-2026-OR-state_senate-17,state_senate,OR,17,0,OR-S-17,OR Senate District 17,contested,2,Lisa Reynolds,John A N Chee,Lisa Reynolds,D,Lisa Reynolds,D,,2,10,0.5009,61511,0.592,61875,0.0
-2026-OR-state_senate-19,state_senate,OR,19,0,OR-S-19,OR Senate District 19,contested,2,Rob Wagner,Mary Dirksen,Rob Wagner,D,Rob Wagner,D,,3,36,0.8359,73342,0.42,73650,0.0
+2026-OR-state_senate-13,state_senate,OR,13,0,OR-S-13,OR Senate District 13,contested,3,Courtney Neron Misslin,Glenn Lancaster,Courtney Neron Misslin,D,Courtney Neron Misslin,D,,3,34,0.9993,66676,0.229,66829,0.0
+2026-OR-state_senate-15,state_senate,OR,15,0,OR-S-15,OR Senate District 15,contested,2,Myrna A Munoz,Harold Hutchison,Myrna A Munoz,D,Myrna A Munoz,D,,1,31,0.9967,53924,0.226,54046,0.0
+2026-OR-state_senate-16,state_senate,OR,16,0,OR-S-16,OR Senate District 16,contested,3,Rachel Armitage,Courtney Bangs,Courtney Bangs,R,Courtney Bangs,R,,6,68,0.6385,73231,0.369,73501,0.0
+2026-OR-state_senate-17,state_senate,OR,17,0,OR-S-17,OR Senate District 17,contested,2,Lisa Reynolds,John A N Chee,Lisa Reynolds,D,Lisa Reynolds,D,,2,28,0.9985,61511,0.592,61875,0.0
+2026-OR-state_senate-19,state_senate,OR,19,0,OR-S-19,OR Senate District 19,contested,2,Rob Wagner,Mary Dirksen,Rob Wagner,D,Rob Wagner,D,,3,47,0.9991,73342,0.42,73650,0.0
 2026-OR-state_senate-20,state_senate,OR,20,0,OR-S-20,OR Senate District 20,contested,2,Mark Meek,Michele Stroh,Mark Meek,D,Mark Meek,D,,1,30,0.9993,63458,0.541,63801,0.0
 2026-OR-state_senate-24,state_senate,OR,24,0,OR-S-24,OR Senate District 24,uncontested,1,Kayse Jama,,Kayse Jama,D,Kayse Jama,D,,2,24,0.9394,33057,0.756,0,
 2026-OR-state_senate-26,state_senate,OR,26,0,OR-S-26,OR Senate District 26,contested,2,Nicole Bassett,Jeff Helfrich,Jeff Helfrich,R,Jeff Helfrich,R,,4,28,0.7179,71205,0.66,71675,0.0
 2026-PA-state_senate-2,state_senate,PA,2,0,PA-S-2,PA Senate District 2,uncontested,1,Christine M Tartaglione,,Christine M Tartaglione,D,Christine M Tartaglione,D,,1,256,1.0,39355,0.0,0,
 2026-PA-state_senate-4,state_senate,PA,4,0,PA-S-4,PA Senate District 4,contested,2,Art Haywood,Todd Johnson,Art Haywood,D,Art Haywood,D,,2,262,1.0,118616,0.0,118616,0.0
-2026-PA-state_senate-6,state_senate,PA,6,0,PA-S-6,PA Senate District 6,contested,2,Eileen Hartnett Albillar,Frank Farry,Eileen Hartnett Albillar,D,Eileen Hartnett Albillar,D,,1,0,,121516,0.0,121516,0.0
+2026-PA-state_senate-6,state_senate,PA,6,0,PA-S-6,PA Senate District 6,contested,2,Eileen Hartnett Albillar,Frank Farry,Eileen Hartnett Albillar,D,Eileen Hartnett Albillar,D,,1,125,1.0,121516,0.0,121516,0.0
 2026-PA-state_senate-8,state_senate,PA,8,0,PA-S-8,PA Senate District 8,uncontested,1,Anthony Hardy Williams,,Anthony Hardy Williams,D,Anthony Hardy Williams,D,,2,273,1.0,75064,0.0,0,
-2026-PA-state_senate-10,state_senate,PA,10,0,PA-S-10,PA Senate District 10,contested,2,Steve Santarsiero,Greg Bankos,Steve Santarsiero,D,Steve Santarsiero,D,,1,0,,128823,0.0,128823,0.0
+2026-PA-state_senate-10,state_senate,PA,10,0,PA-S-10,PA Senate District 10,contested,2,Steve Santarsiero,Greg Bankos,Steve Santarsiero,D,Steve Santarsiero,D,,1,131,1.0,128823,0.0,128823,0.0
 2026-PA-state_senate-12,state_senate,PA,12,0,PA-S-12,PA Senate District 12,contested,2,Maria Collett,Robert F Costello III,Maria Collett,D,Maria Collett,D,,1,141,1.0,124622,0.0,124622,0.0
-2026-PA-state_senate-14,state_senate,PA,14,0,PA-S-14,PA Senate District 14,contested,2,Nick Miller,Omy Maldonado,Nick Miller,D,Nick Miller,D,,2,0,,88173,-0.002,88171,0.0
-2026-PA-state_senate-16,state_senate,PA,16,0,PA-S-16,PA Senate District 16,contested,2,Mark Pinsley,Jarrett Coleman,Mark Pinsley,D,Mark Pinsley,D,,2,0,,124729,0.0,124729,0.0
-2026-PA-state_senate-18,state_senate,PA,18,0,PA-S-18,PA Senate District 18,contested,2,Lisa Boscola,Scott Janney,Lisa Boscola,D,Lisa Boscola,D,,2,0,,104650,-0.001,104649,0.0
-2026-PA-state_senate-20,state_senate,PA,20,0,PA-S-20,PA Senate District 20,contested,2,Jackie Baker,Lisa Baker,Lisa Baker,R,Lisa Baker,R,,5,72,0.4417,107428,0.0,107428,0.0
-2026-PA-state_senate-22,state_senate,PA,22,0,PA-S-22,PA Senate District 22,contested,2,Marty Flynn,Sharon Soltis Sparano,Marty Flynn,D,Marty Flynn,D,,2,54,0.3359,89070,0.0,89070,0.0
+2026-PA-state_senate-14,state_senate,PA,14,0,PA-S-14,PA Senate District 14,contested,2,Nick Miller,Omy Maldonado,Nick Miller,D,Nick Miller,D,,2,31,0.3578,88173,-0.002,88171,0.0
+2026-PA-state_senate-16,state_senate,PA,16,0,PA-S-16,PA Senate District 16,contested,2,Mark Pinsley,Jarrett Coleman,Mark Pinsley,D,Mark Pinsley,D,,2,48,0.4141,124729,0.0,124729,0.0
+2026-PA-state_senate-18,state_senate,PA,18,0,PA-S-18,PA Senate District 18,contested,2,Lisa Boscola,Scott Janney,Lisa Boscola,D,Lisa Boscola,D,,2,124,0.9274,104650,-0.001,104649,0.0
+2026-PA-state_senate-20,state_senate,PA,20,0,PA-S-20,PA Senate District 20,contested,2,Jackie Baker,Lisa Baker,Lisa Baker,R,Lisa Baker,R,,5,130,0.807,107428,0.0,107428,0.0
+2026-PA-state_senate-22,state_senate,PA,22,0,PA-S-22,PA Senate District 22,contested,2,Marty Flynn,Sharon Soltis Sparano,Marty Flynn,D,Marty Flynn,D,,2,164,1.0,89070,0.0,89070,0.0
 2026-PA-state_senate-24,state_senate,PA,24,0,PA-S-24,PA Senate District 24,contested,3,Chris Thomas,Tracy E Pennycuick,Chris Thomas,D,Chris Thomas,D,,2,103,1.0,116706,0.0,116706,0.0
 2026-PA-state_senate-26,state_senate,PA,26,0,PA-S-26,PA Senate District 26,contested,2,Tim Kearney,Gail Scott,Tim Kearney,D,Tim Kearney,D,,1,173,1.0,103070,0.0,103070,0.0
 2026-PA-state_senate-28,state_senate,PA,28,0,PA-S-28,PA Senate District 28,contested,2,Thomas Johnson,Kristin Phillips-Hill,Kristin Phillips-Hill,R,Kristin Phillips-Hill,R,,1,103,1.0,106682,0.0,106682,0.0
-2026-PA-state_senate-30,state_senate,PA,30,0,PA-S-30,PA Senate District 30,contested,2,Sean Steeg,Judy Ward,Judy Ward,R,Judy Ward,R,,5,0,,87620,0.0,87620,0.0
+2026-PA-state_senate-30,state_senate,PA,30,0,PA-S-30,PA Senate District 30,contested,2,Sean Steeg,Judy Ward,Judy Ward,R,Judy Ward,R,,5,84,0.3465,87620,0.0,87620,0.0
 2026-PA-state_senate-32,state_senate,PA,32,0,PA-S-32,PA Senate District 32,contested,2,Jacob Cecil,Pat Stefano,Pat Stefano,R,Pat Stefano,R,,4,0,,86271,0.0,86271,0.0
-2026-PA-state_senate-34,state_senate,PA,34,0,PA-S-34,PA Senate District 34,contested,2,Nathan Wood,Greg Rothman,Greg Rothman,R,Greg Rothman,R,,3,0,,114382,0.0,114382,0.0
-2026-PA-state_senate-36,state_senate,PA,36,0,PA-S-36,PA Senate District 36,contested,2,James Andrew Malone,Tom Jones,Tom Jones,R,Tom Jones,R,,1,0,,119905,0.0,119905,0.0
-2026-PA-state_senate-38,state_senate,PA,38,0,PA-S-38,PA Senate District 38,contested,2,Lindsey Williams,Thomas West,Lindsey Williams,D,Lindsey Williams,D,,1,0,,116607,0.0,116607,0.0
-2026-PA-state_senate-40,state_senate,PA,40,0,PA-S-40,PA Senate District 40,contested,2,Brian Wrightson,Rosemary Brown,Brian Wrightson,D,Brian Wrightson,D,,3,0,,98089,0.0,98089,0.0
-2026-PA-state_senate-42,state_senate,PA,42,0,PA-S-42,PA Senate District 42,uncontested,1,Wayne D Fontana,,Wayne D Fontana,D,Wayne D Fontana,D,,1,0,,83669,0.0,0,
+2026-PA-state_senate-34,state_senate,PA,34,0,PA-S-34,PA Senate District 34,contested,2,Nathan Wood,Greg Rothman,Greg Rothman,R,Greg Rothman,R,,3,111,0.8435,114382,0.0,114382,0.0
+2026-PA-state_senate-36,state_senate,PA,36,0,PA-S-36,PA Senate District 36,contested,2,James Andrew Malone,Tom Jones,Tom Jones,R,Tom Jones,R,,1,120,1.0,119905,0.0,119905,0.0
+2026-PA-state_senate-38,state_senate,PA,38,0,PA-S-38,PA Senate District 38,contested,2,Lindsey Williams,Thomas West,Lindsey Williams,D,Lindsey Williams,D,,1,249,1.0,116607,0.0,116607,0.0
+2026-PA-state_senate-40,state_senate,PA,40,0,PA-S-40,PA Senate District 40,contested,2,Brian Wrightson,Rosemary Brown,Brian Wrightson,D,Brian Wrightson,D,,3,108,0.8858,98089,0.0,98089,0.0
+2026-PA-state_senate-42,state_senate,PA,42,0,PA-S-42,PA Senate District 42,uncontested,1,Wayne D Fontana,,Wayne D Fontana,D,Wayne D Fontana,D,,1,292,1.0,83669,0.0,0,
 2026-PA-state_senate-44,state_senate,PA,44,0,PA-S-44,PA Senate District 44,contested,2,Katie Muth,Melissa Dicranian,Katie Muth,D,Katie Muth,D,,3,104,1.0,121165,0.0,121165,0.0
-2026-PA-state_senate-46,state_senate,PA,46,0,PA-S-46,PA Senate District 46,contested,2,,Camera Bartolotta,Camera Bartolotta,R,Camera Bartolotta,R,,3,4,0.0254,90021,0.0,90021,0.0
-2026-PA-state_senate-48,state_senate,PA,48,0,PA-S-48,PA Senate District 48,contested,2,Wayne Moyer,Chris Gebhard,Chris Gebhard,R,Chris Gebhard,R,,3,42,0.3425,98859,0.0,98859,0.0
-2026-PA-state_senate-50,state_senate,PA,50,0,PA-S-50,PA Senate District 50,contested,2,Sue Mulvey,Michele Brooks,Michele Brooks,R,Michele Brooks,R,,3,0,,92952,0.0,92952,0.0
+2026-PA-state_senate-46,state_senate,PA,46,0,PA-S-46,PA Senate District 46,contested,2,,Camera Bartolotta,Camera Bartolotta,R,Camera Bartolotta,R,,3,160,0.8838,90021,0.0,90021,0.0
+2026-PA-state_senate-48,state_senate,PA,48,0,PA-S-48,PA Senate District 48,contested,2,Wayne Moyer,Chris Gebhard,Chris Gebhard,R,Chris Gebhard,R,,3,114,1.0,98859,0.0,98859,0.0
+2026-PA-state_senate-50,state_senate,PA,50,0,PA-S-50,PA Senate District 50,contested,2,Sue Mulvey,Michele Brooks,Michele Brooks,R,Michele Brooks,R,,3,209,1.0,92952,0.0,92952,0.0
 2026-RI-state_senate-1,state_senate,RI,1,0,RI-S-1,RI Senate District 1,uncontested,1,Jacob Bissaillon,,Jacob Bissaillon,D,Jacob Bissaillon,D,,1,13,1.0,4476,0.0,0,
 2026-RI-state_senate-2,state_senate,RI,2,0,RI-S-2,RI Senate District 2,uncontested,1,Ana B. Quezada,,Ana B. Quezada,D,Ana B. Quezada,D,,1,12,1.0,4048,0.0,0,
 2026-RI-state_senate-3,state_senate,RI,3,0,RI-S-3,RI Senate District 3,uncontested,1,Samuel D. Zurier,,Samuel D. Zurier,D,Samuel D. Zurier,D,,1,9,1.0,8030,0.0,0,

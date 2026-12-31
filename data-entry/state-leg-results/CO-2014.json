@@ -1506,7 +1506,27 @@
     "demVotes": 29244,
     "repVotes": 29907,
     "othVotes": 3664,
-    "totalVotes": 62815
+    "totalVotes": 62815,
+    "candidates": [
+     {
+      "name": "Laura Woods",
+      "party": "R",
+      "votes": 29907,
+      "winner": true
+     },
+     {
+      "name": "Rachel Zenzinger",
+      "party": "D",
+      "votes": 29244,
+      "incumbent": true
+     },
+     {
+      "name": "Gregg Miller",
+      "party": "O",
+      "votes": 3664
+     }
+    ],
+    "note": "Candidates from the Secretary of State's official precinct results, whose figures equal these; Gregg Miller is the Libertarian"
    },
    "20": {
     "demVotes": 33543,

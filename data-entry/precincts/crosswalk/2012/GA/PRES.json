@@ -1,0 +1,24 @@
+{
+ "year": 2012,
+ "st": "GA",
+ "office": "PRES",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ga-official-2012",
+ "written": "2026-12-31T14:54:53Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 13000001,
+ "n": 2720,
+ "shapes": 2842,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "slot",
+ "rows": {
+  "units": 8339,
+  "spread": 145,
+  "moves": 38,
+  "lines": 4024,
+  "unit_names": 2819,
+  "built": 2692
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "year": 2012,
+ "st": "GA",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ga-official-2012",
+ "written": "2026-12-31T14:55:06Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 13000001,
+ "n": 2720,
+ "shapes": 2889,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "party",
+ "district_copies": 47,
+ "rows": {
+  "units": 3475,
+  "spread": 37,
+  "moves": 130,
+  "lines": 4115,
+  "unit_names": 2784,
+  "built": 2658
+ }
+}

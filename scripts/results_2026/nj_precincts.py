@@ -258,7 +258,7 @@ def _clarity(folder, who):
             continue
         for key, votes in zip(area["C"], area["V"]):
             c = contests[str(key)]
-            names = [re.sub(rf"^({'|'.join(CODES)}|NON|NM[A-Z])\s+", "", str(x).strip()) for x in c["CH"]]
+            names = [re.sub(rf"^({'|'.join(CODES)}|NON|NM[A-Z])\s+", "", str(x).strip().replace("\u2019", "'")) for x in c["CH"]]   # Somerset: "O’Toole"
             names = [x if _same_first(x, who.get(name_key(x))) else "" for x in names]   # a written-in "Phil Murphy" is not Justin Murphy
             races = [who[name_key(x)][0] for x in names if name_key(x) in who]
             if len(races) < 2 or races[0] != races[1]:   # the ballot's candidates come first; Burlington then lists every

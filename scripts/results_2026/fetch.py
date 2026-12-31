@@ -200,6 +200,8 @@ KS_BASE = "https://sos.ks.gov/elections/26elec/2026-General-Election-{}-Precinct
 KS_TOTALS = "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
 KS_WORKBOOKS = {"senate.xlsx": ("United-States-Senate", True), "house.xlsx": ("United-States-House-of-Representatives", True), "governor.xlsx": ("Governor", True),
                 "state_house.xlsx": ("Kansas-House-of-Representatives", False),
+                # posted by 2026-12-31: the Kansas House, and the Kansas Senate's two specials (24, 25)
+                "state_senate.xlsx": ("Kansas-Senate", False),
                 # the statewide offices' workbooks: not read by the results build, read by scripts/statewide/extract_2026_county.py
                 "attorney_general.xlsx": ("Attorney-General", False), "secretary_of_state.xlsx": ("Secretary-of-State", False),
                 "state_treasurer.xlsx": ("State-Treasurer", False), "commissioner_of_insurance.xlsx": ("Commissioner-of-Insurance", False)}
@@ -219,7 +221,8 @@ def fetch_ks(s, manifest):
         size += len(body)
         n += 1
     # The certified Official Vote Totals (all offices, toplines): the Kansas House and the two Senate specials
-    # have no precinct workbook (checked 2026-12-19), so ks_sos reads their totals from this.
+    # had no precinct workbook on 2026-12-19 (both posted by 2026-12-31); ks_sos reads the candidates of
+    # districts that lie wholly in one of the four large counties from this, and totals where no workbook is held.
     body = get(KS_TOTALS)
     if body.startswith(b"%PDF"):
         (dest / "official-vote-totals.pdf").write_bytes(body)

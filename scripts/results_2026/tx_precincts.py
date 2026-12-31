@@ -61,7 +61,10 @@ def _canvass(path, row=r"(\d{3,4}[A-Z]?)(?: - \w+)?\s+(.*)"):
         cols = {}   # a long name runs on in a later line that begins at the same place ("... Working" / "Families")
         for l in lines[at + 1:end]:
             for m in re.finditer(r"\S+(?: \S+)*", l):
-                cols[m.start()] = f"{cols[m.start()]} {m.group()}" if m.start() in cols else m.group()
+                old, new = cols.get(m.start()), m.group()
+                if old and new.endswith(",") and " - " in new and " - " not in old:   # Marion, Oregon: "Independent, Working Families" printed above its "Tom Andersen - Democrat,"
+                    old, new = new, old
+                cols[m.start()] = f"{old} {new}" if old else new
         names = [c for _, c in sorted(cols.items())]
         if "Cast Votes" not in names:   # a measure or a contest laid out another way: not one of ours
             if t != title:   # (Grundy: a wide contest's last columns, registered voters and turnout, on a page of their own)

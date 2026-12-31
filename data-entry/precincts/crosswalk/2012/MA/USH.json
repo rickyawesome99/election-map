@@ -1,0 +1,25 @@
+{
+ "year": 2012,
+ "st": "MA",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ma-official-2012",
+ "written": "2026-12-31T17:00:15Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 25000001,
+ "n": 2383,
+ "shapes": 2177,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "slot",
+ "district_copies": 25,
+ "rows": {
+  "units": 5722,
+  "spread": 4366,
+  "moves": 120,
+  "lines": 4000,
+  "unit_names": 2174,
+  "built": 2370
+ }
+}

@@ -975,7 +975,26 @@
     "demVotes": 27280,
     "repVotes": 15811,
     "othVotes": 2406,
-    "totalVotes": 45497
+    "totalVotes": 45497,
+    "candidates": [
+     {
+      "name": "Julia Ratti",
+      "party": "D",
+      "votes": 27280,
+      "winner": true
+     },
+     {
+      "name": "Kent Bailey",
+      "party": "R",
+      "votes": 15811
+     },
+     {
+      "name": "Brandon Jacobs",
+      "party": "O",
+      "votes": 2406
+     }
+    ],
+    "note": "Candidates from the precinct returns (MEDSL); the returns give Jacobs (Libertarian) 2,406 exactly and Ratti and Bailey 14 and 20 votes fewer than these totals"
    },
    "15": {
     "demVotes": 26773,

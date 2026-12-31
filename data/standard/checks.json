@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T23:59:39",
+ "built": "2026-12-31T17:00:03",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -520,7 +520,7 @@
    "examples": []
   },
   {
-   "check": "every by-district file is rebuilt from the rows, value for value (108,564 file rows)",
+   "check": "every by-district file is rebuilt from the rows, value for value (108,974 file rows)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -615,7 +615,7 @@
    "examples": []
   },
   {
-   "check": "every precinct result file is rebuilt from the tables, whole (428 files, 6,521,940 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
+   "check": "every precinct result file is rebuilt from the tables, whole (428 files, 6,530,326 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -659,12 +659,11 @@
    "check": "a split precinct's pieces add up to the precinct",
    "level": "list",
    "ok": false,
-   "count": 671,
+   "count": 641,
    "examples": [
-    "CA 2026 USH: 8,464 precincts",
+    "CA 2026 USH: 8,472 precincts",
     "WA 2020 SLDL: 3,813 precincts",
     "WA 2018 SLDL: 1,325 precincts",
-    "UT 2026 SLDL: 513 precincts",
     "IL 2014 SLDL: 322 precincts",
     "IL 2020 SLDL: 299 precincts",
     "IL 2016 SLDL: 278 precincts",
@@ -672,7 +671,8 @@
     "IL 2012 SLDL: 249 precincts",
     "NY 2020 SLDL: 230 precincts",
     "IL 2012 USH: 223 precincts",
-    "NY 2012 SLDL: 219 precincts"
+    "NY 2012 SLDL: 219 precincts",
+    "NY 2014 SLDL: 212 precincts"
    ]
   },
   {
@@ -739,7 +739,7 @@
    ]
   },
   {
-   "check": "every as-reported table is rebuilt from the rows, line for line (579 tables, 33,258,925 lines)",
+   "check": "every as-reported table is rebuilt from the rows, line for line (579 tables, 33,364,592 lines)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -763,40 +763,40 @@
    "check": "offices whose site file differs from what the builder wrote (changed by a later script)",
    "level": "list",
    "ok": false,
-   "count": 12,
+   "count": 31,
    "examples": [
-    "NY 2024 PRES: 124 precincts, 1,012 votes",
-    "TX 2024 PRES: 383 precincts, 698 votes",
-    "TX 2024 USS: 289 precincts, 540 votes",
-    "CA 2026 GOV: 1587 precincts, 2,015 votes",
-    "MI 2026 GOV: 36 precincts, 45 votes",
-    "MI 2026 USS: 64 precincts, 74 votes",
-    "NJ 2026 USS: 610 precincts, 684 votes",
-    "NV 2026 GOV: 203 precincts, 270 votes",
-    "NY 2026 GOV: 149 precincts, 181 votes",
-    "OR 2026 USS: 10 precincts, 10 votes",
-    "TX 2026 GOV: 594 precincts, 3,710 votes",
-    "TX 2026 USS: 1142 precincts, 4,896 votes"
+    "MA 2012 PRES: 1406 precincts, 17,082 votes",
+    "MA 2012 USS: 1400 precincts, 17,313 votes",
+    "NM 2012 PRES: 781 precincts, 1,374 votes",
+    "NM 2012 USS: 723 precincts, 1,323 votes",
+    "VT 2012 USS: 27 precincts, 711 votes",
+    "WA 2012 PRES: 146 precincts, 694 votes",
+    "MA 2014 GOV: 1340 precincts, 12,775 votes",
+    "MA 2014 USS: 1383 precincts, 12,283 votes",
+    "NM 2014 GOV: 877 precincts, 1,418 votes",
+    "NM 2014 USS: 894 precincts, 1,415 votes",
+    "AZ 2022 GOV: 50 precincts, 62 votes",
+    "AZ 2022 USS: 82 precincts, 165 votes"
    ]
   },
   {
    "check": "reported precincts in a conversion record with no id in the as-reported layer",
    "level": "list",
    "ok": false,
-   "count": 16,
+   "count": 56,
    "examples": [
+    "NM 2012 PRES: 12 of 1412",
+    "NM 2012 SLDL: 29 of 1352",
+    "NM 2012 SLDU: 24 of 1426",
+    "NM 2012 USH: 12 of 1331",
+    "NM 2012 USS: 12 of 1412",
+    "WA 2012 GOV: 2 of 6740",
+    "WA 2012 PRES: 4 of 6750",
+    "WA 2012 USS: 1 of 6750",
     "KY 2016 SLDU: 1 of 1857",
-    "AK 2026 GOV: 520 of 520",
-    "AK 2026 USS: 521 of 521",
-    "CA 2026 USH: 2 of 5693",
-    "IL 2026 GOV: 1 of 6695",
-    "IL 2026 SLDL: 1 of 6680",
-    "IL 2026 USH: 1 of 6676",
-    "IL 2026 USS: 1 of 6702",
-    "MO 2026 SLDL: 2 of 1691",
-    "MO 2026 SLDU: 2 of 797",
-    "MO 2026 USH: 1 of 1671",
-    "NY 2026 GOV: 1 of 9290"
+    "GA 2022 GOV: 1 of 2707",
+    "GA 2022 SLDL: 1 of 2706",
+    "GA 2022 USH: 1 of 2707"
    ]
   },
   {

@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "GA",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T17:03:25Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 13000001,
+ "n": 2720,
+ "shapes": 2784,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "party",
+ "district_copies": 63,
+ "rows": {
+  "units": 3931,
+  "spread": 133,
+  "moves": 182,
+  "lines": 3331,
+  "unit_names": 2705,
+  "built": 2689
+ }
+}

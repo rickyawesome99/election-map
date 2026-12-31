@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-Alaska borough returns for 2008 (president only, for the county presidential file), 2012 (president, U.S. House)
-and 2014 (U.S. Senate, governor, U.S. House).
+Alaska borough returns for 2008 (president only, for the county presidential file), 2012 (president, U.S. House),
+2014 (U.S. Senate, governor, U.S. House), 2016 (president, U.S. Senate, U.S. House), 2018 (governor, U.S. House) and
+2020 (president, U.S. Senate, U.S. House).
 
 Alaska reports by precinct and House district, never by borough. This builds borough figures the same way
 the 2016-2024 ones were built (data-entry/README-ak-cvr-reconstructions.md):
@@ -20,14 +21,23 @@ Sources:
         kept in data-entry/precincts/raw/heda/2008/, gitignored). Its president columns sum to the certified count.
   2012  Harvard Election Data Archive, AK_2012.tab (precinct D, R and total columns for president and House)
   2014  OpenElections, 20141104__ak__general__precinct.csv (candidate rows)
+  2016  Alaska Division of Elections, resultsbyprct.txt (elections.alaska.gov/results/16GENR/data/; Windows-1252)
+  2018  the same, resultsbyprecinct.txt (results/18GENR/data/)
+  2020  the same, resultsbyprecinct.txt (results/20GENR/; its quoting is not standard CSV: split on '","')
+        All three kept in data-entry/precincts/raw/official/ak/{year}/, gitignored. Write-ins are left out of "other"
+        and the overseas federal ballots (HD99) are not placed, as in the rows first built from these files
+        (data-entry/README-ak-cvr-reconstructions.md). Rebuilt here 2026-12-31 (user's decision): those rows had
+        Kenai's Central precinct (30-200) in Yukon-Koyukuk (district 6 has a Central too) and Akutan in Aleutians West.
 
 Boroughs are the 29 units the site uses for every year: Valdez-Cordova 02261 (pre-2019), Kusilvak 02158,
 Petersburg 02195.
 
-Writes data-entry/alaska_boroughs_2008_2014.csv. With --write, it also fills the Alaska rows of:
-  data/county_presidential_results_2008_2024.csv        2008 and 2012 columns
-  data-entry/county_house_results_2012.csv / _2014.csv
-  data-entry/county_senate_results_2014.csv
+Writes data-entry/alaska_boroughs_2008_2014.csv (2016 too, despite the name). With --write, it also fills the Alaska rows of:
+  data/county_presidential_results_2008_2024.csv        2008, 2012, 2016 and 2020 columns
+  data-entry/county_house_results_2012.csv / _2014.csv / _2016.csv / _2018.csv / _2020.csv
+  data-entry/county_senate_results_2014.csv / _2016.csv / _2020.csv
+  data-entry/county_governor_results_2014.csv / _2018.csv
+  data-entry/house_district_county_results.csv          2016-2020 (2012 and 2014: house_district_county_results_2012_2014.csv)
   data-entry/county_governor_results_2014.csv
   data-entry/house_district_county_results_2012_2014.csv (AK-AL rows)
 then regenerate the TS files:
@@ -56,6 +66,7 @@ ANCHORAGE = "02020"
 PLACED_DISTRICTS = {2008: {d: ANCHORAGE for d in ("19", "20", "21", "24", "25", "26", "27", "29", "30", "31")},
                     2012: {d: ANCHORAGE for d in ("14", "16", "19", "20", "22", "23", "24")},
                     2014: {d: ANCHORAGE for d in ("16", "21", "22", "23", "25", "26")}}
+PLACED_DISTRICTS[2016] = PLACED_DISTRICTS[2018] = PLACED_DISTRICTS[2020] = PLACED_DISTRICTS[2014]  # the 2013 plan
 PLACED = {
     "Big Delta": "02240",            # Southeast Fairbanks
     "North Prince of Wales": "02198",
@@ -80,7 +91,10 @@ PLACED_YEAR = {2008: {
     "Iliamna/Newhalen": "02164", "Kokhanok/Igiugig": "02164", "Chigniks": "02164", "Egegik/Pilot Point": "02164",
     "Pitkas Point": "02158",             # Kusilvak
     "Central": "02290",                  # the Steese Highway town in district 6, Yukon-Koyukuk (other years: a Kenai precinct too)
+}, 2016: {
+    "South Naknek": "02060",             # Bristol Bay Borough; the 2024 list files it under Lake and Peninsula
 }}
+PLACED_YEAR[2018] = PLACED_YEAR[2020] = {**PLACED_YEAR[2016], "Utqiagvik (Barrow)": "02185"}  # North Slope
 PSEUDO = re.compile(r"^District (\d+) ?- ?(Absentee|Early Voting|Question)$")
 
 
@@ -147,6 +161,43 @@ def read_2014():
             continue
         i = 0 if r["party"] == dslot[off] else 1 if r["party"] == "REP" else 2
         votes[(off, r["precinct"])][i] += int(r["votes"] or 0)
+    return dict(votes)
+
+
+AK_FILES = {2016: "resultsbyprct.txt", 2018: "resultsbyprecinct.txt", 2020: "resultsbyprecinct.txt"}
+AK_OFFICES = {"US PRESIDENT": "PRES", "US SENATOR": "USS", "US REPRESENTATIVE": "USH", "GOVERNOR/LT. GOVERNOR": "GOV",
+              "U.S. President / Vice President": "PRES", "U.S. Senator": "USS", "U.S. Representative": "USH"}
+
+
+def _ak_lines(year):
+    """(precinct, race, candidate, party, votes) from a year's state precinct file."""
+    with open(DE / "precincts" / "raw" / "official" / "ak" / str(year) / AK_FILES[year], encoding="latin-1", newline="") as f:
+        if year != 2020:
+            for r in csv.reader(f, skipinitialspace=True):
+                r = [x.strip() for x in r]
+                if len(r) > 5:
+                    yield r[0], r[1], r[2], r[3], r[5]
+            return
+        for line in f:  # "precinct ",""race"","""","NP",""candidate"",""party"","Total",votes,
+            x = [c.strip().strip('"').strip() for c in line.strip().split('","')]
+            if len(x) == 7 and "," in x[6]:
+                yield x[0], x[1], x[4].strip('"'), x[5].strip('"'), x[6].split(",")[1]
+
+
+def read_state_file(year):
+    """(office, precinct) -> [D, R, O] from the state's precinct file. O leaves out write-ins; HD99 (overseas
+    federal ballots) is not placed in a borough. A district's absentee, early and question rows are named as
+    PSEUDO reads them."""
+    votes = collections.defaultdict(lambda: [0, 0, 0])
+    for p, race, _cand, party, n in _ak_lines(year):
+        off = AK_OFFICES.get(race)
+        if not off or party == "NP" or p.startswith("HD99") or not n.strip().isdigit():
+            continue
+        p = " ".join(p.split())
+        m = re.match(r"District (\d+) - (\w+)", p)
+        if m:
+            p = f"District {m.group(1)} - " + ("Question" if m.group(2) == "Question" else "Early Voting" if m.group(2) == "Early" else "Absentee")
+        votes[(off, p)][0 if party == "DEM" else 1 if party == "REP" else 2] += int(n)
     return dict(votes)
 
 
@@ -220,7 +271,8 @@ def patch(path, key, fill, fields=None):
 def main():
     names, by_name = borough_index()
     data = {}
-    for year, votes in ((2008, read_heda(2008, [("PRES", "USP")])), (2012, read_heda(2012, [("PRES", "USP"), ("USH", "USH")])), (2014, read_2014())):
+    for year, votes in ((2008, read_heda(2008, [("PRES", "USP")])), (2012, read_heda(2012, [("PRES", "USP"), ("USH", "USH")])), (2014, read_2014()), (2016, read_state_file(2016)),
+                        (2018, read_state_file(2018)), (2020, read_state_file(2020))):
         res, how = boroughs(year, votes, by_name)
         print(year, "precincts placed:", dict(how))
         for off, rows in res.items():
@@ -245,7 +297,7 @@ def main():
 
     # president 2008 and 2012
     def pres(r):
-        for y in (2008, 2012):
+        for y in (2008, 2012, 2016, 2020):
             d, g, o, _e = get(y, "PRES", r["county_id"])
             r[f"dem_{y}"], r[f"gop_{y}"], r[f"oth_{y}"], r[f"total_{y}"] = d, g, o, d + g + o
     patch(ROOT / "data" / "county_presidential_results_2008_2024.csv", lambda r: r["state"] == "AK", pres)
@@ -273,6 +325,22 @@ def main():
             w.writeheader()
             w.writerows(rows)
         print("patched", path.relative_to(ROOT))
+
+    # 2016-2020: the files hold a row per borough already; their figures are replaced
+    for year, off, name in ((2016, "USH", "house"), (2016, "USS", "senate"), (2018, "USH", "house"), (2018, "GOV", "governor"),
+                            (2020, "USH", "house"), (2020, "USS", "senate")):
+        path = DE / f"county_{name}_results_{year}.csv"
+        def fill(r, off=off, y=year):
+            d, g, o, _e = get(y, off, r["county_id"])
+            r[f"dem_{y}"], r[f"gop_{y}"], r[f"oth_{y}"], r[f"total_{y}"] = d, g, o, d + g + o
+        patch(path, lambda r: r["state"] == "AK", fill)
+        print("patched", path.relative_to(ROOT))
+
+    def fill_pieces(r):
+        d, g, o, _e = get(int(r["year"]), "USH", r["county_fips"])
+        r["dem"], r["gop"], r["oth"], r["total"] = d, g, o, d + g + o
+    patch(DE / "house_district_county_results.csv", lambda r: r["year"] in ("2016", "2018", "2020") and r["state"] == "AK", fill_pieces)
+    print("patched", (DE / "house_district_county_results.csv").relative_to(ROOT))
 
     # House by district and county
     path = DE / "house_district_county_results_2012_2014.csv"

@@ -70,8 +70,8 @@ IA,state_senate,25,25,,,Iowa Secretary of State,0,0,25,25,0.186,0.0
 KS,senate,1,1,,,Kansas Secretary of State,0,1,1,1,1.713,
 KS,governor,1,1,,,Kansas Secretary of State,0,1,1,1,1.713,
 KS,house,4,4,,,Kansas Secretary of State,0,4,4,4,1.955,
-KS,state_house,125,125,,,Kansas Secretary of State,0,125,0,0,2.881,2.387
-KS,state_senate,2,2,,,Kansas Secretary of State,0,2,0,0,2.43,0.0
+KS,state_house,125,125,,,Kansas Secretary of State,0,87,125,125,2.881,2.387
+KS,state_senate,2,2,,,Kansas Secretary of State,0,1,2,2,2.43,0.0
 KY,senate,1,1,,,Kentucky State Board of Elections,0,0,1,0,0.105,
 KY,house,6,6,,,Kentucky State Board of Elections,0,1,6,0,0.556,
 KY,state_house,100,100,,,Kentucky State Board of Elections,0,6,100,0,817.258,0.0
@@ -95,9 +95,9 @@ MA,state_house,160,160,,,Massachusetts Secretary of the Commonwealth,0,0,160,160
 MA,state_senate,40,40,,,Massachusetts Secretary of the Commonwealth,0,0,40,40,,0.0
 MI,senate,1,1,,,Michigan Department of State,0,1,1,1,0.363,
 MI,governor,1,1,,,Michigan Department of State,0,1,1,1,0.38,
-MI,house,13,13,,,Michigan Department of State,0,6,13,13,4.417,
-MI,state_house,110,110,,,Michigan Department of State,0,20,110,109,62.624,0.0
-MI,state_senate,38,38,,,Michigan Department of State,0,7,38,38,0.413,0.0
+MI,house,13,13,,,Michigan Department of State,0,5,13,13,4.417,
+MI,state_house,110,110,,,Michigan Department of State,0,19,110,110,62.624,0.0
+MI,state_senate,38,38,,,Michigan Department of State,0,5,38,38,0.413,0.0
 MN,senate,1,1,,,Minnesota Secretary of State,0,0,1,1,0.0,
 MN,governor,1,1,,,Minnesota Secretary of State,0,0,1,1,0.0,
 MN,house,8,8,,,Minnesota Secretary of State,0,0,8,8,0.057,
@@ -107,8 +107,8 @@ MS,senate,1,1,,,Mississippi Secretary of State,0,0,1,0,0.0,
 MS,house,4,4,,,Mississippi Secretary of State,0,0,4,0,0.0,
 MS,state_house,2,2,,,"Mississippi Secretary of State (first round, certified 2026-12-02)",0,1,2,0,0.0,0.0
 MO,house,8,8,,,Missouri Secretary of State,0,7,8,8,0.581,
-MO,state_house,163,163,,,Missouri Secretary of State,0,22,163,84,9.518,0.173
-MO,state_senate,17,17,,,Missouri Secretary of State,0,7,17,10,0.661,0.0
+MO,state_house,163,163,,,Missouri Secretary of State,0,37,163,129,9.518,0.173
+MO,state_senate,17,17,,,Missouri Secretary of State,0,8,17,13,0.661,0.0
 MT,senate,1,1,,,Montana Secretary of State,0,0,1,1,0.0,
 MT,house,2,2,,,Montana Secretary of State,0,0,2,2,0.0,
 MT,state_house,100,100,,,Montana Secretary of State,0,0,100,100,,0.0
@@ -156,13 +156,13 @@ OK,state_house,101,101,,,Oklahoma State Election Board,46,54,55,0,0.0,0.0
 OK,state_senate,25,25,,,Oklahoma State Election Board,10,15,15,0,0.0,0.0
 OR,senate,1,1,,,Oregon Secretary of State,0,1,1,1,0.616,
 OR,governor,1,1,,,Oregon Secretary of State,0,1,1,1,0.567,
-OR,house,6,6,,,Oregon Secretary of State,0,6,6,5,0.912,
-OR,state_house,60,60,,,Oregon Secretary of State,0,42,60,32,1.401,0.0
-OR,state_senate,15,15,,,Oregon Secretary of State,0,13,15,11,1.034,0.0
+OR,house,6,6,,,Oregon Secretary of State,0,5,6,6,0.912,
+OR,state_house,60,60,,,Oregon Secretary of State,0,42,60,58,1.401,0.0
+OR,state_senate,15,15,,,Oregon Secretary of State,0,10,15,15,1.034,0.0
 PA,governor,1,1,,,Pennsylvania Department of State,0,1,1,1,0.004,
-PA,house,17,17,,,Pennsylvania Department of State,0,6,17,11,0.08,
-PA,state_house,203,203,,,Pennsylvania Department of State,0,7,203,81,1.036,0.057
-PA,state_senate,25,25,,,Pennsylvania Department of State,0,4,25,12,0.002,0.0
+PA,house,17,17,,,Pennsylvania Department of State,0,8,17,17,0.08,
+PA,state_house,203,203,,,Pennsylvania Department of State,0,18,203,175,1.036,0.057
+PA,state_senate,25,25,,,Pennsylvania Department of State,0,8,25,24,0.002,0.0
 RI,senate,1,1,,,Rhode Island Board of Elections,0,0,1,1,0.0,
 RI,governor,1,1,,,Rhode Island Board of Elections,0,0,1,1,0.0,
 RI,house,2,2,,,Rhode Island Board of Elections,0,0,2,2,0.0,

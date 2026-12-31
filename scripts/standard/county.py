@@ -84,6 +84,34 @@ def _side_rows(R, rid, rnd, place, dem, rep, oth, source):
     return rows
 
 
+def name_lone_other(R, rows):
+    """A county file of party columns files a race's third candidate as "Other candidates". Where the round's
+    totals hold exactly one other line with votes, a person, not yet in the round's county rows, and the round's
+    "Other candidates" rows add up to exactly that line's votes, the rows are that candidate's (a same-party
+    runoff's second finalist, an independent who won). Returns the rows and the (race, round) pairs named."""
+    by = collections.defaultdict(list)
+    for i, r in enumerate(rows):
+        by[(r[0], r[1])].append(i)
+    named = []
+    for (rid, rnd), idx in by.items():
+        loose = [i for i in idx if rows[i][6] == "O" and not rows[i][3] and rows[i][4] == OTHER]
+        if not loose or rid not in R.race:
+            continue
+        have = {rows[i][3] for i in idx if rows[i][3]}
+        others = [t for t in R.rounds[rid][rnd] if t["slot"] == "O" and _int(t["votes"]) > 0 and t["candidate_id"] not in have]
+        if len(others) != 1 or not others[0]["candidate_id"]:
+            continue
+        t = others[0]
+        if sum(rows[i][7] for i in loose) != _int(t["votes"]):
+            continue
+        for i in loose:
+            r = list(rows[i])
+            r[3], r[4], r[5] = t["candidate_id"], t["candidate"], t["party"] or "O"
+            rows[i] = r
+        named.append((rid, rnd))
+    return rows, named
+
+
 def party_sum_files(root, R, counties):
     """President, Senate, Senate specials, governor: state, county_name, county_id, dem_Y, gop_Y, oth_Y, total_Y."""
     rows, carried, filed, problems = [], [], [], []

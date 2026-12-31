@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "KS",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T19:17:12Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 20000001,
+ "n": 4193,
+ "shapes": 4393,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "slot",
+ "district_copies": 14,
+ "rows": {
+  "units": 7973,
+  "spread": 2806,
+  "moves": 28,
+  "lines": 4744,
+  "unit_names": 3734,
+  "built": 3686
+ }
+}

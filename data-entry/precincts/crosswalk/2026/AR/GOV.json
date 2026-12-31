@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "AR",
+ "office": "GOV",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-31T19:42:51Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 5000001,
+ "n": 2875,
+ "shapes": 2875,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 7700,
+  "spread": 5337,
+  "unit_names": 2666,
+  "built": 2597
+ }
+}

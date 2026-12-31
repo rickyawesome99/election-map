@@ -1,0 +1,25 @@
+{
+ "year": 2014,
+ "st": "MI",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "mi-official-2014",
+ "written": "2026-12-31T17:01:55Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 26000001,
+ "n": 4342,
+ "shapes": 4831,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "party",
+ "district_copies": 2,
+ "rows": {
+  "units": 10833,
+  "spread": 27674,
+  "moves": 14,
+  "lines": 6190,
+  "unit_names": 5023,
+  "built": 4340
+ }
+}

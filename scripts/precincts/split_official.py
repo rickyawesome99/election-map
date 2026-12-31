@@ -54,11 +54,60 @@ RAW = ROOT / "data-entry" / "precincts" / "raw"
 COLS = ["county", "jurisdiction", "precinct", "office", "district", "candidate", "party", "writein", "mode", "votes"]
 
 
+PORTER_IN = {"BNE": "BOONE", "CEN": "CENTER", "JAC": "JACKSON", "LIB": "LIBERTY", "MOR": "MORGAN", "PLE": "PLEASANT", "PNE": "PINE", "POR": "PORTER",
+             "PTG": "PORTAGE", "UNN": "UNION", "WAS": "WASHINGTON", "WST": "WESTCHESTER"}
+# Louisa County, Virginia renamed its precincts and kept the numbers: each of the 14 has the 2024 precinct's share of
+# the county's vote and party split (checked 2026-12-31). The map's names by number.
+LOUISA_VA = {"101": "Zion", "102": "Mechanicsville", "501": "Fredericks Hall", "502": "Cuckoo", "503": "Cuckoo", "601": "Bumpass", "701": "Sheltons Mill", "702": "South Anna"}
+
+
+def county_names_2026(st: str, county: pd.Series, name: pd.Series) -> pd.Series:
+    """One county's way of printing its 2026 precincts, put in the 2024 map's names (found 2026-12-31: their lines paired
+    with nothing and the votes stood in whatever precinct is named like the county)."""
+    name = name.astype(str)
+    if st == "IN":   # Porter: "Cen 05" is the map's "0009 CENTER 5"
+        hit = county == "18127"
+        import json
+        anchors = json.loads((ROOT / "data-entry" / "precincts" / "anchors" / "IN.json").read_text())["precincts"]
+        full = {q["name"][5:].upper(): q["name"] for q in anchors.values() if q["county"] == "18127"}
+        plain = name[hit].str.upper().str.replace(r"^([A-Z]{3}) 0*(\d+)$", lambda m: f"{PORTER_IN.get(m[1], m[1])} {m[2]}", regex=True)
+        name = name.where(~hit, plain.map(full).reindex(name.index).fillna(name))
+    if st == "MN":   # Washington: the state gave eleven precincts new codes in 2026, in the order of their names (checked by size and party)
+        moved = {"0280": "SCANDIA", "0285": "ST. MARY'S POINT", "0290": "ST. PAUL PARK P-1", "0295": "ST. PAUL PARK P-2", "0300": "ST. PAUL PARK P-3",
+                 "0305": "STILLWATER W-1 P-1", "0310": "STILLWATER W-2 P-2", "0315": "STILLWATER W-3 P-3", "0320": "STILLWATER W-4 P-4",
+                 "0325": "STILLWATER TWP. P-1", "0330": "STILLWATER TWP. P-2"}
+        name = name.where(county != "27163", name.map(lambda n: moved.get(n, n)))
+    if st == "NE":   # Dakota: "Ward 3 South Sioux City" is "03 - SSC Ward 3"
+        hit = county == "31043"
+        name = name.where(~hit, name.str.replace(r"^Ward (\d) South Sioux City$", r"0\1 - SSC Ward \1", regex=True, flags=re.I))
+    if st == "AR":   # Lonoke: the county's own precincts ("011 CABOT CITY WARD 2") are parts of the map's wards and townships
+        hit = county == "05085"
+        name = name.where(~hit, name.str.replace(r"^\d{3} (?=[A-Z])", "", regex=True))
+    if st == "VA":
+        hit = county == "51109"
+        name = name.where(~hit, name.str.replace(r"^(\d{3}) - .*$", lambda m: f"{m[1]} - {LOUISA_VA[m[1]]}" if m[1] in LOUISA_VA else m[0], regex=True))
+    if st == "GA":   # Oconee went from eight precincts to four: three of them are no precinct of the map
+        hit = (county == "13219") & name.str.upper().str.startswith("OCONEE ")
+        name = name.where(~hit, "COUNTYWIDE (NEW PRECINCT " + name.str.upper().str.slice(7) + ")")
+    return name
+
+
 def write(st: str, year: int, df: pd.DataFrame, append: bool = False, variant: str = "") -> None:
     dest = RAW / "medsl" / str(year) / "by_state"
     dest.mkdir(parents=True, exist_ok=True)
     path = dest / (f"{st}.{variant}.parquet" if variant else f"{st}.parquet")
     df = df[COLS].copy()
+    # 2026 files whose "jurisdiction" is only the county's name again: that name is no town. The builder keeps an
+    # unpaired line inside the precincts of its jurisdiction, so Maricopa County's new precincts went to the town of
+    # Maricopa's, Clinton County's (New York) to the town of Clinton's, Jasper County's (Missouri) absentee votes to
+    # the town of Jasper's (found 2026-12-31). Alaska's is the House district and Wisconsin's the municipality.
+    if year == 2026 and st not in ("AK", "WI"):
+        named = df[df["jurisdiction"].astype(str) != ""]
+        one = named.groupby("county")["jurisdiction"].nunique()
+        many = named.groupby("county")["precinct"].nunique()
+        df.loc[df["county"].isin(set(one[one == 1].index) & set(many[many > 1].index)), "jurisdiction"] = ""
+    if year == 2026:
+        df["precinct"] = county_names_2026(st, df["county"], df["precinct"])
     # President: counties spell the ticket many ways ("OBAMA/BIDEN", "BARACK OBAMA AND JOE BIDEN", "OBAMA") and some
     # print no party; the two major tickets are one name and party each (2026-12-20, the 2012 president).
     df.loc[df["office"].isin(["PRES", "USS", "USS_S", "GOV"]), "district"] = ""  # statewide offices: some files carry the row's legislative district
@@ -200,7 +249,72 @@ def washington_names(d: pd.DataFrame) -> pd.Series:
 
 PA_WORD = {"N": "NORTH", "S": "SOUTH", "E": "EAST", "W": "WEST", "NE": "NORTHEAST", "NW": "NORTHWEST", "SE": "SOUTHEAST", "SW": "SOUTHWEST",
            "U": "UPPER", "L": "LOWER", "M": "MIDDLE", "MT": "MOUNT", "ST": "SAINT"}
-PA_DROP = {"W", "D", "P", "X", "WD", "BOR", "BORO", "BOROUGH", "TWP", "TOWNSHIP", "CITY", "WARD", "DISTRICT", "PRECINCT", "DIST", "OF"}
+PA_DROP = {"W", "D", "P", "X", "WD", "BOR", "BORO", "BOROUGH", "TWP", "TWSP", "TOWNSHIP", "CITY", "WARD", "DISTRICT", "PRECINCT", "DIST", "OF"}
+# A borough and a township of one name, told apart only by the map's running code: the line's name → the map's text
+# (settled on their 2024 votes, which differ by a fifth or more).
+PA_TWINS = {"42003": {"Baldwin Tp Dist 1": "BALDWIN D 1-:-110", "Baldwin Tp Dist 2": "BALDWIN D 2-:-120", "Baldwin Br Dist 1": "BALDWIN D 1-:-130",
+                      "Baldwin Br Dist 2": "BALDWIN D 2-:-140", "McDonald": "MC DONALD D 5-:-3340"},
+            "42039": {"VENANGO TWP": "VENANGO-:-570", "VENANGO BORO": "VENANGO-:-580", "WOODCOCK TWP": "WOODCOCK-:-660", "WOODCOCK BORO": "WOODCOCK-:-670"},
+            "42049": {"NORTH EAST BOR WARD 1": "NORTH EAST W 1-:-1340", "NORTH EAST BOR WARD 2": "NORTH EAST W 2-:-1350",
+                      "NORTH EAST TWP DISTRICT 1": "NORTH EAST D 1-:-1320", "NORTH EAST TWP DISTRICT 2": "NORTH EAST D 2-:-1330"},
+            "42103": {"MILFORD TWP": "MILFORD-:-90", "MILFORD BORO": "MILFORD-:-100"}}
+PA_NUMBER = {w: str(i % 10 + 1) for i, w in enumerate("FIRST SECOND THIRD FOURTH FIFTH SIXTH SEVENTH EIGHTH NINTH".split())} | {"TENTH": "10"} | {
+    w: str(i + 1) for i, w in enumerate("ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN".split())}
+# Lancaster County prints a four-digit code and a clipped name ("3301 E COC-SMK"): the code's first two digits are the
+# municipality, here with the start of its map names; the rest is a number or the first letters or initials of the precinct.
+LANCASTER = {"10": "ADAMSTOWN", "11": "AKRON X ", "12": "CHRISTIANA", "13": "COLUMBIA W ", "14": "DENVER", "15": "EAST PETERSBURG X ", "16": "ELIZABETHTOWN W ",
+             "17": "EPHRATA W ", "18": "LITITZ W ", "19": "MANHEIM W ", "20": "MARIETTA W ", "21": "MILLERSVILLE D ", "23": "MT. JOY W ", "24": "MOUNTVILLE",
+             "25": "NEW HOLLAND X ", "26": "QUARRYVILLE", "27": "STRASBURG D ", "28": "TERRE HILL", "29": "BART", "30": "BRECKNOCK D ", "31": "CAERNARVON",
+             "32": "CLAY X ", "33": "EAST COCALICO X ", "34": "WEST COCALICO X ", "35": "COLERAIN", "36": "CONESTOGA", "37": "CONOY", "38": "EAST DONEGAL X ",
+             "39": "WEST DONEGAL D ", "40": "DRUMORE", "41": "EAST DRUMORE", "42": "EARL D ", "43": "EAST EARL X ", "44": "WEST EARL X ", "45": "EDEN",
+             "46": "ELIZABETH", "47": "EPHRATA D ", "48": "FULTON", "49": "EAST HEMPFIELD X ", "50": "WEST HEMPFIELD X ", "51": "EAST LAMPETER D ",
+             "52": "WEST LAMPETER X ", "53": "LANCASTER D ", "54": "LEACOCK", "55": "UPPER LEACOCK D ", "56": "LITTLE BRITAIN", "57": "MANHEIM D ", "58": "MANOR X ",
+             "59": "MARTIC D ", "60": "MT. JOY D ", "61": "PARADISE", "62": "PENN D ", "63": "PEQUEA D ", "64": "PROVIDENCE X ", "65": "RAPHO X ", "66": "SADSBURY",
+             "67": "SALISBURY D ", "68": "STRASBURG", "69": "WARWICK D "}
+
+
+def lancaster_names(names: list[str], tails: list[str]) -> dict[str, str]:
+    """Lancaster County's printed precincts → the map's id tails. A precinct pairs only where one map name fits it and
+    it alone fits that name: numbers first, then a shared beginning, then letters in order ("SMK", SMOKESTOWN)."""
+    bare = {x: x.rsplit("-:-", 1)[0] for x in tails}
+    out: dict[str, str] = {}
+    groups: dict[str, list[tuple[str, str]]] = {}
+    for n in names:
+        m = re.match(r"(\d\d)(\d\d) (.+)$", n.upper())
+        if not m:
+            continue
+        if m[3].startswith("CITY "):
+            groups.setdefault("LANCASTER W ", []).append((n, m[3][5:]))
+        elif m[1] in LANCASTER:
+            whole = LANCASTER[m[1]]
+            digits = re.search(r"\d+(?:-\d+)?$", m[3])
+            groups.setdefault(whole, []).append((n, "" if not whole.endswith(" ") else digits[0] if digits else m[3].rsplit("-", 1)[-1]))
+
+    def in_order(short: str, full: str) -> bool:
+        it = iter(full)
+        return full[:1] == short[:1] and all(ch in it for ch in short)
+
+    for start, mine in groups.items():
+        if not start.endswith(" "):
+            free = {x: "" for x, b in bare.items() if b == start}
+        else:
+            free = {x: b[len(start):] for x, b in bare.items() if b.startswith(start)}
+        number = lambda r: "-".join(str(int(d)) for d in re.findall(r"\d+", r)) if re.fullmatch(r"\d+(?: P \d+)?", r) else None  # noqa: E731
+        letters = lambda r: re.sub(r"[^A-Z]", "", r.upper())  # noqa: E731
+        left = dict(mine)
+        for n, s in list(left.items()):   # Manor's "EST" is New East, its "NEW" the precinct "Manor,New"
+            left[n] = {"5804": "MANORNEW", "5807": "NEWEAST"}.get(n[:4], s)
+        for fits in (lambda s, r: s == "" and r == "", lambda s, r: number(r) == s, lambda s, r: s.isalpha() and letters(r) == s,
+                     lambda s, r: s.isalpha() and letters(r).startswith(s), lambda s, r: s.isalpha() and in_order(s, letters(r))):
+            again = True
+            while again:
+                again = False
+                for n, s in list(left.items()):
+                    hit = [x for x, r in free.items() if fits(s, r)]
+                    if len(hit) == 1 and sum(fits(s2, free[hit[0]]) for s2 in left.values()) == 1:
+                        out[n], again = hit[0], True
+                        del left[n], free[hit[0]]
+    return out
 
 
 def illinois_names(d: pd.DataFrame) -> pd.Series:
@@ -262,7 +376,7 @@ def michigan_names(d: pd.DataFrame) -> pd.Series:
         return out or "z"
 
     def parse(county, name):
-        u = re.sub(r"\s+", " ", str(name).upper().replace(".", "")).strip()
+        u = re.sub(r"\s+", " ", str(name).upper().replace(".", "").replace("CITY OF MILAN (OUT OF COUNTY)", "CITY OF MILAN, PRECINCT 1")).strip()   # Monroe: its one precinct of a city mostly in Washtenaw
         pct = re.search(r"\b(?:PRECINCT|PCT|PREC)\s*(\d+)", u)
         ward = re.search(r"\bWARD\s*(\d+)", u)
         place = re.split(r",|\bWARD\b|\bPRECINCT\b|\bPCT\b", u)[0].strip()
@@ -364,13 +478,18 @@ def pennsylvania_names(d: pd.DataFrame) -> pd.Series:
     import json
 
     def key(text: str, county_side: bool) -> str:
-        text = text.upper().replace("-", " ").replace(".", " ")
+        text = text.upper()
         if county_side:
-            text = re.sub(r"^\d{3}\s+", "", text)
+            text = re.sub(r"^(\d{6}-\d|\d{1,3}[A-Z]?)\s+(?=[A-Z])", "", text)   # a county's running code: "010001-1 ALLEN TWSP NORTH", "1 BELLEFONTE NORTH", "01E LEBANON ..."
+            text = re.sub(r"\bW-(\d\d) P-(\d\d)$", r"\1 \2", text)   # Lackawanna: "ARCHBALD W-01 P-02"; ward or precinct 00 is none
+        text = re.sub(r"[-.,#/]", " ", text)
         words = []
-        for w in text.split():
+        for w in re.sub(r"\bMC (?=[A-Z])", "MC", text).split():
             w = PA_WORD.get(w, w) if county_side or w in ("MT", "ST") else w
-            if w not in PA_DROP:
+            w = {"PT": "POINT", "I": "1", "II": "2"}.get(w, w)
+            if county_side:
+                w = (PA_NUMBER.get(w) if words else None) or re.sub(r"^(\d+)(ST|ND|RD|TH|W)$", r"\1", w)   # a number word is one only after a name (Seven Valleys)
+            if w not in PA_DROP and w != "00":
                 words.append(str(int(w)) if w.isdigit() else w)
         return " ".join(words)
 
@@ -382,21 +501,89 @@ def pennsylvania_names(d: pd.DataFrame) -> pd.Series:
     for county, g in d.groupby("county_fips"):
         mine = have.get(county.zfill(5), {})
         names = sorted(set(g["precinct_name"]))
-        keys = {n: (f"PHILADELPHIA {int(m[1])} {int(m[2])}" if (m := re.fullmatch(r"(\d\d)-(\d\d)", n)) else key(n, True)) for n in names}
+        if county.zfill(5) == "42071":
+            best = lancaster_names(names, [x for v in mine.values() for x in v])
+            out.loc[g.index] = g["precinct_name"].map(lambda n: best.get(n, n))
+            continue
+        # A city and a township of one name (Butler) and a city that took in its township (DuBois, Sandy) are told apart by the
+        # map's own marks; Harrisburg's lines say only "CITY".
+        rules = {"42043": ((r"^CITY--", "HARRISBURG "),), "42033": ((r"(?i)^DUBOIS CITY - (?=OKLAHOMA|SABULA|TREASURE LAKE|WEST SANDY)", "SANDY "),),
+                 "42003": ((r"(?i)\b(Br|Tp)\b", ""), (r"\bHl\b", "Hills"), (r"\bPk\b", "Park"), (r"\bVill\b", "Village"), (r"^Up ", "Upper "), (r"\bHts\b", "Heights"), (r"^O'Hara", "O Hara"), (r"^Glen Osborne", "Osborne")),
+                 "42049": ((r"^LEBOEUF", "LE BOEUF"),)}.get(county.zfill(5), ())
+        if county.zfill(5) == "42019":   # the map's "BUTLER W 2" is the city's, "BUTLER X 2" the township's
+            mine = {}
+            for tail in (x for v in have.get("42019", {}).values() for x in v):
+                bare = re.sub(r"^BUTLER W ", "BUTLERCITY ", tail.rsplit("-:-", 1)[0])
+                mine.setdefault(key(bare, False), []).append(tail)
+            rules = ((r"(?i)^BUTLER CITY (?=\d)", "BUTLERCITY "),)
+
+        def city(n: str) -> str:
+            for old, new in rules:
+                n = re.sub(old, new, n)
+            return n
+        keys = {n: (f"PHILADELPHIA {int(m[1])} {int(m[2])}" if (m := re.fullmatch(r"(\d\d)-(\d\d)", n)) else key(city(n), True)) for n in names
+                if not (county.zfill(5) == "42095" and "LOWER SAUCON" in n.upper())}   # eight precincts became six: its numbers no longer name the map's
         seen = pd.Series(list(keys.values())).value_counts()
-        best = {}
-        for n, k in keys.items():
-            for k2 in (k, k + " 1", re.sub(r" 1$", "", k)):
-                if seen[k] == 1 and len(mine.get(k2, [])) == 1:
-                    best[n] = mine[k2][0]
-                    break
+        best = {n: x for n, x in PA_TWINS.get(county.zfill(5), {}).items() if n in keys}
+        used = set(best.values())
+        for change in (lambda k: k, lambda k: k + " 1", lambda k: re.sub(r" 1$", "", k)):   # the exact name first, then with or without a lone "1"
+            for n, k in keys.items():
+                hit = mine.get(change(k), [])
+                stem = re.sub(r" 1$", "", k)
+                if change(k) != k and (stem + " 2" in seen or stem + " 2" in mine):   # a "1" that has a "2" beside it is not the whole place
+                    continue
+                if n not in best and seen[k] == 1 and len(hit) == 1 and hit[0] not in used:
+                    best[n] = hit[0]
+                    used.add(hit[0])
         out.loc[g.index] = g["precinct_name"].map(lambda n: best.get(n, n))
+    return out
+
+
+# New York 2026: how a county prints its election districts, and the 2024 map's name for them. Each rule was checked
+# district by district against the 2024 vote (2026-12-31): one line per precinct, of like size.
+NY_NAMES_2026: dict[str, list[tuple[str, str]]] = {
+    "36007": [(r"^(TOWN|CITY) BINGHAMTON (\d+)$", r"\1 OF BINGHAMTON \2")],
+    # LD = county legislature district. Three towns of one district carry no number on the map, and only
+    # Plattsburgh, both a town and a city, keeps "Town of".
+    "36019": [(r" LD \d+$", ""), (r"^(CITY OF PLATTSBURGH WARD \d+) DISTRICT (\d+)$", r"\1 ED \2"), (r"^TOWN OF (?!PLATTSBURGH)", ""),
+              (r"^AUSABLE", "AU SABLE"), (r"^(ALTONA|CLINTON|ELLENBURG) 1$", r"\1")],
+    "36027": [(r"^T/POUGHKEEPSIE W ?(\d+) ED (\d+)$", r"TOWN OF POUGHKEEPSIE WARD \1 ED \2"),
+              (r"^C/POUGHKEEPSIE W ?(\d+) ED (\d+)$", r"CITY OF POUGHKEEPSIE WARD \1 ED \2")],
+    "36055": [(r"^LEG\. DIST\. (\d+) - (\d+)$", r"ROCHESTER LD \1 ED \2")],
+    "36079": [(r"^((?:CARMEL|KENT|PATTERSON|PHILIPSTOWN|PUTNAM VALLEY|SOUTHEAST) \d+) LD \d+$", r"\1")],
+    "36087": [(r"^(CLARKSTOWN \d+) \(WARD \d+\)$", r"\1")],
+    "36101": [(r"^CORNING (TOWN|CITY) (\d+)$", r"\1 OF CORNING \2")],
+    "36119": [(r"^RYE (TOWN|CITY) (\d+)$", r"\1 OF RYE \2")],
+}
+
+# Election districts drawn since the 2024 map (no precinct of the map is theirs): the line stays within its town or
+# city, as "CHESTER (REDRAWN W001 - D001)" (build_results_medsl.own_place). New York City's go by
+# the city's own 2026 shapes instead (build_results_medsl.new_york_city_2026).
+NY_REDRAWN_2026: dict[str, str] = {
+    "36015": r"^(?:TOWN OF (?!ELMIRA))?(?P<town>TOWN OF ELMIRA(?= LD: (?:10 8|8 3)$)|BIG FLATS(?= LD: (?:14 6|4 4)$)|CHEMUNG(?= LD: 15 7$)|ERIN(?= LD: 6 3$)|HORSEHEADS(?= LD: (?:5 5|7 6|8 4)$)|SOUTHPORT(?= LD: (?:12 8|13 5)$)) (?P<ed>LD: .+)$",
+    "36071": r"^(?P<town>CHESTER(?= - W)|CITY OF NEWBURGH(?= - W002 - D003$)|HIGHLANDS(?= - D007$)|MINISINK(?= - D005$)|NEW WINDSOR(?= - D023$)|WALLKILL(?= - W003 - D008$)|WARWICK(?= - D032$)|WOODBURY(?= - D01[12]$)) - (?P<ed>.+)$",
+    "36119": r"^(?P<town>NEW ROCHELLE) (?P<ed>20)$",
+}
+
+
+def new_york_names_2026(d: pd.DataFrame) -> pd.Series:
+    """The lines of NY_NAMES_2026's counties under the 2024 map's names; every other line as printed."""
+    out, fips = d["precinct_name"].copy(), d["county_fips"].str.zfill(5)
+    for county, rules in NY_NAMES_2026.items():
+        mine = fips == county
+        n = out[mine].str.upper().str.replace(r"\s+", " ", regex=True).str.strip()
+        for pattern, new in rules:
+            n = n.str.replace(pattern, new, regex=True)
+        out[mine] = n
+    for county, pattern in NY_REDRAWN_2026.items():
+        mine = fips == county
+        out[mine] = out[mine].str.upper().str.strip().str.replace(pattern, lambda m: f"{m['town']} (REDRAWN {m['ed']})", regex=True)
     return out
 
 
 # 2026 states whose precinct rows come from county offices and cover only the counties that post a file, or
 # leave out withheld cells: the state's certified county figures go beside them so the builder can fill the rest.
-COUNTY_ROUTE_2026 = {"CO", "MO", "MT", "NJ", "NV", "NY", "OR", "PA", "TX", "IL", "CA", "MI"}
+COUNTY_ROUTE_2026 = {"CO", "KS", "MO", "MT", "NJ", "NV", "NY", "OR", "PA", "TX", "IL", "CA", "MI"}
 
 
 def certified_counties_2026(st: str) -> None:
@@ -410,12 +597,12 @@ def certified_counties_2026(st: str) -> None:
     forced: dict[tuple[str, str, str], str] = {}
     with open(ROOT / "data" / "edits" / "slots.csv", newline="") as fh:
         for r in csv.DictReader(fh):
-            m = re.fullmatch(rf"2026-{st}-(senate|governor|house)(?:-(\d+))?", r["race_id"])
+            m = re.fullmatch(rf"2026-{st}-(senate|governor|house|state_senate|state_house)(?:-(\d+))?", r["race_id"])
             if m:
                 forced[(m[1], m[2] or "", r["candidate_id"].replace("-", " "))] = r["slot"]
     with open(ROOT / "data-entry" / "results-2026" / "counties.csv", newline="") as fh:
         for r in csv.DictReader(fh):
-            if r["state"] == st and r["office"] in om and r["special"] in ("0", ""):
+            if r["state"] == st and r["office"] in om and (r["special"] in ("0", "") or (st, r["office"]) == ("FL", "senate")):   # Florida's only Senate race is the special
                 k = (om[r["office"]], re.sub(r"-P\d+$", "", r["seat"]), r["county_fips"].zfill(5))
                 acc.setdefault(k, [0, 0])
                 # the id is the name without accents or hyphens ("angelica duenas" for Angélica María Dueñas)
@@ -497,6 +684,8 @@ def results_2026(st: str) -> None:
         d["precinct_name"] = illinois_names(d)
     if st == "MI":
         d["precinct_name"] = michigan_names(d)
+    if st == "NY":
+        d["precinct_name"] = new_york_names_2026(d)
     if st in COUNTY_ROUTE_2026:
         certified_counties_2026(st)
     keep = None
@@ -510,11 +699,24 @@ def results_2026(st: str) -> None:
         "candidate": d["candidate"].str.upper().str.strip(), "party": d["party_simple"].map({"D": "DEMOCRAT", "R": "REPUBLICAN", "I": "INDEPENDENT", "L": "LIBERTARIAN", "G": "GREEN"}).fillna(d["party_simple"]),
         "writein": d["candidate"].str.contains("write", case=False), "mode": "TOTAL", "votes": d["votes"],
     })
+    if st == "NJ":   # Burlington County's new districts and provisional votes stay in the municipality its lines name
+        town = out["precinct"].where(out["county"] == "34005", "").str.extract(r"^(.+? (?:TOWNSHIP|CITY|BOROUGH))\b", expand=False)
+        out["jurisdiction"] = town.fillna("")
     if keep is not None:
         keep["writein"] = keep["writein"] == "True"
         out = pd.concat([out, keep[COLS]], ignore_index=True)
     if st in COUNTY_ROUTE_2026:
         out = pd.concat([out, others_in_uncovered_counties(st, out)[COLS]], ignore_index=True)
+    # Legislative seats are built by party label: a data/edits/slots.csv nominee whom the state prints as an
+    # independent (Oregon House 18 and 29, nominated by write-in) takes the party of the side the site gives
+    # (the federal and governor rows of that file are applied by build_results_medsl.py).
+    with open(ROOT / "data" / "edits" / "slots.csv", newline="") as fh:
+        for r in csv.DictReader(fh):
+            m = re.fullmatch(rf"2026-{st}-state_(senate|house)-(\w+)", r["race_id"])
+            if m and r["slot"] in ("D", "R"):
+                mine = (out["office"] == ("SLDU" if m[1] == "senate" else "SLDL")) & (out["district"] == m[2]) & (out["candidate"] == r["candidate_id"].replace("-", " ").upper())
+                out.loc[mine, "party"] = {"D": "DEMOCRAT", "R": "REPUBLICAN"}[r["slot"]]
+                print(f"{st} 2026: {r['race_id']} {r['candidate_id']} on side {r['slot']}, {int(mine.sum())} lines")
     write(st, 2026, out)
 
 
@@ -632,13 +834,13 @@ def _kentucky_office(title: str):
         return None
     m = re.search(r"(\d+)(?:ST|ND|RD|TH)", t) or re.search(r"DISTRICT (\d+)", t)
     dist = m.group(1) if m else None
-    if re.match(r"(UNITED STATES|U\.S\.) SENATOR", t):
+    if re.match(r"(UNITED STATES|U\.?S\.?) SENATOR", t):
         return "USS", ""
-    if re.match(r"(UNITED STATES|U\.S\.) REPRESENTATIVE", t):
+    if re.match(r"(UNITED STATES|U\.?S\.?) REP(RESENTATIVE)?\b", t):
         return "USH", dist
     if t.startswith("STATE SENATOR"):
         return "SLDU", dist
-    if t.startswith("STATE REPRESENTATIVE"):
+    if re.match(r"STATE REPRESE?N\w*TATIVE", t):   # Madison: "STATE REPRESNTATIVE 81st District"
         return "SLDL", dist
     return None
 
@@ -712,6 +914,12 @@ def kentucky_2026() -> None:
                     c = re.sub(r"\(.*?\)|\s\d+\s*$", "", c).strip()
                     for key in (surname(c), c[:1].upper() + surname(c)):
                         seat_of.setdefault((office, key), set()).add(r["seat"])
+    seat_there: dict[tuple[str, str, str], set[str]] = {}   # the same within a county, for a surname two districts share (Clinton: Williams)
+    with open(ROOT / "data-entry" / "results-2026" / "counties.csv", newline="") as fh:
+        for r in csv.DictReader(fh):
+            office = {"house": "USH", "state_senate": "SLDU", "state_house": "SLDL"}.get(r["office"])
+            if r["state"] == "KY" and office and r["special"] == "0" and int(r["votes"] or 0):
+                seat_there.setdefault((r["county_fips"], office, surname(r["candidate"])), set()).add(r["seat"])
     rows, skipped, lost = [], [], set()
     for pdf in sorted(src.glob("*.pdf")):
         txt = src / "txt" / (pdf.stem + ".txt")
@@ -734,6 +942,8 @@ def kentucky_2026() -> None:
                 if len(hits) != 1:
                     hits = seat_of.get((office, cand[:1].upper() + surname(cand)), set())
                 if len(hits) != 1:
+                    hits = seat_there.get((county, office, surname(cand)), set())
+                if len(hits) != 1:
                     if party != "WRITEIN":
                         lost.add((pdf.stem, title, cand))
                     continue
@@ -751,6 +961,7 @@ def kentucky_2026() -> None:
     print("  nothing read:", skipped)
     print("  no district found:", sorted(lost)[:12], len(lost))
     write("KY", 2026, df)
+    certified_counties_2026("KY")   # the five counties with no general-election file
 
 
 def tennessee_2026() -> None:
@@ -5107,7 +5318,7 @@ def _florida_contest(name: str):
         return "USH", dist
     if re.match(r"gov", n, re.I):
         return "GOV", ""
-    if re.match(r"state senat", n, re.I):
+    if re.match(r"state sen(at|\b)", n, re.I):
         return "SLDU", dist
     if re.match(r"(state|st\.?) (house )?rep|state house", n, re.I):
         return "SLDL", dist
@@ -5230,6 +5441,11 @@ def florida_2026() -> None:
     df["district"] = fill
     left = df[df["district"] == "?"]
     df = df[df["district"] != "?"].groupby(COLS[:-1], as_index=False)["votes"].sum()
+    # A seat with only a special that day (state senate 21) is a race of its own: left out here, as in the other states.
+    regular = {(o, s) for (o, _), seats in seat_of.items() for s in seats}
+    alone = df["office"].isin(["USH", "SLDU", "SLDL"]) & ~pd.Series(list(zip(df["office"], df["district"])), index=df.index).isin(regular)
+    print("special only, left out:", df[alone].groupby(["office", "district"])["votes"].sum().to_dict())
+    df = df[~alone]
     print("FL 2026", df["county"].nunique(), "of 67 counties", len(df), df.groupby("office")["votes"].sum().to_dict())
     print("parties:", df["party"].value_counts().to_dict())
     if len(left):
@@ -5237,6 +5453,7 @@ def florida_2026() -> None:
     if short:
         print("withheld cells (county total minus precinct lines):", sum(x[3] for x in short), "votes;", sorted(short, key=lambda x: -x[3])[:6])
     write("FL", 2026, df)
+    certified_counties_2026("FL")   # Pinellas and Osceola refuse scripts; Miami-Dade shows its recounted House 27 as a certificate only
 
 
 OH_PARTY = {"DEM": "DEMOCRAT", "DEMOCRATIC": "DEMOCRAT", "REP": "REPUBLICAN", "REPUBLICAN": "REPUBLICAN", "LIB": "LIBERTARIAN", "LIBERTARIAN": "LIBERTARIAN",

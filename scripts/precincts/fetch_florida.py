@@ -38,7 +38,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DEST = ROOT / "data-entry" / "precincts" / "raw" / "official" / "fl" / "2026"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"}
-OURS = re.compile(r"senat|congress|gov|\brep\b|representative|state house", re.I)
+OURS = re.compile(r"senat|state sen\b|congress|gov|\brep\b|representative|state house", re.I)
 
 # county → (platform, key). vr: "CODE/id"; clarity: "County/eid"; ev: the site's slug/election; manual: the file name expected.
 COUNTIES: dict[str, tuple[str, str]] = {

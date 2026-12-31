@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "NC",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T07:12:13Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 37000001,
+ "n": 2658,
+ "shapes": 2658,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "party",
+ "district_copies": 6,
+ "rows": {
+  "units": 5988,
+  "spread": 3528,
+  "moves": 34,
+  "lines": 2697,
+  "unit_names": 2917,
+  "built": 2656
+ }
+}

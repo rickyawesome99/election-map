@@ -270,7 +270,22 @@
     "demVotes": 14281,
     "repVotes": 0,
     "othVotes": 2936,
-    "totalVotes": 17217
+    "totalVotes": 17217,
+    "candidates": [
+     {
+      "name": "Kate Bolz",
+      "party": "O",
+      "votes": 14281,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Melody Vaccaro",
+      "party": "O",
+      "votes": 2936
+     }
+    ],
+    "note": "Candidates from the precinct returns (MEDSL), whose figures equal these; both are registered Democrats on the nonpartisan ballot"
    },
    "31": {
     "demVotes": 9762,

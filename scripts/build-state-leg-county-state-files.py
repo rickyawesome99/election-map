@@ -599,7 +599,7 @@ def california(year, county_id):
     return out
 
 
-LOUISIANA = {2019: ("20191012", "20191116"), 2023: ("20231014", "20231118")}
+LOUISIANA = {2015: ("20151024", "20151121"), 2019: ("20191012", "20191116"), 2023: ("20231014", "20231118")}
 
 
 def louisiana(year, county_id):
@@ -690,16 +690,32 @@ def nevada(year, county_id):
 
 
 ALASKA = {2012: "2012-read.csv", 2022: "2022-rcv-final.csv", 2024: "2024-rcv-final.csv"}
+# Races whose FIRST round is taken from the cast vote record too (raw/AK/{year}-rcv-first.csv), scaled to the
+# certified first round: the precinct file holds the count from before the recount, one or two votes a candidate off
+# the certified round, so the exact rule cannot take it (2026-12-31).
+AK_FIRST_FROM_CVR = {"2022-AK-state_senate-E"}
 
 
 def alaska_rcv(year):
     out = _blank()
+    _alaska_cvr_round(year, ALASKA[year], "general", "", None, out)
+    first = ALASKA[year].replace("-rcv-final.csv", "-rcv-first.csv")
+    if os.path.exists(os.path.join(OUT, "raw", "AK", first)):
+        _alaska_cvr_round(year, first, "rcv_first", " |first", AK_FIRST_FROM_CVR, out)
+    return out
+
+
+def _alaska_cvr_round(year, fname, rnd, suffix, only, out):
+    """One round's CVR ballots by borough (fname), each candidate's scaled to the certified figure of round `rnd`;
+    columns are the race's names (+ suffix). A write-in line is scaled with no closeness test: the CVR counts every
+    write-in mark, the certified round only those counted for a candidate."""
     ballots = collections.defaultdict(lambda: collections.defaultdict(float))  # race -> (borough, CVR name) -> ballots
-    for r in csv.DictReader(open(os.path.join(OUT, "raw", "AK", ALASKA[year]), encoding="utf-8")):
-        ballots[r["race_id"]][(r["county_fips"], r["candidate"])] += float(r["ballots"])
+    for r in csv.DictReader(open(os.path.join(OUT, "raw", "AK", fname), encoding="utf-8")):
+        if only is None or r["race_id"] in only:
+            ballots[r["race_id"]][(r["county_fips"], r["candidate"])] += float(r["ballots"])
     held, decided_later = collections.defaultdict(list), set()
     for t in csv.DictReader(open(os.path.join(STD, "totals", f"{year}.csv"), encoding="utf-8")):
-        if t["race_id"] in ballots and t["round"] == "general" and float(t["votes"] or 0) > 0:
+        if t["race_id"] in ballots and t["round"] == rnd and float(t["votes"] or 0) > 0:
             held[t["race_id"]].append(t)
         if t["round"] == "rcv_first":
             decided_later.add(t["race_id"])  # a race won in round 1 keeps its first choices: the precincts give those exactly
@@ -718,7 +734,7 @@ def alaska_rcv(year):
         if len(match) != len(held[rid]) or len(match) != len(names):
             continue
         cvr_total = {n: sum(v for (c, m), v in b.items() if m == n) for n in names}
-        if any(abs(cvr_total[n] - v) > 0.05 * v for n, v in match.values()):
+        if any(abs(cvr_total[n] - v) > 0.05 * v for n, v in match.values() if last(n) != "WRITEIN"):
             continue
         boroughs = sorted({c for c, _ in b})
         if len(boroughs) > 1:
@@ -727,8 +743,7 @@ def alaska_rcv(year):
             shares = [(v * b.get((c, n), 0) / cvr_total[n], c) for c in boroughs]
             left = v - sum(int(x) for x, _ in shares)
             for i, (x, c) in enumerate(sorted(shares, key=lambda x: (-(x[0] - int(x[0])), x[1]))):
-                out[rid][c][filed.upper()] += int(x) + (1 if i < left else 0)
-    return out
+                out[rid][c][filed.upper() + suffix] += int(x) + (1 if i < left else 0)
 
 
 def alaska(year, county_id):
@@ -1247,26 +1262,55 @@ def virginia(year, county_id):
     """The Department of Elections' official results export by precinct (results.elections.virginia.gov), kept
     under data-entry/precincts/raw/official/va/va_{year}.csv: a row per precinct (each locality's central
     absentee and provisional precincts included), candidate and office. Rows are added by locality, whose code
-    is the county FIPS code."""
+    is the county FIPS code. Write-ins: the export's "WRITE IN VOTES" rows carry the count in WriteInVote (TOTAL_VOTES
+    is 0 there); read so since 2026-12-31 (House 56, 63, 74, 85, 95, 98 and Senate 23 of 2023 have 10 to 16% write-ins)."""
     out = _blank()
     for r in csv.DictReader(open(os.path.join(ROOT, "data-entry", "precincts", "raw", "official", "va", f"va_{year}.csv"), encoding="utf-8-sig")):
         chamber = {"House of Delegates": "house", "state-house": "house", "State Senate": "senate", "state-senate": "senate"}.get(r["DistrictType"])
         if r["ElectionType"] != "General" or not chamber or not r["DistrictName"].strip().isdigit():
             continue
         name = r.get("CandidateName") or " ".join(x for x in (r.get("FirstName"), r.get("LastName")) if x)
-        out[f"{year}-VA-state_{chamber}-{int(r['DistrictName'])}"]["51" + r["LocalityCode"].zfill(3)][name.strip().upper()] += _n(r["TOTAL_VOTES"] or "0")
+        # a "WRITE IN VOTES" row holds its count in WriteInVote; its TOTAL_VOTES is 0 (2023 and 2025 exports)
+        write_in = name.strip().upper() == "WRITE IN VOTES" and (r.get("WriteInVote") or "").strip() != ""
+        out[f"{year}-VA-state_{chamber}-{int(r['DistrictName'])}"]["51" + r["LocalityCode"].zfill(3)][name.strip().upper()] += _n((r["WriteInVote"] if write_in else r["TOTAL_VOTES"]) or "0")
     return out
 
 
-MINNESOTA = {2016: None}
+MINNESOTA = {2012: None, 2014: None, 2016: None}
 
 
 def minnesota(year, county_id):
     """The Secretary of State's results files (electionresultsfiles.sos.mn.gov/{date}/sthousepct.txt), kept under
     raw/MN/{year}_sthousepct.txt: State Representative results by precinct, semicolon-separated (county number,
     precinct, office, district, candidate, party, ..., votes in the fourteenth field). The county number is the
-    state's alphabetical one, so its FIPS code is 2 times it less 1."""
+    state's alphabetical one, so its FIPS code is 2 times it less 1.
+
+    2012 and 2014: the Secretary of State's certified precinct workbooks, kept for the precinct step
+    (data-entry/precincts/raw/official/mn/{year}.xlsx, sheet Results). They have columns for the Republican, the DFL
+    candidate and write-ins only (MNLEGR, MNLEGDFL, MNLEGWI, MNLEGTOTAL; MNSEN... for the Senate in 2012): a third
+    candidate on the ballot (Independence Party and others) is the total less those three, exactly, in every
+    district (2012 House 16B, 41B, 59B and Senate 64; 2014 House 41B and 65A)."""
     out = _blank()
+    if year in (2012, 2014):
+        import openpyxl
+        wb = openpyxl.load_workbook(os.path.join(ROOT, "data-entry", "precincts", "raw", "official", "mn", f"{year}.xlsx"), read_only=True)
+        rows = wb["Results"].iter_rows(values_only=True)
+        head = list(next(rows))
+        for row in rows:
+            r = dict(zip(head, row))
+            if not r.get("COUNTYCODE"):
+                continue
+            fips = f"{27000 + 2 * int(r['COUNTYCODE']) - 1}"
+            for office, pre, dist in (("house", "MNLEG", "MNLEGDIST"), ("senate", "MNSEN", "MNSENDIST")):
+                if pre + "TOTAL" not in r or not r.get(dist):
+                    continue
+                v = {k: int(r.get(pre + k) or 0) for k in ("R", "DFL", "WI", "TOTAL")}
+                c = out[f"{year}-MN-state_{office}-{str(r[dist]).lstrip('0')}"][fips]
+                c["R"] += v["R"]
+                c["DFL"] += v["DFL"]
+                c["WI"] += v["WI"]
+                c["OTHER"] += v["TOTAL"] - v["R"] - v["DFL"] - v["WI"]
+        return out
     for line in open(os.path.join(OUT, "raw", "MN", f"{year}_sthousepct.txt"), encoding="latin-1"):
         f = line.rstrip("\n").split(";")
         if len(f) > 13 and f[1].isdigit():
@@ -1383,7 +1427,7 @@ def wyoming(year, county_id):
     return out
 
 
-KANSAS = {2012: "2012-read.csv", 2016: "2016-read.csv"}
+KANSAS = {2012: "2012-read.csv", 2016: "2016-read.csv", 2020: "2020-read.csv"}
 
 
 def kansas(year, county_id):
@@ -1395,7 +1439,11 @@ def kansas(year, county_id):
     carried into the certified totals); kept as certified (user, 2026-12-30). 2016: the Secretary of State's Senate
     precinct workbook (raw/KS/2016/, sos.ks.gov), added up by county; it has no Sedgwick County rows, which for
     Senate 32 are OpenElections' file of the county's precinct results (Alley 367, Shimkus 124), and the counties
-    together give the certified totals exactly."""
+    together give the certified totals exactly. 2016 House 38: Leavenworth County from the Secretary of State's House
+    precinct workbook (raw/KS/2016/, which has no Johnson County rows), Johnson County from the county's precinct
+    returns (MIT); together the certified totals exactly (Calebcristopher 597 + 216 = 813). 2020 House 37 lies wholly in Wyandotte County (every precinct of the
+    race is Wyandotte's), so the race's totals are Wyandotte's row, write-in candidates Frownfelter and Smith included
+    (22% and 11% of the vote; user, 2026-12-31: a write-in above 10% gets county rows)."""
     out = _blank()
     if year == 2016:
         import openpyxl
@@ -1413,7 +1461,7 @@ def kansas(year, county_id):
     return out
 
 
-OHIO = {2012: "2012.xlsx"}
+OHIO = {2012: "2012.xlsx", 2020: "2020.xlsx"}
 
 
 def ohio(year, county_id):
@@ -1421,11 +1469,13 @@ def ohio(year, county_id):
     by the user), kept under raw/OH/. The "General Assembly" sheet: the first row names each contest above its
     first candidate column, the second names the candidates ("Name (R)"), then a Total and a Percentage row and one
     row per county. The two unexpired-term Senate contests of 2012 (1 and 17, odd districts) are held as the
-    seats' races of the year and are read as such."""
+    seats' races of the year and are read as such. 2020 (raw/OH/2020.xlsx, the November 3, 2020 official canvass,
+    sent by the user 2026-12-31) names the sheet "Ohio General Assembly"; its write-ins are columns of their own
+    (House 72: McCaulay, Conrad and Leist, the race's lines; Kaitlyn Clark, 742, is not one and is not written)."""
     import openpyxl
     out = _blank()
     wb = openpyxl.load_workbook(os.path.join(OUT, "raw", "OH", OHIO[year]), read_only=True, data_only=True)
-    rows = list(wb["General Assembly"].iter_rows(values_only=True))
+    rows = list(wb["General Assembly" if "General Assembly" in wb.sheetnames else "Ohio General Assembly"].iter_rows(values_only=True))
     rid, races = None, {}
     for i, head in enumerate(rows[0]):
         if i < 6:
@@ -1452,13 +1502,18 @@ def with_read(st, years, reader):
     (missing from the state's file); Connecticut 2016 House 90, wholly in New Haven County, whose state and precinct
     files add the regular race and the same-day special together: the county row is the race's totals, under their
     own source (a row may name its source); Montana 2016 Senate 26, wholly in Yellowstone County: the county row is
-    the race's totals (the canvass page the user supplied doubles each figure; the precincts give back the held totals); West Virginia 2016 Senate 13 (Marion, Monongalia), from the Secretary of State's county totals
-    (raw/WV/2016-StateCountyTotals.csv); Texas 2018 House 1, which the Secretary of State's results pages list as
+    the race's totals (the canvass page the user supplied doubles each figure; the precincts give back the held totals); West Virginia 2016 Senate 13 (Marion, Monongalia) and House 19 (Wayne; the precinct file leaves out
+    Derrick Evans, Libertarian, 1,881), from the Secretary of State's county totals (raw/WV/2016-StateCountyTotals.csv); Texas 2018 House 1, which the Secretary of State's results pages list as
     an unexpired term; Illinois 2022 Senate 2, all in the City of Chicago (Cook County), the sum of the State Board of
     Elections' precinct file (raw/IL/2022-62-800-2ND SENATE-2022GE.csv); Vermont 2016 House Windsor-Orange-1, the recount
     by town (Tunbridge in Orange, Royalton in Windsor), supplied by the user; South Dakota 2016 Senate 8 and 30 and House
     1, 24 and 27, copied from the Secretary of State's booklet pages (the booklet's tables are not read by position for
-    these)."""
+    these); Georgia 2012 House 145, whose county files print the winner, E. Culver Kidd, two ways ("E. CULVER KIDD(I)(I)",
+    "E.CULVER KIDD(I)(Ind"), so his column was split in two; Iowa 2014 Senate 19, wholly in Polk County, whose
+    totals are Polk's row (Brett Harvey Nelson, a write-in with 18% of the vote; user, 2026-12-31: a write-in above
+    10% gets county rows). Iowa 2014 House 2 and 84, from the Secretary of State's statewide precinct workbook (raw/IA/2014-statewide.xlsx, its
+    precincts' Total columns summed by county; user, 2026-12-31). New Mexico 2012 House 36 (Doña Ana) is in raw/NM/2012-read.csv: the canvass reader
+    misses Andrew "Andy" Nuñez, independent, 1,858."""
     extra = {int(f[:4]): None for f in os.listdir(os.path.join(OUT, "raw", st)) if re.fullmatch(r"\d{4}-read\.csv", f)} \
         if os.path.isdir(os.path.join(OUT, "raw", st)) else {}
 
@@ -1477,7 +1532,7 @@ def with_read(st, years, reader):
     return {**years, **extra}, read
 
 
-STATES = {"CO": (COLORADO, colorado), "WY": (WYOMING, wyoming), "KS": (KANSAS, kansas), "OH": (OHIO, ohio), "NH": (NEW_HAMPSHIRE, new_hampshire), "AK": (ALASKA, alaska), "GA": (GEORGIA, georgia), "ND": (NORTH_DAKOTA, north_dakota), "MI": (MICHIGAN, michigan), "MO": (MISSOURI, missouri), "NV": (NEVADA, nevada), "MN": (MINNESOTA, minnesota), "VA": (VIRGINIA, virginia), "NY": (NEW_YORK, new_york), "PA": (PENNSYLVANIA, pennsylvania), "MS": (MISSISSIPPI, mississippi), "FL": (FLORIDA, florida), "NC": (NORTH_CAROLINA, north_carolina), "CA": (CALIFORNIA, california), "LA": (LOUISIANA, louisiana), "UT": (UTAH, utah), "KY": (KENTUCKY, kentucky), "NM": ({**NEW_MEXICO, 2012: None}, lambda y, c: new_mexico_read(y, c, new_mexico_2012(y, c) if y == 2012 else new_mexico(y, c))), "RI": (RHODE_ISLAND, rhode_island), "DE": (DELAWARE, delaware), "CT": with_read("CT", _years("CT"), elstats("CT")), "VT": with_read("VT", _years("VT"), elstats("VT")), "AZ": (ARIZONA, arizona), "OR": (OREGON, oregon), "TN": (TENNESSEE, tennessee), "AR": (ARKANSAS, arkansas), "SD": with_read("SD", SOUTH_DAKOTA, south_dakota), "NJ": (NEW_JERSEY, new_jersey), "AL": (ALABAMA, alabama), "ME": (MAINE, maine), "SC": with_read("SC", SOUTH_CAROLINA, south_carolina), "ID": (IDAHO, idaho), "IN": (INDIANA, indiana), "MA": (MASSACHUSETTS, massachusetts), "TX": with_read("TX", {**TEXAS_OLD, **TEXAS}, texas), "WA": with_read("WA", WASHINGTON, washington), "MT": with_read("MT", {}, None), "WV": with_read("WV", {}, None), "IL": with_read("IL", {}, None)}
+STATES = {"CO": (COLORADO, colorado), "WY": (WYOMING, wyoming), "KS": (KANSAS, kansas), "OH": (OHIO, ohio), "NH": (NEW_HAMPSHIRE, new_hampshire), "AK": (ALASKA, alaska), "GA": with_read("GA", GEORGIA, georgia), "ND": (NORTH_DAKOTA, north_dakota), "MI": (MICHIGAN, michigan), "MO": (MISSOURI, missouri), "NV": (NEVADA, nevada), "MN": (MINNESOTA, minnesota), "VA": (VIRGINIA, virginia), "NY": (NEW_YORK, new_york), "PA": (PENNSYLVANIA, pennsylvania), "MS": (MISSISSIPPI, mississippi), "FL": (FLORIDA, florida), "NC": (NORTH_CAROLINA, north_carolina), "CA": (CALIFORNIA, california), "LA": (LOUISIANA, louisiana), "UT": (UTAH, utah), "KY": (KENTUCKY, kentucky), "NM": ({**NEW_MEXICO, 2012: None}, lambda y, c: new_mexico_read(y, c, new_mexico_2012(y, c) if y == 2012 else new_mexico(y, c))), "RI": (RHODE_ISLAND, rhode_island), "DE": (DELAWARE, delaware), "CT": with_read("CT", _years("CT"), elstats("CT")), "VT": with_read("VT", _years("VT"), elstats("VT")), "AZ": (ARIZONA, arizona), "OR": (OREGON, oregon), "TN": (TENNESSEE, tennessee), "AR": (ARKANSAS, arkansas), "SD": with_read("SD", SOUTH_DAKOTA, south_dakota), "NJ": (NEW_JERSEY, new_jersey), "AL": (ALABAMA, alabama), "ME": (MAINE, maine), "SC": with_read("SC", SOUTH_CAROLINA, south_carolina), "ID": (IDAHO, idaho), "IN": (INDIANA, indiana), "MA": (MASSACHUSETTS, massachusetts), "TX": with_read("TX", {**TEXAS_OLD, **TEXAS}, texas), "WA": with_read("WA", WASHINGTON, washington), "MT": with_read("MT", {}, None), "WV": with_read("WV", {}, None), "IA": with_read("IA", {}, None), "IL": with_read("IL", {}, None)}
 
 
 def main():
@@ -1506,17 +1561,24 @@ def main():
                      if r["state"] == st and r["office"] in ("state_house", "state_senate") and r["type"] == "regular" and r["status"] != "no_count" and r["deciding_round"] == "general"}
             cert = collections.defaultdict(list)
             for t in csv.DictReader(open(os.path.join(STD, "totals", f"{year}.csv"), encoding="utf-8")):
-                if t["race_id"] in races and t["round"] == "general":
+                # every round with votes: the general and a first count held beside it (Louisiana's October
+                # primary, whose workbook columns carry their own date, so only that count's figures can fit; an
+                # Alaska ranked-choice first round, whose columns are marked " |first", AK_FIRST_FROM_CVR)
+                if t["race_id"] in races and t["round"] in ("general", "primary", "first_round", "rcv_first"):
                     t["v"] = int(float(t["votes"] or 0))
-                    cert[t["race_id"]].append(t)
+                    cert[(t["race_id"], t["round"])].append(t)
+            rounds_of = collections.defaultdict(list)
+            for rid_, rnd_ in sorted(cert, key=lambda k: (k[0], k[1] != "general")):
+                if any(t["v"] > 0 for t in cert[(rid_, rnd_)]):
+                    rounds_of[rid_].append(rnd_)
             tables, out, why = reader(year, county_id), [], collections.Counter()
-            for rid in sorted(races):
+            for rid, rnd in [(r, n) for r in sorted(races) for n in (rounds_of.get(r) or ["general"])]:
                 table = {c: v for c, v in (tables.get(rid) or {}).items() if sum(v.values()) > 0}
                 if st == "AL" and rid in ALABAMA_CANVASS:
                     sums = collections.Counter()
                     for v in table.values():
                         sums.update(v)
-                    if any(t["v"] not in sums.values() for t in cert[rid] if t["slot"] in ("D", "R")):
+                    if any(t["v"] not in sums.values() for t in cert[(rid, rnd)] if t["slot"] in ("D", "R")):
                         table = {c: v for c, v in ALABAMA_CANVASS[rid].items() if sum(v.values()) > 0}
                 if not table:
                     why["race not in the state file"] += 1
@@ -1528,7 +1590,7 @@ def main():
                 for v in table.values():
                     sums.update(v)
                 fit, used = [], set()
-                for t in cert[rid]:
+                for t in cert[(rid, rnd)]:
                     near = any(k[0] == rid for k in ROW_SOURCE)
                     hits = [c for c, v in sums.items() if (v == t["v"] or near and abs(v - t["v"]) <= max(5, 0.001 * t["v"])) and c not in used]
                     if len(hits) > 1:  # two candidates with the same total (North Dakota 2024 House 14): the one named so
@@ -1540,18 +1602,18 @@ def main():
                         used.add(hits[0])
                 # a race with no Democratic or Republican line (independents only) is taken when every line with
                 # votes fits a column
-                major = [t for t in cert[rid] if t["slot"] in ("D", "R")] or [t for t in cert[rid] if t["v"] > 0]
+                major = [t for t in cert[(rid, rnd)] if t["slot"] in ("D", "R")] or [t for t in cert[(rid, rnd)] if t["v"] > 0]
                 if not major or any(t not in [f[0] for f in fit] for t in major):
                     # One county, as in the precinct builder: the race lies in one county of the file and the file's
                     # candidates there are within 0.5% of the held Democratic and Republican lines together (a count
                     # from before a recount, Vermont 2016), so each held line is the county's figure, under its own source. Not in
                     # Indiana, which keeps the exact rule (user, 2026-12-30).
-                    lines = [t for t in cert[rid] if t["v"] > 0]
+                    lines = [t for t in cert[(rid, rnd)] if t["v"] > 0]
                     keys = [(t["name_as_filed"], t["slot"]) for t in lines]
                     want = sum(t["v"] for t in lines if t["slot"] in ("D", "R"))
                     got = sum(v for col, v in sums.items() if not re.search(r"WRITE|UNDER|OVER|BLANK|VOID|SCATTER|TOTAL", str(col).upper()))
                     if st != "IN" and len(table) == 1 and want and abs(got - sum(t["v"] for t in lines)) <= 0.005 * want and len(set(keys)) == len(keys):
-                        out += [(rid, "general", next(iter(table)), t["name_as_filed"], t["slot"], t["v"], t["source"], "") for t in lines]
+                        out += [(rid, rnd, next(iter(table)), t["name_as_filed"], t["slot"], t["v"], t["source"], "") for t in lines]
                         continue
                     why["a major candidate's certified figure is no column's total"] += 1
                     continue
@@ -1560,7 +1622,7 @@ def main():
                 twice = collections.Counter((t["candidate_id"], t["slot"]) for t, _ in fit if t["candidate_id"])
                 fit = [(t, col) for t, col in fit if not t["candidate_id"] or twice[(t["candidate_id"], t["slot"])] == 1]
                 # a column that fits no line of the race (a candidate the race does not hold) is not written
-                out += [(rid, "general", c, t["name_as_filed"], t["slot"], table[c][col], ROW_SOURCE.get((rid, c), "state_election_office"), "1" if rid in ESTIMATED else "") for t, col in fit for c in sorted(table) if table[c][col]]
+                out += [(rid, rnd, c, t["name_as_filed"], t["slot"], table[c][col], ROW_SOURCE.get((rid, c), "state_election_office"), "1" if rid in ESTIMATED else "") for t, col in fit for c in sorted(table) if table[c][col]]
             taken = len({r[0] for r in out})
             report.append([st, year, len(races), taken, "; ".join(f"{k}: {v}" for k, v in why.most_common())])
             print(f"{st} {year}: {len(races)} races, {taken} taken, {len(out)} county lines; {dict(why)}")

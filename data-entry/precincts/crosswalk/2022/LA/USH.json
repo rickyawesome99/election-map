@@ -1,0 +1,24 @@
+{
+ "year": 2022,
+ "st": "LA",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T07:13:44Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 22000001,
+ "n": 3656,
+ "shapes": 3784,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "slot",
+ "district_copies": 0,
+ "rows": {
+  "units": 8655,
+  "spread": 5003,
+  "lines": 3998,
+  "unit_names": 3131,
+  "built": 2880
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "year": 2022,
+ "st": "AZ",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T19:15:28Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 4000001,
+ "n": 1733,
+ "shapes": 1732,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "party",
+ "district_copies": 0,
+ "rows": {
+  "units": 4292,
+  "spread": 71,
+  "lines": 1805,
+  "unit_names": 1691,
+  "built": 1692
+ }
+}

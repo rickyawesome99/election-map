@@ -1,0 +1,25 @@
+{
+ "year": 2014,
+ "st": "OK",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ok-official-2014",
+ "written": "2026-12-31T17:02:32Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 40000001,
+ "n": 1984,
+ "shapes": 1948,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "slot",
+ "district_copies": 0,
+ "rows": {
+  "units": 4353,
+  "spread": 939,
+  "moves": 10,
+  "lines": 3197,
+  "unit_names": 1618,
+  "built": 1662
+ }
+}

@@ -196,7 +196,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2014-AL-state_senate-21,2014,2014-11-04,AL,state_senate,21,,1,regular,general,32340,contested,,
 2014-AL-state_senate-22,2014,2014-11-04,AL,state_senate,22,,1,regular,general,34437,contested,,
 2014-AL-state_senate-23,2014,2014-11-04,AL,state_senate,23,,1,regular,general,29306,uncontested,,
-2014-AL-state_senate-24,2014,2014-11-04,AL,state_senate,24,,1,regular,general,44689,uncontested,,
+2014-AL-state_senate-24,2014,2014-11-04,AL,state_senate,24,,1,regular,general,26859,uncontested,,
 2014-AL-state_senate-25,2014,2014-11-04,AL,state_senate,25,,1,regular,general,29545,uncontested,,
 2014-AL-state_senate-26,2014,2014-11-04,AL,state_senate,26,,1,regular,general,25166,uncontested,,
 2014-AL-state_senate-27,2014,2014-11-04,AL,state_senate,27,,1,regular,general,30166,contested,,
@@ -665,7 +665,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2014-CO-state_senate-13,2014,2014-11-04,CO,state_senate,13,,1,regular,general,40942,contested,,
 2014-CO-state_senate-15,2014,2014-11-04,CO,state_senate,15,,1,regular,general,47581,uncontested,,
 2014-CO-state_senate-16,2014,2014-11-04,CO,state_senate,16,,1,regular,general,69365,contested,,
-2014-CO-state_senate-19,2014,2014-11-04,CO,state_senate,19,,1,regular,general,62815,contested,,
+2014-CO-state_senate-19,2014,2014-11-04,CO,state_senate,19,,1,regular,general,62815,contested,,"Candidates from the Secretary of State's official precinct results, whose figures equal these; Gregg Miller is the Libertarian"
 2014-CO-state_senate-2,2014,2014-11-04,CO,state_senate,2,,1,regular,general,51914,uncontested,,
 2014-CO-state_senate-20,2014,2014-11-04,CO,state_senate,20,,1,regular,general,71665,contested,,
 2014-CO-state_senate-22,2014,2014-11-04,CO,state_senate,22,,1,regular,general,59684,contested,,
@@ -4692,7 +4692,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2014-OR-state_senate-17,2014,2014-11-04,OR,state_senate,17,,1,regular,general,46374,contested,,
 2014-OR-state_senate-19,2014,2014-11-04,OR,state_senate,19,,1,regular,general,39529,uncontested,,
 2014-OR-state_senate-20,2014,2014-11-04,OR,state_senate,20,,1,regular,general,50635,contested,,
-2014-OR-state_senate-23,2014,2014-11-04,OR,state_senate,23,,1,regular,general,47045,uncontested,,
+2014-OR-state_senate-23,2014,2014-11-04,OR,state_senate,23,,1,regular,general,47045,uncontested,,"Candidates from the Secretary of State's official precinct results, whose figures equal these; Michael Marvin is the Libertarian"
 2014-OR-state_senate-24,2014,2014-11-04,OR,state_senate,24,,1,regular,general,22491,uncontested,,
 2014-OR-state_senate-26,2014,2014-11-04,OR,state_senate,26,,1,regular,general,43063,contested,,
 2014-OR-state_senate-3,2014,2014-11-04,OR,state_senate,3,,1,regular,general,51378,contested,,

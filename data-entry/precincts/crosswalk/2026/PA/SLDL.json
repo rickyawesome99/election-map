@@ -5,7 +5,7 @@
  "builder": "build_results_medsl",
  "variant": "",
  "src": "official-2026",
- "written": "2026-12-28T01:38:05Z",
+ "written": "2026-12-31T17:35:01Z",
  "rounding": "each side to its rounded total by largest remainder",
  "first_pid": 42000001,
  "n": 9165,
@@ -14,9 +14,9 @@
  "shape_source": "base precincts, by name",
  "basis": "party",
  "rows": {
-  "units": 5339,
-  "spread": 10789,
-  "unit_names": 3482,
-  "built": 9063
+  "units": 11903,
+  "spread": 4903,
+  "unit_names": 7276,
+  "built": 9018
  }
 }

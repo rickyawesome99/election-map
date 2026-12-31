@@ -5,8 +5,8 @@
  "builder": "build_results_medsl",
  "variant": "",
  "src": "official-2026",
- "written": "2026-12-28T00:02:53Z",
- "rounding": "each side to its rounded total by largest remainder",
+ "written": "2026-12-31T19:43:34Z",
+ "rounding": "each side to its rounded total within each district by largest remainder",
  "first_pid": 34000001,
  "n": 6408,
  "shapes": 6408,
@@ -14,9 +14,9 @@
  "shape_source": "base precincts, by name",
  "basis": "slot",
  "rows": {
-  "units": 17629,
-  "spread": 14507,
+  "units": 17761,
+  "spread": 18451,
   "unit_names": 6715,
-  "built": 6392
+  "built": 6394
  }
 }

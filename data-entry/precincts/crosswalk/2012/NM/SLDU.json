@@ -1,0 +1,25 @@
+{
+ "year": 2012,
+ "st": "NM",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "nm-official-2012",
+ "written": "2026-12-31T14:56:22Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 35000001,
+ "n": 2169,
+ "shapes": 1484,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "party",
+ "district_copies": 1,
+ "rows": {
+  "units": 2119,
+  "spread": 829,
+  "moves": 69,
+  "lines": 2410,
+  "unit_names": 1426,
+  "built": 2122
+ }
+}

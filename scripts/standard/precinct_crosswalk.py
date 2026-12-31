@@ -75,6 +75,15 @@ def _table(df, ints=(), floats=(), bools=()):
 
 def rebuild(meta, units, spread, moves, shapes, lines):
     """The builder's steps again, from the record: (3, n) votes per side and base precinct."""
+    if "within each district" in meta.get("rounding", "") and units is not None and shapes is None and lines is None:
+        # 2026 (since 2026-12-31): each district is rounded to its own total and a precinct is the sum of its districts' parts
+        whole, out = {**meta, "rounding": ""}, np.zeros((3, meta["n"]), dtype=np.int64)
+        for d in sorted(set(units["district"].astype(str))):
+            mine = units[units["district"].astype(str) == d]
+            part = spread[spread["grp"].isin(set(mine["grp"]))] if spread is not None else None
+            moved = moves[moves["district"].astype(str) == d] if moves is not None else None
+            out += rebuild(whole, mine, part, moved, None, None)
+        return out
     n, nshape = meta["n"], meta["shapes"]
     arr = np.zeros((3, nshape))
     if shapes is not None:

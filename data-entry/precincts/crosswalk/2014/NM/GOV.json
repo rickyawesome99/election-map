@@ -1,0 +1,24 @@
+{
+ "year": 2014,
+ "st": "NM",
+ "office": "GOV",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "nm-official-2014",
+ "written": "2026-12-31T17:02:45Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 35000001,
+ "n": 2169,
+ "shapes": 1483,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "slot",
+ "rows": {
+  "units": 2942,
+  "spread": 440,
+  "moves": 4,
+  "lines": 2405,
+  "unit_names": 1480,
+  "built": 2165
+ }
+}

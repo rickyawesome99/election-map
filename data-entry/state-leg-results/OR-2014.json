@@ -1453,7 +1453,22 @@
     "repVotes": 0,
     "othVotes": 6097,
     "totalVotes": 47045,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Michael Dembrow",
+      "party": "D",
+      "votes": 40948,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Michael Marvin",
+      "party": "O",
+      "votes": 6097
+     }
+    ],
+    "note": "Candidates from the Secretary of State's official precinct results, whose figures equal these; Michael Marvin is the Libertarian"
    },
    "24": {
     "demVotes": 22491,

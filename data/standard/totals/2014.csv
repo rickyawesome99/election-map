@@ -327,7 +327,6 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-AL-state_senate-22,general,smith-al,Smith,Smith,D,,D,11275,,,klarner_slers
 2014-AL-state_senate-23,general,sanders-al,Sanders,Sanders,D,,D,29306,1,1,klarner_slers
 2014-AL-state_senate-24,general,singleton,Singleton,Singleton,D,,D,26859,1,1,klarner_slers
-2014-AL-state_senate-24,general,smith-al,Smith,Smith,O,,O,17830,,,klarner_slers
 2014-AL-state_senate-25,general,brewbaker,Brewbaker,Brewbaker,R,,R,29545,1,1,klarner_slers
 2014-AL-state_senate-26,general,ross-al,Ross,Ross,D,,D,25166,1,1,klarner_slers
 2014-AL-state_senate-27,general,whatley,Whatley,Whatley,R,,R,19808,1,1,klarner_slers
@@ -1237,9 +1236,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-CO-state_senate-15,general,kevin-lundberg,Kevin Lundberg,Kevin Lundberg,R,,R,47581,1,1,klarner_slers
 2014-CO-state_senate-16,general,tim-neville,Tim Neville,Tim Neville,R,,R,35631,,1,klarner_slers
 2014-CO-state_senate-16,general,jeanne-nicholson,Jeanne Nicholson,Jeanne Nicholson,D,,D,33734,1,,klarner_slers
-2014-CO-state_senate-19,general,,Democratic candidates,,D,,D,29244,,,klarner_slers
-2014-CO-state_senate-19,general,,Republican candidates,,R,,R,29907,,,klarner_slers
-2014-CO-state_senate-19,general,,Other candidates,,O,,O,3664,,,klarner_slers
+2014-CO-state_senate-19,general,laura-woods-co,Laura Woods,Laura Woods,R,,R,29907,,1,klarner_slers
+2014-CO-state_senate-19,general,rachel-zenzinger,Rachel Zenzinger,Rachel Zenzinger,D,,D,29244,1,,klarner_slers
+2014-CO-state_senate-19,general,gregg-miller,Gregg Miller,Gregg Miller,O,,O,3664,,,klarner_slers
 2014-CO-state_senate-2,general,kevin-grantham,Kevin Grantham,Kevin J. Grantham,R,,R,38895,1,1,klarner_slers
 2014-CO-state_senate-2,general,martin-wirth,Martin Wirth,Martin T. Wirth,O,,O,13019,,,klarner_slers
 2014-CO-state_senate-20,general,cheri-jahn,Cheri Jahn,Cheri Jahn,D,,D,33543,1,1,klarner_slers
@@ -8882,8 +8881,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-OR-state_senate-19,general,richard-devlin,Richard Devlin,Richard Devlin,R,,R,39529,1,1,klarner_slers
 2014-OR-state_senate-20,general,alan-olsen,Alan Olsen,Alan R. Olsen,R,,R,26705,1,1,klarner_slers
 2014-OR-state_senate-20,general,jamie-damon,Jamie Damon,Jamie Damon,D,,D,23930,,,klarner_slers
-2014-OR-state_senate-23,general,,Democratic candidates,,D,,D,40948,,,klarner_slers
-2014-OR-state_senate-23,general,,Other candidates,,O,,O,6097,,,klarner_slers
+2014-OR-state_senate-23,general,michael-dembrow,Michael Dembrow,Michael Dembrow,D,,D,40948,1,1,klarner_slers
+2014-OR-state_senate-23,general,michael-marvin,Michael Marvin,Michael Marvin,O,,O,6097,,,klarner_slers
 2014-OR-state_senate-24,general,rod-monroe,Rod Monroe,Rod Monroe,D,,D,22491,1,1,klarner_slers
 2014-OR-state_senate-26,general,chuck-thomsen,Chuck Thomsen,Chuck Thomsen,R,,R,24422,1,1,klarner_slers
 2014-OR-state_senate-26,general,robert-bruce,Robert Bruce,Robert R. Bruce,D,,D,18641,,,klarner_slers

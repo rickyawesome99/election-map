@@ -114,6 +114,18 @@ def take(lines, cert):
                 blank = (lines.slot == t["slot"]) & (lines.candidate_id == "")
                 if own != t["v"] and blank.any() and own + int(lines[blank].votes.sum()) == t["v"]:
                     lines = lines.assign(candidate_id=lines.candidate_id.where(~blank, t["candidate_id"]))
+        # A candidate beyond the Democrat and Republican who is in no line of the table: the one printed name with
+        # no person whose lines add up to exactly the certified figure (Minnesota 2012 Senate 62, Blair as
+        # "INDEPENDENCE CANDIDATE"; Ohio 2020 House 51, Hamilton, a write-in candidate, as "WRITEIN").
+        for t in named:
+            if t["slot"] in ("D", "R") or t["v"] <= 0 or t["candidate_id"] in set(lines.candidate_id):
+                continue
+            loose = lines[lines.candidate_id == ""]
+            by_name = loose.groupby(loose.candidate.astype(str)).votes.sum()
+            fits = [n for n, v in by_name.items() if int(v) == t["v"]]
+            if len(fits) == 1:
+                pick = (lines.candidate_id == "") & (lines.candidate.astype(str) == fits[0])
+                lines = lines.assign(candidate_id=lines.candidate_id.where(~pick, t["candidate_id"]))
         got = lines[lines.candidate_id.isin([t["candidate_id"] for t in named])]
         sums = got.groupby("candidate_id").votes.sum()
         for t in major:

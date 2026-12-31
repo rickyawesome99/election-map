@@ -10,10 +10,10 @@ Formats (2026):
   Salt Lake    xlsx "Statement of Votes Cast": one contest per sheet, precincts down, candidates across
   Davis        xlsx "SOVC Template": one wide sheet, contests across (row 5), candidates below (row 7, party prefix)
   Uintah       PDF "Custom Table Report": contests in column blocks, precincts down (table_report())
-  Summit       PDF precinct table with rotated candidate names: not read yet (NOT_READ); county totals fill it
+  Summit       PDF precinct table with rotated candidate names (ordered_table())
   most others  PDF "Summary Results Report" (ES&S), one block per precinct: contest, "PARTY NAME   votes" lines
   9 counties   scanned PDFs with no text layer (Carbon, Daggett, Garfield, Juab, Kane, Morgan, Piute, San Juan,
-               Sanpete): not read. No OCR here; their votes come in through the county totals below.
+               Sanpete): read off the image by scripts/results_2026/scan/read_summaries.py (scan_reads())
 
 Small precincts are suppressed ("****", "Suppressed") to protect voter privacy. Wherever the precinct rows fall
 short of a county's official figure, scripts/precincts/build_results_medsl.py fills the gap with a countywide line
@@ -217,7 +217,7 @@ def header_titles(head: list[str]) -> tuple:
 
 
 def table_report(path: Path, cands: dict[tuple[str, str, str], int]):
-    """Precinct-table PDFs (Summit, Uintah): precincts down, contests in column blocks across, one table often
+    """Precinct-table PDFs (Uintah): precincts down, contests in column blocks across, one table often
     running over several pages. Summit prints candidate names rotated (unreadable as text), so columns are not
     named from the header. Instead: pages are grouped by the contest titles in their header; within a group every
     figure is placed in a column by its right edge on the line (a precinct outside one of two side-by-side contests
@@ -268,11 +268,67 @@ def table_report(path: Path, cands: dict[tuple[str, str, str], int]):
     return out
 
 
-READERS = {"Salt Lake": salt_lake, "Davis": davis}
-TABLES = {"Uintah"}
-# Summit's table prints candidate names rotated and its columns drift a few characters from page to page in the
-# text layer, with school-board columns beside ours: not read (county totals fill it) until a position-aware reader exists.
-NOT_READ = {"Summit": "precinct table with rotated candidate names; columns shift between pages"}
+def scan_reads(path: Path):
+    """A county that posts its report as a scan: the figures as scripts/results_2026/scan/read_summaries.py reads
+    them off the image into data-entry/results_2026_scan_reads/UT/{County}.csv (see that folder's README)."""
+    with open(ROOT / "data-entry" / "results_2026_scan_reads" / "UT" / (path.stem.replace(" ", "_") + ".csv"), newline="") as f:
+        for r in csv.DictReader(f):
+            office, seat = r["contest"].rsplit(" ", 1)
+            yield r["precinct"], {"house": "USH", "state_senate": "SLDU", "state_house": "SLDL"}[office], seat, r["candidate"], "", int(r["votes"])
+
+
+def ordered_table(path: Path, cands: dict[tuple[str, str, str], int]):
+    """Summit: the same table with the names printed on their side and columns that shift from page to page. A
+    row's figures go to the contest whose title is centred nearest above them, and within the contest a column is
+    known by its place in the row (candidates, total cast, overvotes, undervotes), which does not shift. A column
+    is the candidate whose county total its sum comes within 3% of (small precincts print "Suppressed"), clearly
+    nearer than to any other; the rest are dropped."""
+    title_re = re.compile(r"U\.S\. House District (\d+)|State Senate District (\d+)|State House District (\d+)|\S+(?: \S+)*")
+    cols: dict[tuple[str, str], dict[int, list]] = defaultdict(lambda: defaultdict(list))
+    running: list = []   # a contest's title is printed on each of its pages
+    for page in pdf_text(path).split("\f"):
+        lines = page.splitlines()
+        vote = next((i for i, ln in enumerate(lines) if "VOTE FOR" in ln), None)
+        if vote is None:
+            continue
+        head = next((i for i in range(vote - 1, 0, -1) if lines[i].strip()), None)
+        running = []
+        for m in title_re.finditer(lines[head]):
+            k = ("USH", m[1]) if m[1] else ("SLDU", m[2]) if m[2] else ("SLDL", m[3]) if m[3] else ("", m[0])
+            running.append(((m.start() + m.end()) / 2, k))
+        for ln in lines[vote + 1:]:
+            m = re.match(r"^(\d\d[A-Z]\S*)\s", ln)
+            if not m:
+                continue
+            row = defaultdict(list)
+            for f in re.finditer(r"(?<!\S)[\d,]+(?!\S)", ln[m.end():]):
+                x = m.end() + (f.start() + f.end()) / 2
+                row[min(running, key=lambda t: abs(t[0] - x))[1]].append(int(f[0].replace(",", "")))
+            if len(row) == 2 and min(map(len, row.values())) == 1:   # one contest's last figure stands nearer the next contest's title
+                nums = [int(f[0].replace(",", "")) for f in re.finditer(r"(?<!\S)[\d,]+(?!\S)", ln[m.end():])]
+                row = {max(row, key=lambda k: len(row[k])): nums}
+            for k, nums in row.items():
+                if k[0]:
+                    cols[k][len(nums)].append((m[1], nums))
+    out = []
+    for k, by_len in cols.items():
+        width = max(by_len, key=lambda n: len(by_len[n]))
+        if len(by_len) > 1:
+            print(f"    {path.stem}: {k} rows of other widths left out: {({n: len(r) for n, r in by_len.items() if n != width})}")
+        rows, pool = by_len[width], {c: t for c, t in cands.items() if c[:2] == k and t}
+        for j in range(width):
+            total = sum(nums[j] for _, nums in rows)
+            near = sorted((abs(total - t) / t, c) for c, t in pool.items())
+            if near and near[0][0] <= 0.03 and (len(near) == 1 or near[1][0] > 3 * near[0][0] + 0.003):
+                c = near[0][1]
+                del pool[c]
+                out += [(pct, c[0], c[1], c[2], "", nums[j]) for pct, nums in rows]
+    return out
+
+
+READERS = {"Salt Lake": salt_lake, "Davis": davis, **{c: scan_reads for c in SCANNED}}
+TABLES = {"Uintah": table_report, "Summit": ordered_table}
+NOT_READ: dict[str, str] = {}
 
 
 # ---------------------------------------------------------------- county figures for the fill
@@ -315,15 +371,15 @@ def main() -> None:
                 cand_county[(r["county_fips"].zfill(5), om[r["office"]], r["seat"], r["candidate"])] += int(r["votes"] or 0)
     rows = []
     for county, path in sorted(files.items()):
-        if county in SCANNED or county in NOT_READ:
-            print(f"  {county}: {NOT_READ.get(county, 'scanned report')}, not read (county totals fill it)")
+        if county in NOT_READ:
+            print(f"  {county}: {NOT_READ[county]}, not read (county totals fill it)")
             continue
         reader = READERS.get(county, summary_report)
         if county in TABLES:
-            reader = table_report
-            raw = table_report(path, {k[1:]: v for k, v in cand_county.items() if k[0] == fips[county]})
+            reader = TABLES[county]
+            raw = reader(path, {k[1:]: v for k, v in cand_county.items() if k[0] == fips[county]})
         else:
-            raw = reader(path)
+            raw = list(reader(path))
         got = [(p, o, d, n, party or known.get((o, d, surname(n)), ""), v) for p, o, d, n, party, v in raw]
         rows += [(fips[county], county.upper(), strip_county_number(p, fips[county]), o, d, n.upper(), party, "WRITE" in n.upper(), "TOTAL", v) for p, o, d, n, party, v in got]
         # coverage against the county's official D/R figures for the offices read

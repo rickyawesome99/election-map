@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "WA",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-31T19:44:03Z",
+ "rounding": "each side to its rounded total within each district by largest remainder",
+ "first_pid": 53000001,
+ "n": 8134,
+ "shapes": 8134,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "party",
+ "rows": {
+  "units": 8649,
+  "spread": 5633,
+  "unit_names": 4063,
+  "built": 3978
+ }
+}

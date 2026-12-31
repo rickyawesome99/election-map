@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "GA",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T17:03:23Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 13000001,
+ "n": 2720,
+ "shapes": 2771,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "slot",
+ "district_copies": 50,
+ "rows": {
+  "units": 5471,
+  "spread": 386,
+  "moves": 200,
+  "lines": 3299,
+  "unit_names": 2707,
+  "built": 2691
+ }
+}

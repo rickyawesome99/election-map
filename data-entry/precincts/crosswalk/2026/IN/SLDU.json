@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "IN",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-31T19:43:01Z",
+ "rounding": "each side to its rounded total within each district by largest remainder",
+ "first_pid": 18000001,
+ "n": 5146,
+ "shapes": 5146,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "party",
+ "rows": {
+  "units": 5336,
+  "spread": 8512,
+  "unit_names": 2685,
+  "built": 2659
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "year": 2014,
+ "st": "MA",
+ "office": "USS",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ma-official-2014",
+ "written": "2026-12-31T17:02:05Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 25000001,
+ "n": 2383,
+ "shapes": 2152,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "slot",
+ "rows": {
+  "units": 5754,
+  "spread": 2994,
+  "lines": 3931,
+  "unit_names": 2174,
+  "built": 2383
+ }
+}

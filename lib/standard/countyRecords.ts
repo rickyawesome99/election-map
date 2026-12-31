@@ -1,8 +1,8 @@
 import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { countyCarriedRows, countyColumns, countyFileRows, houseCountyNoteRows, housePieceRows } from "./countyTables";
-import { countyRows } from "./tables";
+import { countyCarriedRows, countyColumns, countyFileRows, houseCountyNoteRows } from "./countyTables";
+import { countyRows, standardRaces, STANDARD_YEARS } from "./tables";
 import { fromSnapshot } from "./snapshot";
 
 // County results in the shapes the pages were written against (the four county data modules),
@@ -84,15 +84,6 @@ function countyList(): Map<string, { state: string; name: string }> {
   return names;
 }
 
-/** One county's figures in a round of a race as a file held them: the rows' sums, with the file's own figure where it differs. */
-function filed(store: string, race: string, round: string, place: string, s: Sides | undefined): Sides & { total?: number } {
-  const c = countyCarried(), k = `${store}|${race}|${round}|${place}|`;
-  const v = [0, 1, 2].map((i) => { const on = c.get(k + ["dem", "rep", "oth"][i]); return on !== undefined ? Number(on) : s ? s[i] : 0; }) as Sides & { total?: number };
-  const t = c.get(k + "total_votes");
-  if (t !== undefined) v.total = Number(t);
-  return v;
-}
-
 // ── President, Senate, governor ──────────────────────────────────────────────
 type Built = { president: Record<string, CountyEntry>; senate: Record<string, SenateCountyEntry>; governor: Record<string, CountyEntry> };
 let built: Built | null = null;
@@ -103,35 +94,61 @@ function partySumModules(): Built {
     buildPartySumModules,
   ));
 }
+/**
+ * The president, Senate and governor races of the standard's race list (2012 to 2025; 2026 is read from the 2026
+ * tables), each in its deciding round: the runoff in Georgia and Louisiana, Alaska's ranked-choice result. Every
+ * figure is the sum of the standard's county rows (user, 2026-12-31: pages read the standard, not the old county
+ * files). A Senate special goes under specialYears; a governor's special stands in the year's row when the state
+ * held no regular race (Oregon 2016). 2008's president, held only as county rows, keeps the county file's list.
+ */
+function partySumRaces(): { mod: "president" | "senate" | "governor"; special: boolean; year: number; state: string; race: string; round: string }[] {
+  const out: { mod: "president" | "senate" | "governor"; special: boolean; year: number; state: string; race: string; round: string }[] = [];
+  for (const f of countyFileRows()) if (f.store === "president" && f.year === "2008") out.push({ mod: "president", special: false, year: 2008, state: f.state, race: f.race_id, round: f.round });
+  for (const year of STANDARD_YEARS) {
+    if (year >= 2026) continue;
+    const races = standardRaces(year);
+    const regularGov = new Set(races.filter((r) => r.office === "governor" && r.type === "regular").map((r) => r.state));
+    for (const r of races) {
+      if ((r.office !== "president" && r.office !== "senate" && r.office !== "governor") || r.district) continue;
+      const special = r.type === "special";
+      if (special && r.office === "president") continue;
+      if (special && r.office === "governor" && regularGov.has(r.state)) continue;
+      out.push({ mod: r.office, special: special && r.office === "senate", year, state: r.state, race: r.race_id, round: r.deciding_round });
+    }
+  }
+  return out;
+}
+
 function buildPartySumModules(): Built {
-  const list = countyList(), c = countyCarried();
-  const acc: Record<"president" | "senate" | "governor", Map<string, { state: string; years: Record<number, CountyYearResult>; specialYears: Record<number, CountyYearResult>; nameFrom: [string, string, string, string] }>> = { president: new Map(), senate: new Map(), governor: new Map() };
-  for (const f of countyFileRows()) {
-    const mod = f.store === "senate_special" ? "senate" : f.store === "president" || f.store === "senate" || f.store === "governor" ? f.store : null;
-    if (!mod) continue;
-    const year = Number(f.year);
-    const places = countySums(Number(f.race_id.slice(0, 4))).get(`${f.race_id}|${f.round}`);
+  const list = countyList();
+  const acc: Record<"president" | "senate" | "governor", Map<string, { state: string; years: Record<number, CountyYearResult>; specialYears: Record<number, CountyYearResult> }>> = { president: new Map(), senate: new Map(), governor: new Map() };
+  for (const f of partySumRaces()) {
+    const sums = countySums(Number(f.race.slice(0, 4)));
+    // the deciding round, or the one round that has county rows (a race whose county file is its first count)
+    let places = sums.get(`${f.race}|${f.round}`);
+    if (!places) {
+      const other = [...sums.keys()].filter((k) => k.startsWith(`${f.race}|`));
+      if (other.length === 1) places = sums.get(other[0]);
+    }
     if (!places) continue;
     for (const [place, s] of places) {
       if ((list.get(place)?.state ?? f.state) !== f.state) continue;
-      const v = filed(f.store, f.race_id, f.round, place, s);
-      let e = acc[mod].get(place);
-      if (!e) acc[mod].set(place, (e = { state: f.state, years: {}, specialYears: {}, nameFrom: [f.store, f.race_id, f.round, place] }));
-      (f.store === "senate_special" ? e.specialYears : e.years)[year] = countyResult(v[0], v[1], v[2], v.total ?? v[0] + v[1] + v[2]);
+      let e = acc[f.mod].get(place);
+      if (!e) acc[f.mod].set(place, (e = { state: f.state, years: {}, specialYears: {} }));
+      (f.special ? e.specialYears : e.years)[f.year] = countyResult(s[0], s[1], s[2], s[0] + s[1] + s[2]);
     }
   }
   // A county the presidential file lists with no figures in any year (Kalawao).
-  for (const r of countyCarriedRows()) if (r.store === "president" && r.field === "blank" && !acc.president.has(r.place_id)) acc.president.set(r.place_id, { state: r.race_id.split("-")[1], years: {}, specialYears: {}, nameFrom: ["president", r.race_id, "", r.place_id] });
-  // The name as the first file listing the county spells it (the older generators kept the first they met).
-  const nameOf = ([store, race, round, place]: [string, string, string, string]): string => c.get(`${store}|${race}|${round}|${place}|name`) ?? list.get(place)?.name ?? "";
+  for (const r of countyCarriedRows()) if (r.store === "president" && r.field === "blank" && !acc.president.has(r.place_id)) acc.president.set(r.place_id, { state: r.race_id.split("-")[1], years: {}, specialYears: {} });
+  const nameOf = (place: string): string => list.get(place)?.name ?? "";
   const finish = <T extends CountyEntry>(mod: "president" | "senate" | "governor", withSpecial: boolean): Record<string, T> => {
     const out: Record<string, T> = {};
     // The presidential file lists counties state by state (by postal code) and by name within a state; the others go by county code.
-    const key = (p: string) => `${acc[mod].get(p)!.state}|${nameOf(acc[mod].get(p)!.nameFrom)}|${p}`;
+    const key = (p: string) => `${acc[mod].get(p)!.state}|${nameOf(p)}|${p}`;
     const order = mod === "president" ? [...acc[mod].keys()].sort((x, y) => (key(x) < key(y) ? -1 : 1)) : [...acc[mod].keys()].sort();
     for (const place of order) {
       const e = acc[mod].get(place)!;
-      out[place] = { state: e.state, countyName: nameOf(e.nameFrom), years: e.years, ...(withSpecial ? { specialYears: e.specialYears } : {}) } as unknown as T;
+      out[place] = { state: e.state, countyName: nameOf(place), years: e.years, ...(withSpecial ? { specialYears: e.specialYears } : {}) } as unknown as T;
     }
     return out;
   };
@@ -152,47 +169,41 @@ export function countyHouseResults(): Record<string, HouseCountyEntry> {
   ));
 }
 function buildCountyHouseResults(): Record<string, HouseCountyEntry> {
-  const list = countyList(), c = countyCarried();
+  // Every regular U.S. House race of the standard's race list, 2012 to 2025, in its deciding round: a county is
+  // the sum of the standard's county rows of the districts touching it (user, 2026-12-31: pages read the
+  // standard). 2026 is read from the 2026 tables.
+  const list = countyList();
   type Acc = { sides: Sides; districts: Set<number> };
   const byYear = new Map<string, Map<string, Acc>>();
-  for (const p of housePieceRows()) {
-    if (p.store === "house_pieces_2026") continue; // the 2026 county rows are read from the 2026 tables
-    const year = p.race_id.slice(0, 4);
-    const v = filed(p.store, p.race_id, p.round, p.place_id, countySums(Number(year)).get(`${p.race_id}|${p.round}`)?.get(p.place_id));
-    let places = byYear.get(year);
-    if (!places) byYear.set(year, (places = new Map()));
-    let a = places.get(p.place_id);
-    if (!a) places.set(p.place_id, (a = { sides: [0, 0, 0], districts: new Set() }));
-    for (let i = 0; i < 3; i++) a.sides[i] += v[i];
-    a.districts.add(Number(p.race_id.split("-")[3]));
-  }
-  // Rows the county file has under a code with no pieces, or under a code that is not a county; rows it lacks.
-  const extra = new Map<string, Set<string>>(), absent = new Set<string>();
-  for (const r of countyCarriedRows()) {
-    if (r.store !== "house_county" || r.race_id === "2026") continue; // 2026 is not in this module (the 2026 tables hold it)
-    if (r.field === "not_listed" || r.field === "blank") absent.add(`${r.race_id}|${r.place_id}`);
-    else (extra.get(r.race_id) ?? extra.set(r.race_id, new Set()).get(r.race_id)!).add(r.place_id);
+  for (const year of STANDARD_YEARS) {
+    if (year >= 2026) continue;
+    const sums = countySums(year);
+    for (const r of standardRaces(year)) {
+      if (r.office !== "house" || r.type !== "regular") continue;
+      const rows = sums.get(`${r.race_id}|${r.deciding_round}`);
+      if (!rows) continue;
+      let places = byYear.get(String(year));
+      if (!places) byYear.set(String(year), (places = new Map()));
+      for (const [place, s] of rows) {
+        let a = places.get(place);
+        if (!a) places.set(place, (a = { sides: [0, 0, 0], districts: new Set() }));
+        for (let i = 0; i < 3; i++) a.sides[i] += s[i];
+        a.districts.add(Number(r.district));
+      }
+    }
   }
   const notes = new Map(houseCountyNoteRows().map((n) => [`${n.year}|${n.place_id}`, n]));
   const out = new Map<string, HouseCountyEntry>();
-  for (const year of [...new Set([...byYear.keys(), ...extra.keys()])].sort()) {
-    const places = byYear.get(year) ?? new Map<string, Acc>();
-    for (const place of new Set([...places.keys(), ...(extra.get(year) ?? [])])) {
-      if (absent.has(`${year}|${place}`)) continue;
-      const a = places.get(place) ?? { sides: [0, 0, 0] as Sides, districts: new Set<number>() };
-      const k = `house_county|${year}||${place}|`;
-      const num = (field: string, from: number) => { const on = c.get(k + field); return on !== undefined ? Number(on) : from; };
-      const dem = num("dem", a.sides[0]), rep = num("rep", a.sides[1]), oth = num("oth", a.sides[2]);
-      const total = num("total_votes", a.sides[0] + a.sides[1] + a.sides[2]);
-      const d = c.get(k + "districts");
-      const districts = d !== undefined ? (d === "" ? [] : d.split(";").map(Number)) : [...a.districts].sort((x, y) => x - y);
+  for (const year of [...byYear.keys()].sort()) {
+    for (const [place, a] of byYear.get(year)!) {
+      const [dem, rep, oth] = a.sides;
       const n = notes.get(`${year}|${place}`);
-      const row: HouseCountyYearResult = { ...countyResult(dem, rep, oth, total), districts };
+      const row: HouseCountyYearResult = { ...countyResult(dem, rep, oth, dem + rep + oth), districts: [...a.districts].sort((x, y) => x - y) };
       if (n?.same_party_note) row.samePartyNote = n.same_party_note;
       if (n && n.votes_known !== "") row.votesKnown = n.votes_known === "1";
       if (n && n.dem_pct !== "") { row.demPct = Number(n.dem_pct); row.repPct = Number(n.rep_pct); row.margin = Number(n.margin); }
       let e = out.get(place);
-      if (!e) out.set(place, (e = { state: c.get(k + "state") ?? list.get(place)?.state ?? "", countyName: c.get(k + "name") ?? list.get(place)?.name ?? "", years: {} }));
+      if (!e) out.set(place, (e = { state: list.get(place)?.state ?? "", countyName: list.get(place)?.name ?? "", years: {} }));
       e.years[Number(year)] = row;
     }
   }

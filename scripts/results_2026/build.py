@@ -39,7 +39,8 @@ def log(msg):
 # ---------------------------------------------------------------- reader cache
 # A state's reader gives the same rows while its code and its files are the same, so its result is kept in
 # .standard-work/results_2026_cache/{ST}.pkl (git-ignored) and taken again on the next build. The key is the
-# text of every script in this folder, and the size and time of every file under raw/direct/{ST}/ and of
+# text of every script in this folder but the {xx}_precincts.py readers of other states (one is counted where the
+# state's own reader imports it), and the size and time of every file under raw/direct/{ST}/ and of
 # every other file of the repository the reader opened when it last ran (recorded by Python's "open" audit
 # event). A reader that reads a file outside its folder through something other than Python's open (a
 # subprocess, Arrow) must list it in CACHE_EXTRA. RESULTS_2026_NO_CACHE=1 reads every state afresh.
@@ -66,9 +67,18 @@ def _sig(path):
         return None
 
 
-def _code_sig():
+def _code_sig(st):
+    here = Path(__file__).parent
+    mine, todo = set(), [f"{st.lower()}_precincts"]
+    while todo:   # the state's own reader and the readers it imports (Pennsylvania's uses Missouri's)
+        name = todo.pop()
+        if name not in mine and (here / f"{name}.py").exists():
+            mine.add(name)
+            todo += re.findall(r"^\s*(?:import|from) ([a-z]{2}_precincts)\b", (here / f"{name}.py").read_text(), re.M)
     h = hashlib.blake2b(digest_size=16)
-    for f in sorted(Path(__file__).parent.glob("*.py")):
+    for f in sorted(here.glob("*.py")):
+        if re.fullmatch(r"[a-z]{2}_precincts", f.stem) and f.stem not in mine:
+            continue
         h.update(f.name.encode() + b"\0" + f.read_bytes())
     h.update(sys.version.encode())
     return h.hexdigest()
@@ -83,7 +93,7 @@ def cached_adapter(st, adapter):
         return {str(f): _sig(f) for f in sorted(folder.rglob("*")) if f.is_file()} if folder.exists() else {}
 
     spot = CACHE_DIR / f"{st}.pkl"
-    code = _code_sig()
+    code = _code_sig(st)
     if not os.environ.get("RESULTS_2026_NO_CACHE") and spot.exists():
         try:
             kept = pickle.loads(spot.read_bytes())

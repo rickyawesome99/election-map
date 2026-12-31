@@ -996,7 +996,22 @@
     "repVotes": 0,
     "othVotes": 1816,
     "totalVotes": 16304,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kaialii Kahele",
+      "party": "D",
+      "votes": 14488,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Kimberly Arianoff",
+      "party": "O",
+      "votes": 1816
+     }
+    ],
+    "note": "Election for the unexpired term (\"State Senator, Dist 1 Vacancy\"): Kahele, appointed after his father's death, against Kimberly Arianoff (Libertarian). Candidates from the Office of Elections' 2016 general results (files.hawaii.gov/elections/files/results/2016/general/media.txt), whose figures equal these"
    },
    "2": {
     "demVotes": 11664,

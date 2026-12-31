@@ -2,8 +2,8 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { countyCarried, countySums } from "./countyRecords";
-import { countyCarriedRows, countyColumns, countyFileRows, housePieceRows } from "./countyTables";
-import { shownName, countyRows, raceAliasRows, results2026CountyRounds, results2026FileRows, results2026OwnRounds, sourceDetailRows, specialDetailRows, standardTotals, statewideFileRows, type Row } from "./tables";
+import { countyCarriedRows, countyColumns, housePieceRows } from "./countyTables";
+import { shownName, countyRows, raceAliasRows, results2026CountyRounds, results2026FileRows, results2026OwnRounds, sourceDetailRows, specialDetailRows, standardRaces, standardTotals, statewideFileRows, type Row } from "./tables";
 import { fromSnapshot } from "./snapshot";
 
 // County results as rows of the county files the site reads while it runs, built from
@@ -14,13 +14,11 @@ const cache = new Map<string, Row[]>();
 /** Built once per process; a production build reads it from data/generated/standard-cache/county-file-{name}.json (./snapshot.ts). */
 const once = (name: string, read: () => string, build: () => Row[]): Row[] => cache.get(name) ?? cache.set(name, fromSnapshot(`county-file-${name}`, read, build)).get(name)!;
 
-function filedSides(store: string, race: string, round: string, place: string): { dem: number; rep: number; oth: number; total: number } {
+/** One county piece's figures: the sums of the standard's county rows (user, 2026-12-31: no old file's figure). */
+function filedSides(_store: string, race: string, round: string, place: string): { dem: number; rep: number; oth: number; total: number } {
   const s = countySums(Number(race.slice(0, 4))).get(`${race}|${round}`)?.get(place);
-  const c = countyCarried(), k = `${store}|${race}|${round}|${place}|`;
-  const v = (field: string, i: number) => { const on = c.get(k + field); return on !== undefined ? Number(on) : s ? s[i] : 0; };
-  const dem = v("dem", 0), rep = v("rep", 1), oth = v("oth", 2);
-  const t = c.get(k + "total_votes");
-  return { dem, rep, oth, total: t !== undefined ? Number(t) : dem + rep + oth };
+  const dem = s ? s[0] : 0, rep = s ? s[1] : 0, oth = s ? s[2] : 0;
+  return { dem, rep, oth, total: dem + rep + oth };
 }
 
 /**
@@ -47,25 +45,31 @@ export function housePieceFileRows(store: "house_pieces" | "house_pieces_2012_20
   });
 }
 
-/** The statewide offices by county, as rows of statewide/statewide_county_results.csv. */
+/**
+ * The statewide offices by county, as rows of statewide/statewide_county_results.csv: every tracked statewide race
+ * (races/statewide_file.csv) in its deciding round, each county the sum of the standard's county rows (user,
+ * 2026-12-31: pages read the standard, not the old county files).
+ */
 export function statewideCountyFileRows(): Row[] {
   return once("statewide", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-statewide.json"), "utf8"), () => {
     const old = new Map<string, string>();
     for (const a of raceAliasRows()) if (a.kind === "statewide race id") old.set(a.race_id, a.old_id);
+    const deciding = new Map<string, string>();
     const out: Row[] = [];
-    const junk = new Map<string, Row>();
-    for (const r of countyCarriedRows()) if (r.store === "statewide" && r.field !== "total_votes") junk.set(`${r.race_id}|${r.round}|${r.place_id}`, r);
-    const list = new Set(countyRows().map((c) => c.county_id));
-    // races in the order of the statewide races file, counties by code
-    const position = new Map(statewideFileRows().map((w, i) => [w.standard_race_id, i]));
-    const files = countyFileRows().filter((f) => f.store === "statewide").sort((x, y) => (position.get(x.race_id) ?? 0) - (position.get(y.race_id) ?? 0));
-    for (const f of files) {
-      const places = new Set([...(countySums(Number(f.race_id.slice(0, 4))).get(`${f.race_id}|${f.round}`)?.keys() ?? [])]);
-      for (const k of junk.keys()) { const [race, round, place] = k.split("|"); if (race === f.race_id && round === f.round) places.add(place); }
-      for (const place of [...places].sort()) {
-        if (list.has(place) && !countySums(Number(f.race_id.slice(0, 4))).get(`${f.race_id}|${f.round}`)?.has(place)) continue;
-        const v = filedSides("statewide", f.race_id, f.round, place);
-        out.push({ race_id: old.get(f.race_id) ?? "", state: f.state, year: f.year, county_fips: place, dem_votes: String(v.dem), rep_votes: String(v.rep), oth_votes: String(v.oth), total_votes: String(v.total) });
+    for (const w of statewideFileRows()) {
+      const year = Number(w.standard_race_id.slice(0, 4));
+      if (!deciding.size || !deciding.has(w.standard_race_id)) for (const r of standardRaces(year)) deciding.set(r.race_id, r.deciding_round);
+      const sums = countySums(year);
+      let places = sums.get(`${w.standard_race_id}|${deciding.get(w.standard_race_id) ?? "general"}`);
+      if (!places) {
+        const other = [...sums.keys()].filter((k) => k.startsWith(`${w.standard_race_id}|`));
+        if (other.length === 1) places = sums.get(other[0]);
+      }
+      if (!places) continue;
+      const state = w.standard_race_id.split("-")[1];
+      for (const place of [...places.keys()].sort()) {
+        const v = places.get(place)!;
+        out.push({ race_id: old.get(w.standard_race_id) ?? w.race_id, state, year: String(year), county_fips: place, dem_votes: String(v[0]), rep_votes: String(v[1]), oth_votes: String(v[2]), total_votes: String(v[0] + v[1] + v[2]) });
       }
     }
     return out;
@@ -137,30 +141,32 @@ export function results2026CountyFileRows(): Row[] {
 }
 
 /**
- * The special-election list's county rows, as rows of specials/special_county_results.csv with the
- * list's id: special_id, county (the name), dem_votes, rep_votes, other_votes, total_votes.
+ * The special elections' county rows, as rows of specials/special_county_results.csv with the list's id: special_id,
+ * county (the name), dem_votes, rep_votes, other_votes, total_votes. Every special of the list whose race holds
+ * county rows, in the race's deciding round (or its one round with county rows), each county the sum of the
+ * standard's rows (user, 2026-12-31: pages read the standard, not the old county files).
  */
 export function specialCountyFileRows(): Row[] {
   return once("special_list", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-special_list.json"), "utf8"), () => {
     const names = new Map(countyRows().map((c) => [c.county_id, c.name]));
     const special = new Map<string, string[]>();
     for (const d of specialDetailRows()) if (d.race_id) (special.get(d.race_id) ?? special.set(d.race_id, []).get(d.race_id)!).push(d.special_id);
-    const unplaced = new Map<string, Set<string>>();
-    for (const r of countyCarriedRows()) if (r.store === "special_list" && r.place_id && !names.has(r.place_id)) (unplaced.get(`${r.race_id}|${r.round}`) ?? unplaced.set(`${r.race_id}|${r.round}`, new Set()).get(`${r.race_id}|${r.round}`)!).add(r.place_id);
-    const out: Row[] = [], carried = countyCarried();
-    for (const f of countyFileRows()) {
-      if (f.store !== "special_list") continue;
-      const key = `${f.race_id}|${f.round}`;
-      const places = [...(countySums(Number(f.race_id.slice(0, 4))).get(key)?.keys() ?? []), ...(unplaced.get(key) ?? [])];
-      // as the list files them: by the name it uses, or in the order carried for a file kept another way
-      const nameOf = (place: string) => carried.get(`special_list|${key}|${place}|name`) ?? names.get(place) ?? place;
-      const order = carried.get(`special_list|${key}||order`)?.split(";");
-      if (order) places.sort((x, y) => order.indexOf(x) - order.indexOf(y));
-      else places.sort((x, y) => (nameOf(x) < nameOf(y) ? -1 : nameOf(x) > nameOf(y) ? 1 : 0));
-      for (const special_id of special.get(f.race_id) ?? []) {
-        for (const place of places) {
-          const v = filedSides("special_list", f.race_id, f.round, place);
-          out.push({ special_id, county: nameOf(place), dem_votes: String(v.dem), rep_votes: String(v.rep), other_votes: String(v.oth), total_votes: String(v.total) });
+    const deciding = new Map<string, string>();
+    for (const year of new Set([...special.keys()].map((r) => Number(r.slice(0, 4))))) for (const r of standardRaces(year)) deciding.set(r.race_id, r.deciding_round);
+    const out: Row[] = [];
+    for (const [race, ids] of [...special].sort((x, y) => (x[0] < y[0] ? -1 : 1))) {
+      const sums = countySums(Number(race.slice(0, 4)));
+      let places = sums.get(`${race}|${deciding.get(race) ?? "general"}`);
+      if (!places) {
+        const other = [...sums.keys()].filter((k) => k.startsWith(`${race}|`));
+        if (other.length === 1) places = sums.get(other[0]);
+      }
+      if (!places) continue;
+      const order = [...places.keys()].sort((x, y) => ((names.get(x) ?? x) < (names.get(y) ?? y) ? -1 : 1));
+      for (const special_id of ids) {
+        for (const place of order) {
+          const v = places.get(place)!;
+          out.push({ special_id, county: names.get(place) ?? place, dem_votes: String(v[0]), rep_votes: String(v[1]), other_votes: String(v[2]), total_votes: String(v[0] + v[1] + v[2]) });
         }
       }
     }

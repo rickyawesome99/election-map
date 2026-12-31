@@ -2624,7 +2624,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-HI-state_house-7,general,tom-belekanich,Tom Belekanich,Tom Belekanich,R,,R,1974,,,klarner_slers
 2018-HI-state_house-8,general,troy-hashimoto,Troy Hashimoto,Troy Hashimoto,D,,D,,,1,klarner_slers
 2018-HI-state_house-9,general,justin-woodson,Justin Woodson,Justin H. Woodson,D,,D,,1,1,klarner_slers
-2018-HI-state_senate-1,general,kaialii-kahele,Kaialii Kahele,Kaialii Kahele,D,,D,12492,1,1,klarner_slers
+2018-HI-state_senate-1,general,kai-kahele,Kai Kahele,Kaialii Kahele,D,,D,12492,1,1,klarner_slers
 2018-HI-state_senate-1,general,kimberly-arianoff,Kimberly Arianoff,Kimberly A. Arianoff,O,,O,1792,,,klarner_slers
 2018-HI-state_senate-12,general,sharon-moriwaki,Sharon Moriwaki,Sharon y. Moriwaki,D,,D,9505,,1,klarner_slers
 2018-HI-state_senate-12,general,lynn-mariano,Lynn Mariano,Lynn Barry Mariano,R,,R,3998,,,klarner_slers
@@ -9478,10 +9478,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-PA-house-7,general,susan-wild,Susan Wild,Susan Ellis Wild,D,,D,140813,,1,site_files_2026-12
 2018-PA-house-7,general,marty-nothstein,Marty Nothstein,Marty Nothstein,R,,R,114437,,,site_files_2026-12
 2018-PA-house-7,general,,Other candidates,,O,,O,8011,,,site_files_2026-12
-2018-PA-house-7-special,general,mary-gay-scanlon,Mary Gay Scanlon,Mary Gay Scanlon,D,Democratic,D,173268,,1,wikipedia
-2018-PA-house-7-special,general,pearl-kim,Pearl Kim,Pearl Kim,R,Republican,R,152503,,,wikipedia
-2018-PA-house-7-special,general,sandra-teresa-salas,Sandra Teresa Salas,Sandra Teresa Salas,O,Libertarian,O,3177,,,wikipedia
-2018-PA-house-7-special,general,brianna-johnston,Brianna Johnston,Brianna Johnston,O,Green,O,2511,,,wikipedia
+2018-PA-house-7-special,general,mary-gay-scanlon,Mary Gay Scanlon,Mary Gay Scanlon,D,Democratic,D,173268,,1,state_election_office
+2018-PA-house-7-special,general,pearl-kim,Pearl Kim,Pearl Kim,R,Republican,R,152503,,,state_election_office
+2018-PA-house-7-special,general,sandra-teresa-salas,Sandra Teresa Salas,Sandra Teresa Salas,O,Libertarian,O,3177,,,state_election_office
+2018-PA-house-7-special,general,brianna-johnston,Brianna Johnston,Brianna Johnston,O,Green,O,2511,,,state_election_office
 2018-PA-house-8,general,matt-cartwright,Matt Cartwright,Matt Cartwright,D,,D,135603,1,1,site_files_2026-12
 2018-PA-house-8,general,john-chrin,John Chrin,John Chrin,R,,R,112563,,,site_files_2026-12
 2018-PA-house-9,general,denny-wolff,Denny Wolff,Denny Wolff,D,,D,100204,,,site_files_2026-12

@@ -1,0 +1,24 @@
+{
+ "year": 2012,
+ "st": "ME",
+ "office": "USS",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "me-official-2012",
+ "written": "2026-12-31T14:55:16Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 23000001,
+ "n": 878,
+ "shapes": 897,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "slot",
+ "rows": {
+  "units": 1592,
+  "spread": 4786,
+  "moves": 55,
+  "lines": 947,
+  "unit_names": 542,
+  "built": 544
+ }
+}

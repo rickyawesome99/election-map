@@ -1,0 +1,25 @@
+{
+ "year": 2014,
+ "st": "MI",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "mi-official-2014",
+ "written": "2026-12-31T17:01:52Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 26000001,
+ "n": 4342,
+ "shapes": 4849,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "slot",
+ "district_copies": 20,
+ "rows": {
+  "units": 14977,
+  "spread": 71647,
+  "moves": 116,
+  "lines": 6217,
+  "unit_names": 5023,
+  "built": 4339
+ }
+}

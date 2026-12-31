@@ -167,6 +167,18 @@ vs. certified 116,454 / 163,387), Senate (36,010 / 138,080 vs. 36,200 / 138,149)
 every year and office this project's pipeline currently tracks (2016-2024, President/
 Senate/Governor/House, minus years each office had no election).
 
+### Correction, 2026-12-31: two precincts in the wrong borough (2016-2020)
+
+`precinct_code_to_fips.json` (not kept) was derived from a name-keyed table, and two precincts went to the
+wrong borough: **30-200 Central** (Kenai Peninsula) was put in Yukon-Koyukuk, whose district 6 has a precinct
+called Central too, and **37-700 Akutan** (Aleutians East) in Aleutians West. The 2016, 2018 and 2020 borough rows
+are now built by `scripts/project2012/build-alaska-boroughs.py --write` from the same state files (kept in
+`data-entry/precincts/raw/official/ak/{year}/`), with the same conventions (write-ins left out of "other", HD99
+not placed, district ballots split by each borough's share of the office's precinct votes). Before the change
+it gave back every held figure when the two precincts were placed as the old crosswalk had them, so these two
+precincts are the only difference. Statewide sums are unchanged. Accepted as standard build 178. 2022 and 2024
+(built from the CVR on the same crosswalk) are not yet checked for the same two precincts.
+
 ## Bugs found in ballot extraction (both years affected, fixed for both)
 
 Three real bugs were found and fixed while building the 2022 pipeline, discovered because

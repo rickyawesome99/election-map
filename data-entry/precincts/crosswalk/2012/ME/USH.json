@@ -1,0 +1,25 @@
+{
+ "year": 2012,
+ "st": "ME",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "me-official-2012",
+ "written": "2026-12-31T14:55:18Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 23000001,
+ "n": 878,
+ "shapes": 897,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "slot",
+ "district_copies": 0,
+ "rows": {
+  "units": 1076,
+  "spread": 3029,
+  "moves": 32,
+  "lines": 947,
+  "unit_names": 543,
+  "built": 546
+ }
+}

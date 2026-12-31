@@ -60,6 +60,8 @@ class Log:
         self.before: dict[str, np.ndarray] | None = None
         self.move_rows: pd.DataFrame | None = None
         self.shape_rows: pd.DataFrame | None = None
+        self.office_lines: pd.DataFrame | None = None
+        self.office_shapes: int | None = None
 
     # ── once per build ──────────────────────────────────────────────────────
     def units(self, df: pd.DataFrame) -> None:
@@ -93,6 +95,17 @@ class Log:
         self.unit_rows.append(pd.DataFrame({"mk": u["mk"].astype("int64"), "district": str(district), "side": u["comp"].astype("int8"), "shape": -1, "grp": gid, "votes": u["votes"].astype("float64")}))
         for side, (target, wt) in shares.items():
             self.spread_rows.append(pd.DataFrame({"grp": gid, "side": np.int8(side), "shape": np.asarray(target, dtype=np.int64), "share": np.asarray(wt, dtype=np.float64), "how": how}))
+
+    def district_lines(self, rows: np.ndarray, cols_idx: np.ndarray, share: np.ndarray, split: np.ndarray, shapes: int,
+                       extra_moves: pd.DataFrame | None) -> None:
+        """This office's own lines, where each district's votes keep to the base precincts inside it (own shapes, 2022 on):
+        a shape that holds votes of a second district has a copy past the last shape, the votes moved to it."""
+        if not self.on:
+            return
+        self.office_lines = pd.DataFrame({"shape": np.asarray(rows, dtype=np.int64), "precinct": np.asarray(cols_idx, dtype=np.int64), "share": np.asarray(share, dtype=np.float64), "real_split": np.asarray(split, dtype=bool)})
+        self.office_shapes = int(shapes)
+        if extra_moves is not None and len(extra_moves):
+            self.move_rows = extra_moves if self.move_rows is None else pd.concat([self.move_rows, extra_moves], ignore_index=True)
 
     def before_moves(self, dv3: dict[str, np.ndarray]) -> None:
         if self.on:
@@ -131,8 +144,10 @@ class Log:
             tables: dict[str, pd.DataFrame | None] = {
                 "units": pd.concat(self.unit_rows, ignore_index=True) if self.unit_rows else None,
                 "spread": pd.concat(self.spread_rows, ignore_index=True) if self.spread_rows else None,
-                "moves": self.move_rows, "shapes": self.shape_rows, "lines": self.line_rows,
+                "moves": self.move_rows, "shapes": self.shape_rows, "lines": self.line_rows if self.office_lines is None else self.office_lines,
             }
+            if self.office_shapes is not None:
+                meta = {**meta, "shapes": self.office_shapes, "district_copies": self.office_shapes - int(self.meta.get("shapes", 0))}
             if tables["units"] is not None and self.unit_names is not None:
                 used = self.unit_names[self.unit_names["mk"].isin(set(tables["units"]["mk"]))]
                 tables["unit_names"] = used

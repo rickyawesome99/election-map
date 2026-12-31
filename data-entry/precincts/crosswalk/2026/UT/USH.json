@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "UT",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-31T07:44:35Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 49000001,
+ "n": 3128,
+ "shapes": 3128,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 8089,
+  "spread": 49825,
+  "unit_names": 2720,
+  "built": 2675
+ }
+}

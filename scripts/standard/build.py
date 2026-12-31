@@ -722,7 +722,9 @@ def step_county():
     pd_rows, p8 = C.president_districts(ROOT, RR, {r["county_id"] for r in county_rows})
     frf, p9 = C.first_round_file(ROOT, RR, counties)
     third_base = rows + hp
-    added, tc, tf, p5 = C.third_candidates(ROOT, RR, third_base, lambda n, st, y, rid: (lambda cid: (cid, names.name.get(cid, n)))(names.resolve(n, st, y, rid) or ""))
+    # A named candidate can be taken out of a special's "other" figure too (since 2026-12-31): the special list's
+    # county rows are in the index, and their "other" row is lowered in place (sp keeps its own place in rows below).
+    added, tc, tf, p5 = C.third_candidates(ROOT, RR, third_base + sp, lambda n, st, y, rid: (lambda cid: (cid, names.name.get(cid, n)))(names.resolve(n, st, y, rid) or ""))
     r26, c26, f26, p6, rounds26 = C.results_2026(ROOT, RR, counties, alias["2026 results key"], race_source)
     fr, fr_used, p7 = C.first_rounds(ROOT, RR, counties, alias["past results key"], rounds26)
     # One round of a race is held once: per-candidate rows are kept over the same round's two-side rows.
@@ -732,6 +734,8 @@ def step_county():
     rows = sides + sw + sp + r26 + fr + pd_rows + frf
     lop, p10 = C.leg_own_precincts(ROOT, RR, counties, {(r[0], r[1]) for r in rows})
     rows += lop
+    rows, lone = C.name_lone_other(RR, rows)
+    print(f"county rows: 'Other candidates' named as the round's one other candidate in {len(lone):,} race-rounds")
     carried += hc + hcar + swc + spc + tc + c26 + dup
     seen_twice = collections.Counter((r[0], r[1], r[2], r[3], r[4], r[6]) for r in rows)
     check("a candidate has one row per county in a round", [k for k, n in seen_twice.items() if n > 1][:50])

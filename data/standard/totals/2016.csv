@@ -2204,8 +2204,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-HI-state_house-8,general,joe-souki,Joe Souki,Joe Souki,D,,D,6514,1,1,klarner_slers
 2016-HI-state_house-8,general,gilbert-rebolledo,Gilbert Rebolledo,Gilbert Rebolledo,R,,R,2575,,,klarner_slers
 2016-HI-state_house-9,general,justin-woodson,Justin Woodson,Justin H. Woodson,D,,D,,1,1,klarner_slers
-2016-HI-state_senate-1,general,,Democratic candidates,,D,,D,14488,,,klarner_slers
-2016-HI-state_senate-1,general,,Other candidates,,O,,O,1816,,,klarner_slers
+2016-HI-state_senate-1,general,kai-kahele,Kai Kahele,Kaialii Kahele,D,,D,14488,1,1,klarner_slers
+2016-HI-state_senate-1,general,kimberly-arianoff,Kimberly Arianoff,Kimberly Arianoff,O,,O,1816,,,klarner_slers
 2016-HI-state_senate-10,general,les-ihara,Les Ihara,Les Ihara Jr.,D,,D,13845,1,1,klarner_slers
 2016-HI-state_senate-10,general,arnold-phillips,Arnold Phillips,Arnold T. Phillips II,O,,O,2712,,,klarner_slers
 2016-HI-state_senate-11,general,brian-taniguchi,Brian Taniguchi,Brian T. Taniguchi,D,,D,14943,1,1,klarner_slers
@@ -6369,8 +6369,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NE-state_senate-25,general,jim-gordon-ne,Jim Gordon,Jim Gordon,O,,D,10258,,,wikipedia
 2016-NE-state_senate-27,general,anna-wishart,Anna Wishart,Anna Wishart,O,,D,9930,,1,wikipedia
 2016-NE-state_senate-27,general,dick-clark,Dick Clark,Dick Clark,O,,O,3657,,,wikipedia
-2016-NE-state_senate-29,general,,Democratic candidates,,D,,D,14281,,,wikipedia
-2016-NE-state_senate-29,general,,Other candidates,,O,,O,2936,,,wikipedia
+2016-NE-state_senate-29,general,kate-bolz,Kate Bolz,Kate Bolz,O,,D,14281,1,1,wikipedia
+2016-NE-state_senate-29,general,melody-vaccaro,Melody Vaccaro,Melody Vaccaro,O,,O,2936,,,wikipedia
 2016-NE-state_senate-3,general,carol-blood,Carol Blood,Carol Blood,O,,D,7959,,1,wikipedia
 2016-NE-state_senate-3,general,tommy-garrett,Tommy Garrett,Tommy Garrett,O,,R,7476,1,,wikipedia
 2016-NE-state_senate-31,general,rick-kolowski,Rick Kolowski,Rick Kolowski,O,,D,9762,1,1,wikipedia
@@ -7495,9 +7495,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NV-state_senate-11,general,aaron-ford,Aaron Ford,Aaron D. Ford,D,,D,22439,1,1,klarner_slers
 2016-NV-state_senate-11,general,jon-frazier,Jon Frazier,Jon Frazier,R,,R,14221,,,klarner_slers
 2016-NV-state_senate-11,general,lesley-chan,Lesley Chan,Lesley Chan,O,,O,2229,,,klarner_slers
-2016-NV-state_senate-13,general,,Democratic candidates,,D,,D,27280,,,klarner_slers
-2016-NV-state_senate-13,general,,Republican candidates,,R,,R,15811,,,klarner_slers
-2016-NV-state_senate-13,general,,Other candidates,,O,,O,2406,,,klarner_slers
+2016-NV-state_senate-13,general,julia-ratti,Julia Ratti,Julia Ratti,D,,D,27280,,1,klarner_slers
+2016-NV-state_senate-13,general,kent-bailey,Kent Bailey,Kent Bailey,R,,R,15811,,,klarner_slers
+2016-NV-state_senate-13,general,brandon-jacobs,Brandon Jacobs,Brandon Jacobs,O,,O,2406,,,klarner_slers
 2016-NV-state_senate-15,general,heidi-gansert,Heidi Gansert,Heidi S. Gansert,R,,R,33822,,1,klarner_slers
 2016-NV-state_senate-15,general,devon-thomas-reese,Devon Thomas Reese,Devon Thomas Reese,D,,D,26773,,,klarner_slers
 2016-NV-state_senate-18,general,scott-hammond-nv,Scott Hammond,Scott T. Hammond,R,,R,34805,1,1,klarner_slers

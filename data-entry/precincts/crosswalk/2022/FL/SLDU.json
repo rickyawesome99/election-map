@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "FL",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T19:16:53Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 12000001,
+ "n": 5703,
+ "shapes": 6017,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "party",
+ "district_copies": 21,
+ "rows": {
+  "units": 7690,
+  "spread": 1478,
+  "moves": 86,
+  "lines": 6489,
+  "unit_names": 3793,
+  "built": 3663
+ }
+}

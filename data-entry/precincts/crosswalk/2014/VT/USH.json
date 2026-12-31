@@ -1,0 +1,23 @@
+{
+ "year": 2014,
+ "st": "VT",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "vt-official-2014",
+ "written": "2026-12-31T17:02:39Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 50000001,
+ "n": 283,
+ "shapes": 284,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "slot",
+ "rows": {
+  "units": 822,
+  "spread": 54,
+  "lines": 331,
+  "unit_names": 275,
+  "built": 281
+ }
+}

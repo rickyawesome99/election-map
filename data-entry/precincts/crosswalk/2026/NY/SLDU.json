@@ -5,8 +5,8 @@
  "builder": "build_results_medsl",
  "variant": "",
  "src": "official-2026",
- "written": "2026-12-28T00:03:22Z",
- "rounding": "each side to its rounded total by largest remainder",
+ "written": "2026-12-31T20:17:16Z",
+ "rounding": "each side to its rounded total within each district by largest remainder",
  "first_pid": 36000001,
  "n": 13402,
  "shapes": 13402,
@@ -15,8 +15,8 @@
  "basis": "party",
  "rows": {
   "units": 20365,
-  "spread": 39837,
+  "spread": 17863,
   "unit_names": 9172,
-  "built": 12825
+  "built": 12949
  }
 }

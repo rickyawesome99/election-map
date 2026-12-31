@@ -1,0 +1,23 @@
+{
+ "year": 2022,
+ "st": "TX",
+ "office": "GOV",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T07:12:36Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 48000001,
+ "n": 9712,
+ "shapes": 9634,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "slot",
+ "rows": {
+  "units": 26884,
+  "spread": 345,
+  "lines": 9770,
+  "unit_names": 9256,
+  "built": 9328
+ }
+}

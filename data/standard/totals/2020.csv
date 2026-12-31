@@ -97,8 +97,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-AK-state_senate-J,general,tom-begich,Tom Begich,Tom Begich,D,,D,9305,1,1,klarner_slers
 2020-AK-state_senate-L,general,natasha-von-imhof,Natasha von Imhof,Natasha A. von Imhof,R,,R,10222,1,1,klarner_slers
 2020-AK-state_senate-L,general,roselynn-cacy,Roselynn Cacy,Roselynn Cacy,D,,D,6725,,,klarner_slers
-2020-AK-state_senate-M,general,,Republican candidates,,R,,R,10410,,,klarner_slers
-2020-AK-state_senate-M,general,,Other candidates,,O,,O,7607,,,klarner_slers
+2020-AK-state_senate-M,general,josh-revak,Josh Revak,Josh Revak,R,,R,10410,1,1,klarner_slers
+2020-AK-state_senate-M,general,andy-holleman,Andy Holleman,Andy Holleman,O,,O,7607,,,klarner_slers
 2020-AK-state_senate-N,general,roger-holland,Roger Holland,Roger Holland,R,,R,10512,,1,klarner_slers
 2020-AK-state_senate-N,general,carl-johnson,Carl Johnson,Carl Johnson,D,,D,9650,,,klarner_slers
 2020-AK-state_senate-P,general,gary-stevens,Gary Stevens,Gary Stevens,R,,R,12895,1,1,klarner_slers
@@ -7766,10 +7766,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-NY-house-27,general,nate-mcmurray,Nate McMurray,Nathan McMurray,D,,D,149449,,,wikipedia
 2020-NY-house-27,general,christopher-jacobs,Christopher Jacobs,Chris Jacobs,R,,R,228885,1,1,wikipedia
 2020-NY-house-27,general,,Other candidates,,O,,O,4877,,,site_files_2026-12
-2020-NY-house-27-special,general,christopher-jacobs,Christopher Jacobs,Chris Jacobs,R,Republican,R,81085,,1,wikipedia
-2020-NY-house-27-special,general,nate-mcmurray,Nate McMurray,Nathan McMurray,D,Democratic,D,72998,,,wikipedia
-2020-NY-house-27-special,general,duane-whitmer,Duane Whitmer,Duane Whitmer,O,Libertarian,O,1500,,,wikipedia
-2020-NY-house-27-special,general,michael-gammariello,Michael Gammariello,Michael Gammariello,O,Green,O,1045,,,wikipedia
+2020-NY-house-27-special,general,christopher-jacobs,Christopher Jacobs,Chris Jacobs,R,Republican,R,81085,,1,state_election_office
+2020-NY-house-27-special,general,nate-mcmurray,Nate McMurray,Nathan McMurray,D,Democratic,D,72998,,,state_election_office
+2020-NY-house-27-special,general,duane-whitmer,Duane Whitmer,Duane Whitmer,O,Libertarian,O,1500,,,state_election_office
+2020-NY-house-27-special,general,michael-gammariello,Michael Gammariello,Michael Gammariello,O,Green,O,1045,,,state_election_office
 2020-NY-house-3,general,thomas-suozzi,Thomas Suozzi,Thomas Suozzi,D,,D,208555,1,1,wikipedia
 2020-NY-house-3,general,george-santos,George Santos,George Santos,R,,R,161931,,,wikipedia
 2020-NY-house-3,general,,Other candidates,,O,,O,2156,,,site_files_2026-12

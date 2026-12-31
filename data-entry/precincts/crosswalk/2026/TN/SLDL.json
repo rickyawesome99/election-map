@@ -5,8 +5,8 @@
  "builder": "build_results_medsl",
  "variant": "",
  "src": "official-2026",
- "written": "2026-12-27T06:19:30Z",
- "rounding": "each side to its rounded total by largest remainder",
+ "written": "2026-12-31T19:43:32Z",
+ "rounding": "each side to its rounded total within each district by largest remainder",
  "first_pid": 47000001,
  "n": 1862,
  "shapes": 1862,
@@ -17,6 +17,6 @@
   "units": 3824,
   "spread": 213,
   "unit_names": 1858,
-  "built": 1851
+  "built": 1854
  }
 }

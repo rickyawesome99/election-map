@@ -46,7 +46,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,AL,state_house,O,4390,0,105,39
 2014,AL,state_senate,D,366756,8,35,17
 2014,AL,state_senate,R,642053,26,35,17
-2014,AL,state_senate,O,51316,1,35,17
+2014,AL,state_senate,O,33486,1,35,17
 2014,AL,treasurer,D,0,0,1,0
 2014,AL,treasurer,R,748876,1,1,0
 2014,AL,treasurer,O,15224,0,1,0
@@ -159,7 +159,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,CO,state_house,R,982963,31,65,51
 2014,CO,state_house,O,25585,0,65,51
 2014,CO,state_senate,D,347145,7,18,13
-2014,CO,state_senate,R,578797,10,18,13
+2014,CO,state_senate,R,578797,11,18,13
 2014,CO,state_senate,O,34451,0,18,13
 2014,CO,treasurer,D,882437,0,1,1
 2014,CO,treasurer,R,979281,1,1,1
@@ -797,7 +797,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,OR,state_house,D,659903,35,60,38
 2014,OR,state_house,R,572673,25,60,38
 2014,OR,state_house,O,44211,0,60,38
-2014,OR,state_senate,D,367425,10,16,10
+2014,OR,state_senate,D,367425,11,16,10
 2014,OR,state_senate,R,287171,5,16,10
 2014,OR,state_senate,O,29494,0,16,10
 2014,PA,governor,D,1920355,1,1,1
@@ -1004,9 +1004,9 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,US,state_mine_inspector,D,0,0,1,0
 2014,US,state_mine_inspector,R,1050509,1,1,0
 2014,US,state_mine_inspector,O,0,0,1,0
-2014,US,state_senate,D,18441705,450,1083,643
-2014,US,state_senate,R,21556159,642,1083,643
-2014,US,state_senate,O,756851,2,1083,643
+2014,US,state_senate,D,18441705,451,1083,643
+2014,US,state_senate,R,21556159,643,1083,643
+2014,US,state_senate,O,739021,2,1083,643
 2014,US,superintendent,D,2969052,0,6,6
 2014,US,superintendent,R,3603705,6,6,6
 2014,US,superintendent,O,52644,0,6,6

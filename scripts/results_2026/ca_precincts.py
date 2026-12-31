@@ -92,6 +92,6 @@ def precincts(root):
             if OURS.search(r["ContestName"]) and r["ChoiceId"] != "0":
                 yield "Sacramento", r["PrecinctName"].strip(), r["ContestName"], r["ChoiceName"], _num(r["Total"])
     for path in sorted((root / "San_Mateo").glob("*.csv")):
-        for r in csv.DictReader(open(path, encoding="latin-1")):
+        for r in csv.DictReader(open(path, encoding="utf-8-sig")):
             if OURS.search(r["Contest_title"]) and r["Candidate_Type"] == "C":
                 yield "San Mateo", r["Precinct_name"].strip(), r["Contest_title"], r["candidate_name"], _num(r["total_votes"])

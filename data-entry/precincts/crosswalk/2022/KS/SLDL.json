@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "KS",
+ "office": "SLDL",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T19:17:14Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 20000001,
+ "n": 4193,
+ "shapes": 4388,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "party",
+ "district_copies": 9,
+ "rows": {
+  "units": 5809,
+  "spread": 583,
+  "moves": 32,
+  "lines": 4743,
+  "unit_names": 3750,
+  "built": 3688
+ }
+}

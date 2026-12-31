@@ -1,0 +1,24 @@
+{
+ "year": 2012,
+ "st": "OK",
+ "office": "SLDL",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ok-official-2012",
+ "written": "2026-12-31T14:56:04Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 40000001,
+ "n": 1984,
+ "shapes": 1948,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "party",
+ "district_copies": 0,
+ "rows": {
+  "units": 1291,
+  "spread": 378,
+  "lines": 3197,
+  "unit_names": 634,
+  "built": 659
+ }
+}

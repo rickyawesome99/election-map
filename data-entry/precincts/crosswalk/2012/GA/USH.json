@@ -1,0 +1,25 @@
+{
+ "year": 2012,
+ "st": "GA",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ga-official-2012",
+ "written": "2026-12-31T14:55:02Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 13000001,
+ "n": 2720,
+ "shapes": 2898,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "slot",
+ "district_copies": 56,
+ "rows": {
+  "units": 5040,
+  "spread": 94,
+  "moves": 236,
+  "lines": 4150,
+  "unit_names": 2819,
+  "built": 2689
+ }
+}

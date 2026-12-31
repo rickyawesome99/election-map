@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "MI",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T17:04:31Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 26000001,
+ "n": 4342,
+ "shapes": 4692,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "slot",
+ "district_copies": 15,
+ "rows": {
+  "units": 14280,
+  "spread": 19733,
+  "moves": 80,
+  "lines": 5046,
+  "unit_names": 4816,
+  "built": 4283
+ }
+}

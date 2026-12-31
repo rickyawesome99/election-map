@@ -17,7 +17,7 @@ import { AllRacesButton, ArrowOut } from "./ui";
 // cell, the result ledger, and TPL over time. Its House row is the county's district races added together; since
 // 2026-11-27 each contested district's incumbency and money are taken out, weighted by its share of the county's
 // House vote. Since 2026-12-20 it has State TPL's other two rows: State Legislature (both chambers' seats in the
-// county, from the precinct returns) and Statewide offices (the down-ballot statewide races' county margins).
+// county, from the standard's county results since 2026-12-31) and Statewide offices (the down-ballot statewide races' county margins).
 
 const COUNTY_ROWS = MATRIX_ROWS;
 const TYPE_ORDER: Record<string, number> = { P: 0, G: 1, S: 2, H: 3, L: 4, X: 5 };
@@ -65,7 +65,7 @@ export function CountySection({ data }: { data: CountyPageData }) {
         {!(racesHidden && sel.year === "all" && sel.type === "all") && <>
           <RaceTable races={rows} state={data.state} variant="state" showYear={sel.year === "all"} onRow={setRace} onFormula={setFormula} nomineeHeads={["Carried county", "Trailed"]} />
           <TableCaption>
-            Click a row for the step-by-step calculation. Margins are the county&apos;s own; the nominees, incumbent and money are the statewide race&apos;s. A House row is every district race in the county added together, with each contested district&apos;s incumbency and money taken out in proportion to its share of the county&apos;s House vote. The State Legislature row is both chambers&apos; seats in the county from the precinct returns, an unopposed seat&apos;s part estimated from its presidential margin; the Statewide offices row averages the down-ballot statewide races&apos; county margins.
+            Click a row for the step-by-step calculation. Margins are the county&apos;s own; the nominees, incumbent and money are the statewide race&apos;s. A House row is every district race in the county added together, with each contested district&apos;s incumbency and money taken out in proportion to its share of the county&apos;s House vote. The State Legislature row is both chambers&apos; races in the county from their certified county results, an unopposed seat&apos;s part estimated from its presidential margin; the Statewide offices row averages the down-ballot statewide races&apos; county margins.
           </TableCaption>
         </>}
       </section>

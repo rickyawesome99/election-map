@@ -927,7 +927,22 @@
     "repVotes": 10410,
     "othVotes": 7607,
     "totalVotes": 18017,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Josh Revak",
+      "party": "R",
+      "votes": 10410,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Andy Holleman",
+      "party": "O",
+      "votes": 7607
+     }
+    ],
+    "note": "Candidates from the Division of Elections' official precinct results, whose figures equal these: Revak (appointed 2019) against Andy Holleman, listed with no major party (I in the precinct file)"
    },
    "N": {
     "demVotes": 9650,

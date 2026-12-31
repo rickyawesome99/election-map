@@ -1,0 +1,25 @@
+{
+ "year": 2012,
+ "st": "WA",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "wa-official-2012",
+ "written": "2026-12-31T14:57:29Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 53000001,
+ "n": 8134,
+ "shapes": 7041,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "slot",
+ "district_copies": 10,
+ "rows": {
+  "units": 16270,
+  "spread": 4434,
+  "moves": 72,
+  "lines": 9881,
+  "unit_names": 6927,
+  "built": 7988
+ }
+}

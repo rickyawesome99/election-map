@@ -5,18 +5,18 @@
  "builder": "build_results_medsl",
  "variant": "official",
  "src": "ak-official-2012",
- "written": "2026-12-30T23:09:02Z",
+ "written": "2026-12-31T14:55:40Z",
  "rounding": "each side to its rounded total by largest remainder",
  "first_pid": 2000001,
  "n": 402,
- "shapes": 441,
+ "shapes": 439,
  "shapes_are_base": false,
- "shape_source": "vest-2016",
+ "shape_source": "own-2012",
  "basis": "slot",
  "rows": {
   "units": 1838,
-  "spread": 11228,
-  "lines": 592,
+  "spread": 11927,
+  "lines": 636,
   "unit_names": 630,
   "built": 402
  }

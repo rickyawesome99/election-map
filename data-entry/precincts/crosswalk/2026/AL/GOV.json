@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "AL",
+ "office": "GOV",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-31T19:43:36Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 1000001,
+ "n": 1947,
+ "shapes": 1947,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 5460,
+  "spread": 5070,
+  "unit_names": 2065,
+  "built": 1946
+ }
+}

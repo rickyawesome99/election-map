@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "AR",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-31T19:43:00Z",
+ "rounding": "each side to its rounded total within each district by largest remainder",
+ "first_pid": 5000001,
+ "n": 2875,
+ "shapes": 2875,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 6489,
+  "spread": 4389,
+  "unit_names": 2665,
+  "built": 2592
+ }
+}

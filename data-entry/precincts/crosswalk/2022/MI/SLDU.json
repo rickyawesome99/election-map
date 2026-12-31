@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "MI",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "mix",
+ "src": "medsl-2022+openelections-2022",
+ "written": "2026-12-31T17:05:21Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 26000001,
+ "n": 4342,
+ "shapes": 4727,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "party",
+ "district_copies": 50,
+ "rows": {
+  "units": 12571,
+  "spread": 13344,
+  "moves": 152,
+  "lines": 5077,
+  "unit_names": 4803,
+  "built": 4256
+ }
+}

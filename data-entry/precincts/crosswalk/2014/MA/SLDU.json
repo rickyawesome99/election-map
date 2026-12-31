@@ -1,0 +1,24 @@
+{
+ "year": 2014,
+ "st": "MA",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ma-official-2014",
+ "written": "2026-12-31T17:02:13Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 25000001,
+ "n": 2383,
+ "shapes": 2152,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "party",
+ "district_copies": 0,
+ "rows": {
+  "units": 4792,
+  "spread": 1466,
+  "lines": 3931,
+  "unit_names": 2174,
+  "built": 2369
+ }
+}

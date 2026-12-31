@@ -1,0 +1,24 @@
+{
+ "year": 2012,
+ "st": "NM",
+ "office": "USS",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "nm-official-2012",
+ "written": "2026-12-31T14:56:13Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 35000001,
+ "n": 2169,
+ "shapes": 1483,
+ "shapes_are_base": false,
+ "shape_source": "own-2012",
+ "basis": "slot",
+ "rows": {
+  "units": 4036,
+  "spread": 1173,
+  "moves": 228,
+  "lines": 2405,
+  "unit_names": 1412,
+  "built": 2128
+ }
+}

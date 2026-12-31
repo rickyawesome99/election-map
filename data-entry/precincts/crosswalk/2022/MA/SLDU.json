@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "MA",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T07:11:48Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 25000001,
+ "n": 2383,
+ "shapes": 2264,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "party",
+ "district_copies": 8,
+ "rows": {
+  "units": 5164,
+  "spread": 4278,
+  "moves": 32,
+  "lines": 2393,
+  "unit_names": 2382,
+  "built": 2337
+ }
+}

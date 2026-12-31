@@ -1,0 +1,25 @@
+{
+ "year": 2022,
+ "st": "OH",
+ "office": "SLDL",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T19:18:11Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 39000001,
+ "n": 8879,
+ "shapes": 9035,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "party",
+ "district_copies": 94,
+ "rows": {
+  "units": 15529,
+  "spread": 975,
+  "moves": 308,
+  "lines": 10554,
+  "unit_names": 8947,
+  "built": 8867
+ }
+}

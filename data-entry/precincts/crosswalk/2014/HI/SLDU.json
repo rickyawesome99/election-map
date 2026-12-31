@@ -1,0 +1,24 @@
+{
+ "year": 2014,
+ "st": "HI",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "hi-official-2014",
+ "written": "2026-12-31T14:57:51Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 15000001,
+ "n": 247,
+ "shapes": 260,
+ "shapes_are_base": false,
+ "shape_source": "own-2014",
+ "basis": "party",
+ "district_copies": 0,
+ "rows": {
+  "units": 225,
+  "moves": 6,
+  "lines": 513,
+  "unit_names": 104,
+  "built": 104
+ }
+}

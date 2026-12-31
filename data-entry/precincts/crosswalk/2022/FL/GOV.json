@@ -1,0 +1,23 @@
+{
+ "year": 2022,
+ "st": "FL",
+ "office": "GOV",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "medsl-2022",
+ "written": "2026-12-31T19:16:39Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 12000001,
+ "n": 5703,
+ "shapes": 5996,
+ "shapes_are_base": false,
+ "shape_source": "own-2022",
+ "basis": "slot",
+ "rows": {
+  "units": 16904,
+  "spread": 2993,
+  "lines": 6457,
+  "unit_names": 5839,
+  "built": 5604
+ }
+}
