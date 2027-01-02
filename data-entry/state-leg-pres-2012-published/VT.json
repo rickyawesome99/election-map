@@ -1,0 +1,1286 @@
+{
+ "house": {
+  "2020": {
+   "Addison-1": {
+    "2012": {
+     "demPct": 78.6,
+     "demVotes": 2635,
+     "margin": -58.9,
+     "othVotes": 56,
+     "repPct": 19.7,
+     "repVotes": 661,
+     "totalVotes": 3352
+    }
+   },
+   "Addison-2": {
+    "2012": {
+     "demPct": 69.2,
+     "demVotes": 1606,
+     "margin": -40.4,
+     "othVotes": 46,
+     "repPct": 28.8,
+     "repVotes": 668,
+     "totalVotes": 2320
+    }
+   },
+   "Addison-3": {
+    "2012": {
+     "demPct": 63.9,
+     "demVotes": 2512,
+     "margin": -29.6,
+     "othVotes": 70,
+     "repPct": 34.3,
+     "repVotes": 1348,
+     "totalVotes": 3930
+    }
+   },
+   "Addison-4": {
+    "2012": {
+     "demPct": 69.9,
+     "demVotes": 3125,
+     "margin": -42.0,
+     "othVotes": 97,
+     "repPct": 27.9,
+     "repVotes": 1248,
+     "totalVotes": 4470
+    }
+   },
+   "Addison-5": {
+    "2012": {
+     "demPct": 64.5,
+     "demVotes": 1394,
+     "margin": -30.8,
+     "othVotes": 39,
+     "repPct": 33.7,
+     "repVotes": 727,
+     "totalVotes": 2160
+    }
+   },
+   "Addison-Rutland": {
+    "2012": {
+     "demPct": 61.8,
+     "demVotes": 1171,
+     "margin": -25.4,
+     "othVotes": 35,
+     "repPct": 36.4,
+     "repVotes": 689,
+     "totalVotes": 1895
+    }
+   },
+   "Bennington-1": {
+    "2012": {
+     "demPct": 66.7,
+     "demVotes": 1169,
+     "margin": -35.2,
+     "othVotes": 32,
+     "repPct": 31.5,
+     "repVotes": 552,
+     "totalVotes": 1753
+    }
+   },
+   "Bennington-2-1": {
+    "2012": {
+     "demPct": 71.9,
+     "demVotes": 2446,
+     "margin": -45.3,
+     "othVotes": 53,
+     "repPct": 26.6,
+     "repVotes": 904,
+     "totalVotes": 3403
+    }
+   },
+   "Bennington-2-2": {
+    "2012": {
+     "demPct": 69.2,
+     "demVotes": 2057,
+     "margin": -40.6,
+     "othVotes": 67,
+     "repPct": 28.6,
+     "repVotes": 849,
+     "totalVotes": 2973
+    }
+   },
+   "Bennington-3": {
+    "2012": {
+     "demPct": 63.2,
+     "demVotes": 1237,
+     "margin": -27.6,
+     "othVotes": 24,
+     "repPct": 35.6,
+     "repVotes": 697,
+     "totalVotes": 1958
+    }
+   },
+   "Bennington-4": {
+    "2012": {
+     "demPct": 61.3,
+     "demVotes": 2545,
+     "margin": -24.2,
+     "othVotes": 63,
+     "repPct": 37.1,
+     "repVotes": 1541,
+     "totalVotes": 4149
+    }
+   },
+   "Bennington-Rutland": {
+    "2012": {
+     "demPct": 63.9,
+     "demVotes": 1428,
+     "margin": -29.6,
+     "othVotes": 41,
+     "repPct": 34.3,
+     "repVotes": 767,
+     "totalVotes": 2236
+    }
+   },
+   "Caledonia-1": {
+    "2012": {
+     "demPct": 58.3,
+     "demVotes": 1294,
+     "margin": -18.2,
+     "othVotes": 36,
+     "repPct": 40.1,
+     "repVotes": 890,
+     "totalVotes": 2220
+    }
+   },
+   "Caledonia-2": {
+    "2012": {
+     "demPct": 68.0,
+     "demVotes": 1295,
+     "margin": -38.6,
+     "othVotes": 49,
+     "repPct": 29.4,
+     "repVotes": 561,
+     "totalVotes": 1905
+    }
+   },
+   "Caledonia-3": {
+    "2012": {
+     "demPct": 61.3,
+     "demVotes": 1789,
+     "margin": -24.3,
+     "othVotes": 49,
+     "repPct": 37.0,
+     "repVotes": 1081,
+     "totalVotes": 2919
+    }
+   },
+   "Caledonia-4": {
+    "2012": {
+     "demPct": 57.2,
+     "demVotes": 1849,
+     "margin": -16.3,
+     "othVotes": 61,
+     "repPct": 40.9,
+     "repVotes": 1320,
+     "totalVotes": 3230
+    }
+   },
+   "Caledonia-Washington": {
+    "2012": {
+     "demPct": 63.7,
+     "demVotes": 1528,
+     "margin": -29.0,
+     "othVotes": 40,
+     "repPct": 34.7,
+     "repVotes": 832,
+     "totalVotes": 2400
+    }
+   },
+   "Chittenden-1": {
+    "2012": {
+     "demPct": 71.5,
+     "demVotes": 1722,
+     "margin": -44.5,
+     "othVotes": 37,
+     "repPct": 27.0,
+     "repVotes": 650,
+     "totalVotes": 2409
+    }
+   },
+   "Chittenden-10": {
+    "2012": {
+     "demPct": 56.3,
+     "demVotes": 2231,
+     "margin": -14.3,
+     "othVotes": 64,
+     "repPct": 42.0,
+     "repVotes": 1665,
+     "totalVotes": 3960
+    }
+   },
+   "Chittenden-2": {
+    "2012": {
+     "demPct": 65.2,
+     "demVotes": 3329,
+     "margin": -32.0,
+     "othVotes": 78,
+     "repPct": 33.2,
+     "repVotes": 1697,
+     "totalVotes": 5104
+    }
+   },
+   "Chittenden-3": {
+    "2012": {
+     "demPct": 66.0,
+     "demVotes": 3216,
+     "margin": -33.4,
+     "othVotes": 68,
+     "repPct": 32.6,
+     "repVotes": 1591,
+     "totalVotes": 4875
+    }
+   },
+   "Chittenden-4-1": {
+    "2012": {
+     "demPct": 70.2,
+     "demVotes": 1691,
+     "margin": -42.8,
+     "othVotes": 58,
+     "repPct": 27.4,
+     "repVotes": 659,
+     "totalVotes": 2408
+    }
+   },
+   "Chittenden-4-2": {
+    "2012": {
+     "demPct": 71.9,
+     "demVotes": 1731,
+     "margin": -44.9,
+     "othVotes": 26,
+     "repPct": 27.0,
+     "repVotes": 650,
+     "totalVotes": 2407
+    }
+   },
+   "Chittenden-5-1": {
+    "2012": {
+     "demPct": 71.4,
+     "demVotes": 1759,
+     "margin": -43.8,
+     "othVotes": 26,
+     "repPct": 27.6,
+     "repVotes": 679,
+     "totalVotes": 2464
+    }
+   },
+   "Chittenden-5-2": {
+    "2012": {
+     "demPct": 64.5,
+     "demVotes": 1536,
+     "margin": -29.8,
+     "othVotes": 19,
+     "repPct": 34.7,
+     "repVotes": 827,
+     "totalVotes": 2382
+    }
+   },
+   "Chittenden-6-1": {
+    "2012": {
+     "demPct": 73.3,
+     "demVotes": 3065,
+     "margin": -48.3,
+     "othVotes": 70,
+     "repPct": 25.0,
+     "repVotes": 1045,
+     "totalVotes": 4180
+    }
+   },
+   "Chittenden-6-2": {
+    "2012": {
+     "demPct": 81.3,
+     "demVotes": 1651,
+     "margin": -65.1,
+     "othVotes": 51,
+     "repPct": 16.2,
+     "repVotes": 329,
+     "totalVotes": 2031
+    }
+   },
+   "Chittenden-6-3": {
+    "2012": {
+     "demPct": 87.5,
+     "demVotes": 2839,
+     "margin": -79.4,
+     "othVotes": 143,
+     "repPct": 8.1,
+     "repVotes": 264,
+     "totalVotes": 3246
+    }
+   },
+   "Chittenden-6-4": {
+    "2012": {
+     "demPct": 87.3,
+     "demVotes": 2147,
+     "margin": -77.5,
+     "othVotes": 69,
+     "repPct": 9.8,
+     "repVotes": 242,
+     "totalVotes": 2458
+    }
+   },
+   "Chittenden-6-5": {
+    "2012": {
+     "demPct": 84.0,
+     "demVotes": 3692,
+     "margin": -70.4,
+     "othVotes": 105,
+     "repPct": 13.6,
+     "repVotes": 596,
+     "totalVotes": 4393
+    }
+   },
+   "Chittenden-6-6": {
+    "2012": {
+     "demPct": 86.4,
+     "demVotes": 875,
+     "margin": -75.3,
+     "othVotes": 26,
+     "repPct": 11.1,
+     "repVotes": 112,
+     "totalVotes": 1013
+    }
+   },
+   "Chittenden-6-7": {
+    "2012": {
+     "demPct": 76.4,
+     "demVotes": 1998,
+     "margin": -55.1,
+     "othVotes": 62,
+     "repPct": 21.3,
+     "repVotes": 556,
+     "totalVotes": 2616
+    }
+   },
+   "Chittenden-7-1": {
+    "2012": {
+     "demPct": 69.2,
+     "demVotes": 1650,
+     "margin": -39.9,
+     "othVotes": 35,
+     "repPct": 29.3,
+     "repVotes": 698,
+     "totalVotes": 2383
+    }
+   },
+   "Chittenden-7-2": {
+    "2012": {
+     "demPct": 66.1,
+     "demVotes": 1720,
+     "margin": -33.4,
+     "othVotes": 33,
+     "repPct": 32.7,
+     "repVotes": 851,
+     "totalVotes": 2604
+    }
+   },
+   "Chittenden-7-3": {
+    "2012": {
+     "demPct": 74.7,
+     "demVotes": 1636,
+     "margin": -50.9,
+     "othVotes": 32,
+     "repPct": 23.8,
+     "repVotes": 522,
+     "totalVotes": 2190
+    }
+   },
+   "Chittenden-7-4": {
+    "2012": {
+     "demPct": 67.7,
+     "demVotes": 1507,
+     "margin": -37.3,
+     "othVotes": 43,
+     "repPct": 30.4,
+     "repVotes": 677,
+     "totalVotes": 2227
+    }
+   },
+   "Chittenden-8-1": {
+    "2012": {
+     "demPct": 63.8,
+     "demVotes": 2729,
+     "margin": -28.9,
+     "othVotes": 53,
+     "repPct": 34.9,
+     "repVotes": 1493,
+     "totalVotes": 4275
+    }
+   },
+   "Chittenden-8-2": {
+    "2012": {
+     "demPct": 64.5,
+     "demVotes": 3051,
+     "margin": -30.0,
+     "othVotes": 47,
+     "repPct": 34.5,
+     "repVotes": 1634,
+     "totalVotes": 4732
+    }
+   },
+   "Chittenden-8-3": {
+    "2012": {
+     "demPct": 63.3,
+     "demVotes": 1592,
+     "margin": -28.0,
+     "othVotes": 35,
+     "repPct": 35.3,
+     "repVotes": 889,
+     "totalVotes": 2516
+    }
+   },
+   "Chittenden-9-1": {
+    "2012": {
+     "demPct": 65.5,
+     "demVotes": 2068,
+     "margin": -33.0,
+     "othVotes": 62,
+     "repPct": 32.5,
+     "repVotes": 1027,
+     "totalVotes": 3157
+    }
+   },
+   "Chittenden-9-2": {
+    "2012": {
+     "demPct": 61.6,
+     "demVotes": 2550,
+     "margin": -24.8,
+     "othVotes": 64,
+     "repPct": 36.8,
+     "repVotes": 1524,
+     "totalVotes": 4138
+    }
+   },
+   "Essex-Caledonia": {
+    "2012": {
+     "demPct": 55.8,
+     "demVotes": 950,
+     "margin": -14.1,
+     "othVotes": 41,
+     "repPct": 41.7,
+     "repVotes": 710,
+     "totalVotes": 1701
+    }
+   },
+   "Essex-Caledonia-Orleans": {
+    "2012": {
+     "demPct": 56.7,
+     "demVotes": 1019,
+     "margin": -15.8,
+     "othVotes": 43,
+     "repPct": 40.9,
+     "repVotes": 735,
+     "totalVotes": 1797
+    }
+   },
+   "Franklin-1": {
+    "2012": {
+     "demPct": 56.3,
+     "demVotes": 1228,
+     "margin": -14.2,
+     "othVotes": 34,
+     "repPct": 42.1,
+     "repVotes": 918,
+     "totalVotes": 2180
+    }
+   },
+   "Franklin-2": {
+    "2012": {
+     "demPct": 59.9,
+     "demVotes": 1275,
+     "margin": -21.1,
+     "othVotes": 28,
+     "repPct": 38.8,
+     "repVotes": 826,
+     "totalVotes": 2129
+    }
+   },
+   "Franklin-3-1": {
+    "2012": {
+     "demPct": 64.0,
+     "demVotes": 2089,
+     "margin": -30.2,
+     "othVotes": 73,
+     "repPct": 33.8,
+     "repVotes": 1103,
+     "totalVotes": 3265
+    }
+   },
+   "Franklin-3-2": {
+    "2012": {
+     "demPct": 57.3,
+     "demVotes": 1096,
+     "margin": -15.7,
+     "othVotes": 21,
+     "repPct": 41.6,
+     "repVotes": 796,
+     "totalVotes": 1913
+    }
+   },
+   "Franklin-4": {
+    "2012": {
+     "demPct": 60.4,
+     "demVotes": 1937,
+     "margin": -22.1,
+     "othVotes": 42,
+     "repPct": 38.3,
+     "repVotes": 1230,
+     "totalVotes": 3209
+    }
+   },
+   "Franklin-5": {
+    "2012": {
+     "demPct": 58.7,
+     "demVotes": 1869,
+     "margin": -18.5,
+     "othVotes": 35,
+     "repPct": 40.2,
+     "repVotes": 1279,
+     "totalVotes": 3183
+    }
+   },
+   "Franklin-6": {
+    "2012": {
+     "demPct": 65.7,
+     "demVotes": 1356,
+     "margin": -32.7,
+     "othVotes": 28,
+     "repPct": 33.0,
+     "repVotes": 681,
+     "totalVotes": 2065
+    }
+   },
+   "Franklin-7": {
+    "2012": {
+     "demPct": 66.6,
+     "demVotes": 1207,
+     "margin": -35.0,
+     "othVotes": 32,
+     "repPct": 31.6,
+     "repVotes": 572,
+     "totalVotes": 1811
+    }
+   },
+   "Grand-Isle-Chittenden": {
+    "2012": {
+     "demPct": 61.0,
+     "demVotes": 2889,
+     "margin": -23.6,
+     "othVotes": 76,
+     "repPct": 37.4,
+     "repVotes": 1772,
+     "totalVotes": 4737
+    }
+   },
+   "Lamoille-1": {
+    "2012": {
+     "demPct": 68.2,
+     "demVotes": 1805,
+     "margin": -38.0,
+     "othVotes": 42,
+     "repPct": 30.2,
+     "repVotes": 800,
+     "totalVotes": 2647
+    }
+   },
+   "Lamoille-2": {
+    "2012": {
+     "demPct": 70.8,
+     "demVotes": 2542,
+     "margin": -43.3,
+     "othVotes": 59,
+     "repPct": 27.5,
+     "repVotes": 988,
+     "totalVotes": 3589
+    }
+   },
+   "Lamoille-3": {
+    "2012": {
+     "demPct": 70.7,
+     "demVotes": 1565,
+     "margin": -43.2,
+     "othVotes": 40,
+     "repPct": 27.5,
+     "repVotes": 610,
+     "totalVotes": 2215
+    }
+   },
+   "Lamoille-Washington": {
+    "2012": {
+     "demPct": 71.5,
+     "demVotes": 2872,
+     "margin": -44.9,
+     "othVotes": 77,
+     "repPct": 26.6,
+     "repVotes": 1067,
+     "totalVotes": 4016
+    }
+   },
+   "Orange-1": {
+    "2012": {
+     "demPct": 58.3,
+     "demVotes": 2375,
+     "margin": -18.7,
+     "othVotes": 84,
+     "repPct": 39.6,
+     "repVotes": 1614,
+     "totalVotes": 4073
+    }
+   },
+   "Orange-2": {
+    "2012": {
+     "demPct": 65.0,
+     "demVotes": 1310,
+     "margin": -32.2,
+     "othVotes": 44,
+     "repPct": 32.8,
+     "repVotes": 662,
+     "totalVotes": 2016
+    }
+   },
+   "Orange-Caledonia": {
+    "2012": {
+     "demPct": 57.4,
+     "demVotes": 1130,
+     "margin": -17.1,
+     "othVotes": 44,
+     "repPct": 40.3,
+     "repVotes": 794,
+     "totalVotes": 1968
+    }
+   },
+   "Orange-Washington-Addison": {
+    "2012": {
+     "demPct": 66.9,
+     "demVotes": 2566,
+     "margin": -36.2,
+     "othVotes": 94,
+     "repPct": 30.7,
+     "repVotes": 1176,
+     "totalVotes": 3836
+    }
+   },
+   "Orleans-1": {
+    "2012": {
+     "demPct": 57.6,
+     "demVotes": 2052,
+     "margin": -16.6,
+     "othVotes": 49,
+     "repPct": 41.0,
+     "repVotes": 1463,
+     "totalVotes": 3564
+    }
+   },
+   "Orleans-2": {
+    "2012": {
+     "demPct": 60.0,
+     "demVotes": 2040,
+     "margin": -21.6,
+     "othVotes": 54,
+     "repPct": 38.4,
+     "repVotes": 1304,
+     "totalVotes": 3398
+    }
+   },
+   "Orleans-Caledonia": {
+    "2012": {
+     "demPct": 66.0,
+     "demVotes": 2472,
+     "margin": -34.6,
+     "othVotes": 97,
+     "repPct": 31.4,
+     "repVotes": 1174,
+     "totalVotes": 3743
+    }
+   },
+   "Orleans-Lamoille": {
+    "2012": {
+     "demPct": 62.9,
+     "demVotes": 1148,
+     "margin": -27.6,
+     "othVotes": 33,
+     "repPct": 35.3,
+     "repVotes": 644,
+     "totalVotes": 1825
+    }
+   },
+   "Rutland-1": {
+    "2012": {
+     "demPct": 62.4,
+     "demVotes": 989,
+     "margin": -26.8,
+     "othVotes": 32,
+     "repPct": 35.6,
+     "repVotes": 564,
+     "totalVotes": 1585
+    }
+   },
+   "Rutland-2": {
+    "2012": {
+     "demPct": 58.1,
+     "demVotes": 2447,
+     "margin": -17.8,
+     "othVotes": 68,
+     "repPct": 40.3,
+     "repVotes": 1699,
+     "totalVotes": 4214
+    }
+   },
+   "Rutland-3": {
+    "2012": {
+     "demPct": 59.4,
+     "demVotes": 1955,
+     "margin": -20.5,
+     "othVotes": 59,
+     "repPct": 38.9,
+     "repVotes": 1280,
+     "totalVotes": 3294
+    }
+   },
+   "Rutland-4": {
+    "2012": {
+     "demPct": 53.3,
+     "demVotes": 1211,
+     "margin": -8.0,
+     "othVotes": 30,
+     "repPct": 45.3,
+     "repVotes": 1029,
+     "totalVotes": 2270
+    }
+   },
+   "Rutland-5-1": {
+    "2012": {
+     "demPct": 58.7,
+     "demVotes": 1243,
+     "margin": -18.7,
+     "othVotes": 28,
+     "repPct": 40.0,
+     "repVotes": 846,
+     "totalVotes": 2117
+    }
+   },
+   "Rutland-5-2": {
+    "2012": {
+     "demPct": 62.6,
+     "demVotes": 1139,
+     "margin": -26.6,
+     "othVotes": 26,
+     "repPct": 36.0,
+     "repVotes": 655,
+     "totalVotes": 1820
+    }
+   },
+   "Rutland-5-3": {
+    "2012": {
+     "demPct": 66.0,
+     "demVotes": 797,
+     "margin": -34.0,
+     "othVotes": 24,
+     "repPct": 32.0,
+     "repVotes": 387,
+     "totalVotes": 1208
+    }
+   },
+   "Rutland-5-4": {
+    "2012": {
+     "demPct": 65.3,
+     "demVotes": 1073,
+     "margin": -32.3,
+     "othVotes": 27,
+     "repPct": 33.0,
+     "repVotes": 542,
+     "totalVotes": 1642
+    }
+   },
+   "Rutland-6": {
+    "2012": {
+     "demPct": 64.5,
+     "demVotes": 2294,
+     "margin": -30.4,
+     "othVotes": 52,
+     "repPct": 34.1,
+     "repVotes": 1213,
+     "totalVotes": 3559
+    }
+   },
+   "Rutland-Bennington": {
+    "2012": {
+     "demPct": 60.0,
+     "demVotes": 1377,
+     "margin": -22.2,
+     "othVotes": 52,
+     "repPct": 37.8,
+     "repVotes": 867,
+     "totalVotes": 2296
+    }
+   },
+   "Rutland-Windsor-1": {
+    "2012": {
+     "demPct": 58.4,
+     "demVotes": 1411,
+     "margin": -18.5,
+     "othVotes": 41,
+     "repPct": 39.9,
+     "repVotes": 963,
+     "totalVotes": 2415
+    }
+   },
+   "Rutland-Windsor-2": {
+    "2012": {
+     "demPct": 59.1,
+     "demVotes": 1474,
+     "margin": -19.8,
+     "othVotes": 41,
+     "repPct": 39.3,
+     "repVotes": 979,
+     "totalVotes": 2494
+    }
+   },
+   "Washington-1": {
+    "2012": {
+     "demPct": 64.8,
+     "demVotes": 2173,
+     "margin": -31.7,
+     "othVotes": 69,
+     "repPct": 33.1,
+     "repVotes": 1111,
+     "totalVotes": 3353
+    }
+   },
+   "Washington-2": {
+    "2012": {
+     "demPct": 54.5,
+     "demVotes": 2127,
+     "margin": -10.1,
+     "othVotes": 42,
+     "repPct": 44.4,
+     "repVotes": 1734,
+     "totalVotes": 3903
+    }
+   },
+   "Washington-3": {
+    "2012": {
+     "demPct": 63.6,
+     "demVotes": 1946,
+     "margin": -29.3,
+     "othVotes": 64,
+     "repPct": 34.3,
+     "repVotes": 1048,
+     "totalVotes": 3058
+    }
+   },
+   "Washington-4": {
+    "2012": {
+     "demPct": 82.3,
+     "demVotes": 3694,
+     "margin": -66.7,
+     "othVotes": 92,
+     "repPct": 15.6,
+     "repVotes": 700,
+     "totalVotes": 4486
+    }
+   },
+   "Washington-5": {
+    "2012": {
+     "demPct": 74.1,
+     "demVotes": 1907,
+     "margin": -50.1,
+     "othVotes": 47,
+     "repPct": 24.0,
+     "repVotes": 618,
+     "totalVotes": 2572
+    }
+   },
+   "Washington-6": {
+    "2012": {
+     "demPct": 73.1,
+     "demVotes": 1783,
+     "margin": -49.4,
+     "othVotes": 76,
+     "repPct": 23.7,
+     "repVotes": 579,
+     "totalVotes": 2438
+    }
+   },
+   "Washington-7": {
+    "2012": {
+     "demPct": 74.0,
+     "demVotes": 3295,
+     "margin": -50.0,
+     "othVotes": 92,
+     "repPct": 24.0,
+     "repVotes": 1068,
+     "totalVotes": 4455
+    }
+   },
+   "Washington-Chittenden": {
+    "2012": {
+     "demPct": 74.0,
+     "demVotes": 3261,
+     "margin": -50.2,
+     "othVotes": 97,
+     "repPct": 23.8,
+     "repVotes": 1047,
+     "totalVotes": 4405
+    }
+   },
+   "Windham-1": {
+    "2012": {
+     "demPct": 64.1,
+     "demVotes": 1415,
+     "margin": -29.9,
+     "othVotes": 37,
+     "repPct": 34.2,
+     "repVotes": 756,
+     "totalVotes": 2208
+    }
+   },
+   "Windham-2-1": {
+    "2012": {
+     "demPct": 77.6,
+     "demVotes": 1580,
+     "margin": -56.4,
+     "othVotes": 24,
+     "repPct": 21.2,
+     "repVotes": 432,
+     "totalVotes": 2036
+    }
+   },
+   "Windham-2-2": {
+    "2012": {
+     "demPct": 84.7,
+     "demVotes": 1512,
+     "margin": -71.2,
+     "othVotes": 32,
+     "repPct": 13.5,
+     "repVotes": 242,
+     "totalVotes": 1786
+    }
+   },
+   "Windham-2-3": {
+    "2012": {
+     "demPct": 84.6,
+     "demVotes": 1529,
+     "margin": -71.3,
+     "othVotes": 38,
+     "repPct": 13.3,
+     "repVotes": 241,
+     "totalVotes": 1808
+    }
+   },
+   "Windham-3": {
+    "2012": {
+     "demPct": 71.9,
+     "demVotes": 2268,
+     "margin": -45.7,
+     "othVotes": 61,
+     "repPct": 26.2,
+     "repVotes": 825,
+     "totalVotes": 3154
+    }
+   },
+   "Windham-4": {
+    "2012": {
+     "demPct": 79.1,
+     "demVotes": 3112,
+     "margin": -60.1,
+     "othVotes": 77,
+     "repPct": 19.0,
+     "repVotes": 746,
+     "totalVotes": 3935
+    }
+   },
+   "Windham-5": {
+    "2012": {
+     "demPct": 76.8,
+     "demVotes": 1662,
+     "margin": -55.4,
+     "othVotes": 39,
+     "repPct": 21.4,
+     "repVotes": 464,
+     "totalVotes": 2165
+    }
+   },
+   "Windham-6": {
+    "2012": {
+     "demPct": 65.0,
+     "demVotes": 1316,
+     "margin": -31.3,
+     "othVotes": 26,
+     "repPct": 33.7,
+     "repVotes": 683,
+     "totalVotes": 2025
+    }
+   },
+   "Windham-Bennington": {
+    "2012": {
+     "demPct": 60.1,
+     "demVotes": 1213,
+     "margin": -22.8,
+     "othVotes": 52,
+     "repPct": 37.3,
+     "repVotes": 754,
+     "totalVotes": 2019
+    }
+   },
+   "Windham-Bennington-Windsor": {
+    "2012": {
+     "demPct": 63.2,
+     "demVotes": 1519,
+     "margin": -28.1,
+     "othVotes": 41,
+     "repPct": 35.1,
+     "repVotes": 842,
+     "totalVotes": 2402
+    }
+   },
+   "Windsor-1": {
+    "2012": {
+     "demPct": 70.4,
+     "demVotes": 2863,
+     "margin": -42.1,
+     "othVotes": 53,
+     "repPct": 28.3,
+     "repVotes": 1150,
+     "totalVotes": 4066
+    }
+   },
+   "Windsor-2": {
+    "2012": {
+     "demPct": 61.5,
+     "demVotes": 1287,
+     "margin": -24.7,
+     "othVotes": 36,
+     "repPct": 36.8,
+     "repVotes": 770,
+     "totalVotes": 2093
+    }
+   },
+   "Windsor-3-1": {
+    "2012": {
+     "demPct": 63.6,
+     "demVotes": 1301,
+     "margin": -29.4,
+     "othVotes": 45,
+     "repPct": 34.2,
+     "repVotes": 700,
+     "totalVotes": 2046
+    }
+   },
+   "Windsor-3-2": {
+    "2012": {
+     "demPct": 62.4,
+     "demVotes": 2264,
+     "margin": -26.7,
+     "othVotes": 71,
+     "repPct": 35.7,
+     "repVotes": 1295,
+     "totalVotes": 3630
+    }
+   },
+   "Windsor-4-1": {
+    "2012": {
+     "demPct": 65.7,
+     "demVotes": 1500,
+     "margin": -32.8,
+     "othVotes": 31,
+     "repPct": 32.9,
+     "repVotes": 752,
+     "totalVotes": 2283
+    }
+   },
+   "Windsor-4-2": {
+    "2012": {
+     "demPct": 71.6,
+     "demVotes": 2642,
+     "margin": -44.2,
+     "othVotes": 37,
+     "repPct": 27.4,
+     "repVotes": 1010,
+     "totalVotes": 3689
+    }
+   },
+   "Windsor-5": {
+    "2012": {
+     "demPct": 69.6,
+     "demVotes": 1812,
+     "margin": -40.9,
+     "othVotes": 42,
+     "repPct": 28.7,
+     "repVotes": 748,
+     "totalVotes": 2602
+    }
+   },
+   "Windsor-Orange-1": {
+    "2012": {
+     "demPct": 67.9,
+     "demVotes": 1370,
+     "margin": -38.5,
+     "othVotes": 53,
+     "repPct": 29.4,
+     "repVotes": 594,
+     "totalVotes": 2017
+    }
+   },
+   "Windsor-Orange-2": {
+    "2012": {
+     "demPct": 80.3,
+     "demVotes": 4092,
+     "margin": -62.2,
+     "othVotes": 81,
+     "repPct": 18.1,
+     "repVotes": 921,
+     "totalVotes": 5094
+    }
+   },
+   "Windsor-Rutland": {
+    "2012": {
+     "demPct": 66.9,
+     "demVotes": 1529,
+     "margin": -35.6,
+     "othVotes": 41,
+     "repPct": 31.3,
+     "repVotes": 714,
+     "totalVotes": 2284
+    }
+   }
+  }
+ },
+ "senate": {
+  "2020": {
+   "Addison": {
+    "2012": {
+     "demPct": 69.3,
+     "demVotes": 13107,
+     "margin": -40.5,
+     "othVotes": 360,
+     "repPct": 28.8,
+     "repVotes": 5435,
+     "totalVotes": 18902
+    }
+   },
+   "Bennington": {
+    "2012": {
+     "demPct": 65.8,
+     "demVotes": 12206,
+     "margin": -33.4,
+     "othVotes": 323,
+     "repPct": 32.4,
+     "repVotes": 6014,
+     "totalVotes": 18543
+    }
+   },
+   "Caledonia": {
+    "2012": {
+     "demPct": 60.6,
+     "demVotes": 10664,
+     "margin": -23.2,
+     "othVotes": 351,
+     "repPct": 37.4,
+     "repVotes": 6581,
+     "totalVotes": 17596
+    }
+   },
+   "Chittenden": {
+    "2012": {
+     "demPct": 70.7,
+     "demVotes": 48158,
+     "margin": -43.1,
+     "othVotes": 1204,
+     "repPct": 27.6,
+     "repVotes": 18788,
+     "totalVotes": 68150
+    }
+   },
+   "Essex-Orleans": {
+    "2012": {
+     "demPct": 61.2,
+     "demVotes": 10101,
+     "margin": -24.2,
+     "othVotes": 300,
+     "repPct": 37.0,
+     "repVotes": 6112,
+     "totalVotes": 16513
+    }
+   },
+   "Franklin": {
+    "2012": {
+     "demPct": 60.8,
+     "demVotes": 11741,
+     "margin": -23.1,
+     "othVotes": 286,
+     "repPct": 37.7,
+     "repVotes": 7288,
+     "totalVotes": 19315
+    }
+   },
+   "Lamoille": {
+    "2012": {
+     "demPct": 70.2,
+     "demVotes": 7833,
+     "margin": -42.1,
+     "othVotes": 188,
+     "repPct": 28.1,
+     "repVotes": 3131,
+     "totalVotes": 11152
+    }
+   },
+   "Orange": {
+    "2012": {
+     "demPct": 66.6,
+     "demVotes": 6604,
+     "margin": -35.4,
+     "othVotes": 215,
+     "repPct": 31.2,
+     "repVotes": 3095,
+     "totalVotes": 9914
+    }
+   },
+   "Rutland": {
+    "2012": {
+     "demPct": 60.2,
+     "demVotes": 16649,
+     "margin": -22.1,
+     "othVotes": 472,
+     "repPct": 38.1,
+     "repVotes": 10541,
+     "totalVotes": 27662
+    }
+   },
+   "Washington": {
+    "2012": {
+     "demPct": 70.1,
+     "demVotes": 20351,
+     "margin": -42.2,
+     "othVotes": 608,
+     "repPct": 27.9,
+     "repVotes": 8093,
+     "totalVotes": 29052
+    }
+   },
+   "Windham": {
+    "2012": {
+     "demPct": 74.6,
+     "demVotes": 14782,
+     "margin": -51.0,
+     "othVotes": 354,
+     "repPct": 23.6,
+     "repVotes": 4686,
+     "totalVotes": 19822
+    }
+   },
+   "Windsor": {
+    "2012": {
+     "demPct": 67.9,
+     "demVotes": 20485,
+     "margin": -37.3,
+     "othVotes": 471,
+     "repPct": 30.6,
+     "repVotes": 9226,
+     "totalVotes": 30182
+    }
+   }
+  }
+ }
+}

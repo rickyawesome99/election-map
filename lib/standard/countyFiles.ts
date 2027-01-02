@@ -2,7 +2,7 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { countyCarried, countySums } from "./countyRecords";
-import { countyCarriedRows, countyColumns, housePieceRows } from "./countyTables";
+import { countyCarriedRows, countyColumns, countyFileRows, housePieceRows } from "./countyTables";
 import { shownName, countyRows, raceAliasRows, results2026CountyRounds, results2026FileRows, results2026OwnRounds, sourceDetailRows, specialDetailRows, standardRaces, standardTotals, statewideFileRows, type Row } from "./tables";
 import { fromSnapshot } from "./snapshot";
 
@@ -87,7 +87,7 @@ export function thirdCandidateFileRows(): Row[] {
       const [candidate, party, source] = rest.split("|");
       const [year, state, office, ...more] = r.race_id.split("-");
       const special = more.includes("special");
-      const district = office === "house" ? more[0] : "";
+      const district = more.length && more[0] !== "special" ? more[0] : ""; // a House or legislative race (Nebraska Senate 41 special, 2026-12-31)
       out.push({ office, year, special: special ? "1" : "0", state, district, fips: r.place_id, candidate, party, votes: r.on_file, source, position: r.from_rows });
     }
     // in the order the file lists them
@@ -97,6 +97,8 @@ export function thirdCandidateFileRows(): Row[] {
 
 /** Every candidate's 2026 count by county, as rows of results-2026/counties.csv (its share column is not rebuilt). */
 const AK_BOROUGH_SOURCE = "civicAPI (borough rows: the Division of Elections counts by House district)";
+// Build 192: the statewide races' borough rows are the state's precinct table placed in boroughs (scripts/results_2026/build.py).
+const AK_PRECINCT_SOURCE = "Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)";
 
 export function results2026CountyFileRows(): Row[] {
   return once("2026", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-2026.json"), "utf8"), () => {
@@ -114,6 +116,12 @@ export function results2026CountyFileRows(): Row[] {
     const out: Row[] = [];
     if (!c) return out;
     const countyRound = results2026CountyRounds(c);
+    // The round the 2026 results file's own county rows are filed under (county/files.csv, store results_2026): a race
+    // whose other rounds gained county rows from another file (build 190: a special's first round, Alaska's boroughs)
+    // keeps the file's round, and a race the file has no county rows for is not the file's.
+    const fileRound = new Map<string, string>();
+    for (const f of countyFileRows()) if (f.store === "results_2026") fileRound.set(f.race_id, f.round);
+    for (const id of [...countyRound.keys()]) { const r = fileRound.get(id); if (r) countyRound.set(id, r); else countyRound.delete(id); }
     // county totals first
     const totals = new Map<string, number>();
     for (let i = 0; i < c.rows; i++) if (c.round[i] === countyRound.get(c.race_id[i]) && file.has(c.race_id[i])) { const k = `${c.race_id[i]}|${c.place_id[i]}`; totals.set(k, (totals.get(k) ?? 0) + c.votes[i]); }
@@ -131,8 +139,10 @@ export function results2026CountyFileRows(): Row[] {
           office: f.office, state: f.state, seat: f.seat, special: f.special, race_id: f.race_id, county_fips: c.place_id[i],
           county_name: carriedName.get(c.place_id[i]) ?? names.get(c.place_id[i]) ?? "", candidate: t ? shownName(t) : c.candidate[i],
           party_simple: "DRLGIW".includes(party) ? party : "O", votes: String(c.votes[i]), county_total: total,
-          // Alaska's election office prints nothing by borough: its borough rows stay the feed's under a race the state counted.
-          source: f.state === "AK" && c.source[i] === "civicapi" ? AK_BOROUGH_SOURCE : source.get(c.race_id[i]) ?? "",
+          // Alaska's election office prints nothing by borough: feed rows keep the feed's label; rows placed from the state's precincts say so.
+          source: f.state === "AK" && c.source[i] === "civicapi" ? AK_BOROUGH_SOURCE
+            : f.state === "AK" && ["senate", "governor", "house"].includes(f.office) && c.source[i] === "state_election_office" ? AK_PRECINCT_SOURCE
+            : source.get(c.race_id[i]) ?? "",
         });
       }
     }

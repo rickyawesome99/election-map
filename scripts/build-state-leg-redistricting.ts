@@ -9,68 +9,76 @@
  * presidential election before the new map was first used, counted on the old lines and on the
  * new ones (same votes, so the change is what the redraw did). A map's first election is the
  * calendar's (data/stateLegCalendar.ts), matched to boundary vintages the way
- * build-state-leg-redistricting.py's label_of does. Sources: data-entry/state-leg-pres-by-era/
- * (2016, 2020, 2024), data-entry/state-leg-pres-2012-by-era/ (2012), and
- * data-entry/state-leg-pres-redraw-extra/ (cells the by-era file lacks). The number is shown in
- * the page's bar, so the description's old "2020 presidential margin …" sentence is dropped.
+ * build-state-leg-redistricting.py's label_of does. The votes are the standard's chosen figures
+ * (data/standard/district/, in the rank of data/edits/district_stores.csv): 2016, 2020 and 2024 from
+ * lib/stateLegPresByEra.ts (that year's own precincts where held, else the overlay), 2012 from
+ * lib/stateLegPres2012ByEra.ts (own precincts, then the published count by district, then the overlay),
+ * and Michigan's extra overlay cells (store leg_pres_redraw_extra) where the by-era table lacks one.
+ * The number is shown in the page's bar, so the description's old "2020 presidential margin …"
+ * sentence is dropped.
  *
  * The `contributors` arrays are also the population-weighted old-to-new crosswalk the 2026
  * projection uses to relocate pre-redraw results onto today's lines.
  *
- * Usage: node scripts/build-state-leg-redistricting.mjs
+ * Usage: npx tsx --conditions=react-server scripts/build-state-leg-redistricting.ts
  */
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "fs";
+import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
+import { stateLegPres2012ByEra } from "@/lib/stateLegPres2012ByEra";
+import { legPresRedrawExtraDocs } from "@/lib/standard/districtFiles";
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
 const SRC_DIR = "data-entry/state-leg-redistricting";
 const OUT_FILE = "data/stateLegRedistricting.ts";
 
 const PRES_YEARS = [2008, 2012, 2016, 2020, 2024];
-const readJson = (path) => (existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : {});
 const calSrc = readFileSync("data/stateLegCalendar.ts", "utf8");
 const CALENDAR = JSON.parse(calSrc.slice(calSrc.indexOf("= {", calSrc.indexOf("export const stateLegCalendar")) + 2).trim().replace(/;$/, ""));
 const PRES_SENTENCE = / ?\d{4} presidential margin (?:Even |\S+) on the .+? lines → (?:Even |\S+) on the .+? lines\.$/;
 
-let missingPairs = [];
+const missingPairs: string[] = [];
 let relabelled = 0;
 let unchangedCount = 0;
 const files = existsSync(SRC_DIR) ? readdirSync(SRC_DIR).filter((f) => /^[A-Z]{2}\.json$/.test(f)).sort() : [];
-const data = {};
+const data: Record<string, any> = {};
 let transitions = 0;
 let districts = 0;
 for (const file of files) {
   const abbr = file.replace(/\.json$/, "");
   const parsed = JSON.parse(readFileSync(`${SRC_DIR}/${file}`, "utf8"));
-  const byEra = readJson(`data-entry/state-leg-pres-by-era/${abbr}.json`);
-  const by2012 = readJson(`data-entry/state-leg-pres-2012-by-era/${abbr}.json`);
-  const extra = readJson(`data-entry/state-leg-pres-redraw-extra/${abbr}.json`);
+  const byEra: any = stateLegPresByEra[abbr] ?? {};
+  const by2012: any = stateLegPres2012ByEra[abbr] ?? {};
+  const extra: any = legPresRedrawExtraDocs()[abbr] ?? {};
   /** The presidential margin of `year` for district `code` on `era`'s lines, or null. */
-  const margin = (chamber, era, code, year) => {
+  const margin = (chamber: string, era: string, code: string, year: number): number | null => {
+    if (year === 2012) return by2012[chamber]?.[era]?.[code]?.[0] ?? null;
+    const own = byEra[chamber]?.[era]?.[code];
+    if (own?.fromPrecincts?.includes(String(year))) return own[String(year)].margin;
     const fromExtra = extra[chamber]?.[era]?.[code]?.[year]?.margin;
     if (fromExtra != null) return fromExtra;
-    if (year === 2012) return by2012[chamber]?.[era]?.[code]?.margin ?? null;
-    return byEra[chamber]?.[era]?.[code]?.[year]?.margin ?? null;
+    return own?.[year]?.margin ?? null;
   };
-  const out = {};
+  const out: Record<string, any> = {};
   for (const chamber of ["house", "senate"]) {
     if (!parsed[chamber]) continue;
-    const oldEras = Object.keys(byEra.meta?.eras?.[chamber] ?? {}).filter((e) => e !== "current").sort((a, b) => +a - +b);
+    const oldEras = Object.keys(byEra[chamber] ?? {}).filter((e) => e !== "current").sort((a, b) => +a - +b);
     const cal = CALENDAR[abbr]?.[chamber]?.eras ?? [];
-    const firstYear = (era) => {
+    const firstYear = (era: string): number | null => {
       if (era === "current") return cal.at(-1)?.firstYear ?? null;
       const i = oldEras.indexOf(era);
       const j = cal.length - 1 - (oldEras.length - i);
       return i >= 0 && j >= 0 && j < cal.length ? cal[j].firstYear : null;
     };
     out[chamber] = {};
-    for (const [toEra, block] of Object.entries(parsed[chamber])) {
+    for (const [toEra, block] of Object.entries(parsed[chamber] as Record<string, Record<string, any>>)) {
       transitions += 1;
       districts += Object.keys(block).length;
       const fy = firstYear(toEra);
       const presYear = fy == null ? null : Math.max(...PRES_YEARS.filter((y) => y < fy));
-      const round2 = (v) => (v == null ? null : Math.round(v * 100) / 100);
+      const round2 = (v: number | null) => (v == null ? null : Math.round(v * 100) / 100);
       // Each old district's population, from the new districts it went into, so a district can be
       // tested from both sides: nothing added AND nothing given up.
-      const oldPop = {};
+      const oldPop: Record<string, number> = {};
       for (const e of Object.values(block)) for (const c of e.contributors) oldPop[c.key] = (oldPop[c.key] ?? 0) + e.pop2020 * c.popPct / 100;
       out[chamber][toEra] = Object.fromEntries(Object.entries(block).map(([code, e]) => {
         const { pres2020Old: _o, pres2020New: _n, ...rest } = e;
@@ -84,7 +92,7 @@ for (const file of files) {
         // The generator's "Lines unchanged" looked only at what the new district is made of; one
         // whose old version also gave up territory did change.
         if (addedNothing && !unchanged) {
-          text = text.replace(/^Lines unchanged from the (.+?) map\./, (_m, from) => {
+          text = text.replace(/^Lines unchanged from the (.+?) map\./, (_m: string, from: string) => {
             relabelled += 1;
             return `Gave up territory from the ${from} map: ${Math.round(oldKeptPct)}% of the old district's population is still in it, and nothing was added.`;
           });
@@ -103,7 +111,7 @@ const header = `import type { Chamber } from "./stateLegDistricts";
 // per map transition: what the NEW district is made of in terms of the previous map's districts
 // (population-weighted, from Dave's Redistricting 2020-VTD populations area-apportioned onto the
 // intersection of the two maps), the counties it gained and lost, and the last presidential election
-// before the new map counted on both sets of lines. Auto-generated by scripts/build-state-leg-redistricting.mjs from
+// before the new map counted on both sets of lines. Auto-generated by scripts/build-state-leg-redistricting.ts from
 // data-entry/state-leg-redistricting/{ABBR}.json (scripts/build-state-leg-redistricting.py).
 // Do not edit by hand.
 //

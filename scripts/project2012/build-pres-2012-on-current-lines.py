@@ -18,10 +18,16 @@ to its state's swing.
 --test runs the same method where the answer is known: 2016 from 2020 and 2020 from 2024, on today's
 lines, against the precinct-built figures.
 
-Writes data-entry/pres_2012_on_current_lines.csv and data/districtPres2012.ts.
+Inputs are the standard's: the county presidential vote from data/standard/county/{year}.parquet (D = the
+Democratic lines, R = the Republican lines, total = every line), the district figures on today's lines from
+the store pres_2026_lines (data/generated/standard-cache/district-file-pres_2026_lines.json, written by
+`npm run standard-cache`), and the statewide results from the standard's race files
+(data/generated/standard-cache/past-file-rows.json). County shares: data-entry/county_district_shares_2026.csv.
+
+Writes data-entry/pres_2012_on_current_lines.csv and data/districtPres2012.ts (a step of prebuild).
 Usage: python3 scripts/project2012/build-pres-2012-on-current-lines.py [--test] [--write]
 """
-import csv, statistics, sys
+import csv, json, statistics, sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -30,26 +36,31 @@ num = lambda s: float(s) if s not in ("", None) else None
 
 
 def counties():
+    import pyarrow.parquet as pq
     out = {}
-    for r in csv.DictReader(open(ROOT / "data" / "county_presidential_results_2008_2024.csv")):
-        out[r["county_id"]] = {y: (num(r[f"dem_{y}"]), num(r[f"gop_{y}"]), num(r[f"total_{y}"])) for y in (2012, 2016, 2020, 2024)}
-        out[r["county_id"]]["state"] = r["state"]
+    for y in (2012, 2016, 2020, 2024):
+        t = pq.read_table(ROOT / "data" / "standard" / "county" / f"{y}.parquet", columns=["race_id", "round", "place_id", "party", "votes"]).to_pandas()
+        t = t[t.race_id.str.fullmatch(rf"{y}-[A-Z]{{2}}-president") & (t["round"] == "general")]
+        for (rid, fips), g in t.groupby(["race_id", "place_id"]):
+            c = out.setdefault(fips, {"state": rid[5:7]})
+            c[y] = (float(g.votes[g.party == "D"].sum()), float(g.votes[g.party == "R"].sum()), float(g.votes.sum()))
+    for c in out.values():
+        for y in (2012, 2016, 2020, 2024):
+            c.setdefault(y, (None, None, None))
     return out
 
 
 def districts():
-    """district id -> {state, 16, 20, 24} margins on today's lines, from data-entry/house_pres_2026_dist.csv
+    """district id -> {state, 16, 20, 24} margins on today's lines, from the standard's store pres_2026_lines
     (shares of the total vote at two decimals, as the site's table has them)."""
-    import csv
     out = {}
     pct = lambda v, t: round(v / t * 100, 2) if t else 0.0
-    with open(ROOT / "data-entry" / "house_pres_2026_dist.csv", newline="") as f:
-        for r in csv.DictReader(f):
-            o = {"state": r["state"], "code": r["code"], "t16": int(r["pres16_total"])}
-            for yy in ("16", "20", "24"):
-                d, rep, t = int(r[f"pres{yy}_dem"]), int(r[f"pres{yy}_rep"]), int(r[f"pres{yy}_total"])
-                o[2000 + int(yy)] = pct(rep, t) - pct(d, t)
-            out[str(r["district_id"])] = o
+    for r in json.load(open(ROOT / "data" / "generated" / "standard-cache" / "district-file-pres_2026_lines.json")):
+        o = {"state": r["state"], "code": r["code"], "t16": int(r["pres16_total"])}
+        for yy in ("16", "20", "24"):
+            d, rep, t = int(r[f"pres{yy}_dem"]), int(r[f"pres{yy}_rep"]), int(r[f"pres{yy}_total"])
+            o[2000 + int(yy)] = pct(rep, t) - pct(d, t)
+        out[str(r["district_id"])] = o
     return out
 
 
@@ -97,7 +108,7 @@ def main():
                     acc[c["state"]][i] += c[y][i] or 0
         for st, (d, r, t) in acc.items():
             state_tot[st][y] = (r - d) / t * 100
-    for r in csv.DictReader(open(ROOT / "data-entry" / "president_past_results.csv")):
+    for r in json.load(open(ROOT / "data" / "generated" / "standard-cache" / "past-file-rows.json"))["president"]:
         if r["year"] in ("2012", "2016"):
             state_tot[r["state_abbr"]][int(r["year"])] = float(r["rep_pct"]) - float(r["dem_pct"])
     n_in_state = defaultdict(int)

@@ -2049,7 +2049,15 @@
     "repVotes": 0,
     "othVotes": 0,
     "totalVotes": 72385,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Reuven Carlyle",
+      "party": "D",
+      "votes": 72385,
+      "winner": true
+     }
+    ]
    },
    "39": {
     "demVotes": 0,

@@ -1106,7 +1106,20 @@
     "demVotes": 6087,
     "repVotes": 6204,
     "othVotes": 0,
-    "totalVotes": 12291
+    "totalVotes": 12291,
+    "candidates": [
+     {
+      "name": "Kurt Fevella",
+      "party": "R",
+      "votes": 6204,
+      "winner": true
+     },
+     {
+      "name": "Matthew Lopresti",
+      "party": "D",
+      "votes": 6087
+     }
+    ]
    },
    "21": {
     "demVotes": 5808,

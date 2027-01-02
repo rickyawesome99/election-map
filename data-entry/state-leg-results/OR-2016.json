@@ -1278,7 +1278,20 @@
     "demVotes": 32585,
     "repVotes": 32980,
     "othVotes": 0,
-    "totalVotes": 65565
+    "totalVotes": 65565,
+    "candidates": [
+     {
+      "name": "Alan DeBoer",
+      "party": "R",
+      "votes": 32980,
+      "winner": true
+     },
+     {
+      "name": "Tonia Moro",
+      "party": "D",
+      "votes": 32585
+     }
+    ]
    },
    "5": {
     "demVotes": 30388,

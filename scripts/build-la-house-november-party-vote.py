@@ -1,68 +1,52 @@
 #!/usr/bin/env python3
 """
 Louisiana U.S. House, November all-party primary: every Democratic candidate's votes and every
-Republican candidate's votes summed per district, 2012-2024, from the Secretary of State's results
-workbooks cached in data-entry/la-sos-results/ (downloaded by fetch-house-district-county-louisiana.py).
+Republican candidate's votes summed per district, 2012-2024, from the standard (data/standard/races/
+and totals/, whose Louisiana lines come from the Secretary of State's results).
 
 WHY. Until 2026 Louisiana's November House election was an all-party primary: several candidates of
-one party could share the ballot, and house_past_results.csv keeps only the top candidate of each
+one party could share the ballot, and the site's House rows keep only the top candidate of each
 party (or the December runoff). The adjusted House vote and the State TPL House row want the party
 split of the November electorate instead (user decision 2026-11-24), so they read this file.
 A seat decided without an election (LA-04 2022, one candidate filed) has no row.
 
 A seat that went to a December runoff has no row either (user decision 2026-12-13: a race decided
 in a runoff is counted on its runoff, in the popular vote and in TPL). Those seats fall back to
-house_past_results.csv, which stores the runoff. The November round of each is kept for the past
-election pages by scripts/build-first-round-results.py.
+the House rows, which store the runoff. Rule: a regular race whose deciding round is its November
+round (`general`) and that had votes; D and R are the votes of every line of that party; the total
+is every line of the round.
 
 Writes data-entry/la_house_november_party_vote.csv and data/laHouseNovemberPartyVote.ts.
-Run from project root:  python3 scripts/build-la-house-november-party-vote.py
+Run from project root:  python3 scripts/build-la-house-november-party-vote.py  (a step of prebuild)
 """
-import csv, json, os, re
-import openpyxl
+import csv, json, os
+from collections import defaultdict
 
-ROOT = os.path.join(os.path.dirname(__file__), "..")
-CACHE = os.path.join(ROOT, "data-entry/la-sos-results")
-NOVEMBER = {2012: "20121106.xlsx", 2014: "20141104.xlsx", 2016: "20161108.xlsx", 2018: "20181106.xlsx", 2020: "20201103.xlsx", 2022: "20221108.xlsx", 2024: "../la_2024_official_results.xlsx"}
-# Decided in a December runoff: counted on the runoff, so left out of this file.
-RUNOFFS = {(2012, 3), (2014, 5), (2014, 6), (2016, 3), (2016, 4), (2020, 5)}
-PARTY_RE = re.compile(r"\(([A-Z/]+)\)\s*$")
-
-
-def parse(path, year):
-    wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
-    sheet = next(n for n in wb.sheetnames if "Multi-Parish" in n and "Parish)" in n)
-    rows = list(wb[sheet].iter_rows(values_only=True))
-    starts = [i for i, r in enumerate(rows) if r and r[0] and "Congress" in str(r[0])] + [len(rows)]
-    out = []
-    for si in range(len(starts) - 1):
-        m = re.search(r"(\d+)(?:st|nd|rd|th) Congressional District", str(rows[starts[si]][0]))
-        if not m:
-            continue
-        names = [str(c).strip() for c in rows[starts[si] + 1][1:] if c]
-        parties = [(PARTY_RE.search(n).group(1) if PARTY_RE.search(n) else "?") for n in names]
-        votes = [0] * len(names)
-        for r in rows[starts[si] + 3: starts[si + 1]]:
-            if not r or r[0] is None:
-                break
-            if "total" in str(r[0]).lower():
-                continue
-            for i, v in enumerate(r[1:1 + len(names)]):
-                votes[i] += int(v or 0)
-        d = sum(v for v, p in zip(votes, parties) if p == "DEM")
-        g = sum(v for v, p in zip(votes, parties) if p == "REP")
-        n = int(m.group(1))
-        if (year, n) in RUNOFFS:
-            continue
-        out.append(dict(year=year, district_id=2200 + n, district_name=f"LA-{n:02d}", dem_votes=d, rep_votes=g, total_votes=sum(votes),
-                        dem_candidates=parties.count("DEM"), rep_candidates=parties.count("REP"), other_candidates=len(parties) - parties.count("DEM") - parties.count("REP")))
-    return out
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+STD = os.path.join(ROOT, "data", "standard")
+YEARS = range(2012, 2025, 2)
 
 
 def main():
     rows = []
-    for year, f in NOVEMBER.items():
-        rows += parse(os.path.normpath(os.path.join(CACHE, f)), year)
+    for year in YEARS:
+        races = {r["race_id"]: r for r in csv.DictReader(open(os.path.join(STD, "races", f"{year}.csv")))
+                 if r["state"] == "LA" and r["office"] == "house" and r["type"] == "regular" and r["deciding_round"] == "general"}
+        sums = defaultdict(lambda: dict(d=0, r=0, t=0, nd=0, nr=0, no=0))
+        for t in csv.DictReader(open(os.path.join(STD, "totals", f"{year}.csv"))):
+            if t["race_id"] not in races or t["round"] != "general":
+                continue
+            s, v = sums[t["race_id"]], int(t["votes"] or 0)
+            s["t"] += v
+            if t["party"] == "D": s["d"] += v; s["nd"] += 1
+            elif t["party"] == "R": s["r"] += v; s["nr"] += 1
+            else: s["no"] += 1
+        for rid, s in sums.items():
+            if not s["t"]:
+                continue
+            n = int(races[rid]["district"])
+            rows.append(dict(year=year, district_id=2200 + n, district_name=f"LA-{n:02d}", dem_votes=s["d"], rep_votes=s["r"], total_votes=s["t"],
+                             dem_candidates=s["nd"], rep_candidates=s["nr"], other_candidates=s["no"]))
     rows.sort(key=lambda r: (r["year"], r["district_id"]))
     with open(os.path.join(ROOT, "data-entry/la_house_november_party_vote.csv"), "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
@@ -70,12 +54,10 @@ def main():
         w.writerows(rows)
     body = ",\n".join("  " + json.dumps({"year": r["year"], "district": r["district_name"], "dem": r["dem_votes"], "rep": r["rep_votes"], "total": r["total_votes"], "demCandidates": r["dem_candidates"], "repCandidates": r["rep_candidates"]}) for r in rows)
     with open(os.path.join(ROOT, "data/laHouseNovemberPartyVote.ts"), "w") as f:
-        f.write("// GENERATED by scripts/build-la-house-november-party-vote.py from the Louisiana Secretary of State's\n// November results workbooks. Do not edit by hand.\n"
+        f.write("// GENERATED by scripts/build-la-house-november-party-vote.py from the standard (data/standard/races and totals).\n// Do not edit by hand.\n"
                 "export interface LaNovemberPartyVote { year: number; district: string; dem: number; rep: number; total: number; demCandidates: number; repCandidates: number }\n"
                 f"export const laHouseNovemberPartyVote: LaNovemberPartyVote[] = [\n{body},\n];\n")
-    for r in rows:
-        t = r["total_votes"]
-        print(f'{r["year"]} {r["district_name"]} D {r["dem_votes"]:>7} ({r["dem_candidates"]}) R {r["rep_votes"]:>7} ({r["rep_candidates"]}) other {r["other_candidates"]} total {t:>7}  R{(r["rep_votes"] - r["dem_votes"]) / t * 100:+.1f}')
+    print(f"wrote {len(rows)} Louisiana November House rows")
 
 
 if __name__ == "__main__":

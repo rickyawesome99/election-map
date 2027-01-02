@@ -2063,7 +2063,20 @@
     "demVotes": 3823,
     "repVotes": 3391,
     "othVotes": 0,
-    "totalVotes": 7214
+    "totalVotes": 7214,
+    "candidates": [
+     {
+      "name": "Greg Jergeson",
+      "party": "D",
+      "votes": 3823,
+      "winner": true
+     },
+     {
+      "name": "Don Richman",
+      "party": "R",
+      "votes": 3391
+     }
+    ]
    },
    "18": {
     "demVotes": 3572,

@@ -358,6 +358,13 @@ export const legPresOwnDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pr
 }));
 /** Cells the by-era files lack, as data-entry/state-leg-pres-redraw-extra/{ST}.json. */
 export const legPresRedrawExtraDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pres_redraw_extra", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres_redraw_extra.json"), "utf8"), () => eraDocs<LegPresEraDistrict>("leg_pres_redraw_extra", eraDistrict));
+/** President 2012 by legislative district as Daily Kos Elections published it, on the era of each 2012-2015 election,
+ *  as data-entry/state-leg-pres-2012-published/{ST}.json. Ranked below leg_pres_own, above the overlay. */
+export const legPres2012PublishedDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pres2012_published", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres2012_published.json"), "utf8"), () => eraDocs<LegPresEraDistrict>("leg_pres2012_published", (store, c, at) => {
+  const d = at ?? {};
+  d[c.race.slice(0, 4) as "2016"] = legVote(store, c, true);
+  return d;
+}));
 /** President 2012 on the legislative lines of 2012 to 2015, as data-entry/state-leg-pres-2012-by-era/{ST}.json. */
 export const legPres2012ByEraDocs = (): EraDocs<LegPresVote> => docOnce("leg_pres2012_era", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres2012_era.json"), "utf8"), () => eraDocs<LegPresVote>("leg_pres2012_era", (store, c) => {
   const v = legVote(store, c, true), split = districtCarried(store, c, "splitPct");

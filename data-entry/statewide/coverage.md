@@ -2,7 +2,7 @@
 
 668 tracked races. no_county: 5, ok: 663.
 
-By source: medsl 387, state 176, openelections 41, vest 21, wikipedia 18, la_sos 12, in_sos 8, research 5.
+By source: state 311, medsl 262, openelections 41, vest 18, la_sos 12, wikipedia 11, in_sos 8, research 5.
 
 ## no_county
 

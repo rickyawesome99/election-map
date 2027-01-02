@@ -2035,7 +2035,20 @@
     "demVotes": 18377,
     "repVotes": 7044,
     "othVotes": 0,
-    "totalVotes": 25421
+    "totalVotes": 25421,
+    "candidates": [
+     {
+      "name": "Sara Kyle",
+      "party": "D",
+      "votes": 18377,
+      "winner": true
+     },
+     {
+      "name": "George Flinn",
+      "party": "R",
+      "votes": 7044
+     }
+    ]
    },
    "31": {
     "demVotes": 0,

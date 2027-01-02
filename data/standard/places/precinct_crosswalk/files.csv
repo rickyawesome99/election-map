@@ -162,6 +162,8 @@ year,state,office,builder,variant,source,shape_source,written,shapes,reported_un
 2022,WV,SLDL,build_results_medsl,,medsl-2022,own-2022,2026-12-31T17:03:47Z,1679,1685,1685,460766,446654,14112,114,460766,1649,0,0,0,0
 2022,WV,SLDU,build_results_medsl,,medsl-2022,own-2022,2026-12-31T17:03:46Z,1675,1685,1685,458512,445049,13463,0,458512,1649,0,0,0,0
 2022,WV,USH,build_results_medsl,,medsl-2022,own-2022,2026-12-31T17:03:44Z,1675,1685,1685,471967,456799,15168,0,471967,1649,0,0,0,0
+2023,VA,SLDL,build_results_medsl,,va-elections-2023,"base precincts, by name",2026-12-31T22:38:52Z,2537,2675,2675,2397631,2250717,146914,0,2397631,2537,0,0,0,0
+2023,VA,SLDU,build_results_medsl,,va-elections-2023,"base precincts, by name",2026-12-31T22:38:51Z,2537,2675,2675,2466400,2313395,153005,0,2466400,2537,0,0,0,0
 2024,NY,PRES,build_results_2024,,rdh-2024,the base precincts,2026-12-26T20:01:41Z,13402,0,0,8304998,0,0,0,8304998,13402,0,0,124,1012
 2024,NY,SLDL,build_results_2024,,rdh-2024,the base precincts,2026-12-26T20:01:41Z,13402,0,0,7230435,0,0,0,7230435,13402,0,0,0,0
 2024,NY,SLDU,build_results_2024,,rdh-2024,the base precincts,2026-12-26T20:01:41Z,13402,0,0,7415938,0,0,0,7415938,13402,0,0,0,0
@@ -177,6 +179,8 @@ year,state,office,builder,variant,source,shape_source,written,shapes,reported_un
 2024,WI,SLDU,build_results_2024,,rdh-2024,the base precincts,2026-12-25T06:46:09Z,7086,0,0,1521649,0,0,0,1521649,7086,0,0,0,0
 2024,WI,USH,build_results_2024,,rdh-2024,the base precincts,2026-12-25T06:46:09Z,7086,0,0,3325606,0,0,0,3325606,7086,0,0,0,0
 2024,WI,USS,build_results_2024,,rdh-2024,the base precincts,2026-12-25T06:46:09Z,7086,0,0,3390787,0,0,0,3390787,7086,0,0,0,0
+2025,VA,GOV,build_results_medsl,,va-elections-2025,"base precincts, by name",2026-12-31T22:38:55Z,2537,2533,2533,3433340,3252110,181230,0,3433340,2537,0,0,0,0
+2025,VA,SLDL,build_results_medsl,,va-elections-2025,"base precincts, by name",2026-12-31T22:39:00Z,2537,2533,2533,3346360,3170021,176339,0,3346360,2537,0,0,0,0
 2026,AK,GOV,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-27T06:58:28Z,402,520,0,284905,154766,130139,0,284905,402,0,0,0,0
 2026,AK,SLDL,build_alaska_rcv,,ak-cvr-2026,the base precincts (ballots placed by precinct name),2026-12-27T06:59:12Z,402,0,0,256474,0,0,0,256474,402,0,0,0,0
 2026,AK,SLDU,build_alaska_rcv,,ak-cvr-2026,the base precincts (ballots placed by precinct name),2026-12-27T06:59:12Z,402,0,0,116692,0,0,0,116692,402,0,0,0,0

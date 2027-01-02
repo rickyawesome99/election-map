@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """
-Generates data/raceCalendar.ts from the four data-entry/*_past_results.csv files.
+Generates data/raceCalendar.ts from the standard: the rows of the four past-results files as the standard
+rebuilds them (data/generated/standard-cache/past-file-rows.json, written from data/standard/ by
+`npm run standard-cache`; lib/standard/records.ts pastFileRows), so a correction accepted into the standard
+reaches the calendar. Since 2027-01-01 the data-entry/*_past_results.csv files are not read. Runs in
+`prebuild` after `standard-cache` (`npm run race-calendar`).
 
 Two structures come out of one pass:
 
@@ -20,6 +24,7 @@ have a sub-majority winner, which is what a first-round result would look like.
 Run from project root: python3 scripts/generate-race-calendar.py
 """
 import csv
+import json
 import os
 import re
 import sys
@@ -126,9 +131,22 @@ def add(kind, year, state, state_name, seat, sort_seat, race_class, runoff, row,
     })
 
 
+PAST_ROWS = os.path.join(os.path.dirname(__file__), "../data/generated/standard-cache/past-file-rows.json")
+STANDARD_CODES = os.path.join(os.path.dirname(__file__), "../data/standard/codes.csv")
+with open(STANDARD_CODES, newline="", encoding="utf-8") as f:
+    STATE_NAMES = {r["code"]: r["label"] for r in csv.DictReader(f) if r["kind"] == "state"}
+
+
 def read(name):
-    with open(os.path.join(DATA_ENTRY, f"{name}_past_results.csv"), newline="") as f:
-        return list(csv.DictReader(f))
+    """The standard's rows of one past-results file (house, senate, governor, president). The rebuilt presidential
+    rows carry no state_name: the statewide row takes the standard's state name (Maine's and Nebraska's
+    district rows take theirs below, from the statewide rows)."""
+    with open(PAST_ROWS, encoding="utf-8") as f:
+        rows = json.load(f)[name]
+    if name == "president":
+        for r in rows:
+            r.setdefault("state_name", STATE_NAMES.get(r["state_abbr"], ""))
+    return rows
 
 
 # ---- President -------------------------------------------------------------------------

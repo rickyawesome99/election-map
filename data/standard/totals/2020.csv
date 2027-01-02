@@ -1021,7 +1021,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-CT-house-2,general,justin-anderson,Justin Anderson,Justin Anderson,R,,R,140356,,,site_files_2026-12
 2020-CT-house-2,general,,Other candidates,,O,,O,8872,,,site_files_2026-12
 2020-CT-house-3,general,rosa-delauro,Rosa DeLauro,Rosa DeLauro,D,,D,203265,1,1,wikipedia
-2020-CT-house-3,general,margaret-streicker,Margaret Streicker,Margaret Streicker,R,,R,137596,,,wikipedia
+2020-CT-house-3,general,margaret-streicker,Margaret Streicker,Margaret Streicker,R,,R,137598,,,wikipedia
 2020-CT-house-3,general,,Other candidates,,O,,O,5240,,,site_files_2026-12
 2020-CT-house-4,general,jim-himes,Jim Himes,James Himes,D,,D,223832,1,1,wikipedia
 2020-CT-house-4,general,jonathan-riddle,Jonathan Riddle,Jonathan Riddle,R,,R,130627,,,site_files_2026-12
@@ -2391,7 +2391,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-IA-house-3,general,cindy-axne,Cindy Axne,Cynthia Axne,D,,D,219205,1,1,site_files_2026-12
 2020-IA-house-3,general,david-young,David Young,David Young,R,,R,212997,,,site_files_2026-12
 2020-IA-house-3,general,,Other candidates,,O,,O,15745,,,site_files_2026-12
-2020-IA-house-4,general,scholten,Scholten,Scholten,D,,D,144761,,,site_files_2026-12
+2020-IA-house-4,general,j-d-scholten,J.D. Scholten,Scholten,D,,D,144761,,,site_files_2026-12
 2020-IA-house-4,general,randy-feenstra,Randy Feenstra,Randy Feenstra,R,,R,237369,,1,site_files_2026-12
 2020-IA-house-4,general,,Other candidates,,O,,O,892,,,site_files_2026-12
 2020-IA-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,759061,,,site_files_2026-12
@@ -2839,7 +2839,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-IL-house-6,general,,Other candidates,,O,,O,7079,,,site_files_2026-12
 2020-IL-house-7,general,danny-davis,Danny Davis,Danny Davis,D,,D,249383,1,1,site_files_2026-12
 2020-IL-house-7,general,craig-cameron,Craig Cameron,Craig Cameron,R,,R,41390,,,site_files_2026-12
-2020-IL-house-7,general,,Other candidates,,O,,O,19355,,,site_files_2026-12
+2020-IL-house-7,general,tracy-jennings,Tracy Jennings,Tracy Jennings,I,,O,19355,,,medsl
 2020-IL-house-8,general,raja-krishnamoorthi,Raja Krishnamoorthi,Raja Krishnamoorthi,D,,D,186251,1,1,site_files_2026-12
 2020-IL-house-8,general,preston-gabriel-nelson,Preston Gabriel Nelson,Preston Gabriel Nelson,I,,R,68327,,,site_files_2026-12
 2020-IL-house-9,general,janice-schakowsky,Janice Schakowsky,Janice Schakowsky,D,,D,262045,1,1,site_files_2026-12
@@ -3067,7 +3067,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-IL-state_senate-55,general,darren-bailey,Darren Bailey,Darren Bailey,R,,R,78010,,1,klarner_slers
 2020-IL-state_senate-55,general,cynthia-given,Cynthia Given,Cynthia Ann Given,D,,D,23726,,,klarner_slers
 2020-IL-state_senate-58,general,terri-bryant,Terri Bryant,Terri Bryant,R,,R,85257,,1,klarner_slers
-2020-IL-state_senate-6,general,,Democratic candidates,,D,,D,106220,,,klarner_slers
+2020-IL-state_senate-6,general,sara-feigenholtz,Sara Feigenholtz,Sara Feigenholtz,D,,D,106220,,1,klarner_slers
 2020-IL-state_senate-7,general,heather-steans,Heather Steans,Heather A. Steans,D,,D,90009,1,1,klarner_slers
 2020-IN-attorney_general,general,jonathan-weinzapfel,Jonathan Weinzapfel,Jonathan Weinzapfel,D,,D,1229626,,,vest
 2020-IN-attorney_general,general,todd-rokita,Todd Rokita,Todd Rokita,R,,R,1721984,,1,vest
@@ -5677,7 +5677,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-MT-attorney_general,general,austin-knudsen,Austin Knudsen,Austin Knudsen,R,,R,348322,,1,medsl
 2020-MT-auditor,general,shane-morigeau,Shane Morigeau,Shane Morigeau,D,,D,232634,,,medsl
 2020-MT-auditor,general,troy-downing,Troy Downing,Troy Downing,R,,R,326742,,1,medsl
-2020-MT-auditor,general,,Other candidates,,O,,O,31267,,,medsl
+2020-MT-auditor,general,roger-roots,Roger Roots,Roger Roots,L,Libertarian,O,31267,,,medsl
 2020-MT-governor,general,mike-cooney,Mike Cooney,Mike Cooney,D,,D,250860,,,site_files_2026-12
 2020-MT-governor,general,greg-gianforte,Greg Gianforte,Greg Gianforte,R,,R,328548,,1,site_files_2026-12
 2020-MT-governor,general,,Other candidates,,O,,O,24208,,,site_files_2026-12
@@ -5906,12 +5906,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-MT-superintendent,general,melissa-romano,Melissa Romano,Melissa Romano,D,,D,259886,,,medsl
 2020-MT-superintendent,general,elsie-arntzen,Elsie Arntzen,Elsie Arntzen,R,,R,310111,,1,medsl
 2020-MT-superintendent,general,,Other candidates,,O,,O,24202,,,medsl
-2020-NC-agriculture_commissioner,general,jenna-wadsworth,Jenna Wadsworth,Jenna Wadsworth,D,,D,2485722,,,medsl
-2020-NC-agriculture_commissioner,general,steve-troxler,Steve Troxler,Steve Troxler,R,,R,2901848,,1,medsl
-2020-NC-attorney_general,general,josh-stein,Josh Stein,Josh Stein,D,,D,2713400,,1,medsl
-2020-NC-attorney_general,general,jim-o-neill,Jim O'Neill,Jim O'Neill,R,,R,2699777,,,medsl
-2020-NC-auditor,general,beth-wood,Beth Wood,Beth Wood,D,,D,2730175,,1,medsl
-2020-NC-auditor,general,tony-street,Tony Street,Tony Street,R,,R,2635824,,,medsl
+2020-NC-agriculture_commissioner,general,jenna-wadsworth,Jenna Wadsworth,Jenna Wadsworth,D,,D,2485722,,,state_election_office
+2020-NC-agriculture_commissioner,general,steve-troxler,Steve Troxler,Steve Troxler,R,,R,2901849,,1,state_election_office
+2020-NC-attorney_general,general,josh-stein,Josh Stein,Josh Stein,D,,D,2713400,,1,state_election_office
+2020-NC-attorney_general,general,jim-o-neill,Jim O'Neill,Jim O'Neill,R,,R,2699778,,,state_election_office
+2020-NC-auditor,general,beth-wood,Beth Wood,Beth Wood,D,,D,2730175,,1,state_election_office
+2020-NC-auditor,general,tony-street,Tony Street,Tony Street,R,,R,2635825,,,state_election_office
 2020-NC-governor,general,roy-cooper,Roy Cooper,Roy Cooper,D,,D,2834790,1,1,site_files_2026-12
 2020-NC-governor,general,dan-forest,Dan Forest,Dan Forest,R,,R,2586605,,,site_files_2026-12
 2020-NC-governor,general,,Other candidates,,O,,O,80908,,,site_files_2026-12
@@ -5944,17 +5944,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-NC-house-8,general,richard-hudson,Richard Hudson,Richard Hudson,R,,R,202774,1,1,site_files_2026-12
 2020-NC-house-9,general,cynthia-wallace,Cynthia Wallace,Cynthia Wallace,D,,D,179463,,,site_files_2026-12
 2020-NC-house-9,general,dan-bishop,Dan Bishop,Dan Bishop,R,,R,224661,1,1,site_files_2026-12
-2020-NC-insurance_commissioner,general,wayne-goodwin,Wayne Goodwin,Wayne Goodwin,D,,D,2586464,,,medsl
-2020-NC-insurance_commissioner,general,mike-causey,Mike Causey,Mike Causey,R,,R,2775487,,1,medsl
-2020-NC-labor_commissioner,general,jessica-holmes,Jessica Holmes,Jessica Holmes,D,,D,2637528,,,medsl
-2020-NC-labor_commissioner,general,josh-dobson,Josh Dobson,Josh Dobson,R,,R,2726618,,1,medsl
-2020-NC-lieutenant_governor,general,yvonne-lewis-holley,Yvonne Lewis Holley,Yvonne Lewis Holley,D,,D,2623458,,,medsl
-2020-NC-lieutenant_governor,general,mark-robinson,Mark Robinson,Mark Robinson,R,,R,2800655,,1,medsl
+2020-NC-insurance_commissioner,general,wayne-goodwin,Wayne Goodwin,Wayne Goodwin,D,,D,2586464,,,state_election_office
+2020-NC-insurance_commissioner,general,mike-causey,Mike Causey,Mike Causey,R,,R,2775488,,1,state_election_office
+2020-NC-labor_commissioner,general,jessica-holmes,Jessica Holmes,Jessica Holmes,D,,D,2637528,,,state_election_office
+2020-NC-labor_commissioner,general,josh-dobson,Josh Dobson,Josh Dobson,R,,R,2726619,,1,state_election_office
+2020-NC-lieutenant_governor,general,yvonne-lewis-holley,Yvonne Lewis Holley,Yvonne Lewis Holley,D,,D,2623458,,,state_election_office
+2020-NC-lieutenant_governor,general,mark-robinson,Mark Robinson,Mark Robinson,R,,R,2800656,,1,state_election_office
 2020-NC-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,2684292,,,site_files_2026-12
 2020-NC-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,2758775,1,1,site_files_2026-12
 2020-NC-president,general,,Other candidates,,O,,O,81737,,,site_files_2026-12
-2020-NC-secretary_of_state,general,elaine-marshall,Elaine Marshall,Elaine Marshall,D,,D,2755570,,1,medsl
-2020-NC-secretary_of_state,general,e-c-sykes,E. C. Sykes,E.C. Sykes,R,,R,2630557,,,medsl
+2020-NC-secretary_of_state,general,elaine-marshall,Elaine Marshall,Elaine Marshall,D,,D,2755571,,1,state_election_office
+2020-NC-secretary_of_state,general,e-c-sykes,E. C. Sykes,E.C. Sykes,R,,R,2630559,,,state_election_office
 2020-NC-senate,general,cal-cunningham,Cal Cunningham,Cal Cunningham,D,,D,2569965,,,site_files_2026-12
 2020-NC-senate,general,thom-tillis,Thom Tillis,Thom Tillis,R,,R,2665598,1,1,site_files_2026-12
 2020-NC-senate,general,,Other candidates,,O,,O,239389,,,site_files_2026-12
@@ -6289,16 +6289,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-NC-state_senate-8,general,david-sink,David Sink,David Sink,D,,D,48040,,,klarner_slers
 2020-NC-state_senate-9,general,michael-lee-nc,Michael Lee,Michael Lee,R,,R,63255,,1,klarner_slers
 2020-NC-state_senate-9,general,harper-peterson,Harper Peterson,Harper Peterson,D,,D,61987,1,,klarner_slers
-2020-NC-superintendent,general,jen-mangrum,Jen Mangrum,Jen Mangrum,D,,D,2605169,,,medsl
-2020-NC-superintendent,general,catherine-truitt,Catherine Truitt,Catherine Truitt,R,,R,2753219,,1,medsl
-2020-NC-treasurer,general,ronnie-chatterji,Ronnie Chatterji,Ronnie Chatterji,D,,D,2537019,,,medsl
-2020-NC-treasurer,general,dale-folwell,Dale Folwell,Dale Folwell,R,,R,2812797,,1,medsl
+2020-NC-superintendent,general,jen-mangrum,Jen Mangrum,Jen Mangrum,D,,D,2605169,,,state_election_office
+2020-NC-superintendent,general,catherine-truitt,Catherine Truitt,Catherine Truitt,R,,R,2753220,,1,state_election_office
+2020-NC-treasurer,general,ronnie-chatterji,Ronnie Chatterji,Ronnie Chatterji,D,,D,2537019,,,state_election_office
+2020-NC-treasurer,general,dale-folwell,Dale Folwell,Dale Folwell,R,,R,2812799,,1,state_election_office
 2020-ND-auditor,general,patrick-hart,Patrick Hart,Patrick Hart,D,,D,111243,,,medsl
 2020-ND-auditor,general,josh-gallion,Josh Gallion,Josh Gallion,R,,R,234293,,1,medsl
 2020-ND-auditor,general,,Other candidates,,O,,O,579,,,medsl
 2020-ND-governor,general,shelley-lenz,Shelley Lenz,Shelley Lenz,D,,D,90789,,,site_files_2026-12
 2020-ND-governor,general,doug-burgum,Doug Burgum,Doug Burgum,R,,R,235479,1,1,site_files_2026-12
-2020-ND-governor,general,,Other candidates,,O,,O,31396,,,site_files_2026-12
+2020-ND-governor,general,,Other candidates,,O,,O,31391,,,site_files_2026-12
 2020-ND-house-1,general,zach-raknerud,Zach Raknerud,Zach Raknerud,D,,D,97970,,,site_files_2026-12
 2020-ND-house-1,general,kelly-armstrong,Kelly Armstrong,Kelly Armstrong,R,,R,245229,1,1,site_files_2026-12
 2020-ND-house-1,general,,Other candidates,,O,,O,12399,,,site_files_2026-12
@@ -6460,7 +6460,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-NE-president-3,general,,Other candidates,,O,,O,6798,,,site_files_2026-12
 2020-NE-senate,general,chris-janicek,Chris Janicek,Chris Janicek,D,,D,227191,,,site_files_2026-12
 2020-NE-senate,general,ben-sasse,Ben Sasse,Ben Sasse,R,,R,583507,1,1,site_files_2026-12
-2020-NE-senate,general,,Other candidates,,O,,O,119314,,,site_files_2026-12
+2020-NE-senate,general,gene-siadek,Gene Siadek,Gene Siadek,L,Libertarian,O,55115,,,medsl
+2020-NE-senate,general,,Other candidates,,O,,O,64199,,,site_files_2026-12
 2020-NE-state_senate-1,general,julie-slama,Julie Slama,Julie Slama,O,,R,12033,,1,wikipedia
 2020-NE-state_senate-1,general,janet-palmtag,Janet Palmtag,Janet Palmtag,O,,R,5627,,,wikipedia
 2020-NE-state_senate-11,general,terrell-mckinney,Terrell McKinney,Terrell McKinney,O,,D,6359,,1,wikipedia
@@ -9709,7 +9710,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-SD-president,general,,Other candidates,,O,,O,11095,,,site_files_2026-12
 2020-SD-public_service_commission-Seat_3,general,remi-bald-eagle,Remi Bald Eagle,Remi Bald Eagle,D,,D,107494,,,medsl
 2020-SD-public_service_commission-Seat_3,general,gary-hanson,Gary Hanson,Gary Hanson,R,,R,272378,,1,medsl
-2020-SD-public_service_commission-Seat_3,general,,Other candidates,,O,,O,20622,,,medsl
+2020-SD-public_service_commission-Seat_3,general,devin-saxon,Devin Saxon,Devin Saxon,L,Libertarian,O,20622,,,medsl
 2020-SD-senate,general,dan-ahlers,Dan Ahlers,Dan Ahlers,D,,D,143987,,,site_files_2026-12
 2020-SD-senate,general,mike-rounds,Mike Rounds,Mike Rounds,R,,R,276232,1,1,site_files_2026-12
 2020-SD-state_house-1,general,tamara-st-john,Tamara St John,Tamara St John,R,,R,6150,1,1,klarner_slers
@@ -10172,7 +10173,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-house-35,general,lloyd-doggett,Lloyd Doggett,Lloyd Doggett,D,,D,176373,1,1,site_files_2026-12
 2020-TX-house-35,general,jenny-garcia-sharon,Jenny Garcia Sharon,Jenny Garcia Sharon,R,,R,80795,,,site_files_2026-12
 2020-TX-house-35,general,,Other candidates,,O,,O,12629,,,site_files_2026-12
-2020-TX-house-36,general,rashad-lewis,Rashad Lewis,Rashad Lewis,D,,D,73148,,,wikipedia
+2020-TX-house-36,general,rashad-lewis,Rashad Lewis,Rashad Lewis,D,,D,73418,,,wikipedia
 2020-TX-house-36,general,brian-babin,Brian Babin,Brian Babin,R,,R,222712,1,1,site_files_2026-12
 2020-TX-house-36,general,,Other candidates,,O,,O,6689,,,site_files_2026-12
 2020-TX-house-4,general,russell-foster,Russell Foster,Russell Foster,D,,D,76326,,,site_files_2026-12
@@ -10527,12 +10528,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_senate-4,general,cameron-brock,Cameron Brock,Cameron Brock,O,,O,10277,,,klarner_slers
 2020-TX-state_senate-6,general,carol-alvarado,Carol Alvarado,Carol Alvarado,D,,D,137895,,1,klarner_slers
 2020-TX-state_senate-6,general,timothy-duffield,Timothy Duffield,Timothy Duffield,O,,O,26166,,,klarner_slers
-2020-UT-attorney_general,general,greg-skordas,Greg Skordas,Greg Skordas,D,,D,489500,,,medsl
-2020-UT-attorney_general,general,sean-reyes,Sean Reyes,Sean Reyes,R,,R,878852,,1,medsl
-2020-UT-attorney_general,general,,Other candidates,,O,,O,82444,,,medsl
-2020-UT-auditor,general,brian-fabbi,Brian Fabbi,Brian Fabbi,I,United Utah,D,173644,,,medsl
-2020-UT-auditor,general,john-dougall,John Dougall,John Dougall,R,,R,1000845,,1,medsl
-2020-UT-auditor,general,,Other candidates,,O,,O,163872,,,medsl
+2020-UT-attorney_general,general,greg-skordas,Greg Skordas,Greg Skordas,D,,D,489499,,,state_election_office
+2020-UT-attorney_general,general,sean-reyes,Sean Reyes,Sean Reyes,R,,R,878853,,1,state_election_office
+2020-UT-attorney_general,general,,Other candidates,,O,,O,82444,,,state_election_office
+2020-UT-auditor,general,brian-fabbi,Brian Fabbi,Brian Fabbi,I,United Utah,D,173644,,,state_election_office
+2020-UT-auditor,general,john-dougall,John Dougall,John Dougall,R,,R,1000846,,1,state_election_office
+2020-UT-auditor,general,jeffrey-ostler,Jeffrey Ostler,Jeffrey Ostler,O,,O,163872,,,state_election_office
 2020-UT-governor,general,chris-peterson,Chris Peterson,Chris Peterson,D,,D,442754,,,site_files_2026-12
 2020-UT-governor,general,spencer-cox,Spencer Cox,Spencer Cox,R,,R,918754,,1,site_files_2026-12
 2020-UT-governor,general,,Other candidates,,O,,O,97295,,,site_files_2026-12
@@ -10721,11 +10722,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-UT-state_senate-7,general,emily-bergeson,Emily Bergeson,Emily Bergeson,O,,O,11351,,,klarner_slers
 2020-UT-state_senate-8,general,kathleen-riebe,Kathleen Riebe,Kathleen Riebe,D,,D,28811,1,1,klarner_slers
 2020-UT-state_senate-8,general,brian-zehnder,Brian Zehnder,Brian Zehnder,R,,R,22078,,,klarner_slers
-2020-UT-treasurer,general,joe-speciale,Joe Speciale,Joseph Speciale,L,,D,198549,,,medsl
-2020-UT-treasurer,general,david-damschen,David Damschen,David Damschen,R,,R,994114,,1,medsl
-2020-UT-treasurer,general,,Other candidates,,O,,O,140466,,,medsl
+2020-UT-treasurer,general,joe-speciale,Joe Speciale,Joseph Speciale,L,,D,198549,,,state_election_office
+2020-UT-treasurer,general,david-damschen,David Damschen,David Damschen,R,,R,994115,,1,state_election_office
+2020-UT-treasurer,general,richard-proctor,Richard Proctor,Richard Proctor,O,,O,140466,,,state_election_office
 2020-VA-house-1,general,qasim-rashid,Qasim Rashid,Qasim Rashid,D,,D,186923,,,site_files_2026-12
-2020-VA-house-1,general,robert-wittman,Robert Wittman,Robert Wittman,R,,R,260907,1,1,wikipedia
+2020-VA-house-1,general,robert-wittman,Robert Wittman,Robert Wittman,R,,R,260614,1,1,wikipedia
 2020-VA-house-1,general,,Other candidates,,O,,O,641,,,site_files_2026-12
 2020-VA-house-10,general,jennifer-wexton,Jennifer Wexton,Jennifer Wexton,D,,D,268734,1,1,site_files_2026-12
 2020-VA-house-10,general,aliscia-andrews,Aliscia Andrews,Aliscia Andrews,R,,R,206253,,,site_files_2026-12
@@ -10765,27 +10766,28 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-VA-state_house-29-special,general,bill-wiley,Bill Wiley,Bill Wiley,R,,R,28787,,1,ballotpedia
 2020-VA-state_house-29-special,general,irina-boris-khanin,Irina Boris Khanin,Irina Khanin,D,,D,16365,,,ballotpedia
 2020-VA-state_house-29-special,general,,Other candidates,,O,,O,64,,,ballotpedia
-2020-VT-attorney_general,general,t-j-donovan,T.J. Donovan,T.J. Donovan,D,,D,234081,,1,medsl
-2020-VT-attorney_general,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,94894,,,medsl
-2020-VT-attorney_general,general,,Other candidates,,O,,O,16520,,,medsl
-2020-VT-auditor,general,doug-hoffer,Doug Hoffer,Doug Hoffer,D,D/P,D,266448,,1,medsl
-2020-VT-auditor,general,cris-ericson,Cris Ericson,Cris Ericson,I,P,R,48731,,,medsl
-2020-VT-auditor,general,,Other candidates,,O,,O,1762,,,medsl
+2020-VT-attorney_general,general,t-j-donovan,T.J. Donovan,T.J. Donovan,D,,D,234081,,1,state_election_office
+2020-VT-attorney_general,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,94892,,,state_election_office
+2020-VT-attorney_general,general,,Other candidates,,O,,O,16557,,,state_election_office
+2020-VT-auditor,general,doug-hoffer,Doug Hoffer,Doug Hoffer,D,D/P,D,266445,,1,state_election_office
+2020-VT-auditor,general,cris-ericson,Cris Ericson,Cris Ericson,I,P,R,48731,,,state_election_office
+2020-VT-auditor,general,,Other candidates,,O,,O,1880,,,state_election_office
 2020-VT-governor,general,david-zuckerman,David Zuckerman,David Zuckerman,D,,D,99215,,,site_files_2026-12
 2020-VT-governor,general,phil-scott,Phil Scott,Phil Scott,R,,R,248412,1,1,site_files_2026-12
 2020-VT-governor,general,,Other candidates,,O,,O,15084,,,site_files_2026-12
 2020-VT-house-1,general,peter-welch,Peter Welch,Peter Welch,D,,D,238833,1,1,site_files_2026-12
 2020-VT-house-1,general,miriam-berry,Miriam Berry,Miriam Berry,R,,R,95830,,,site_files_2026-12
 2020-VT-house-1,general,,Other candidates,,O,,O,20177,,,site_files_2026-12
-2020-VT-lieutenant_governor,general,molly-gray,Molly Gray,Molly Gray,D,,D,182820,,1,medsl
-2020-VT-lieutenant_governor,general,scott-milne,Scott Milne,Scott Milne,R,,R,157069,,,medsl
-2020-VT-lieutenant_governor,general,,Other candidates,,O,,O,16309,,,medsl
+2020-VT-lieutenant_governor,general,molly-gray,Molly Gray,Molly Gray,D,,D,182820,,1,state_election_office
+2020-VT-lieutenant_governor,general,scott-milne,Scott Milne,Scott Milne,R,,R,157065,,,state_election_office
+2020-VT-lieutenant_governor,general,,Other candidates,,O,,O,16349,,,state_election_office
 2020-VT-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,242820,,1,site_files_2026-12
 2020-VT-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,112704,1,,site_files_2026-12
 2020-VT-president,general,,Other candidates,,O,,O,11904,,,site_files_2026-12
-2020-VT-secretary_of_state,general,jim-condos,Jim Condos,Jim Condos,D,,D,214666,,1,medsl
-2020-VT-secretary_of_state,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,99566,,,medsl
-2020-VT-secretary_of_state,general,,Other candidates,,O,,O,32674,,,medsl
+2020-VT-secretary_of_state,general,jim-condos,Jim Condos,Jim Condos,D,,D,214666,,1,state_election_office
+2020-VT-secretary_of_state,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,99564,,,state_election_office
+2020-VT-secretary_of_state,general,pamala-smith,Pamala Smith,Pamala Smith,I,,O,21210,,,medsl
+2020-VT-secretary_of_state,general,,Other candidates,,O,,O,11480,,,state_election_office
 2020-VT-state_house-Addison-1,general,amy-sheldon,Amy Sheldon,Amy Sheldon,D,,D,3137,1,1,klarner_slers
 2020-VT-state_house-Addison-1,general,robin-scheu,Robin Scheu,Robin Scheu,D,,D,2874,1,1,klarner_slers
 2020-VT-state_house-Addison-1,general,thomas-hughes,Thomas Hughes,Thomas A. Hughes,R,,R,1042,,,klarner_slers
@@ -11115,13 +11117,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-VT-state_senate-essexorleans,general,jonathan-morin,Jonathan Morin,Jonathan L. Morin,R,,R,5354,,,klarner_slers
 2020-VT-state_senate-essexorleans,general,ron-horton,Ron Horton,Ron Horton,D,,D,5100,,,klarner_slers
 2020-VT-state_senate-essexorleans,general,john-rodgers-vt,John Rodgers,John S. Rodgers,O,,O,5033,1,,klarner_slers
-2020-VT-treasurer,general,beth-pearce,Beth Pearce,Beth Pearce,D,,D,197255,,1,medsl
-2020-VT-treasurer,general,carolyn-branagan,Carolyn Branagan,Carolyn Whitney Branagan,R,,R,114178,,,medsl
-2020-VT-treasurer,general,,Other candidates,,O,,O,32408,,,medsl
-2020-WA-attorney_general,general,bob-ferguson,Bob Ferguson,Bob Ferguson,D,,D,2226418,,1,medsl
-2020-WA-attorney_general,general,matt-larkin,Matt Larkin,Matt Larkin,R,,R,1714927,,,medsl
-2020-WA-auditor,general,pat-mccarthy,Pat McCarthy,Pat McCarthy,D,,D,2260830,,1,medsl
-2020-WA-auditor,general,chris-leyba,Chris Leyba,Chris Leyba,R,,R,1633956,,,medsl
+2020-VT-treasurer,general,beth-pearce,Beth Pearce,Beth Pearce,D,,D,197255,,1,state_election_office
+2020-VT-treasurer,general,carolyn-branagan,Carolyn Branagan,Carolyn Whitney Branagan,R,,R,114177,,,state_election_office
+2020-VT-treasurer,general,alex-wright,Alex Wright,Alex Wright,I,,O,17941,,,medsl
+2020-VT-treasurer,general,,Other candidates,,O,,O,14481,,,state_election_office
+2020-WA-attorney_general,general,bob-ferguson,Bob Ferguson,Bob Ferguson,D,,D,2226418,,1,state_election_office
+2020-WA-attorney_general,general,matt-larkin,Matt Larkin,Matt Larkin,R,,R,1714927,,,state_election_office
+2020-WA-attorney_general,general,,Other candidates,,O,,O,3968,,,state_election_office
+2020-WA-auditor,general,pat-mccarthy,Pat McCarthy,Pat McCarthy,D,,D,2260830,,1,state_election_office
+2020-WA-auditor,general,chris-leyba,Chris Leyba,Chris Leyba,R,,R,1633956,,,state_election_office
+2020-WA-auditor,general,,Other candidates,,O,,O,3316,,,state_election_office
 2020-WA-governor,general,jay-inslee,Jay Inslee,Jay Inslee,D,,D,2294243,1,1,site_files_2026-12
 2020-WA-governor,general,loren-culp,Loren Culp,Loren Culp,R,,R,1749066,,,site_files_2026-12
 2020-WA-governor,general,,Other candidates,,O,,O,12991,,,site_files_2026-12
@@ -11155,19 +11160,21 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-WA-house-9,general,adam-smith,Adam Smith,Adam Smith,D,,D,258771,1,1,site_files_2026-12
 2020-WA-house-9,general,doug-basler,Doug Basler,Doug Basler,R,,R,89697,,,site_files_2026-12
 2020-WA-house-9,general,,Other candidates,,O,,O,582,,,site_files_2026-12
-2020-WA-insurance_commissioner,general,mike-kreidler,Mike Kreidler,Mike Kreidler,D,,D,2506693,,1,vest
-2020-WA-insurance_commissioner,general,chirayu-avinash-patel,Chirayu Avinash Patel,Chirayu Avinash Patel,R,,R,1308292,,,vest
-2020-WA-insurance_commissioner,general,,Other candidates,,O,,O,18576,,,vest
-2020-WA-land_commissioner,general,hilary-franz,Hilary Franz,Hilary Franz,D,,D,2212158,,1,medsl
-2020-WA-land_commissioner,general,sue-kuehl-pederson,Sue Kuehl Pederson,Sue Kuehl Pederson,R,,R,1686320,,,medsl
-2020-WA-lieutenant_governor,general,denny-heck,Denny Heck,Denny Heck,D,,D,1658405,,1,vest
-2020-WA-lieutenant_governor,general,marko-liias,Marko Liias,Marko Liias,D,,R,1218548,,,vest
-2020-WA-lieutenant_governor,general,,Other candidates,,O,,O,759076,,,vest
+2020-WA-insurance_commissioner,general,mike-kreidler,Mike Kreidler,Mike Kreidler,D,,D,2506693,,1,state_election_office
+2020-WA-insurance_commissioner,general,chirayu-avinash-patel,Chirayu Avinash Patel,Chirayu Avinash Patel,R,,R,1308292,,,state_election_office
+2020-WA-insurance_commissioner,general,,Other candidates,,O,,O,18576,,,state_election_office
+2020-WA-land_commissioner,general,hilary-franz,Hilary Franz,Hilary Franz,D,,D,2212158,,1,state_election_office
+2020-WA-land_commissioner,general,sue-kuehl-pederson,Sue Kuehl Pederson,Sue Kuehl Pederson,R,,R,1686320,,,state_election_office
+2020-WA-land_commissioner,general,,Other candidates,,O,,O,3799,,,state_election_office
+2020-WA-lieutenant_governor,general,denny-heck,Denny Heck,Denny Heck,D,,D,1658405,,1,state_election_office
+2020-WA-lieutenant_governor,general,marko-liias,Marko Liias,Marko Liias,D,,R,1218548,,,state_election_office
+2020-WA-lieutenant_governor,general,,Other candidates,,O,,O,759076,,,state_election_office
 2020-WA-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,2369612,,1,site_files_2026-12
 2020-WA-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,1584651,1,,site_files_2026-12
 2020-WA-president,general,,Other candidates,,O,,O,133368,,,site_files_2026-12
-2020-WA-secretary_of_state,general,gael-tarleton,Gael Tarleton,Gael Tarleton,D,,D,1826710,,,medsl
-2020-WA-secretary_of_state,general,kim-wyman,Kim Wyman,Kim Wyman,R,,R,2116141,,1,medsl
+2020-WA-secretary_of_state,general,gael-tarleton,Gael Tarleton,Gael Tarleton,D,,D,1826710,,,state_election_office
+2020-WA-secretary_of_state,general,kim-wyman,Kim Wyman,Kim Wyman,R,,R,2116141,,1,state_election_office
+2020-WA-secretary_of_state,general,,Other candidates,,O,,O,4666,,,state_election_office
 2020-WA-state_house-1-post1,general,davina-duerr,Davina Duerr,Davina Duerr,D,,D,58019,,1,klarner_slers
 2020-WA-state_house-1-post1,general,adam-bartholomew,Adam Bartholomew,Adam Bartholomew,R,,R,29256,,,klarner_slers
 2020-WA-state_house-1-post2,general,shelley-kloba,Shelley Kloba,Shelley Kloba,D,,D,55622,1,1,klarner_slers
@@ -11402,8 +11409,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-WA-state_senate-5,general,ingrid-anderson,Ingrid Anderson,Ingrid Anderson,D,,D,41892,,,klarner_slers
 2020-WA-state_senate-9,general,mark-schoesler,Mark Schoesler,Mark G. Schoesler,R,,R,43651,1,1,klarner_slers
 2020-WA-state_senate-9,general,jenn-goulet,Jenn Goulet,Jenn Goulet,D,,D,22802,,,klarner_slers
-2020-WA-treasurer,general,mike-pellicciotti,Mike Pellicciotti,Mike Pellicciotti,D,,D,2089159,,1,medsl
-2020-WA-treasurer,general,duane-davidson,Duane Davidson,Duane Davidson,R,,R,1818895,,,medsl
+2020-WA-treasurer,general,mike-pellicciotti,Mike Pellicciotti,Mike Pellicciotti,D,,D,2089159,,1,state_election_office
+2020-WA-treasurer,general,duane-davidson,Duane Davidson,Duane Davidson,R,,R,1818895,,,state_election_office
+2020-WA-treasurer,general,,Other candidates,,O,,O,3339,,,state_election_office
 2020-WI-house-1,general,roger-polack,Roger Polack,Roger Polack,D,,D,163170,,,site_files_2026-12
 2020-WI-house-1,general,bryan-steil,Bryan Steil,Bryan Steil,R,,R,238271,1,1,site_files_2026-12
 2020-WI-house-2,general,mark-pocan,Mark Pocan,Mark Pocan,D,,D,318523,1,1,site_files_2026-12

@@ -1018,7 +1018,20 @@
     "demVotes": 8244,
     "repVotes": 8374,
     "othVotes": 0,
-    "totalVotes": 16618
+    "totalVotes": 16618,
+    "candidates": [
+     {
+      "name": "Catherine Cullen",
+      "party": "R",
+      "votes": 8374,
+      "winner": true
+     },
+     {
+      "name": "Michelle Sandoval",
+      "party": "D",
+      "votes": 8244
+     }
+    ]
    },
    "58": {
     "demVotes": 0,
@@ -1221,7 +1234,15 @@
     "demVotes": 8342,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 8342
+    "totalVotes": 8342,
+    "candidates": [
+     {
+      "name": "Anita Gonzales",
+      "party": "D",
+      "votes": 8342,
+      "winner": true
+     }
+    ]
    }
   }
  },

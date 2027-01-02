@@ -29,6 +29,9 @@ Stores (the file each one reads is in STORES):
                         precinct rows (data-entry/state-leg-statewide-offices-2026/, scripts/statewide/build_leg_district_2026.py)
   leg_pres_own          president 2012, 2016 and 2020 by legislative district on that year's lines, summed from that year's
                         own precincts (scripts/build-state-leg-pres-own-precincts.py): ranked above the area overlay
+  leg_pres2012_published  president 2012 by legislative district on the lines of 2012 to 2015, as Daily Kos Elections
+                        published it (scripts/project2012/build-state-leg-ballot-2012-2015.py): below the own precincts,
+                        above the area overlay
 """
 import collections
 import csv
@@ -192,7 +195,7 @@ FORMATS = {
     "pres_2012_fl_2016": {"margin": ("rep_minus_dem_printed", 2)},
     "leg_statewide_2026": {},
     "leg_statewide_offices_2026": {},
-    "leg_pres2024": LEG, "leg_pres_era": LEG, "leg_pres2012_era": LEG, "leg_pres_redraw_extra": LEG, "leg_pres_own": LEG,
+    "leg_pres2024": LEG, "leg_pres_era": LEG, "leg_pres2012_era": LEG, "leg_pres_redraw_extra": LEG, "leg_pres_own": LEG, "leg_pres2012_published": LEG,
 }
 FORMAT_COLS = ["family", "column", "rule", "decimals"]
 
@@ -344,7 +347,8 @@ def _leg_records(root, alias=None):
             for key, v in (doc.get(chamber) or {}).items():
                 yield _leg_record("leg_pres2024", rel, st, chamber, key, "current", 2024, v, {"estimated": True} if v.get("estimated") else None)
     for folder, name in (("data-entry/state-leg-pres-by-era", "leg_pres_era"), ("data-entry/state-leg-pres-redraw-extra", "leg_pres_redraw_extra"),
-                         ("data-entry/state-leg-pres-own-precincts", "leg_pres_own")):  # 2012, 2016 and 2020 summed from that year's own precincts
+                         ("data-entry/state-leg-pres-own-precincts", "leg_pres_own"),
+                         ("data-entry/state-leg-pres-2012-published", "leg_pres2012_published")):  # 2012, 2016 and 2020 summed from that year's own precincts
         for st, rel, doc in _leg_json(root, folder):
             for chamber in ("house", "senate"):
                 for era, dists in (doc.get(chamber) or {}).items():

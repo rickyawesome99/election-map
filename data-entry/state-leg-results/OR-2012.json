@@ -1307,7 +1307,20 @@
     "demVotes": 37545,
     "repVotes": 18879,
     "othVotes": 0,
-    "totalVotes": 56424
+    "totalVotes": 56424,
+    "candidates": [
+     {
+      "name": "Elizabeth Steiner Hayward",
+      "party": "D",
+      "votes": 37545,
+      "winner": true
+     },
+     {
+      "name": "John Verbeek",
+      "party": "R",
+      "votes": 18879
+     }
+    ]
    },
    "18": {
     "demVotes": 43412,

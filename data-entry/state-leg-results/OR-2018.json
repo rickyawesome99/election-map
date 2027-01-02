@@ -1177,7 +1177,20 @@
     "demVotes": 21012,
     "repVotes": 37901,
     "othVotes": 0,
-    "totalVotes": 58913
+    "totalVotes": 58913,
+    "candidates": [
+     {
+      "name": "Dallas Heard",
+      "party": "R",
+      "votes": 37901,
+      "winner": true
+     },
+     {
+      "name": "Shannon Souza",
+      "party": "D",
+      "votes": 21012
+     }
+    ]
    },
    "3": {
     "demVotes": 35834,
@@ -1468,7 +1481,20 @@
     "demVotes": 15525,
     "repVotes": 39536,
     "othVotes": 0,
-    "totalVotes": 55061
+    "totalVotes": 55061,
+    "candidates": [
+     {
+      "name": "Cliff Bentz",
+      "party": "R",
+      "votes": 39536,
+      "winner": true
+     },
+     {
+      "name": "Solea Kabakov",
+      "party": "D",
+      "votes": 15525
+     }
+    ]
    }
   }
  }

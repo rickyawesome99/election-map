@@ -1,13 +1,18 @@
 race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
 2014-AK-governor,general,bill-walker,Bill Walker,Bill Walker,I,,D,134658,,1,site_files_2026-12
 2014-AK-governor,general,sean-parnell,Sean Parnell,Sean Parnell,R,,R,128435,1,,site_files_2026-12
-2014-AK-governor,general,,Other candidates,,O,,O,16865,,,site_files_2026-12
+2014-AK-governor,general,carolyn-clift,Carolyn Clift,Carolyn Clift,L,Libertarian,O,8985,,,medsl
+2014-AK-governor,general,j-r-myers,J. R. Myers,J.R. Myers,O,,O,6987,,,medsl
+2014-AK-governor,general,,Other candidates,,O,,O,893,,,site_files_2026-12
 2014-AK-house-1,general,forrest-dunbar,Forrest Dunbar,Forrest Dunbar,D,,D,114602,,,medsl
 2014-AK-house-1,general,don-young,Don Young,Don Young,R,,R,142572,1,1,medsl
-2014-AK-house-1,general,,Other candidates,,O,,O,22567,,,medsl
+2014-AK-house-1,general,jim-mcdermott-ak,Jim McDermott,Jim C. McDermott,L,Libertarian,O,21290,,,medsl
+2014-AK-house-1,general,,Other candidates,,O,,O,1277,,,medsl
 2014-AK-senate,general,mark-begich,Mark Begich,Mark Begich,D,,D,129431,1,,site_files_2026-12
 2014-AK-senate,general,dan-sullivan,Dan Sullivan,Dan Sullivan,R,,R,135445,,1,site_files_2026-12
-2014-AK-senate,general,,Other candidates,,O,,O,17524,,,site_files_2026-12
+2014-AK-senate,general,mark-fish,Mark Fish,Mark S. Fish,L,Libertarian,O,10512,,,medsl
+2014-AK-senate,general,ted-gianoutsos,Ted Gianoutsos,Ted Gianoutsos,O,,O,5636,,,medsl
+2014-AK-senate,general,,Other candidates,,O,,O,1376,,,site_files_2026-12
 2014-AK-state_house-1,general,scott-kawasaki,Scott Kawasaki,Scott J. Kawasaki,D,,D,2973,1,1,klarner_slers
 2014-AK-state_house-1,general,gregory-bringhurst,Gregory Bringhurst,Gregory Bringhurst,R,,R,2434,,,klarner_slers
 2014-AK-state_house-10,general,wes-keller,Wes Keller,Wes Keller,R,,R,4486,1,1,klarner_slers
@@ -149,213 +154,213 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-AL-secretary_of_state,general,,Other candidates,,O,,O,1271,,,state_election_office
 2014-AL-senate,general,jeff-sessions,Jeff Sessions,Jeff Sessions,R,,R,795606,1,1,site_files_2026-12
 2014-AL-senate,general,,Other candidates,,O,,O,22484,,,site_files_2026-12
-2014-AL-state_house-1,general,pettus,Pettus,Pettus,R,,R,4933,,1,klarner_slers
-2014-AL-state_house-1,general,burdine,Burdine,Burdine,D,,D,4652,1,,klarner_slers
-2014-AL-state_house-10,general,ball,Ball,Ball,R,,R,8667,1,1,klarner_slers
-2014-AL-state_house-100,general,gaston,Gaston,Gaston,R,,R,7878,1,1,klarner_slers
-2014-AL-state_house-101,general,pringle,Pringle,Pringle,R,,R,7382,,1,klarner_slers
+2014-AL-state_house-1,general,phillip-pettus,Phillip Pettus,Pettus,R,,R,4933,,1,klarner_slers
+2014-AL-state_house-1,general,greg-burdine,Greg Burdine,Burdine,D,,D,4652,1,,klarner_slers
+2014-AL-state_house-10,general,mike-ball,Mike Ball,Ball,R,,R,8667,1,1,klarner_slers
+2014-AL-state_house-100,general,victor-gaston,Victor Gaston,Gaston,R,,R,7878,1,1,klarner_slers
+2014-AL-state_house-101,general,chris-pringle,Chris Pringle,Pringle,R,,R,7382,,1,klarner_slers
 2014-AL-state_house-102,general,jack-williams-al,Jack Williams,Jack Williams,R,,R,6688,,1,klarner_slers
-2014-AL-state_house-103,general,drummond,Drummond,Drummond,D,,D,5608,,1,klarner_slers
-2014-AL-state_house-103,general,carmichael,Carmichael,Carmichael,R,,R,2065,,,klarner_slers
-2014-AL-state_house-104,general,wilcox,Wilcox,Wilcox,R,,R,7745,,1,klarner_slers
+2014-AL-state_house-103,general,barbara-drummond,Barbara Drummond,Drummond,D,,D,5608,,1,klarner_slers
+2014-AL-state_house-103,general,ralph-carmichael,Ralph Carmichael,Carmichael,R,,R,2065,,,klarner_slers
+2014-AL-state_house-104,general,margie-wilcox,Margie Wilcox,Wilcox,R,,R,7745,,1,klarner_slers
 2014-AL-state_house-104-special,general,margie-wilcox,Margie Wilcox,Margie Wilcox,R,,R,2932,,1,ballotpedia
 2014-AL-state_house-104-special,general,stephen-carr-al,Stephen Carr,"Stephen P. Carr, II",D,,D,307,,,ballotpedia
-2014-AL-state_house-105,general,sessions,Sessions,Sessions,R,,R,6227,,1,klarner_slers
-2014-AL-state_house-11,general,shedd,Shedd,Shedd,R,,R,8941,,1,klarner_slers
-2014-AL-state_house-12,general,harbison,Harbison,Harbison,R,,R,9455,,1,klarner_slers
+2014-AL-state_house-105,general,david-sessions,David Sessions,Sessions,R,,R,6227,,1,klarner_slers
+2014-AL-state_house-11,general,randall-shedd,Randall Shedd,Shedd,R,,R,8941,,1,klarner_slers
+2014-AL-state_house-12,general,corey-harbison,Corey Harbison,Harbison,R,,R,9455,,1,klarner_slers
 2014-AL-state_house-13,general,connie-cooner-rowe,Connie Cooner Rowe,Cooner Rowe,R,,R,9482,,1,klarner_slers
-2014-AL-state_house-14,general,wadsworth,Wadsworth,Wadsworth,R,,R,9255,,1,klarner_slers
-2014-AL-state_house-15,general,farley,Farley,Farley,R,,R,10178,1,1,klarner_slers
-2014-AL-state_house-16,general,south,South,South,R,,R,10467,,1,klarner_slers
-2014-AL-state_house-16,general,boman,Boman,Boman,D,,D,3430,1,,klarner_slers
-2014-AL-state_house-17,general,millican,Millican,Millican,R,,R,7854,1,1,klarner_slers
-2014-AL-state_house-17,general,barnwell,Barnwell,Barnwell,D,,D,4027,,,klarner_slers
+2014-AL-state_house-14,general,tim-wadsworth,Tim Wadsworth,Wadsworth,R,,R,9255,,1,klarner_slers
+2014-AL-state_house-15,general,allen-farley,Allen Farley,Farley,R,,R,10178,1,1,klarner_slers
+2014-AL-state_house-16,general,kyle-south,Kyle South,South,R,,R,10467,,1,klarner_slers
+2014-AL-state_house-16,general,daniel-boman,Daniel Boman,Boman,D,,D,3430,1,,klarner_slers
+2014-AL-state_house-17,general,mike-millican,Mike Millican,Millican,R,,R,7854,1,1,klarner_slers
+2014-AL-state_house-17,general,don-barnwell,Don Barnwell,Barnwell,D,,D,4027,,,klarner_slers
 2014-AL-state_house-18,general,mack-morrow,Mack Morrow,Mack Morrow,D,,D,6700,1,1,klarner_slers
-2014-AL-state_house-18,general,wallace,Wallace,Wallace,R,,R,4559,,,klarner_slers
-2014-AL-state_house-19,general,hall-al,Hall,Hall,D,,D,7615,1,1,klarner_slers
-2014-AL-state_house-19,general,smith-al,Smith,Smith,O,,O,1557,,,klarner_slers
-2014-AL-state_house-2,general,greer,Greer,Greer,R,,R,8561,1,1,klarner_slers
-2014-AL-state_house-2,general,betterton,Betterton,Betterton,D,,D,5224,,,klarner_slers
-2014-AL-state_house-20,general,sanderford,Sanderford,Sanderford,R,,R,12876,1,1,klarner_slers
-2014-AL-state_house-21,general,patterson-al,Patterson,Patterson,R,,R,9428,1,1,klarner_slers
-2014-AL-state_house-21,general,jones-al,Jones,Jones,D,,D,4558,,,klarner_slers
+2014-AL-state_house-18,general,gerry-wallace,Gerry Wallace,Wallace,R,,R,4559,,,klarner_slers
+2014-AL-state_house-19,general,laura-hall,Laura Hall,Hall,D,,D,7615,1,1,klarner_slers
+2014-AL-state_house-19,general,a-j-smith,A.J. Smith,Smith,O,,O,1557,,,klarner_slers
+2014-AL-state_house-2,general,lynn-greer,Lynn Greer,Greer,R,,R,8561,1,1,klarner_slers
+2014-AL-state_house-2,general,andy-betterton,Andy Betterton,Betterton,D,,D,5224,,,klarner_slers
+2014-AL-state_house-20,general,howard-sanderford,Howard Sanderford,Sanderford,R,,R,12876,1,1,klarner_slers
+2014-AL-state_house-21,general,jim-patterson-al,Jim Patterson,Patterson,R,,R,9428,1,1,klarner_slers
+2014-AL-state_house-21,general,terry-jones,Terry Jones,Jones,D,,D,4558,,,klarner_slers
 2014-AL-state_house-22,general,ritchie-whorton,Ritchie Whorton,R. Whorton,R,,R,8688,,1,klarner_slers
-2014-AL-state_house-22,general,stephens,Stephens,Stephens,D,,D,2998,,,klarner_slers
-2014-AL-state_house-23,general,hanes,Hanes,Hanes,R,,R,5493,,1,klarner_slers
+2014-AL-state_house-22,general,dennis-stephens,Dennis Stephens,Stephens,D,,D,2998,,,klarner_slers
+2014-AL-state_house-23,general,tommy-hanes,Tommy Hanes,Hanes,R,,R,5493,,1,klarner_slers
 2014-AL-state_house-23,general,j-robinson,J. Robinson,J. Robinson,D,,D,3539,1,,klarner_slers
-2014-AL-state_house-24,general,ledbetter,Ledbetter,Ledbetter,R,,R,6877,,1,klarner_slers
+2014-AL-state_house-24,general,nathaniel-ledbetter,Nathaniel Ledbetter,Ledbetter,R,,R,6877,,1,klarner_slers
 2014-AL-state_house-24,general,beddingfield,Beddingfield,Beddingfield,D,,D,4338,,,klarner_slers
-2014-AL-state_house-25,general,mccutcheon,McCutcheon,McCutcheon,R,,R,10432,1,1,klarner_slers
-2014-AL-state_house-26,general,rich,Rich,Rich,R,,R,5679,1,1,klarner_slers
-2014-AL-state_house-27,general,ainsworth,Ainsworth,Ainsworth,R,,R,7355,,1,klarner_slers
-2014-AL-state_house-27,general,mclaughlin-al,McLaughlin,McLaughlin,D,,D,4959,,,klarner_slers
-2014-AL-state_house-28,general,ford-al,Ford,Ford,D,,D,6827,1,1,klarner_slers
-2014-AL-state_house-28,general,sherrod,Sherrod,Sherrod,R,,R,3704,,,klarner_slers
-2014-AL-state_house-29,general,nordgren-al,Nordgren,Nordgren,R,,R,6957,1,1,klarner_slers
-2014-AL-state_house-29,general,gladden,Gladden,Gladden,D,,D,3948,,,klarner_slers
-2014-AL-state_house-3,general,black,Black,Black,D,,D,7993,1,1,klarner_slers
-2014-AL-state_house-3,general,joly,Joly,Joly,R,,R,5357,,,klarner_slers
-2014-AL-state_house-30,general,butler-al,Butler,Butler,R,,R,9360,,1,klarner_slers
+2014-AL-state_house-25,general,mac-mccutcheon,Mac McCutcheon,McCutcheon,R,,R,10432,1,1,klarner_slers
+2014-AL-state_house-26,general,kerry-rich,Kerry Rich,Rich,R,,R,5679,1,1,klarner_slers
+2014-AL-state_house-27,general,will-ainsworth,Will Ainsworth,Ainsworth,R,,R,7355,,1,klarner_slers
+2014-AL-state_house-27,general,jeff-mclaughlin,Jeff McLaughlin,McLaughlin,D,,D,4959,,,klarner_slers
+2014-AL-state_house-28,general,craig-ford,Craig Ford,Ford,D,,D,6827,1,1,klarner_slers
+2014-AL-state_house-28,general,doug-sherrod,Doug Sherrod,Sherrod,R,,R,3704,,,klarner_slers
+2014-AL-state_house-29,general,becky-nordgren,Becky Nordgren,Nordgren,R,,R,6957,1,1,klarner_slers
+2014-AL-state_house-29,general,michael-gladden,Michael Gladden,Gladden,D,,D,3948,,,klarner_slers
+2014-AL-state_house-3,general,marcel-black,Marcel Black,Black,D,,D,7993,1,1,klarner_slers
+2014-AL-state_house-3,general,fred-joly,Fred Joly,Joly,R,,R,5357,,,klarner_slers
+2014-AL-state_house-30,general,mack-butler,Mack Butler,Butler,R,,R,9360,,1,klarner_slers
 2014-AL-state_house-31,general,mike-holmes-al,Mike Holmes,Mike Holmes,R,,R,10944,,1,klarner_slers
 2014-AL-state_house-31-special,general,mike-holmes-al,Mike Holmes,Mike Holmes,R,,R,,,1,ballotpedia
 2014-AL-state_house-32,general,barbara-boyd-al,Barbara Boyd,Bigsby Boyd,D,,D,6099,1,1,klarner_slers
-2014-AL-state_house-32,general,fears,Fears,Fears,O,,O,1812,,,klarner_slers
+2014-AL-state_house-32,general,angela-fears,Angela Fears,Fears,O,,O,1812,,,klarner_slers
 2014-AL-state_house-33,general,ron-johnson-al,Ron Johnson,R. Johnson,R,,R,8343,1,1,klarner_slers
-2014-AL-state_house-33,general,zachero,Zachero,Zachero,D,,D,2748,,,klarner_slers
-2014-AL-state_house-34,general,standridge,Standridge,Standridge,R,,R,9468,,1,klarner_slers
-2014-AL-state_house-35,general,hurst,Hurst,Hurst,R,,R,9220,1,1,klarner_slers
-2014-AL-state_house-36,general,wood-al,Wood,Wood,R,,R,9023,1,1,klarner_slers
-2014-AL-state_house-37,general,fincher,Fincher,Fincher,R,,R,5949,,1,klarner_slers
-2014-AL-state_house-37,general,burns-al,Burns,Burns,D,,D,5518,,,klarner_slers
+2014-AL-state_house-33,general,anthony-zachero,Anthony Zachero,Zachero,D,,D,2748,,,klarner_slers
+2014-AL-state_house-34,general,david-standridge,David Standridge,Standridge,R,,R,9468,,1,klarner_slers
+2014-AL-state_house-35,general,steve-hurst,Steve Hurst,Hurst,R,,R,9220,1,1,klarner_slers
+2014-AL-state_house-36,general,randy-wood,Randy Wood,Wood,R,,R,9023,1,1,klarner_slers
+2014-AL-state_house-37,general,bob-fincher,Bob Fincher,Fincher,R,,R,5949,,1,klarner_slers
+2014-AL-state_house-37,general,josh-burns-al,Josh Burns,Burns,D,,D,5518,,,klarner_slers
 2014-AL-state_house-38,general,i-whorton,I. Whorton,I. Whorton,R,,R,7279,,1,klarner_slers
-2014-AL-state_house-39,general,lindsey,Lindsey,Lindsey,D,,D,6550,1,1,klarner_slers
-2014-AL-state_house-39,general,jones-al,Jones,Jones,R,,R,4692,,,klarner_slers
-2014-AL-state_house-4,general,hammon-al,Hammon,Hammon,R,,R,8473,1,1,klarner_slers
-2014-AL-state_house-40,general,brown-al,Brown,Brown,R,,R,7452,1,1,klarner_slers
+2014-AL-state_house-39,general,richard-lindsey,Richard Lindsey,Lindsey,D,,D,6550,1,1,klarner_slers
+2014-AL-state_house-39,general,heath-jones,Heath Jones,Jones,R,,R,4692,,,klarner_slers
+2014-AL-state_house-4,general,micky-hammon-al,Micky Hammon,Hammon,R,,R,8473,1,1,klarner_slers
+2014-AL-state_house-40,general,koven-brown,Koven Brown,Brown,R,,R,7452,1,1,klarner_slers
 2014-AL-state_house-40,general,copland,Copland,Copland,D,,D,3035,,,klarner_slers
 2014-AL-state_house-41,general,m-hill,M. Hill,M. Hill,R,,R,9223,1,1,klarner_slers
-2014-AL-state_house-42,general,martin-al,Martin,Martin,R,,R,9416,,1,klarner_slers
-2014-AL-state_house-43,general,mooney,Mooney,Mooney,R,,R,11492,,1,klarner_slers
-2014-AL-state_house-44,general,garrett,Garrett,Garrett,R,,R,10360,,1,klarner_slers
-2014-AL-state_house-45,general,drake-al,Drake,Drake,R,,R,9609,,1,klarner_slers
-2014-AL-state_house-46,general,faulkner-al,Faulkner,Faulkner,R,,R,10778,,1,klarner_slers
+2014-AL-state_house-42,general,jimmy-martin-al,Jimmy Martin,Martin,R,,R,9416,,1,klarner_slers
+2014-AL-state_house-43,general,arnold-mooney,Arnold Mooney,Mooney,R,,R,11492,,1,klarner_slers
+2014-AL-state_house-44,general,danny-garrett,Danny Garrett,Garrett,R,,R,10360,,1,klarner_slers
+2014-AL-state_house-45,general,dickie-drake,Dickie Drake,Drake,R,,R,9609,,1,klarner_slers
+2014-AL-state_house-46,general,david-faulkner,David Faulkner,Faulkner,R,,R,10778,,1,klarner_slers
 2014-AL-state_house-47,general,jack-d-williams,Jack D. Williams,Jack Williams,R,,R,7073,1,1,klarner_slers
 2014-AL-state_house-47,general,bambinelli,Bambinelli,Bambinelli,D,,D,2642,,,klarner_slers
-2014-AL-state_house-48,general,carns,Carns,Carns,R,,R,11450,,1,klarner_slers
-2014-AL-state_house-49,general,weaver,Weaver,Weaver,R,,R,7755,1,1,klarner_slers
+2014-AL-state_house-48,general,jim-carns,Jim Carns,Carns,R,,R,11450,,1,klarner_slers
+2014-AL-state_house-49,general,april-weaver,April Weaver,Weaver,R,,R,7755,1,1,klarner_slers
 2014-AL-state_house-5,general,d-williams,D. Williams,D. Williams,R,,R,7132,1,1,klarner_slers
-2014-AL-state_house-5,general,white-al,White,White,D,,D,5520,,,klarner_slers
+2014-AL-state_house-5,general,henry-white,Henry White,White,D,,D,5520,,,klarner_slers
 2014-AL-state_house-50,general,jim-hill,Jim Hill,J. Hill,R,,R,9201,,1,klarner_slers
-2014-AL-state_house-51,general,treadaway,Treadaway,Treadaway,R,,R,10746,1,1,klarner_slers
-2014-AL-state_house-52,general,rogers-al,Rogers,Rogers,D,,D,7305,1,1,klarner_slers
+2014-AL-state_house-51,general,allen-treadaway,Allen Treadaway,Treadaway,R,,R,10746,1,1,klarner_slers
+2014-AL-state_house-52,general,john-rogers-al,John Rogers,Rogers,D,,D,7305,1,1,klarner_slers
 2014-AL-state_house-52,general,bahakel,Bahakel,Bahakel,R,,R,2207,,,klarner_slers
-2014-AL-state_house-53,general,daniels,Daniels,Daniels,D,,D,4166,,1,klarner_slers
-2014-AL-state_house-53,general,horn-al,Horn,Horn,R,,R,1190,,,klarner_slers
+2014-AL-state_house-53,general,anthony-daniels,Anthony Daniels,Daniels,D,,D,4166,,1,klarner_slers
+2014-AL-state_house-53,general,christopher-horn-al,Christopher Horn,Horn,R,,R,1190,,,klarner_slers
 2014-AL-state_house-53-special,general,alann-johnson,Alann Johnson,"Anthony ""Alann"" Johnson",D,,D,320,,1,ballotpedia
 2014-AL-state_house-53-special,general,w-a-casey,W.A. Casey,"Willie ""W.A."" Casey",R,,R,150,,,ballotpedia
 2014-AL-state_house-54,general,todd,Todd,Todd,D,,D,7601,1,1,klarner_slers
 2014-AL-state_house-55,general,hampton-scott,Hampton Scott,Hampton Scott,D,,D,8453,1,1,klarner_slers
-2014-AL-state_house-56,general,alexander,Alexander,Alexander,D,,D,7960,,1,klarner_slers
+2014-AL-state_house-56,general,louise-alexander,Louise Alexander,Alexander,D,,D,7960,,1,klarner_slers
 2014-AL-state_house-56,general,foster,Foster,Foster,R,,R,3680,,,klarner_slers
-2014-AL-state_house-57,general,coleman,Coleman,Coleman,D,,D,10184,1,1,klarner_slers
+2014-AL-state_house-57,general,merika-coleman,Merika Coleman,Coleman,D,,D,10184,1,1,klarner_slers
 2014-AL-state_house-58,general,o-robinson,O. Robinson,O. Robinson,D,,D,8287,1,1,klarner_slers
-2014-AL-state_house-59,general,moore-al,Moore,Moore,D,,D,7949,1,1,klarner_slers
+2014-AL-state_house-59,general,mary-moore,Mary Moore,Moore,D,,D,7949,1,1,klarner_slers
 2014-AL-state_house-6,general,p-williams,P. Williams,P. Williams,R,,R,8323,1,1,klarner_slers
-2014-AL-state_house-60,general,givan,Givan,Givan,D,,D,9584,1,1,klarner_slers
-2014-AL-state_house-61,general,harper,Harper,Harper,R,,R,9010,1,1,klarner_slers
-2014-AL-state_house-62,general,wingo,Wingo,Wingo,R,,R,8416,,1,klarner_slers
-2014-AL-state_house-63,general,poole,Poole,Poole,R,,R,6249,1,1,klarner_slers
-2014-AL-state_house-64,general,shiver,Shiver,Shiver,R,,R,8781,1,1,klarner_slers
-2014-AL-state_house-65,general,beech,Beech,Beech,D,,D,8469,1,1,klarner_slers
-2014-AL-state_house-66,general,baker,Baker,Baker,R,,R,7510,1,1,klarner_slers
-2014-AL-state_house-67,general,melton,Melton,Melton,D,,D,9836,1,1,klarner_slers
-2014-AL-state_house-68,general,jackson,Jackson,Jackson,D,,D,8998,1,1,klarner_slers
-2014-AL-state_house-69,general,lawrence,Lawrence,Lawrence,D,,D,9396,,1,klarner_slers
-2014-AL-state_house-69,general,grant-al,Grant,Grant,R,,R,4340,,,klarner_slers
+2014-AL-state_house-60,general,juandalynn-givan,Juandalynn Givan,Givan,D,,D,9584,1,1,klarner_slers
+2014-AL-state_house-61,general,alan-harper,Alan Harper,Harper,R,,R,9010,1,1,klarner_slers
+2014-AL-state_house-62,general,rich-wingo,Rich Wingo,Wingo,R,,R,8416,,1,klarner_slers
+2014-AL-state_house-63,general,bill-poole,Bill Poole,Poole,R,,R,6249,1,1,klarner_slers
+2014-AL-state_house-64,general,harry-shiver,Harry Shiver,Shiver,R,,R,8781,1,1,klarner_slers
+2014-AL-state_house-65,general,elaine-beech,Elaine Beech,Beech,D,,D,8469,1,1,klarner_slers
+2014-AL-state_house-66,general,alan-baker,Alan Baker,Baker,R,,R,7510,1,1,klarner_slers
+2014-AL-state_house-67,general,darrio-melton,Darrio Melton,Melton,D,,D,9836,1,1,klarner_slers
+2014-AL-state_house-68,general,action-jackson,Action Jackson,Jackson,D,,D,8998,1,1,klarner_slers
+2014-AL-state_house-69,general,kelvin-lawrence,Kelvin Lawrence,Lawrence,D,,D,9396,,1,klarner_slers
+2014-AL-state_house-69,general,loretta-grant,Loretta Grant,Grant,R,,R,4340,,,klarner_slers
 2014-AL-state_house-7,general,k-johnson,K. Johnson,K. Johnson,R,,R,6072,1,1,klarner_slers
-2014-AL-state_house-7,general,letson,Letson,Letson,D,,D,5553,,,klarner_slers
-2014-AL-state_house-70,general,england,England,England,D,,D,6799,1,1,klarner_slers
-2014-AL-state_house-71,general,mccampbell,McCampbell,McCampbell,D,,D,9942,1,1,klarner_slers
-2014-AL-state_house-72,general,howard-al,Howard,Howard,D,,D,10435,1,1,klarner_slers
-2014-AL-state_house-73,general,fridy,Fridy,Fridy,R,,R,9183,,1,klarner_slers
-2014-AL-state_house-74,general,polizos,Polizos,Polizos,R,,R,9481,,1,klarner_slers
-2014-AL-state_house-74,general,buckner,Buckner,Buckner,D,,D,3621,,,klarner_slers
-2014-AL-state_house-75,general,ingram,Ingram,Ingram,R,,R,8338,,1,klarner_slers
-2014-AL-state_house-76,general,mcclammy,McClammy,McClammy,D,,D,8342,1,1,klarner_slers
-2014-AL-state_house-77,general,knight,Knight,Knight,D,,D,6891,1,1,klarner_slers
-2014-AL-state_house-77,general,grimes,Grimes,Grimes,R,,R,3775,,,klarner_slers
+2014-AL-state_house-7,general,jody-letson,Jody Letson,Letson,D,,D,5553,,,klarner_slers
+2014-AL-state_house-70,general,christopher-england,Christopher England,England,D,,D,6799,1,1,klarner_slers
+2014-AL-state_house-71,general,a-j-mccampbell,A.J. McCampbell,McCampbell,D,,D,9942,1,1,klarner_slers
+2014-AL-state_house-72,general,ralph-howard,Ralph Howard,Howard,D,,D,10435,1,1,klarner_slers
+2014-AL-state_house-73,general,matt-fridy,Matt Fridy,Fridy,R,,R,9183,,1,klarner_slers
+2014-AL-state_house-74,general,dimitri-polizos,Dimitri Polizos,Polizos,R,,R,9481,,1,klarner_slers
+2014-AL-state_house-74,general,zack-buckner,Zack Buckner,Buckner,D,,D,3621,,,klarner_slers
+2014-AL-state_house-75,general,reed-ingram,Reed Ingram,Ingram,R,,R,8338,,1,klarner_slers
+2014-AL-state_house-76,general,thad-mcclammy,Thad McClammy,McClammy,D,,D,8342,1,1,klarner_slers
+2014-AL-state_house-77,general,john-knight-al,John Knight,Knight,D,,D,6891,1,1,klarner_slers
+2014-AL-state_house-77,general,david-grimes,David Grimes,Grimes,R,,R,3775,,,klarner_slers
 2014-AL-state_house-78,general,a-holmes,A. Holmes,A. Holmes,D,,D,6998,1,1,klarner_slers
-2014-AL-state_house-78,general,adetunji,Adetunji,Adetunji,R,,R,2637,,,klarner_slers
-2014-AL-state_house-79,general,hubbard-al,Hubbard,Hubbard,R,,R,5136,1,1,klarner_slers
-2014-AL-state_house-79,general,scott-harris,Scott-Harris,Scott-Harris,D,,D,3535,,,klarner_slers
-2014-AL-state_house-8,general,collins,Collins,Collins,R,,R,6270,1,1,klarner_slers
-2014-AL-state_house-8,general,cheatham,Cheatham,Cheatham,D,,D,4195,,,klarner_slers
-2014-AL-state_house-80,general,vance,Vance,Vance,R,,R,4702,1,1,klarner_slers
-2014-AL-state_house-80,general,pugh,Pugh,Pugh,D,,D,2241,,,klarner_slers
-2014-AL-state_house-81,general,tuggle,Tuggle,Tuggle,R,,R,9119,1,1,klarner_slers
-2014-AL-state_house-81,general,oliver,Oliver,Oliver,D,,D,4352,,,klarner_slers
+2014-AL-state_house-78,general,tijuanna-adetunji,Tijuanna Adetunji,Adetunji,R,,R,2637,,,klarner_slers
+2014-AL-state_house-79,general,mike-hubbard-al,Mike Hubbard,Hubbard,R,,R,5136,1,1,klarner_slers
+2014-AL-state_house-79,general,shirley-scott-harris,Shirley Scott-Harris,Scott-Harris,D,,D,3535,,,klarner_slers
+2014-AL-state_house-8,general,terri-collins,Terri Collins,Collins,R,,R,6270,1,1,klarner_slers
+2014-AL-state_house-8,general,rex-cheatham,Rex Cheatham,Cheatham,D,,D,4195,,,klarner_slers
+2014-AL-state_house-80,general,lesley-vance,Lesley Vance,Vance,R,,R,4702,1,1,klarner_slers
+2014-AL-state_house-80,general,tillman-pugh,Tillman Pugh,Pugh,D,,D,2241,,,klarner_slers
+2014-AL-state_house-81,general,mark-tuggle,Mark Tuggle,Tuggle,R,,R,9119,1,1,klarner_slers
+2014-AL-state_house-81,general,dylan-oliver,Dylan Oliver,Oliver,D,,D,4352,,,klarner_slers
 2014-AL-state_house-82,general,walker-warren,Walker Warren,Walker Warren,D,,D,8455,1,1,klarner_slers
-2014-AL-state_house-83,general,bandy,Bandy,Bandy,D,,D,5257,1,1,klarner_slers
-2014-AL-state_house-83,general,head,Head,Head,R,,R,2752,,,klarner_slers
-2014-AL-state_house-84,general,forte,Forte,Forte,D,,D,7365,1,1,klarner_slers
-2014-AL-state_house-84,general,mcgilvray,McGilvray,McGilvray,R,,R,4316,,,klarner_slers
-2014-AL-state_house-85,general,grimsley,Grimsley,Grimsley,D,,D,5777,1,1,klarner_slers
-2014-AL-state_house-85,general,lewis,Lewis,Lewis,R,,R,3405,,,klarner_slers
-2014-AL-state_house-86,general,lee-al,Lee,Lee,R,,R,9253,1,1,klarner_slers
-2014-AL-state_house-87,general,chesteen,Chesteen,Chesteen,R,,R,10404,1,1,klarner_slers
-2014-AL-state_house-88,general,beckman,Beckman,Beckman,R,,R,8215,1,1,klarner_slers
-2014-AL-state_house-89,general,boothe,Boothe,Boothe,R,,R,5520,1,1,klarner_slers
+2014-AL-state_house-83,general,tootie-bandy,Tootie Bandy,Bandy,D,,D,5257,1,1,klarner_slers
+2014-AL-state_house-83,general,gary-head,Gary Head,Head,R,,R,2752,,,klarner_slers
+2014-AL-state_house-84,general,berry-forte,Berry Forte,Forte,D,,D,7365,1,1,klarner_slers
+2014-AL-state_house-84,general,jerry-mcgilvray,Jerry McGilvray,McGilvray,R,,R,4316,,,klarner_slers
+2014-AL-state_house-85,general,dexter-grimsley,Dexter Grimsley,Grimsley,D,,D,5777,1,1,klarner_slers
+2014-AL-state_house-85,general,bobby-lewis,Bobby Lewis,Lewis,R,,R,3405,,,klarner_slers
+2014-AL-state_house-86,general,paul-lee,Paul Lee,Lee,R,,R,9253,1,1,klarner_slers
+2014-AL-state_house-87,general,donnie-chesteen,Donnie Chesteen,Chesteen,R,,R,10404,1,1,klarner_slers
+2014-AL-state_house-88,general,paul-beckman,Paul Beckman,Beckman,R,,R,8215,1,1,klarner_slers
+2014-AL-state_house-89,general,alan-boothe,Alan Boothe,Boothe,R,,R,5520,1,1,klarner_slers
 2014-AL-state_house-89,general,joel-lee-williams,Joel Lee Williams,Joel Lee Williams,D,,D,5436,,,klarner_slers
-2014-AL-state_house-9,general,henry,Henry,Henry,R,,R,9624,1,1,klarner_slers
-2014-AL-state_house-90,general,sells,Sells,Sells,R,,R,7722,,1,klarner_slers
-2014-AL-state_house-90,general,hickman,Hickman,Hickman,D,,D,5894,,,klarner_slers
-2014-AL-state_house-91,general,moore-al,Moore,Moore,R,,R,7484,1,1,klarner_slers
-2014-AL-state_house-92,general,jones-al,Jones,Jones,R,,R,7673,1,1,klarner_slers
-2014-AL-state_house-93,general,clouse,Clouse,Clouse,R,,R,9139,1,1,klarner_slers
-2014-AL-state_house-93,general,marsden,Marsden,Marsden,D,,D,2773,,,klarner_slers
-2014-AL-state_house-94,general,faust,Faust,Faust,R,,R,10738,1,1,klarner_slers
-2014-AL-state_house-95,general,mcmillan,McMillan,McMillan,R,,R,10336,1,1,klarner_slers
-2014-AL-state_house-96,general,davis-al,Davis,Davis,R,,R,10007,1,1,klarner_slers
-2014-AL-state_house-97,general,clarke,Clarke,Clarke,D,,D,6168,,1,klarner_slers
-2014-AL-state_house-98,general,bracy,Bracy,Bracy,D,,D,6134,1,1,klarner_slers
-2014-AL-state_house-98,general,biggs,Biggs,Biggs,R,,R,3276,,,klarner_slers
-2014-AL-state_house-98,general,flott,Flott,Flott,O,,O,1021,,,klarner_slers
-2014-AL-state_house-99,general,buskey,Buskey,Buskey,D,,D,7586,1,1,klarner_slers
-2014-AL-state_senate-1,general,melson,Melson,Melson,R,,R,22982,,1,klarner_slers
-2014-AL-state_senate-1,general,curtis,Curtis,Curtis,D,,D,13704,,,klarner_slers
-2014-AL-state_senate-10,general,williams,Williams,Williams,R,,R,17967,1,1,klarner_slers
-2014-AL-state_senate-10,general,means,Means,Means,D,,D,16530,,,klarner_slers
+2014-AL-state_house-9,general,ed-henry,Ed Henry,Henry,R,,R,9624,1,1,klarner_slers
+2014-AL-state_house-90,general,chris-sells,Chris Sells,Sells,R,,R,7722,,1,klarner_slers
+2014-AL-state_house-90,general,walton-hickman,Walton Hickman,Hickman,D,,D,5894,,,klarner_slers
+2014-AL-state_house-91,general,barry-moore,Barry Moore,Moore,R,,R,7484,1,1,klarner_slers
+2014-AL-state_house-92,general,mike-jones-al,Mike Jones,Jones,R,,R,7673,1,1,klarner_slers
+2014-AL-state_house-93,general,steve-clouse,Steve Clouse,Clouse,R,,R,9139,1,1,klarner_slers
+2014-AL-state_house-93,general,jennifer-marsden,Jennifer Marsden,Marsden,D,,D,2773,,,klarner_slers
+2014-AL-state_house-94,general,joe-faust,Joe Faust,Faust,R,,R,10738,1,1,klarner_slers
+2014-AL-state_house-95,general,steve-mcmillan,Steve McMillan,McMillan,R,,R,10336,1,1,klarner_slers
+2014-AL-state_house-96,general,randy-davis-al,Randy Davis,Davis,R,,R,10007,1,1,klarner_slers
+2014-AL-state_house-97,general,adline-clarke,Adline Clarke,Clarke,D,,D,6168,,1,klarner_slers
+2014-AL-state_house-98,general,napoleon-bracy,Napoleon Bracy,Bracy,D,,D,6134,1,1,klarner_slers
+2014-AL-state_house-98,general,wayne-biggs,Wayne Biggs,Biggs,R,,R,3276,,,klarner_slers
+2014-AL-state_house-98,general,darren-flott,Darren Flott,Flott,O,,O,1021,,,klarner_slers
+2014-AL-state_house-99,general,james-buskey,James Buskey,Buskey,D,,D,7586,1,1,klarner_slers
+2014-AL-state_senate-1,general,tim-melson,Tim Melson,Melson,R,,R,22982,,1,klarner_slers
+2014-AL-state_senate-1,general,mike-curtis,Mike Curtis,Curtis,D,,D,13704,,,klarner_slers
+2014-AL-state_senate-10,general,phil-williams,Phil Williams,Williams,R,,R,17967,1,1,klarner_slers
+2014-AL-state_senate-10,general,larry-means,Larry Means,Means,D,,D,16530,,,klarner_slers
 2014-AL-state_senate-11,general,jim-mcclendon,Jim McClendon,J. McClendon,R,,R,24318,,1,klarner_slers
-2014-AL-state_senate-11,general,crumpton,Crumpton,Crumpton,D,,D,6981,,,klarner_slers
-2014-AL-state_senate-12,general,marsh,Marsh,Marsh,R,,R,17646,1,1,klarner_slers
-2014-AL-state_senate-12,general,stewart,Stewart,Stewart,D,,D,13178,,,klarner_slers
-2014-AL-state_senate-13,general,dial,Dial,Dial,R,,R,16758,1,1,klarner_slers
-2014-AL-state_senate-13,general,turner-al,Turner,Turner,D,,D,10424,,,klarner_slers
-2014-AL-state_senate-13,general,fuller,Fuller,Fuller,O,,O,3697,,,klarner_slers
-2014-AL-state_senate-14,general,ward-al,Ward,Ward,R,,R,25724,1,1,klarner_slers
-2014-AL-state_senate-15,general,blackwell,Blackwell,Blackwell,R,,R,29498,1,1,klarner_slers
-2014-AL-state_senate-16,general,waggoner,Waggoner,Waggoner,R,,R,28107,1,1,klarner_slers
-2014-AL-state_senate-16,general,bell-al,Bell,Bell,D,,D,8284,,,klarner_slers
-2014-AL-state_senate-17,general,shelnutt,Shelnutt,Shelnutt,R,,R,31105,,1,klarner_slers
-2014-AL-state_senate-18,general,smitherman,Smitherman,Smitherman,D,,D,23195,1,1,klarner_slers
-2014-AL-state_senate-19,general,dunn,Dunn,Dunn,D,,D,27143,1,1,klarner_slers
-2014-AL-state_senate-2,general,holtzclaw,Holtzclaw,Holtzclaw,R,,R,24936,1,1,klarner_slers
-2014-AL-state_senate-20,general,coleman-madison,Coleman-Madison,Coleman-Madison,D,,D,23368,1,1,klarner_slers
-2014-AL-state_senate-21,general,allen-al,Allen,Allen,R,,R,20179,1,1,klarner_slers
-2014-AL-state_senate-21,general,poole,Poole,Poole,D,,D,12161,,,klarner_slers
-2014-AL-state_senate-22,general,albritton,Albritton,Albritton,R,,R,23162,,1,klarner_slers
-2014-AL-state_senate-22,general,smith-al,Smith,Smith,D,,D,11275,,,klarner_slers
-2014-AL-state_senate-23,general,sanders-al,Sanders,Sanders,D,,D,29306,1,1,klarner_slers
-2014-AL-state_senate-24,general,singleton,Singleton,Singleton,D,,D,26859,1,1,klarner_slers
-2014-AL-state_senate-25,general,brewbaker,Brewbaker,Brewbaker,R,,R,29545,1,1,klarner_slers
-2014-AL-state_senate-26,general,ross-al,Ross,Ross,D,,D,25166,1,1,klarner_slers
-2014-AL-state_senate-27,general,whatley,Whatley,Whatley,R,,R,19808,1,1,klarner_slers
-2014-AL-state_senate-27,general,moss,Moss,Moss,D,,D,10358,,,klarner_slers
-2014-AL-state_senate-28,general,beasley,Beasley,Beasley,D,,D,22148,1,1,klarner_slers
-2014-AL-state_senate-28,general,savage,Savage,Savage,R,,R,8020,,,klarner_slers
+2014-AL-state_senate-11,general,ron-crumpton,Ron Crumpton,Crumpton,D,,D,6981,,,klarner_slers
+2014-AL-state_senate-12,general,del-marsh,Del Marsh,Marsh,R,,R,17646,1,1,klarner_slers
+2014-AL-state_senate-12,general,taylor-stewart,Taylor Stewart,Stewart,D,,D,13178,,,klarner_slers
+2014-AL-state_senate-13,general,gerald-dial,Gerald Dial,Dial,R,,R,16758,1,1,klarner_slers
+2014-AL-state_senate-13,general,darrell-turner,Darrell Turner,Turner,D,,D,10424,,,klarner_slers
+2014-AL-state_senate-13,general,bill-fuller,Bill Fuller,Fuller,O,,O,3697,,,klarner_slers
+2014-AL-state_senate-14,general,cam-ward,Cam Ward,Ward,R,,R,25724,1,1,klarner_slers
+2014-AL-state_senate-15,general,slade-blackwell,Slade Blackwell,Blackwell,R,,R,29498,1,1,klarner_slers
+2014-AL-state_senate-16,general,jabo-waggoner,Jabo Waggoner,Waggoner,R,,R,28107,1,1,klarner_slers
+2014-AL-state_senate-16,general,cindy-bell-al,Cindy Bell,Bell,D,,D,8284,,,klarner_slers
+2014-AL-state_senate-17,general,shay-shelnutt,Shay Shelnutt,Shelnutt,R,,R,31105,,1,klarner_slers
+2014-AL-state_senate-18,general,rodger-smitherman,Rodger Smitherman,Smitherman,D,,D,23195,1,1,klarner_slers
+2014-AL-state_senate-19,general,priscilla-dunn,Priscilla Dunn,Dunn,D,,D,27143,1,1,klarner_slers
+2014-AL-state_senate-2,general,bill-holtzclaw,Bill Holtzclaw,Holtzclaw,R,,R,24936,1,1,klarner_slers
+2014-AL-state_senate-20,general,linda-coleman-madison,Linda Coleman-Madison,Coleman-Madison,D,,D,23368,1,1,klarner_slers
+2014-AL-state_senate-21,general,gerald-allen,Gerald Allen,Allen,R,,R,20179,1,1,klarner_slers
+2014-AL-state_senate-21,general,phil-poole,Phil Poole,Poole,D,,D,12161,,,klarner_slers
+2014-AL-state_senate-22,general,greg-albritton,Greg Albritton,Albritton,R,,R,23162,,1,klarner_slers
+2014-AL-state_senate-22,general,susan-smith,Susan Smith,Smith,D,,D,11275,,,klarner_slers
+2014-AL-state_senate-23,general,hank-sanders-al,Hank Sanders,Sanders,D,,D,29306,1,1,klarner_slers
+2014-AL-state_senate-24,general,bobby-singleton,Bobby Singleton,Singleton,D,,D,26859,1,1,klarner_slers
+2014-AL-state_senate-25,general,dick-brewbaker,Dick Brewbaker,Brewbaker,R,,R,29545,1,1,klarner_slers
+2014-AL-state_senate-26,general,quinton-ross-al,Quinton Ross,Ross,D,,D,25166,1,1,klarner_slers
+2014-AL-state_senate-27,general,tom-whatley,Tom Whatley,Whatley,R,,R,19808,1,1,klarner_slers
+2014-AL-state_senate-27,general,haylee-moss,Haylee Moss,Moss,D,,D,10358,,,klarner_slers
+2014-AL-state_senate-28,general,billy-beasley,Billy Beasley,Beasley,D,,D,22148,1,1,klarner_slers
+2014-AL-state_senate-28,general,john-savage,John Savage,Savage,R,,R,8020,,,klarner_slers
 2014-AL-state_senate-29,general,harri-anne-smith,Harri Anne Smith,Harri Anne Smith,O,,O,17830,1,1,klarner_slers
 2014-AL-state_senate-29,general,melinda-mcclendon,Melinda McClendon,Melinda McClendon,R,,R,16145,,,klarner_slers
-2014-AL-state_senate-3,general,orr-al,Orr,Orr,R,,R,26906,1,1,klarner_slers
-2014-AL-state_senate-30,general,chambliss,Chambliss,Chambliss,R,,R,22916,,1,klarner_slers
-2014-AL-state_senate-30,general,morgan-al,Morgan,Morgan,O,,O,5653,,,klarner_slers
-2014-AL-state_senate-31,general,holley,Holley,Holley,R,,R,23067,1,1,klarner_slers
-2014-AL-state_senate-31,general,greenwood,Greenwood,Greenwood,D,,D,8627,,,klarner_slers
-2014-AL-state_senate-32,general,pittman,Pittman,Pittman,R,,R,27837,1,1,klarner_slers
-2014-AL-state_senate-32,general,mccuiston,McCuiston,McCuiston,O,,O,6306,,,klarner_slers
+2014-AL-state_senate-3,general,arthur-orr,Arthur Orr,Orr,R,,R,26906,1,1,klarner_slers
+2014-AL-state_senate-30,general,clyde-chambliss,Clyde Chambliss,Chambliss,R,,R,22916,,1,klarner_slers
+2014-AL-state_senate-30,general,bryan-morgan-al,Bryan Morgan,Morgan,O,,O,5653,,,klarner_slers
+2014-AL-state_senate-31,general,jimmy-holley,Jimmy Holley,Holley,R,,R,23067,1,1,klarner_slers
+2014-AL-state_senate-31,general,larry-greenwood,Larry Greenwood,Greenwood,D,,D,8627,,,klarner_slers
+2014-AL-state_senate-32,general,trip-pittman,Trip Pittman,Pittman,R,,R,27837,1,1,klarner_slers
+2014-AL-state_senate-32,general,kimberly-mccuiston,Kimberly McCuiston,McCuiston,O,,O,6306,,,klarner_slers
 2014-AL-state_senate-33,general,davis-figures,Davis Figures,Davis Figures,D,,D,23012,1,1,klarner_slers
-2014-AL-state_senate-34,general,glover,Glover,Glover,R,,R,22451,1,1,klarner_slers
-2014-AL-state_senate-35,general,hightower,Hightower,Hightower,R,,R,19173,,1,klarner_slers
-2014-AL-state_senate-35,general,doolittle,Doolittle,Doolittle,D,,D,6862,,,klarner_slers
-2014-AL-state_senate-4,general,bussman,Bussman,Bussman,R,,R,24750,1,1,klarner_slers
-2014-AL-state_senate-4,general,mancuso,Mancuso,Mancuso,D,,D,8875,,,klarner_slers
-2014-AL-state_senate-5,general,reed-al,Reed,Reed,R,,R,29611,1,1,klarner_slers
-2014-AL-state_senate-6,general,stutts,Stutts,Stutts,R,,R,17641,,1,klarner_slers
-2014-AL-state_senate-6,general,bedford,Bedford,Bedford,D,,D,17574,1,,klarner_slers
-2014-AL-state_senate-7,general,sanford,Sanford,Sanford,R,,R,22873,1,1,klarner_slers
-2014-AL-state_senate-7,general,bennett-al,Bennett,Bennett,D,,D,12404,,,klarner_slers
-2014-AL-state_senate-8,general,livingston,Livingston,Livingston,R,,R,24332,,1,klarner_slers
-2014-AL-state_senate-8,general,clemmons,Clemmons,Clemmons,D,,D,9322,,,klarner_slers
-2014-AL-state_senate-9,general,scofield,Scofield,Scofield,R,,R,24596,1,1,klarner_slers
+2014-AL-state_senate-34,general,rusty-glover,Rusty Glover,Glover,R,,R,22451,1,1,klarner_slers
+2014-AL-state_senate-35,general,bill-hightower,Bill Hightower,Hightower,R,,R,19173,,1,klarner_slers
+2014-AL-state_senate-35,general,beau-doolittle,Beau Doolittle,Doolittle,D,,D,6862,,,klarner_slers
+2014-AL-state_senate-4,general,paul-bussman,Paul Bussman,Bussman,R,,R,24750,1,1,klarner_slers
+2014-AL-state_senate-4,general,doc-mancuso,Doc Mancuso,Mancuso,D,,D,8875,,,klarner_slers
+2014-AL-state_senate-5,general,greg-reed,Greg Reed,Reed,R,,R,29611,1,1,klarner_slers
+2014-AL-state_senate-6,general,larry-stutts,Larry Stutts,Stutts,R,,R,17641,,1,klarner_slers
+2014-AL-state_senate-6,general,roger-bedford,Roger Bedford,Bedford,D,,D,17574,1,,klarner_slers
+2014-AL-state_senate-7,general,paul-sanford,Paul Sanford,Sanford,R,,R,22873,1,1,klarner_slers
+2014-AL-state_senate-7,general,bryan-bennett-al,Bryan Bennett,Bennett,D,,D,12404,,,klarner_slers
+2014-AL-state_senate-8,general,steve-livingston,Steve Livingston,Livingston,R,,R,24332,,1,klarner_slers
+2014-AL-state_senate-8,general,horace-clemmons,Horace Clemmons,Clemmons,D,,D,9322,,,klarner_slers
+2014-AL-state_senate-9,general,clay-scofield,Clay Scofield,Scofield,R,,R,24596,1,1,klarner_slers
 2014-AL-treasurer,general,young-boozer,Young Boozer,Young Boozer,R,,R,748876,,1,state_election_office
 2014-AL-treasurer,general,,Other candidates,,O,,O,15224,,,state_election_office
 2014-AR-attorney_general,general,nate-steel,Nate Steel,Nate Steel,D,,D,360680,,,heda
@@ -579,7 +584,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-AZ-house-6,general,david-schweikert,David Schweikert,David Schweikert,R,,R,129578,1,1,medsl
 2014-AZ-house-7,general,ruben-gallego,Ruben Gallego,Ruben Gallego,D,,D,54235,,1,medsl
 2014-AZ-house-7,general,joe-cobb,Joe Cobb,Joe Cobb,I,L,R,10715,,,medsl
-2014-AZ-house-7,general,,Other candidates,,O,,O,7504,,,medsl
+2014-AZ-house-7,general,rebecca-dewitt,Rebecca DeWitt,Rebecca Dewitt,O,,O,3858,,,medsl
+2014-AZ-house-7,general,,Other candidates,,O,,O,3646,,,medsl
 2014-AZ-house-8,general,stephen-dolgos,Stephen Dolgos,Stephen Dolgos,I,A,D,41066,,,medsl
 2014-AZ-house-8,general,trent-franks,Trent Franks,Trent Franks,R,,R,128710,1,1,medsl
 2014-AZ-house-9,general,kyrsten-sinema,Kyrsten Sinema,Kyrsten Sinema,D,,D,88609,1,1,medsl
@@ -1076,20 +1082,26 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-CO-governor,general,,Other candidates,,O,,O,96977,,,site_files_2026-12
 2014-CO-house-1,general,diana-degette,Diana DeGette,Diana DeGette,D,,D,183281,1,1,medsl
 2014-CO-house-1,general,martin-walsh,Martin Walsh,Martin Walsh,R,,R,80682,,,medsl
-2014-CO-house-1,general,,Other candidates,,O,,O,14531,,,medsl
+2014-CO-house-1,general,daniel-kirschler,Daniel Kirschler,Daniel Kirschler,O,,O,2,,,medsl
+2014-CO-house-1,general,danny-stroud,Danny Stroud,Danny E. Stroud,I,,O,5236,,,medsl
+2014-CO-house-1,general,frank-atwood,Frank Atwood,Frank Atwood,L,Libertarian,O,9292,,,medsl
+2014-CO-house-1,general,logan-blackburn,Logan Blackburn,Logan Blackburn,O,,O,1,,,medsl
 2014-CO-house-2,general,jared-polis,Jared Polis,Jared Polis,D,,D,196300,1,1,medsl
 2014-CO-house-2,general,george-leing,George Leing,George Leing,R,,R,149645,,,medsl
 2014-CO-house-3,general,abel-tapia,Abel Tapia,Abel J Tapia,D,,D,100364,,,medsl
 2014-CO-house-3,general,scott-tipton,Scott Tipton,Scott Tipton,R,,R,163011,1,1,medsl
-2014-CO-house-3,general,,Other candidates,,O,,O,17766,,,medsl
+2014-CO-house-3,general,tisha-casida,Tisha Casida,Tisha T. Casida,I,,O,11294,,,medsl
+2014-CO-house-3,general,travis-mero,Travis Mero,Travis Mero,L,Libertarian,O,6472,,,medsl
 2014-CO-house-4,general,vic-meyers,Vic Meyers,Vic Meyers,D,,D,83727,,,medsl
 2014-CO-house-4,general,ken-buck,Ken Buck,Ken Buck,R,,R,185292,,1,medsl
-2014-CO-house-4,general,,Other candidates,,O,,O,17488,,,medsl
+2014-CO-house-4,general,grant-doherty,Grant Doherty,Grant Doherty,I,,O,8016,,,medsl
+2014-CO-house-4,general,jess-loban,Jess Loban,Jess Loban,L,Libertarian,O,9472,,,medsl
 2014-CO-house-5,general,irv-halter,Irv Halter,Irv Halter,D,,D,105673,,,medsl
 2014-CO-house-5,general,doug-lamborn,Doug Lamborn,Doug Lamborn,R,,R,157182,1,1,medsl
 2014-CO-house-6,general,andrew-romanoff,Andrew Romanoff,Andrew Romanoff,D,,D,118847,,,medsl
 2014-CO-house-6,general,mike-coffman,Mike Coffman,Mike Coffman,R,,R,143467,1,1,medsl
-2014-CO-house-6,general,,Other candidates,,O,,O,14126,,,medsl
+2014-CO-house-6,general,gary-swing,Gary Swing,Gary Swing,G,Green,O,5503,,,medsl
+2014-CO-house-6,general,norm-olsen,Norm Olsen,Norm Olsen,L,Libertarian,O,8623,,,medsl
 2014-CO-house-7,general,ed-perlmutter,Ed Perlmutter,Ed Perlmutter,D,,D,148225,1,1,medsl
 2014-CO-house-7,general,don-ytterberg,Don Ytterberg,Don Ytterberg,R,,R,120918,,,medsl
 2014-CO-secretary_of_state,general,joe-neguse,Joe Neguse,Joe Neguse,D,,D,886043,,,openelections
@@ -1097,7 +1109,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-CO-secretary_of_state,general,,Other candidates,,O,,O,151203,,,openelections
 2014-CO-senate,general,mark-udall,Mark Udall,Mark Udall,D,,D,944203,1,,site_files_2026-12
 2014-CO-senate,general,cory-gardner,Cory Gardner,Cory Gardner,R,,R,983891,,1,site_files_2026-12
-2014-CO-senate,general,,Other candidates,,O,,O,112964,,,site_files_2026-12
+2014-CO-senate,general,bill-hammons,Bill Hammons,Bill Hammons,O,,O,6427,,,medsl
+2014-CO-senate,general,gaylon-kent,Gaylon Kent,Gaylon Kent,L,Libertarian,O,52876,,,medsl
+2014-CO-senate,general,kathleen-cunningham,Kathleen Cunningham,Kathleen Cunningham,O,,O,17,,,medsl
+2014-CO-senate,general,raul-acosta,Raúl Acosta,Raúl Acosta,I,,O,24151,,,medsl
+2014-CO-senate,general,steve-shogan,Steve Shogan,Steve Shogan,I,,O,29472,,,medsl
+2014-CO-senate,general,,Other candidates,,O,,O,21,,,site_files_2026-12
 2014-CO-state_house-1,general,susan-lontine,Susan Lontine,Susan Lontine,D,,D,11854,,1,klarner_slers
 2014-CO-state_house-1,general,raymond-garcia,Raymond Garcia,Raymond Garcia,R,,R,8109,,,klarner_slers
 2014-CO-state_house-1,general,david-hein,David Hein,David Hein,O,,O,887,,,klarner_slers
@@ -1754,13 +1771,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-FL-governor,general,,Other candidates,,O,,O,285030,,,site_files_2026-12
 2014-FL-house-1,general,jim-bryan,Jim Bryan,Jim Bryan,D,,D,54976,,,medsl
 2014-FL-house-1,general,jeff-miller,Jeff Miller,Jeff Miller,R,,R,165086,1,1,medsl
-2014-FL-house-1,general,,Other candidates,,O,,O,15281,,,medsl
+2014-FL-house-1,general,mark-wichern,Mark Wichern,Mark Wichern,I,,O,15281,,,medsl
 2014-FL-house-10,general,michael-mckenna,Michael McKenna,Michael McKenna,D,,D,89426,,,medsl
 2014-FL-house-10,general,daniel-webster,Daniel Webster,Daniel Webster,R,,R,143128,1,1,medsl
 2014-FL-house-10,general,,Other candidates,,O,,O,20,,,medsl
 2014-FL-house-11,general,dave-koller,Dave Koller,Dave Koller,D,,D,90786,,,medsl
 2014-FL-house-11,general,richard-nugent,Richard Nugent,Richard B Nugent,R,,R,181508,1,1,medsl
-2014-FL-house-12,general,gus-bilirakis,Gus Bilirakis,Gus Bilirakis,R,,R,1,1,1,medsl
+2014-FL-house-12,general,gus-bilirakis,Gus Bilirakis,Gus Bilirakis,R,,R,0,1,1,medsl
 2014-FL-house-13,general,lucas-overby,Lucas Overby,Lucas Overby,I,L,D,55318,,,medsl
 2014-FL-house-13,general,david-jolly,David Jolly,David Jolly,R,,R,168172,1,1,medsl
 2014-FL-house-13,general,,Other candidates,,O,,O,86,,,medsl
@@ -1768,7 +1785,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-FL-house-13-special,general,alex-sink,Alex Sink,Alex Sink,D,Democratic,D,85673,,,wikipedia
 2014-FL-house-13-special,general,lucas-overby,Lucas Overby,Lucas Overby,O,Libertarian,O,8919,,,wikipedia
 2014-FL-house-13-special,general,,Other candidates,,O,,O,13,,,wikipedia
-2014-FL-house-14,general,kathy-castor,Kathy Castor,Kathy Castor,D,,D,1,1,1,medsl
+2014-FL-house-14,general,kathy-castor,Kathy Castor,Kathy Castor,D,,D,0,1,1,medsl
 2014-FL-house-15,general,alan-cohn,Alan Cohn,Alan Cohn,D,,D,84832,,,medsl
 2014-FL-house-15,general,dennis-ross,Dennis Ross,Dennis Ross,R,,R,128750,1,1,medsl
 2014-FL-house-16,general,henry-lawrence,Henry Lawrence,Henry Lawrence,D,,D,105483,,,medsl
@@ -1800,16 +1817,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-FL-house-24,general,frederica-wilson,Frederica Wilson,Frederica Wilson,D,,D,129192,1,1,medsl
 2014-FL-house-24,general,dufirston-julio-neree,Dufirston Julio Neree,Dufirston Julio Neree,R,,R,15239,,,medsl
 2014-FL-house-24,general,,Other candidates,,O,,O,5487,,,medsl
-2014-FL-house-25,general,mario-diaz-balart,Mario Diaz-Balart,Mario Diaz-Balart,R,,R,1,1,1,medsl
+2014-FL-house-25,general,mario-diaz-balart,Mario Diaz-Balart,Mario Diaz-Balart,R,,R,0,1,1,medsl
 2014-FL-house-26,general,joe-garcia,Joe Garcia,Joe Garcia,D,,D,78306,1,,medsl
 2014-FL-house-26,general,carlos-curbelo,Carlos Curbelo,Carlos Curbelo,R,,R,83031,,1,medsl
-2014-FL-house-27,general,ileana-ros-lehtinen,Ileana Ros-Lehtinen,Ileana Ros-Lehtinen,R,,R,1,1,1,medsl
+2014-FL-house-27,general,ileana-ros-lehtinen,Ileana Ros-Lehtinen,Ileana Ros-Lehtinen,R,,R,0,1,1,medsl
 2014-FL-house-3,general,marihelen-wheeler,Marihelen Wheeler,Marihelen Wheeler,D,,D,73910,,,medsl
 2014-FL-house-3,general,ted-yoho,Ted Yoho,Ted Yoho,R,,R,148691,1,1,medsl
 2014-FL-house-3,general,,Other candidates,,O,,O,6208,,,medsl
 2014-FL-house-4,general,paula-moser-bartlett,Paula Moser-Bartlett,Paula Moser-Bartlett,I,,D,35663,,,medsl
 2014-FL-house-4,general,ander-crenshaw,Ander Crenshaw,Ander Crenshaw,R,,R,177887,1,1,medsl
-2014-FL-house-4,general,,Other candidates,,O,,O,13703,,,medsl
+2014-FL-house-4,general,gary-koniz,Gary Koniz,Gary L. Koniz,I,,O,13703,,,medsl
 2014-FL-house-5,general,corrine-brown,Corrine Brown,Corrine Brown,D,,D,112340,1,1,medsl
 2014-FL-house-5,general,glo-smith,Glo Smith,Glo Smith,R,,R,59237,,,medsl
 2014-FL-house-6,general,david-cox,David Cox,David Cox,D,,D,99563,,,medsl
@@ -2507,8 +2524,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-HI-state_senate-3,general,michael-last,Michael Last,Michael L. Last,O,,O,1891,,,klarner_slers
 2014-HI-state_senate-4,general,lorraine-inouye,Lorraine Inouye,Lorraine Rodero Inouye,D,,D,8882,,1,klarner_slers
 2014-HI-state_senate-4,general,alain-schiller,Alain Schiller,Alain Schiller,O,,O,2536,,,klarner_slers
-2014-HI-state_senate-5,general,,Democratic candidates,,D,,D,9770,,,klarner_slers
-2014-HI-state_senate-5,general,,Republican candidates,,R,,R,4149,,,klarner_slers
+2014-HI-state_senate-5,general,gil-coloma-keith-agaran,Gil Coloma Keith-Agaran,Gil Coloma Keith-Agaran,D,,D,9770,,1,klarner_slers
+2014-HI-state_senate-5,general,joe-kamaka,Joe Kamaka,Joe Kamaka,R,,R,4149,,,klarner_slers
 2014-HI-state_senate-6,general,roz-baker,Roz Baker,Roz Baker,D,,D,7210,1,1,klarner_slers
 2014-HI-state_senate-6,general,jared-dubois,Jared Dubois,Jared P. Dubois,R,,R,2916,,,klarner_slers
 2014-HI-state_senate-6,general,bronson-kekahuna-kaahui,Bronson Kekahuna Kaahui,Bronson Kekahuna Kaahui,O,,O,1196,,,klarner_slers
@@ -2533,7 +2550,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-IA-house-2,general,,Other candidates,,O,,O,443,,,medsl
 2014-IA-house-3,general,staci-appel,Staci Appel,Staci Appel,D,,D,119109,,,medsl
 2014-IA-house-3,general,david-young,David Young,David Young,R,,R,148814,,1,medsl
-2014-IA-house-3,general,,Other candidates,,O,,O,14143,,,medsl
+2014-IA-house-3,general,edward-wright,Edward Wright,Edward B. Wright,L,Libertarian,O,9054,,,medsl
+2014-IA-house-3,general,,Other candidates,,O,,O,5089,,,medsl
 2014-IA-house-4,general,jim-mowrer,Jim Mowrer,Jim Mowrer,D,,D,105504,,,medsl
 2014-IA-house-4,general,steve-king,Steve King,Steve King,R,,R,169834,1,1,medsl
 2014-IA-house-4,general,,Other candidates,,O,,O,295,,,medsl
@@ -2963,7 +2981,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-IL-house-11,general,,Other candidates,,O,,O,1,,,medsl
 2014-IL-house-12,general,william-enyart,William Enyart,William L Enyart,D,,D,87860,1,,medsl
 2014-IL-house-12,general,mike-bost,Mike Bost,Mike Bost,R,,R,110038,,1,medsl
-2014-IL-house-12,general,,Other candidates,,O,,O,11840,,,medsl
+2014-IL-house-12,general,paula-bradshaw,Paula Bradshaw,Paula Bradshaw,G,Green,O,11840,,,medsl
 2014-IL-house-13,general,ann-callis,Ann Callis,Ann E Callis,D,,D,86935,,,medsl
 2014-IL-house-13,general,rodney-davis,Rodney Davis,Rodney Davis,R,,R,123337,1,1,medsl
 2014-IL-house-14,general,dennis-anderson,Dennis Anderson,Dennis Anderson,D,,D,76861,,,medsl
@@ -2986,7 +3004,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-IL-house-4,general,hector-concepcion,Hector Concepcion,Hector Concepcion,R,,R,22278,,,medsl
 2014-IL-house-5,general,mike-quigley,Mike Quigley,Mike Quigley,D,,D,116364,1,1,medsl
 2014-IL-house-5,general,vince-kolber,Vince Kolber,Vince Kolber,R,,R,56350,,,medsl
-2014-IL-house-5,general,,Other candidates,,O,,O,11305,,,medsl
+2014-IL-house-5,general,nancy-wade,Nancy Wade,Nancy Wade,G,Green,O,11305,,,medsl
 2014-IL-house-6,general,michael-mason,Michael Mason,Michael Mason,D,,D,78465,,,medsl
 2014-IL-house-6,general,peter-roskam,Peter Roskam,Peter Roskam,R,,R,160287,1,1,medsl
 2014-IL-house-7,general,danny-davis,Danny Davis,Danny Davis,D,,D,155110,1,1,medsl
@@ -4603,10 +4621,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MD-state_senate-9,general,ryan-frederic,Ryan Frederic,Ryan Frederic,D,,D,17132,,,klarner_slers
 2014-ME-governor,general,mike-michaud,Mike Michaud,Mike Michaud,D,,D,265114,,,site_files_2026-12
 2014-ME-governor,general,paul-lepage,Paul LePage,Paul LePage,R,,R,294519,1,1,site_files_2026-12
-2014-ME-governor,general,,Other candidates,,O,,O,51587,,,site_files_2026-12
+2014-ME-governor,general,eliot-cutler,Eliot Cutler,Eliot R. Cutler,I,,O,51587,,,medsl
 2014-ME-house-1,general,chellie-pingree,Chellie Pingree,Chellie Pingree,D,,D,186674,1,1,medsl
 2014-ME-house-1,general,isaac-misiuk,Isaac Misiuk,Isaac J Misiuk,R,,R,94751,,,medsl
-2014-ME-house-1,general,,Other candidates,,O,,O,27473,,,medsl
+2014-ME-house-1,general,richard-murphy,Richard Murphy,Richard P. Murphy,I,,O,27473,,,medsl
 2014-ME-house-2,general,emily-ann-cain,Emily Ann Cain,Emily Ann Cain,D,,D,118568,,,medsl
 2014-ME-house-2,general,bruce-poliquin,Bruce Poliquin,Bruce Poliquin,R,,R,133320,,1,medsl
 2014-ME-house-2,general,blaine-richardson,Blaine Richardson,Blaine Richardson,I,,O,31336,,,state_election_office
@@ -5031,7 +5049,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MI-house-6,general,,Other candidates,,O,,O,7784,,,medsl
 2014-MI-house-7,general,pam-byrnes,Pam Byrnes,Pam Byrnes,D,,D,92083,,,medsl
 2014-MI-house-7,general,tim-walberg,Tim Walberg,Tim Walberg,R,,R,119564,1,1,medsl
-2014-MI-house-7,general,,Other candidates,,O,,O,12038,,,medsl
+2014-MI-house-7,general,david-swartout,David Swartout,David Swartout,O,,O,4369,,,medsl
+2014-MI-house-7,general,ken-proctor,Ken Proctor,Ken Proctor,L,Libertarian,O,4531,,,medsl
+2014-MI-house-7,general,rick-strawcutter,Rick Strawcutter,Rick Strawcutter,O,,O,3138,,,medsl
 2014-MI-house-8,general,eric-schertzing,Eric Schertzing,Eric Schertzing,D,,D,102269,,,medsl
 2014-MI-house-8,general,mike-bishop,Mike Bishop,Mike Bishop,R,,R,132739,,1,medsl
 2014-MI-house-8,general,,Other candidates,,O,,O,8117,,,medsl
@@ -5652,7 +5672,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MO-auditor,general,,Other candidates,,O,,O,88948,,,state_election_office
 2014-MO-house-1,general,lacy-clay,Lacy Clay,Wm. Lacy Clay,D,,D,119315,1,1,medsl
 2014-MO-house-1,general,dan-elder,Dan Elder,Daniel J Elder,R,,R,35273,,,medsl
-2014-MO-house-1,general,,Other candidates,,O,,O,8906,,,medsl
+2014-MO-house-1,general,robb-cunningham,Robb Cunningham,Robb E Cunningham,O,,O,8906,,,medsl
 2014-MO-house-2,general,arthur-lieber,Arthur Lieber,Arthur Lieber,D,,D,75384,,,medsl
 2014-MO-house-2,general,ann-wagner,Ann Wagner,Ann Wagner,R,,R,148191,1,1,medsl
 2014-MO-house-2,general,,Other candidates,,O,,O,7542,,,medsl
@@ -5661,7 +5681,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MO-house-3,general,,Other candidates,,O,,O,8659,,,medsl
 2014-MO-house-4,general,nate-irvin,Nate Irvin,Nate Irvin,D,,D,46464,,,medsl
 2014-MO-house-4,general,vicky-hartzler,Vicky Hartzler,Vicky Hartzler,R,,R,120014,1,1,medsl
-2014-MO-house-4,general,,Other candidates,,O,,O,9808,,,medsl
+2014-MO-house-4,general,herschel-young,Herschel Young,Herschel L. Young,O,,O,9808,,,medsl
 2014-MO-house-5,general,emanuel-cleaver,Emanuel Cleaver,Emanuel Cleaver,D,,D,79256,1,1,medsl
 2014-MO-house-5,general,jacob-turk,Jacob Turk,Jacob Turk,R,,R,69071,,,medsl
 2014-MO-house-5,general,,Other candidates,,O,,O,5308,,,medsl
@@ -5670,10 +5690,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MO-house-6,general,,Other candidates,,O,,O,7197,,,medsl
 2014-MO-house-7,general,jim-evans,Jim Evans,Jim Evans,D,,D,47282,,,medsl
 2014-MO-house-7,general,billy-long,Billy Long,Billy Long,R,,R,104054,1,1,medsl
-2014-MO-house-7,general,,Other candidates,,O,,O,12621,,,medsl
+2014-MO-house-7,general,john-hagerty,John Hagerty,John C. Hagerty,O,,O,3,,,medsl
+2014-MO-house-7,general,kevin-craig,Kevin Craig,Kevin Craig,O,,O,12584,,,medsl
+2014-MO-house-7,general,martin-lindstedt,Martin Lindstedt,Martin Lindstedt,O,,O,2,,,medsl
+2014-MO-house-7,general,nikolas-bruce,Nikolas Bruce,Nikolas Bruce,O,,O,32,,,medsl
 2014-MO-house-8,general,barbara-stocker,Barbara Stocker,Barbara Stocker,D,,D,38721,,,medsl
 2014-MO-house-8,general,jason-smith,Jason Smith,Jason Smith,R,,R,106124,1,1,medsl
-2014-MO-house-8,general,,Other candidates,,O,,O,14379,,,medsl
+2014-MO-house-8,general,doug-enyart,Doug Enyart,Doug Enyart,O,,O,3799,,,medsl
+2014-MO-house-8,general,rick-vandeven,Rick Vandeven,Rick Vandeven,O,,O,3759,,,medsl
+2014-MO-house-8,general,terry-hampton,Terry Hampton,Terry Hampton,O,,O,6821,,,medsl
 2014-MO-state_house-1,general,allen-andrews,Allen Andrews,Allen Andrews,R,,R,7479,,1,klarner_slers
 2014-MO-state_house-1,general,robert-ritterbusch,Robert Ritterbusch,Robert Ritterbusch,D,,D,1929,,,klarner_slers
 2014-MO-state_house-10,general,pat-conway,Pat Conway,Pat Conway,D,,D,5590,1,1,klarner_slers
@@ -5959,13 +5984,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MS-house-1,general,,Other candidates,,O,,O,4776,,,medsl
 2014-MS-house-2,general,bennie-thompson,Bennie Thompson,Bennie Thompson,D,,D,100688,1,1,medsl
 2014-MS-house-2,general,troy-ray,Troy Ray,Troy Ray,I,,R,36465,,,medsl
-2014-MS-house-2,general,,Other candidates,,O,,O,11493,,,medsl
+2014-MS-house-2,general,shelley-shoemake,Shelley Shoemake,Shelley Shoemake,O,,O,11493,,,medsl
 2014-MS-house-3,general,doug-magee,Doug Magee,Doug Magee,D,,D,47744,,,medsl
 2014-MS-house-3,general,gregg-harper,Gregg Harper,Gregg Harper,R,,R,117771,1,1,medsl
 2014-MS-house-3,general,,Other candidates,,O,,O,5431,,,medsl
 2014-MS-house-4,general,matt-moore,Matt Moore,Matt Moore,D,,D,37869,,,medsl
 2014-MS-house-4,general,steven-palazzo,Steven Palazzo,Steven Palazzo,R,,R,108776,1,1,medsl
-2014-MS-house-4,general,,Other candidates,,O,,O,8931,,,medsl
+2014-MS-house-4,general,cindy-burleson,Cindy Burleson,Cindy Burleson,I,,O,3684,,,medsl
+2014-MS-house-4,general,ed-reich,Ed Reich,Ed Reich,I,,O,857,,,medsl
+2014-MS-house-4,general,eli-jackson,Eli Jackson,Eli Jackson,O,,O,917,,,medsl
+2014-MS-house-4,general,joey-robinson,Joey Robinson,Joey Robinson,L,Libertarian,O,3473,,,medsl
 2014-MS-senate,general,travis-childers,Travis Childers,Travis Childers,D,,D,239439,,,site_files_2026-12
 2014-MS-senate,general,thad-cochran,Thad Cochran,Thad Cochran,R,,R,378481,1,1,site_files_2026-12
 2014-MS-senate,general,,Other candidates,,O,,O,13938,,,site_files_2026-12
@@ -6515,7 +6543,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-ND-attorney_general,general,,Other candidates,,O,,O,395,,,openelections
 2014-ND-house-1,general,george-sinner,George Sinner,George Sinner,D,,D,95678,,,medsl
 2014-ND-house-1,general,kevin-cramer,Kevin Cramer,Kevin Cramer,R,,R,138100,1,1,medsl
-2014-ND-house-1,general,,Other candidates,,O,,O,14892,,,medsl
+2014-ND-house-1,general,jack-seaman,Jack Seaman,"Robert J. ""Jack"" Seaman",O,,O,14531,,,medsl
+2014-ND-house-1,general,,Other candidates,,O,,O,361,,,medsl
 2014-ND-public_service_commission-Seat_1-special,general,tyler-axness,Tyler Axness,Tyler Axness,D,,D,80319,,,openelections
 2014-ND-public_service_commission-Seat_1-special,general,julie-fedorchak,Julie Fedorchak,Julie Fedorchak,R,,R,156596,,1,openelections
 2014-ND-public_service_commission-Seat_1-special,general,,Other candidates,,O,,O,401,,,openelections
@@ -6659,7 +6688,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-NE-house-1,general,jeff-fortenberry,Jeff Fortenberry,Jeff Fortenberry,R,,R,123219,1,1,medsl
 2014-NE-house-2,general,brad-ashford,Brad Ashford,Brad Ashford,D,,D,83872,,1,medsl
 2014-NE-house-2,general,lee-terry,Lee Terry,Lee Terry,R,,R,78157,1,,medsl
-2014-NE-house-2,general,,Other candidates,,O,,O,9480,,,medsl
+2014-NE-house-2,general,steven-laird,Steven Laird,Steven Laird,L,Libertarian,O,9021,,,medsl
+2014-NE-house-2,general,,Other candidates,,O,,O,459,,,medsl
 2014-NE-house-3,general,mark-sullivan,Mark Sullivan,Mark Sullivan,D,,D,45524,,,medsl
 2014-NE-house-3,general,adrian-smith,Adrian Smith,Adrian Smith,R,,R,139440,1,1,medsl
 2014-NE-secretary_of_state,general,ben-backus,Ben Backus,Ben Backus,L,,D,121470,,,openelections
@@ -6726,728 +6756,728 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-NH-senate,general,jeanne-shaheen,Jeanne Shaheen,Jeanne Shaheen,D,,D,251184,1,1,site_files_2026-12
 2014-NH-senate,general,scott-brown,Scott Brown,Scott Brown,R,,R,235347,,,site_files_2026-12
 2014-NH-senate,general,,Other candidates,,O,,O,1628,,,site_files_2026-12
-2014-NH-state_house-BE1,general,fraser,Fraser,Fraser,R,,R,738,,1,klarner_slers
-2014-NH-state_house-BE1,general,gulick,Gulick,Gulick,D,,D,688,1,,klarner_slers
+2014-NH-state_house-BE1,general,valerie-fraser,Valerie Fraser,Fraser,R,,R,738,,1,klarner_slers
+2014-NH-state_house-BE1,general,ruth-gulick,Ruth Gulick,Gulick,D,,D,688,1,,klarner_slers
 2014-NH-state_house-BE2,general,dumais,Dumais,Dumais,R,,R,3438,,1,klarner_slers
 2014-NH-state_house-BE2,general,hurt,Hurt,Hurt,R,,R,3300,,1,klarner_slers
-2014-NH-state_house-BE2,general,vadney,Vadney,Vadney,R,,R,3236,1,1,klarner_slers
-2014-NH-state_house-BE2,general,aldrich,Aldrich,Aldrich,R,,R,3083,,1,klarner_slers
-2014-NH-state_house-BE2,general,dimartino,Dimartino,Dimartino,D,,D,2766,1,,klarner_slers
-2014-NH-state_house-BE2,general,frost,Frost,Frost,D,,D,2316,,,klarner_slers
-2014-NH-state_house-BE2,general,mucci,Mucci,Mucci,D,,D,2192,,,klarner_slers
-2014-NH-state_house-BE2,general,piquado,Piquado,Piquado,D,,D,2025,,,klarner_slers
-2014-NH-state_house-BE3,general,flanders,Flanders,Flanders,R,,R,2818,1,1,klarner_slers
-2014-NH-state_house-BE3,general,tilton,Tilton,Tilton,R,,R,2748,1,1,klarner_slers
-2014-NH-state_house-BE3,general,spanos,Spanos,Spanos,R,,R,2576,,1,klarner_slers
-2014-NH-state_house-BE3,general,luther-nh,Luther,Luther,R,,R,2547,1,1,klarner_slers
-2014-NH-state_house-BE3,general,huot,Huot,Huot,D,,D,2442,1,,klarner_slers
+2014-NH-state_house-BE2,general,herb-vadney,Herb Vadney,Vadney,R,,R,3236,1,1,klarner_slers
+2014-NH-state_house-BE2,general,glen-aldrich,Glen Aldrich,Aldrich,R,,R,3083,,1,klarner_slers
+2014-NH-state_house-BE2,general,lisa-dimartino,Lisa Dimartino,Dimartino,D,,D,2766,1,,klarner_slers
+2014-NH-state_house-BE2,general,nancy-frost,Nancy Frost,Frost,D,,D,2316,,,klarner_slers
+2014-NH-state_house-BE2,general,sandra-mucci,Sandra Mucci,Mucci,D,,D,2192,,,klarner_slers
+2014-NH-state_house-BE2,general,dorothy-piquado,Dorothy Piquado,Piquado,D,,D,2025,,,klarner_slers
+2014-NH-state_house-BE3,general,don-flanders,Don Flanders,Flanders,R,,R,2818,1,1,klarner_slers
+2014-NH-state_house-BE3,general,frank-tilton,Frank Tilton,Tilton,R,,R,2748,1,1,klarner_slers
+2014-NH-state_house-BE3,general,peter-spanos,Peter Spanos,Spanos,R,,R,2576,,1,klarner_slers
+2014-NH-state_house-BE3,general,robert-luther,Robert Luther,Luther,R,,R,2547,1,1,klarner_slers
+2014-NH-state_house-BE3,general,david-o-huot,David O. Huot,Huot,D,,D,2442,1,,klarner_slers
 2014-NH-state_house-BE3,general,miller,Miller,Miller,D,,D,1934,,,klarner_slers
-2014-NH-state_house-BE3,general,dawson,Dawson,Dawson,D,,D,1873,,,klarner_slers
+2014-NH-state_house-BE3,general,tom-dawson,Tom Dawson,Dawson,D,,D,1873,,,klarner_slers
 2014-NH-state_house-BE3,general,baxley,Baxley,Baxley,D,,D,1725,,,klarner_slers
 2014-NH-state_house-BE4,general,gallagher,Gallagher,Gallagher,R,,R,1279,,1,klarner_slers
-2014-NH-state_house-BE4,general,fields,Fields,Fields,R,,R,1198,1,1,klarner_slers
-2014-NH-state_house-BE4,general,raymond-nh,Raymond,Raymond,D,,D,1103,1,,klarner_slers
-2014-NH-state_house-BE4,general,alden,Alden,Alden,D,,D,1042,,,klarner_slers
+2014-NH-state_house-BE4,general,dennis-fields,Dennis Fields,Fields,R,,R,1198,1,1,klarner_slers
+2014-NH-state_house-BE4,general,ian-raymond,Ian Raymond,Raymond,D,,D,1103,1,,klarner_slers
+2014-NH-state_house-BE4,general,jane-alden,Jane Alden,Alden,D,,D,1042,,,klarner_slers
 2014-NH-state_house-BE5,general,russell,Russell,Russell,R,,R,2339,,1,klarner_slers
-2014-NH-state_house-BE5,general,varney,Varney,Varney,R,,R,2335,,1,klarner_slers
-2014-NH-state_house-BE5,general,chase,Chase,Chase,D,,D,1340,,,klarner_slers
-2014-NH-state_house-BE5,general,brown-nh,Brown,Brown,D,,D,1053,,,klarner_slers
+2014-NH-state_house-BE5,general,peter-varney,Peter Varney,Varney,R,,R,2335,,1,klarner_slers
+2014-NH-state_house-BE5,general,deborah-chase,Deborah Chase,Chase,D,,D,1340,,,klarner_slers
+2014-NH-state_house-BE5,general,hammond-brown,Hammond Brown,Brown,D,,D,1053,,,klarner_slers
 2014-NH-state_house-BE6,general,lebreche,Lebreche,Lebreche,R,,R,1314,,1,klarner_slers
-2014-NH-state_house-BE6,general,sylvia,Sylvia,Sylvia,R,,R,1217,1,1,klarner_slers
-2014-NH-state_house-BE6,general,cormier,Cormier,Cormier,D,,D,922,,,klarner_slers
-2014-NH-state_house-BE6,general,condode-metraky,Condode-Metraky,Condode-Metraky,D,,D,610,,,klarner_slers
+2014-NH-state_house-BE6,general,mike-sylvia,Mike Sylvia,Sylvia,R,,R,1217,1,1,klarner_slers
+2014-NH-state_house-BE6,general,ronald-cormier,Ronald Cormier,Cormier,D,,D,922,,,klarner_slers
+2014-NH-state_house-BE6,general,george-condode-metraky,George Condode-Metraky,Condode-Metraky,D,,D,610,,,klarner_slers
 2014-NH-state_house-BE7,general,comtois,Comtois,Comtois,R,,R,933,1,1,klarner_slers
-2014-NH-state_house-BE7,general,marriott,Marriott,Marriott,D,,D,733,,,klarner_slers
+2014-NH-state_house-BE7,general,bruce-marriott,Bruce Marriott,Marriott,D,,D,733,,,klarner_slers
 2014-NH-state_house-BE8,general,howard-jr,Howard Jr.,Howard Jr.,R,,R,2954,,1,klarner_slers
 2014-NH-state_house-BE8,general,bolster,Bolster,Bolster,O,,O,2025,,,klarner_slers
-2014-NH-state_house-BE9,general,fisher,Fisher,Fisher,R,,R,3775,,1,klarner_slers
-2014-NH-state_house-BE9,general,arsenault,Arsenault,Arsenault,D,,D,3499,1,,klarner_slers
-2014-NH-state_house-CA1,general,chandler,Chandler,Chandler,R,,R,1168,1,1,klarner_slers
-2014-NH-state_house-CA1,general,corbett,Corbett,Corbett,D,,D,813,,,klarner_slers
-2014-NH-state_house-CA2,general,umberger,Umberger,Umberger,R,,R,1945,1,1,klarner_slers
-2014-NH-state_house-CA2,general,buco,Buco,Buco,D,,D,1698,1,1,klarner_slers
-2014-NH-state_house-CA2,general,mccarthy-nh,McCarthy,McCarthy,R,,R,1615,,1,klarner_slers
-2014-NH-state_house-CA2,general,white-nh,White,White,D,,D,1576,1,,klarner_slers
+2014-NH-state_house-BE9,general,robert-fisher,Robert Fisher,Fisher,R,,R,3775,,1,klarner_slers
+2014-NH-state_house-BE9,general,beth-arsenault,Beth Arsenault,Arsenault,D,,D,3499,1,,klarner_slers
+2014-NH-state_house-CA1,general,gene-chandler,Gene Chandler,Chandler,R,,R,1168,1,1,klarner_slers
+2014-NH-state_house-CA1,general,erik-corbett,Erik Corbett,Corbett,D,,D,813,,,klarner_slers
+2014-NH-state_house-CA2,general,karen-umberger,Karen Umberger,Umberger,R,,R,1945,1,1,klarner_slers
+2014-NH-state_house-CA2,general,tom-buco,Tom Buco,Buco,D,,D,1698,1,1,klarner_slers
+2014-NH-state_house-CA2,general,frank-mccarthy,Frank McCarthy,McCarthy,R,,R,1615,,1,klarner_slers
+2014-NH-state_house-CA2,general,syndi-white,Syndi White,White,D,,D,1576,1,,klarner_slers
 2014-NH-state_house-CA2,general,lefebvre,Lefebvre,Lefebvre,R,,R,1238,,,klarner_slers
 2014-NH-state_house-CA2,general,hounsell,Hounsell,Hounsell,O,,O,952,,,klarner_slers
-2014-NH-state_house-CA3,general,ticehurst,Ticehurst,Ticehurst,D,,D,1534,1,1,klarner_slers
-2014-NH-state_house-CA3,general,mcconkey,McConkey,McConkey,R,,R,1465,1,1,klarner_slers
-2014-NH-state_house-CA3,general,thomson,Thomson,Thomson,R,,R,1442,,,klarner_slers
+2014-NH-state_house-CA3,general,susan-ticehurst,Susan Ticehurst,Ticehurst,D,,D,1534,1,1,klarner_slers
+2014-NH-state_house-CA3,general,mark-mcconkey,Mark McConkey,McConkey,R,,R,1465,1,1,klarner_slers
+2014-NH-state_house-CA3,general,maynard-thomson,Maynard Thomson,Thomson,R,,R,1442,,,klarner_slers
 2014-NH-state_house-CA3,general,solomon,Solomon,Solomon,D,,D,1147,,,klarner_slers
-2014-NH-state_house-CA4,general,crawford,Crawford,Crawford,R,,R,2475,1,1,klarner_slers
-2014-NH-state_house-CA4,general,cordelli,Cordelli,Cordelli,R,,R,2383,1,1,klarner_slers
+2014-NH-state_house-CA4,general,karel-crawford,Karel Crawford,Crawford,R,,R,2475,1,1,klarner_slers
+2014-NH-state_house-CA4,general,glenn-cordelli,Glenn Cordelli,Cordelli,R,,R,2383,1,1,klarner_slers
 2014-NH-state_house-CA4,general,vazzana,Vazzana,Vazzana,D,,D,1575,,,klarner_slers
 2014-NH-state_house-CA4,general,hill,Hill,Hill,D,,D,1389,,,klarner_slers
-2014-NH-state_house-CA5,general,nelson,Nelson,Nelson,R,,R,2188,1,1,klarner_slers
-2014-NH-state_house-CA5,general,avellani,Avellani,Avellani,R,,R,1987,,1,klarner_slers
-2014-NH-state_house-CA5,general,comeau,Comeau,Comeau,R,,R,1795,,1,klarner_slers
-2014-NH-state_house-CA5,general,lavender,Lavender,Lavender,D,,D,1244,1,,klarner_slers
-2014-NH-state_house-CA5,general,turner-nh,Turner,Turner,D,,D,1154,,,klarner_slers
+2014-NH-state_house-CA5,general,bill-nelson-nh,Bill Nelson,Nelson,R,,R,2188,1,1,klarner_slers
+2014-NH-state_house-CA5,general,lino-avellani,Lino Avellani,Avellani,R,,R,1987,,1,klarner_slers
+2014-NH-state_house-CA5,general,ed-comeau,Ed Comeau,Comeau,R,,R,1795,,1,klarner_slers
+2014-NH-state_house-CA5,general,tom-lavender,Tom Lavender,Lavender,D,,D,1244,1,,klarner_slers
+2014-NH-state_house-CA5,general,paul-turner,Paul Turner,Turner,D,,D,1154,,,klarner_slers
 2014-NH-state_house-CA5,general,bona,Bona,Bona,O,,O,712,,,klarner_slers
-2014-NH-state_house-CA6,general,parker-nh,Parker,Parker,R,,R,1774,,1,klarner_slers
-2014-NH-state_house-CA6,general,schmidt,Schmidt,Schmidt,R,,R,1666,1,1,klarner_slers
+2014-NH-state_house-CA6,general,harold-parker,Harold Parker,Parker,R,,R,1774,,1,klarner_slers
+2014-NH-state_house-CA6,general,stephen-schmidt,Stephen Schmidt,Schmidt,R,,R,1666,1,1,klarner_slers
 2014-NH-state_house-CA6,general,graham,Graham,Graham,D,,D,1223,,,klarner_slers
 2014-NH-state_house-CA6,general,simpson,Simpson,Simpson,D,,D,1123,,,klarner_slers
-2014-NH-state_house-CA7,general,butler-nh,Butler,Butler,D,,D,4424,1,1,klarner_slers
+2014-NH-state_house-CA7,general,ed-butler-nh,Ed Butler,Butler,D,,D,4424,1,1,klarner_slers
 2014-NH-state_house-CA7,general,thibodeau,Thibodeau,Thibodeau,R,,R,4139,,,klarner_slers
-2014-NH-state_house-CA8,general,wright,Wright,Wright,R,,R,4855,1,1,klarner_slers
+2014-NH-state_house-CA8,general,donald-wright,Donald Wright,Wright,R,,R,4855,1,1,klarner_slers
 2014-NH-state_house-CA8,general,hoag,Hoag,Hoag,D,,D,2931,,,klarner_slers
-2014-NH-state_house-CH1,general,abbott,Abbott,Abbott,D,,D,2779,,1,klarner_slers
-2014-NH-state_house-CH1,general,sad,Sad,Sad,D,,D,2720,1,1,klarner_slers
-2014-NH-state_house-CH1,general,weber,Weber,Weber,D,,D,2709,1,1,klarner_slers
-2014-NH-state_house-CH1,general,berch,Berch,Berch,D,,D,2553,1,1,klarner_slers
-2014-NH-state_house-CH1,general,smith-nh,Smith,Smith,R,,R,2048,,,klarner_slers
+2014-NH-state_house-CH1,general,michael-abbott,Michael Abbott,Abbott,D,,D,2779,,1,klarner_slers
+2014-NH-state_house-CH1,general,tara-sad,Tara Sad,Sad,D,,D,2720,1,1,klarner_slers
+2014-NH-state_house-CH1,general,lucy-mcvitty-weber,Lucy McVitty Weber,Weber,D,,D,2709,1,1,klarner_slers
+2014-NH-state_house-CH1,general,paul-berch,Paul Berch,Berch,D,,D,2553,1,1,klarner_slers
+2014-NH-state_house-CH1,general,edwin-smith,Edwin Smith,Smith,R,,R,2048,,,klarner_slers
 2014-NH-state_house-CH1,general,sawyer,Sawyer,Sawyer,R,,R,1922,,,klarner_slers
-2014-NH-state_house-CH1,general,levlocke,Levlocke,Levlocke,R,,R,1920,,,klarner_slers
+2014-NH-state_house-CH1,general,elaine-levlocke,Elaine Levlocke,Levlocke,R,,R,1920,,,klarner_slers
 2014-NH-state_house-CH1,general,tracy,Tracy,Tracy,R,,R,1871,,,klarner_slers
-2014-NH-state_house-CH10,general,shepardson,Shepardson,Shepardson,D,,D,864,1,1,klarner_slers
+2014-NH-state_house-CH10,general,marge-shepardson,Marge Shepardson,Shepardson,D,,D,864,1,1,klarner_slers
 2014-NH-state_house-CH10,general,chapman,Chapman,Chapman,R,,R,529,,,klarner_slers
-2014-NH-state_house-CH11,general,hunt,Hunt,Hunt,R,,R,1864,1,1,klarner_slers
-2014-NH-state_house-CH11,general,emerson,Emerson,Emerson,R,,R,1761,1,1,klarner_slers
+2014-NH-state_house-CH11,general,john-hunt,John Hunt,Hunt,R,,R,1864,1,1,klarner_slers
+2014-NH-state_house-CH11,general,susan-emerson,Susan Emerson,Emerson,R,,R,1761,1,1,klarner_slers
 2014-NH-state_house-CH11,general,sacher,Sacher,Sacher,D,,D,943,,,klarner_slers
 2014-NH-state_house-CH12,general,tilton,Tilton,Tilton,D,,D,1272,,1,klarner_slers
-2014-NH-state_house-CH12,general,mcconnell,McConnell,McConnell,R,,R,1244,,1,klarner_slers
-2014-NH-state_house-CH12,general,faulkner-nh,Faulkner,Faulkner,D,,D,1241,,,klarner_slers
-2014-NH-state_house-CH12,general,sainsbury,Sainsbury,Sainsbury,R,,R,1080,,,klarner_slers
-2014-NH-state_house-CH13,general,parkhurst,Parkhurst,Parkhurst,D,,D,815,1,1,klarner_slers
+2014-NH-state_house-CH12,general,jim-mcconnell,Jim McConnell,McConnell,R,,R,1244,,1,klarner_slers
+2014-NH-state_house-CH12,general,barry-faulkner,Barry Faulkner,Faulkner,D,,D,1241,,,klarner_slers
+2014-NH-state_house-CH12,general,richard-sainsbury,Richard Sainsbury,Sainsbury,R,,R,1080,,,klarner_slers
+2014-NH-state_house-CH13,general,henry-parkhurst,Henry Parkhurst,Parkhurst,D,,D,815,1,1,klarner_slers
 2014-NH-state_house-CH14,general,sterling-jr,Sterling Jr.,Sterling Jr.,R,,R,3215,,1,klarner_slers
 2014-NH-state_house-CH14,general,martin-nh,Martin,Martin,D,,D,2886,,,klarner_slers
-2014-NH-state_house-CH15,general,tatro,Tatro,Tatro,D,,D,2952,1,1,klarner_slers
-2014-NH-state_house-CH15,general,thackston,Thackston,Thackston,R,,R,2213,,,klarner_slers
+2014-NH-state_house-CH15,general,bruce-tatro,Bruce Tatro,Tatro,D,,D,2952,1,1,klarner_slers
+2014-NH-state_house-CH15,general,dick-thackston,Dick Thackston,Thackston,R,,R,2213,,,klarner_slers
 2014-NH-state_house-CH16,general,roberts,Roberts,Roberts,D,,D,4852,1,1,klarner_slers
 2014-NH-state_house-CH16,general,phillips,Phillips,Phillips,D,,D,4154,1,1,klarner_slers
-2014-NH-state_house-CH16,general,sickels,Sickels,Sickels,R,,R,2376,,,klarner_slers
+2014-NH-state_house-CH16,general,jerry-sickels,Jerry Sickels,Sickels,R,,R,2376,,,klarner_slers
 2014-NH-state_house-CH16,general,swearingen,Swearingen,Swearingen,R,,R,1768,,,klarner_slers
-2014-NH-state_house-CH2,general,mann,Mann,Mann,D,,D,744,1,1,klarner_slers
-2014-NH-state_house-CH2,general,cartwright,Cartwright,Cartwright,R,,R,622,,,klarner_slers
-2014-NH-state_house-CH3,general,eaton,Eaton,Eaton,D,,D,788,1,1,klarner_slers
-2014-NH-state_house-CH3,general,ward-nh,Ward,Ward,R,,R,672,,,klarner_slers
+2014-NH-state_house-CH2,general,john-mann,John Mann,Mann,D,,D,744,1,1,klarner_slers
+2014-NH-state_house-CH2,general,anne-cartwright,Anne Cartwright,Cartwright,R,,R,622,,,klarner_slers
+2014-NH-state_house-CH3,general,daniel-eaton,Daniel Eaton,Eaton,D,,D,788,1,1,klarner_slers
+2014-NH-state_house-CH3,general,ruth-ward,Ruth Ward,Ward,R,,R,672,,,klarner_slers
 2014-NH-state_house-CH4,general,pearson,Pearson,Pearson,D,,D,580,,1,klarner_slers
 2014-NH-state_house-CH4,general,crawford,Crawford,Crawford,R,,R,242,,,klarner_slers
-2014-NH-state_house-CH5,general,bordenet,Bordenet,Bordenet,D,,D,1187,,1,klarner_slers
-2014-NH-state_house-CH6,general,robertson,Robertson,Robertson,D,,D,1169,1,1,klarner_slers
-2014-NH-state_house-CH7,general,johnsen,Johnsen,Johnsen,D,,D,1169,1,1,klarner_slers
-2014-NH-state_house-CH8,general,chase,Chase,Chase,D,,D,930,1,1,klarner_slers
+2014-NH-state_house-CH5,general,john-bordenet,John Bordenet,Bordenet,D,,D,1187,,1,klarner_slers
+2014-NH-state_house-CH6,general,timothy-robertson,Timothy Robertson,Robertson,D,,D,1169,1,1,klarner_slers
+2014-NH-state_house-CH7,general,gladys-johnsen,Gladys Johnsen,Johnsen,D,,D,1169,1,1,klarner_slers
+2014-NH-state_house-CH8,general,cynthia-chase,Cynthia Chase,Chase,D,,D,930,1,1,klarner_slers
 2014-NH-state_house-CH8,general,hansel,Hansel,Hansel,R,,R,879,,,klarner_slers
 2014-NH-state_house-CH9,general,ames,Ames,Ames,D,,D,1806,1,1,klarner_slers
-2014-NH-state_house-CH9,general,ley,Ley,Ley,D,,D,1713,1,1,klarner_slers
+2014-NH-state_house-CH9,general,douglas-ley,Douglas Ley,Ley,D,,D,1713,1,1,klarner_slers
 2014-NH-state_house-CH9,general,bussiere,Bussiere,Bussiere,R,,R,1293,,,klarner_slers
-2014-NH-state_house-CH9,general,creekmore,Creekmore,Creekmore,R,,R,1262,,,klarner_slers
-2014-NH-state_house-CO1,general,rappaport,Rappaport,Rappaport,R,,R,1300,1,1,klarner_slers
-2014-NH-state_house-CO1,general,fothergill,Fothergill,Fothergill,R,,R,1201,,1,klarner_slers
-2014-NH-state_house-CO2,general,moynihan,Moynihan,Moynihan,D,,D,759,1,1,klarner_slers
+2014-NH-state_house-CH9,general,roger-creekmore,Roger Creekmore,Creekmore,R,,R,1262,,,klarner_slers
+2014-NH-state_house-CO1,general,laurence-rappaport,Laurence Rappaport,Rappaport,R,,R,1300,1,1,klarner_slers
+2014-NH-state_house-CO1,general,john-fothergill,John Fothergill,Fothergill,R,,R,1201,,1,klarner_slers
+2014-NH-state_house-CO2,general,wayne-moynihan,Wayne Moynihan,Moynihan,D,,D,759,1,1,klarner_slers
 2014-NH-state_house-CO2,general,becker,Becker,Becker,R,,R,700,,,klarner_slers
-2014-NH-state_house-CO3,general,theberge,Theberge,Theberge,D,,D,1993,1,1,klarner_slers
-2014-NH-state_house-CO3,general,thomas,Thomas,Thomas,D,,D,1802,1,1,klarner_slers
+2014-NH-state_house-CO3,general,robert-theberge,Robert Theberge,Theberge,D,,D,1993,1,1,klarner_slers
+2014-NH-state_house-CO3,general,yvonne-thomas,Yvonne Thomas,Thomas,D,,D,1802,1,1,klarner_slers
 2014-NH-state_house-CO3,general,froburg,Froburg,Froburg,D,,D,1694,,1,klarner_slers
 2014-NH-state_house-CO3,general,catman-sr,Catman Sr.,Catman Sr.,R,,R,828,,,klarner_slers
-2014-NH-state_house-CO4,general,richardson-nh,Richardson,Richardson,R,,R,844,1,1,klarner_slers
-2014-NH-state_house-CO4,general,merner,Merner,Merner,D,,D,524,,,klarner_slers
+2014-NH-state_house-CO4,general,herb-richardson,Herb Richardson,Richardson,R,,R,844,1,1,klarner_slers
+2014-NH-state_house-CO4,general,troy-merner,Troy Merner,Merner,D,,D,524,,,klarner_slers
 2014-NH-state_house-CO5,general,tholl-jr,Tholl Jr.,Tholl Jr.,R,,R,895,,1,klarner_slers
-2014-NH-state_house-CO5,general,hammon-nh,Hammon,Hammon,D,,D,809,,,klarner_slers
-2014-NH-state_house-CO6,general,hatch,Hatch,Hatch,D,,D,907,1,1,klarner_slers
-2014-NH-state_house-CO7,general,rideout,Rideout,Rideout,R,,R,3212,1,1,klarner_slers
-2014-NH-state_house-GR1,general,hennessey,Hennessey,Hennessey,R,,R,1483,,1,klarner_slers
-2014-NH-state_house-GR1,general,massimilla,Massimilla,Massimilla,D,,D,1330,1,1,klarner_slers
+2014-NH-state_house-CO5,general,marcia-hammon,Marcia Hammon,Hammon,D,,D,809,,,klarner_slers
+2014-NH-state_house-CO6,general,william-hatch,William Hatch,Hatch,D,,D,907,1,1,klarner_slers
+2014-NH-state_house-CO7,general,leon-rideout,Leon Rideout,Rideout,R,,R,3212,1,1,klarner_slers
+2014-NH-state_house-GR1,general,erin-hennessey,Erin Hennessey,Hennessey,R,,R,1483,,1,klarner_slers
+2014-NH-state_house-GR1,general,linda-massimilla,Linda Massimilla,Massimilla,D,,D,1330,1,1,klarner_slers
 2014-NH-state_house-GR1,general,hastings,Hastings,Hastings,R,,R,1307,,,klarner_slers
 2014-NH-state_house-GR1,general,devlin,Devlin,Devlin,D,,D,1285,,,klarner_slers
-2014-NH-state_house-GR10,general,piper,Piper,Piper,D,,D,1099,1,1,klarner_slers
-2014-NH-state_house-GR10,general,lorrey,Lorrey,Lorrey,R,,R,563,,,klarner_slers
-2014-NH-state_house-GR11,general,townsend,Townsend,Townsend,D,,D,934,1,1,klarner_slers
-2014-NH-state_house-GR11,general,frazier,Frazier,Frazier,R,,R,847,,,klarner_slers
+2014-NH-state_house-GR10,general,wendy-piper,Wendy Piper,Piper,D,,D,1099,1,1,klarner_slers
+2014-NH-state_house-GR10,general,mike-lorrey,Mike Lorrey,Lorrey,R,,R,563,,,klarner_slers
+2014-NH-state_house-GR11,general,charles-townsend-nh,Charles Townsend,Townsend,D,,D,934,1,1,klarner_slers
+2014-NH-state_house-GR11,general,joseph-frazier,Joseph Frazier,Frazier,R,,R,847,,,klarner_slers
 2014-NH-state_house-GR12,general,hennessey,Hennessey,Hennessey,D,,D,4027,,1,klarner_slers
 2014-NH-state_house-GR12,general,brown-nh,Brown,Brown,D,,D,3991,,1,klarner_slers
-2014-NH-state_house-GR12,general,nordgren-nh,Nordgren,Nordgren,D,,D,3984,1,1,klarner_slers
-2014-NH-state_house-GR12,general,higgins,Higgins,Higgins,D,,D,3949,1,1,klarner_slers
-2014-NH-state_house-GR13,general,almy,Almy,Almy,D,,D,3121,1,1,klarner_slers
-2014-NH-state_house-GR13,general,white-nh,White,White,D,,D,2989,1,1,klarner_slers
-2014-NH-state_house-GR13,general,sykes,Sykes,Sykes,D,,D,2943,1,1,klarner_slers
-2014-NH-state_house-GR13,general,abel,Abel,Abel,D,,D,2795,,1,klarner_slers
+2014-NH-state_house-GR12,general,sharon-nordgren,Sharon Nordgren,Nordgren,D,,D,3984,1,1,klarner_slers
+2014-NH-state_house-GR12,general,patricia-higgins,Patricia Higgins,Higgins,D,,D,3949,1,1,klarner_slers
+2014-NH-state_house-GR13,general,susan-almy,Susan Almy,Almy,D,,D,3121,1,1,klarner_slers
+2014-NH-state_house-GR13,general,andrew-white,Andrew White,White,D,,D,2989,1,1,klarner_slers
+2014-NH-state_house-GR13,general,george-sykes,George Sykes,Sykes,D,,D,2943,1,1,klarner_slers
+2014-NH-state_house-GR13,general,richard-abel,Richard Abel,Abel,D,,D,2795,,1,klarner_slers
 2014-NH-state_house-GR13,general,nash,Nash,Nash,R,,R,1596,,,klarner_slers
 2014-NH-state_house-GR13,general,long,Long,Long,R,,R,1383,,,klarner_slers
 2014-NH-state_house-GR13,general,cervantes,Cervantes,Cervantes,R,,R,1264,,,klarner_slers
-2014-NH-state_house-GR13,general,balog,Balog,Balog,R,,R,1236,,,klarner_slers
-2014-NH-state_house-GR14,general,bailey,Bailey,Bailey,R,,R,2952,1,1,klarner_slers
-2014-NH-state_house-GR14,general,grant-nh,Grant,Grant,D,,D,1821,,,klarner_slers
-2014-NH-state_house-GR15,general,ingbretson,Ingbretson,Ingbretson,R,,R,1812,,1,klarner_slers
+2014-NH-state_house-GR13,general,michael-balog,Michael Balog,Balog,R,,R,1236,,,klarner_slers
+2014-NH-state_house-GR14,general,brad-bailey-nh,Brad Bailey,Bailey,R,,R,2952,1,1,klarner_slers
+2014-NH-state_house-GR14,general,doug-grant,Doug Grant,Grant,D,,D,1821,,,klarner_slers
+2014-NH-state_house-GR15,general,paul-ingbretson,Paul Ingbretson,Ingbretson,R,,R,1812,,1,klarner_slers
 2014-NH-state_house-GR15,general,mertz,Mertz,Mertz,D,,D,1330,,,klarner_slers
-2014-NH-state_house-GR16,general,brown-nh,Brown,Brown,R,,R,1808,,1,klarner_slers
-2014-NH-state_house-GR16,general,friedrich,Friedrich,Friedrich,D,,D,1790,1,,klarner_slers
-2014-NH-state_house-GR17,general,darrow,Darrow,Darrow,R,,R,2546,,1,klarner_slers
-2014-NH-state_house-GR17,general,mulholland,Mulholland,Mulholland,D,,D,2371,1,,klarner_slers
-2014-NH-state_house-GR2,general,brown-nh,Brown,Brown,D,,D,1106,1,1,klarner_slers
+2014-NH-state_house-GR16,general,duane-brown,Duane Brown,Brown,R,,R,1808,,1,klarner_slers
+2014-NH-state_house-GR16,general,carol-friedrich,Carol Friedrich,Friedrich,D,,D,1790,1,,klarner_slers
+2014-NH-state_house-GR17,general,stephen-darrow,Stephen Darrow,Darrow,R,,R,2546,,1,klarner_slers
+2014-NH-state_house-GR17,general,catherine-mulholland,Catherine Mulholland,Mulholland,D,,D,2371,1,,klarner_slers
+2014-NH-state_house-GR2,general,rebecca-brown,Rebecca Brown,Brown,D,,D,1106,1,1,klarner_slers
 2014-NH-state_house-GR2,general,nightingale,Nightingale,Nightingale,R,,R,794,,,klarner_slers
-2014-NH-state_house-GR3,general,ford-nh,Ford,Ford,D,,D,1030,1,1,klarner_slers
-2014-NH-state_house-GR3,general,sorg,Sorg,Sorg,R,,R,892,,,klarner_slers
-2014-NH-state_house-GR4,general,ladd,Ladd,Ladd,R,,R,1056,1,1,klarner_slers
-2014-NH-state_house-GR5,general,gionet,Gionet,Gionet,R,,R,649,1,1,klarner_slers
+2014-NH-state_house-GR3,general,susan-ford,Susan Ford,Ford,D,,D,1030,1,1,klarner_slers
+2014-NH-state_house-GR3,general,gregory-sorg,Gregory Sorg,Sorg,R,,R,892,,,klarner_slers
+2014-NH-state_house-GR4,general,rick-ladd,Rick Ladd,Ladd,R,,R,1056,1,1,klarner_slers
+2014-NH-state_house-GR5,general,edmond-gionet,Edmond Gionet,Gionet,R,,R,649,1,1,klarner_slers
 2014-NH-state_house-GR5,general,ham,Ham,Ham,O,,O,184,,,klarner_slers
-2014-NH-state_house-GR6,general,maes,Maes,Maes,D,,D,1015,,1,klarner_slers
+2014-NH-state_house-GR6,general,kevin-maes,Kevin Maes,Maes,D,,D,1015,,1,klarner_slers
 2014-NH-state_house-GR6,general,sova,Sova,Sova,R,,R,885,,,klarner_slers
-2014-NH-state_house-GR7,general,johnson-nh,Johnson,Johnson,R,,R,640,,1,klarner_slers
-2014-NH-state_house-GR7,general,aguiar,Aguiar,Aguiar,D,,D,634,1,,klarner_slers
-2014-NH-state_house-GR8,general,smith-nh,Smith,Smith,D,,D,1655,1,1,klarner_slers
-2014-NH-state_house-GR8,general,cooney,Cooney,Cooney,D,,D,1607,1,1,klarner_slers
-2014-NH-state_house-GR8,general,bennett-nh,Bennett,Bennett,D,,D,1474,,1,klarner_slers
+2014-NH-state_house-GR7,general,tiffany-johnson,Tiffany Johnson,Johnson,R,,R,640,,1,klarner_slers
+2014-NH-state_house-GR7,general,jim-aguiar,Jim Aguiar,Aguiar,D,,D,634,1,,klarner_slers
+2014-NH-state_house-GR8,general,suzanne-smith,Suzanne Smith,Smith,D,,D,1655,1,1,klarner_slers
+2014-NH-state_house-GR8,general,mary-cooney,Mary Cooney,Cooney,D,,D,1607,1,1,klarner_slers
+2014-NH-state_house-GR8,general,travis-bennett,Travis Bennett,Bennett,D,,D,1474,,1,klarner_slers
 2014-NH-state_house-GR8,general,ahern-jr,Ahern Jr.,Ahern Jr.,R,,R,1303,,,klarner_slers
 2014-NH-state_house-GR8,general,tucker,Tucker,Tucker,R,,R,1205,,,klarner_slers
 2014-NH-state_house-GR8,general,swanson-nh,Swanson,Swanson,R,,R,1107,,,klarner_slers
-2014-NH-state_house-GR9,general,shackett,Shackett,Shackett,R,,R,1972,1,1,klarner_slers
-2014-NH-state_house-GR9,general,hull-nh,Hull,Hull,R,,R,1615,,1,klarner_slers
-2014-NH-state_house-GR9,general,wallick,Wallick,Wallick,D,,D,1499,,,klarner_slers
+2014-NH-state_house-GR9,general,jeff-shackett,Jeff Shackett,Shackett,R,,R,1972,1,1,klarner_slers
+2014-NH-state_house-GR9,general,robert-hull,Robert Hull,Hull,R,,R,1615,,1,klarner_slers
+2014-NH-state_house-GR9,general,judy-wallick,Judy Wallick,Wallick,D,,D,1499,,,klarner_slers
 2014-NH-state_house-GR9,general,olson,Olson,Olson,D,,D,990,,,klarner_slers
-2014-NH-state_house-HI1,general,porter-nh,Porter,Porter,D,,D,1479,1,1,klarner_slers
-2014-NH-state_house-HI1,general,shattuck,Shattuck,Shattuck,D,,D,1425,1,1,klarner_slers
-2014-NH-state_house-HI1,general,fredette,Fredette,Fredette,R,,R,1348,,,klarner_slers
+2014-NH-state_house-HI1,general,marjorie-porter,Marjorie Porter,Porter,D,,D,1479,1,1,klarner_slers
+2014-NH-state_house-HI1,general,gilman-shattuck,Gilman Shattuck,Shattuck,D,,D,1425,1,1,klarner_slers
+2014-NH-state_house-HI1,general,robert-fredette,Robert Fredette,Fredette,R,,R,1348,,,klarner_slers
 2014-NH-state_house-HI1,general,mcmurrer,McMurrer,McMurrer,R,,R,1261,,,klarner_slers
-2014-NH-state_house-HI10,general,long,Long,Long,D,,D,927,1,1,klarner_slers
-2014-NH-state_house-HI10,general,jeudy,Jeudy,Jeudy,D,,D,745,1,1,klarner_slers
-2014-NH-state_house-HI10,general,heck,Heck,Heck,R,,R,575,,,klarner_slers
+2014-NH-state_house-HI10,general,pat-long,Pat Long,Long,D,,D,927,1,1,klarner_slers
+2014-NH-state_house-HI10,general,jean-jeudy,Jean Jeudy,Jeudy,D,,D,745,1,1,klarner_slers
+2014-NH-state_house-HI10,general,daniel-heck,Daniel Heck,Heck,R,,R,575,,,klarner_slers
 2014-NH-state_house-HI10,general,slattery,Slattery,Slattery,R,,R,487,,,klarner_slers
-2014-NH-state_house-HI11,general,edwards,Edwards,Edwards,D,,D,1030,,1,klarner_slers
-2014-NH-state_house-HI11,general,walsh,Walsh,Walsh,D,,D,965,1,1,klarner_slers
-2014-NH-state_house-HI11,general,mattingly,Mattingly,Mattingly,R,,R,716,,,klarner_slers
+2014-NH-state_house-HI11,general,elizabeth-edwards,Elizabeth Edwards,Edwards,D,,D,1030,,1,klarner_slers
+2014-NH-state_house-HI11,general,bob-walsh-nh,Bob Walsh,Walsh,D,,D,965,1,1,klarner_slers
+2014-NH-state_house-HI11,general,daniel-mattingly,Daniel Mattingly,Mattingly,R,,R,716,,,klarner_slers
 2014-NH-state_house-HI11,general,donais,Donais,Donais,R,,R,661,,,klarner_slers
-2014-NH-state_house-HI12,general,rokas,Rokas,Rokas,D,,D,932,1,1,klarner_slers
+2014-NH-state_house-HI12,general,ted-rokas,Ted Rokas,Rokas,D,,D,932,1,1,klarner_slers
 2014-NH-state_house-HI12,general,bouldin,Bouldin,Bouldin,D,,D,734,,1,klarner_slers
-2014-NH-state_house-HI13,general,infantine,Infantine,Infantine,R,,R,1775,1,1,klarner_slers
-2014-NH-state_house-HI13,general,gagne,Gagne,Gagne,R,,R,1552,1,1,klarner_slers
+2014-NH-state_house-HI13,general,william-infantine,William Infantine,Infantine,R,,R,1775,1,1,klarner_slers
+2014-NH-state_house-HI13,general,larry-gagne,Larry Gagne,Gagne,R,,R,1552,1,1,klarner_slers
 2014-NH-state_house-HI13,general,duval-nh,Duval,Duval,D,,D,1328,,,klarner_slers
-2014-NH-state_house-HI13,general,monzon,Monzon,Monzon,D,,D,1020,,,klarner_slers
-2014-NH-state_house-HI14,general,heath,Heath,Heath,D,,D,1012,,1,klarner_slers
-2014-NH-state_house-HI14,general,freitas,Freitas,Freitas,D,,D,1011,,1,klarner_slers
-2014-NH-state_house-HI14,general,terrio,Terrio,Terrio,R,,R,970,,,klarner_slers
+2014-NH-state_house-HI13,general,carlos-monzon,Carlos Monzon,Monzon,D,,D,1020,,,klarner_slers
+2014-NH-state_house-HI14,general,mary-heath,Mary Heath,Heath,D,,D,1012,,1,klarner_slers
+2014-NH-state_house-HI14,general,mary-freitas,Mary Freitas,Freitas,D,,D,1011,,1,klarner_slers
+2014-NH-state_house-HI14,general,ross-terrio,Ross Terrio,Terrio,R,,R,970,,,klarner_slers
 2014-NH-state_house-HI14,general,aubin,Aubin,Aubin,R,,R,913,,,klarner_slers
-2014-NH-state_house-HI15,general,katsiantonis,Katsiantonis,Katsiantonis,D,,D,1580,1,1,klarner_slers
-2014-NH-state_house-HI15,general,mclean,McLean,McLean,R,,R,1427,,1,klarner_slers
-2014-NH-state_house-HI15,general,vaillancourt,Vaillancourt,Vaillancourt,R,,R,1338,1,,klarner_slers
-2014-NH-state_house-HI15,general,curran,Curran,Curran,D,,D,1221,,,klarner_slers
-2014-NH-state_house-HI16,general,shaw,Shaw,Shaw,D,,D,1382,1,1,klarner_slers
-2014-NH-state_house-HI16,general,sullivan,Sullivan,Sullivan,R,,R,1077,,1,klarner_slers
-2014-NH-state_house-HI16,general,stefanik,Stefanik,Stefanik,R,,R,1074,,,klarner_slers
-2014-NH-state_house-HI16,general,mccloskey,McCloskey,McCloskey,D,,D,971,1,,klarner_slers
-2014-NH-state_house-HI17,general,smith-nh,Smith,Smith,D,,D,1178,1,1,klarner_slers
-2014-NH-state_house-HI17,general,simmons-nh,Simmons,Simmons,R,,R,1125,,1,klarner_slers
+2014-NH-state_house-HI15,general,tommy-katsiantonis,Tommy Katsiantonis,Katsiantonis,D,,D,1580,1,1,klarner_slers
+2014-NH-state_house-HI15,general,mark-mclean,Mark McLean,McLean,R,,R,1427,,1,klarner_slers
+2014-NH-state_house-HI15,general,steve-vaillancourt,Steve Vaillancourt,Vaillancourt,R,,R,1338,1,,klarner_slers
+2014-NH-state_house-HI15,general,ryan-curran,Ryan Curran,Curran,D,,D,1221,,,klarner_slers
+2014-NH-state_house-HI16,general,barbara-shaw,Barbara Shaw,Shaw,D,,D,1382,1,1,klarner_slers
+2014-NH-state_house-HI16,general,victoria-sullivan,Victoria Sullivan,Sullivan,R,,R,1077,,1,klarner_slers
+2014-NH-state_house-HI16,general,steven-stefanik,Steven Stefanik,Stefanik,R,,R,1074,,,klarner_slers
+2014-NH-state_house-HI16,general,david-mccloskey,David McCloskey,McCloskey,D,,D,971,1,,klarner_slers
+2014-NH-state_house-HI17,general,tim-smith,Tim Smith,Smith,D,,D,1178,1,1,klarner_slers
+2014-NH-state_house-HI17,general,tammy-simmons,Tammy Simmons,Simmons,R,,R,1125,,1,klarner_slers
 2014-NH-state_house-HI17,general,hopwood,Hopwood,Hopwood,D,,D,1084,,,klarner_slers
-2014-NH-state_house-HI17,general,garthwaite,Garthwaite,Garthwaite,R,,R,1075,,,klarner_slers
-2014-NH-state_house-HI18,general,cornell,Cornell,Cornell,D,,D,796,,1,klarner_slers
-2014-NH-state_house-HI18,general,forest,Forest,Forest,D,,D,789,,1,klarner_slers
-2014-NH-state_house-HI18,general,sandblade,Sandblade,Sandblade,R,,R,731,1,,klarner_slers
-2014-NH-state_house-HI18,general,gamache,Gamache,Gamache,R,,R,708,,,klarner_slers
-2014-NH-state_house-HI19,general,backus,Backus,Backus,D,,D,1206,1,1,klarner_slers
-2014-NH-state_house-HI19,general,marston,Marston,Marston,R,,R,1187,1,1,klarner_slers
+2014-NH-state_house-HI17,general,dan-garthwaite,Dan Garthwaite,Garthwaite,R,,R,1075,,,klarner_slers
+2014-NH-state_house-HI18,general,patricia-cornell,Patricia Cornell,Cornell,D,,D,796,,1,klarner_slers
+2014-NH-state_house-HI18,general,armand-forest,Armand Forest,Forest,D,,D,789,,1,klarner_slers
+2014-NH-state_house-HI18,general,emily-sandblade,Emily Sandblade,Sandblade,R,,R,731,1,,klarner_slers
+2014-NH-state_house-HI18,general,jordan-gamache,Jordan Gamache,Gamache,R,,R,708,,,klarner_slers
+2014-NH-state_house-HI19,general,bob-backus,Bob Backus,Backus,D,,D,1206,1,1,klarner_slers
+2014-NH-state_house-HI19,general,dick-marston,Dick Marston,Marston,R,,R,1187,1,1,klarner_slers
 2014-NH-state_house-HI19,general,broulidakis,Broulidakis,Broulidakis,R,,R,958,,,klarner_slers
-2014-NH-state_house-HI19,general,knoy,Knoy,Knoy,D,,D,896,,,klarner_slers
-2014-NH-state_house-HI2,general,hopper-nh,Hopper,Hopper,R,,R,1784,1,1,klarner_slers
-2014-NH-state_house-HI2,general,kurk,Kurk,Kurk,R,,R,1731,1,1,klarner_slers
-2014-NH-state_house-HI2,general,donovan,Donovan,Donovan,R,,R,1619,,1,klarner_slers
-2014-NH-state_house-HI2,general,rocklin-weare,Rocklin-Weare,Rocklin-Weare,D,,D,1206,,,klarner_slers
-2014-NH-state_house-HI2,general,ashworth,Ashworth,Ashworth,D,,D,1020,,,klarner_slers
-2014-NH-state_house-HI2,general,wilber,Wilber,Wilber,O,,O,969,,,klarner_slers
-2014-NH-state_house-HI2,general,dokton,Dokton,Dokton,D,,D,951,,,klarner_slers
-2014-NH-state_house-HI20,general,byron,Byron,Byron,R,,R,2240,1,1,klarner_slers
-2014-NH-state_house-HI20,general,boehm,Boehm,Boehm,R,,R,2013,1,1,klarner_slers
-2014-NH-state_house-HI21,general,pellegrino,Pellegrino,Pellegrino,R,,R,5481,1,1,klarner_slers
-2014-NH-state_house-HI21,general,christensen,Christensen,Christensen,R,,R,5413,,1,klarner_slers
-2014-NH-state_house-HI21,general,barry-nh,Barry,Barry,R,,R,5361,1,1,klarner_slers
-2014-NH-state_house-HI21,general,hinch,Hinch,Hinch,R,,R,5336,1,1,klarner_slers
-2014-NH-state_house-HI21,general,notter,Notter,Notter,R,,R,5318,1,1,klarner_slers
-2014-NH-state_house-HI21,general,straight,Straight,Straight,R,,R,4975,1,1,klarner_slers
-2014-NH-state_house-HI21,general,balcom,Balcom,Balcom,R,,R,4841,,1,klarner_slers
-2014-NH-state_house-HI21,general,moore-nh,Moore,Moore,R,,R,4796,,1,klarner_slers
+2014-NH-state_house-HI19,general,zane-knoy,Zane Knoy,Knoy,D,,D,896,,,klarner_slers
+2014-NH-state_house-HI2,general,gary-hopper,Gary Hopper,Hopper,R,,R,1784,1,1,klarner_slers
+2014-NH-state_house-HI2,general,neal-kurk,Neal Kurk,Kurk,R,,R,1731,1,1,klarner_slers
+2014-NH-state_house-HI2,general,daniel-donovan-nh,Daniel Donovan,Donovan,R,,R,1619,,1,klarner_slers
+2014-NH-state_house-HI2,general,arnold-rocklin-weare,Arnold Rocklin-Weare,Rocklin-Weare,D,,D,1206,,,klarner_slers
+2014-NH-state_house-HI2,general,james-ashworth,James Ashworth,Ashworth,D,,D,1020,,,klarner_slers
+2014-NH-state_house-HI2,general,lisa-wilber,Lisa Wilber,Wilber,O,,O,969,,,klarner_slers
+2014-NH-state_house-HI2,general,ellen-dokton,Ellen Dokton,Dokton,D,,D,951,,,klarner_slers
+2014-NH-state_house-HI20,general,frank-byron,Frank Byron,Byron,R,,R,2240,1,1,klarner_slers
+2014-NH-state_house-HI20,general,ralph-boehm,Ralph Boehm,Boehm,R,,R,2013,1,1,klarner_slers
+2014-NH-state_house-HI21,general,tony-pellegrino,Tony Pellegrino,Pellegrino,R,,R,5481,1,1,klarner_slers
+2014-NH-state_house-HI21,general,chris-christensen,Chris Christensen,Christensen,R,,R,5413,,1,klarner_slers
+2014-NH-state_house-HI21,general,dick-barry,Dick Barry,Barry,R,,R,5361,1,1,klarner_slers
+2014-NH-state_house-HI21,general,dick-hinch,Dick Hinch,Hinch,R,,R,5336,1,1,klarner_slers
+2014-NH-state_house-HI21,general,jeanine-notter,Jeanine Notter,Notter,R,,R,5318,1,1,klarner_slers
+2014-NH-state_house-HI21,general,phil-straight,Phil Straight,Straight,R,,R,4975,1,1,klarner_slers
+2014-NH-state_house-HI21,general,jack-balcom,Jack Balcom,Balcom,R,,R,4841,,1,klarner_slers
+2014-NH-state_house-HI21,general,josh-moore,Josh Moore,Moore,R,,R,4796,,1,klarner_slers
 2014-NH-state_house-HI21,general,grady,Grady,Grady,D,,D,3795,1,,klarner_slers
 2014-NH-state_house-HI21,general,bean,Bean,Bean,D,,D,3415,,,klarner_slers
-2014-NH-state_house-HI21,general,kojak,Kojak,Kojak,D,,D,3399,,,klarner_slers
-2014-NH-state_house-HI21,general,rotast,Rotast,Rotast,D,,D,3206,,,klarner_slers
-2014-NH-state_house-HI21,general,rothman,Rothman,Rothman,D,,D,3054,,,klarner_slers
+2014-NH-state_house-HI21,general,kim-kojak,Kim Kojak,Kojak,D,,D,3399,,,klarner_slers
+2014-NH-state_house-HI21,general,joann-rotast,Joann Rotast,Rotast,D,,D,3206,,,klarner_slers
+2014-NH-state_house-HI21,general,jack-rothman,Jack Rothman,Rothman,D,,D,3054,,,klarner_slers
 2014-NH-state_house-HI21,general,hanson,Hanson,Hanson,D,,D,2807,,,klarner_slers
-2014-NH-state_house-HI21,general,fulmer,Fulmer,Fulmer,D,,D,2659,,,klarner_slers
-2014-NH-state_house-HI21,general,nozell,Nozell,Nozell,D,,D,2649,,,klarner_slers
-2014-NH-state_house-HI22,general,rowe,Rowe,Rowe,R,,R,2896,1,1,klarner_slers
-2014-NH-state_house-HI22,general,stepanek,Stepanek,Stepanek,R,,R,2858,,1,klarner_slers
-2014-NH-state_house-HI22,general,hansen,Hansen,Hansen,R,,R,2840,1,1,klarner_slers
-2014-NH-state_house-HI22,general,chandley,Chandley,Chandley,D,,D,2798,1,,klarner_slers
-2014-NH-state_house-HI22,general,radhakrishnan,Radhakrishnan,Radhakrishnan,D,,D,2131,,,klarner_slers
-2014-NH-state_house-HI23,general,sweeney,Sweeney,Sweeney,R,,R,2681,1,1,klarner_slers
+2014-NH-state_house-HI21,general,evan-fulmer,Evan Fulmer,Fulmer,D,,D,2659,,,klarner_slers
+2014-NH-state_house-HI21,general,spencer-nozell,Spencer Nozell,Nozell,D,,D,2649,,,klarner_slers
+2014-NH-state_house-HI22,general,robert-rowe,Robert Rowe,Rowe,R,,R,2896,1,1,klarner_slers
+2014-NH-state_house-HI22,general,stephen-stepanek,Stephen Stepanek,Stepanek,R,,R,2858,,1,klarner_slers
+2014-NH-state_house-HI22,general,peter-hansen,Peter Hansen,Hansen,R,,R,2840,1,1,klarner_slers
+2014-NH-state_house-HI22,general,shannon-chandley,Shannon Chandley,Chandley,D,,D,2798,1,,klarner_slers
+2014-NH-state_house-HI22,general,julie-radhakrishnan,Julie Radhakrishnan,Radhakrishnan,D,,D,2131,,,klarner_slers
+2014-NH-state_house-HI23,general,shawn-sweeney-nh,Shawn Sweeney,Sweeney,R,,R,2681,1,1,klarner_slers
 2014-NH-state_house-HI23,general,goulette,Goulette,Goulette,R,,R,2621,,1,klarner_slers
-2014-NH-state_house-HI23,general,halstead,Halstead,Halstead,R,,R,2596,,1,klarner_slers
-2014-NH-state_house-HI23,general,biggie,Biggie,Biggie,R,,R,2574,,1,klarner_slers
-2014-NH-state_house-HI23,general,heden,Heden,Heden,D,,D,2282,1,,klarner_slers
-2014-NH-state_house-HI23,general,salmon,Salmon,Salmon,D,,D,2092,,,klarner_slers
+2014-NH-state_house-HI23,general,carolyn-halstead,Carolyn Halstead,Halstead,R,,R,2596,,1,klarner_slers
+2014-NH-state_house-HI23,general,barbara-biggie,Barbara Biggie,Biggie,R,,R,2574,,1,klarner_slers
+2014-NH-state_house-HI23,general,ruth-heden,Ruth Heden,Heden,D,,D,2282,1,,klarner_slers
+2014-NH-state_house-HI23,general,herb-salmon,Herb Salmon,Salmon,D,,D,2092,,,klarner_slers
 2014-NH-state_house-HI23,general,lindon,Lindon,Lindon,D,,D,2053,,,klarner_slers
-2014-NH-state_house-HI23,general,demichael,Demichael,Demichael,D,,D,1917,,,klarner_slers
-2014-NH-state_house-HI24,general,leishman,Leishman,Leishman,D,,D,1642,1,1,klarner_slers
-2014-NH-state_house-HI24,general,vann,Vann,Vann,D,,D,1463,,1,klarner_slers
+2014-NH-state_house-HI23,general,elise-demichael,Elise Demichael,Demichael,D,,D,1917,,,klarner_slers
+2014-NH-state_house-HI24,general,peter-leishman,Peter Leishman,Leishman,D,,D,1642,1,1,klarner_slers
+2014-NH-state_house-HI24,general,ivy-vann,Ivy Vann,Vann,D,,D,1463,,1,klarner_slers
 2014-NH-state_house-HI24,general,carpenter,Carpenter,Carpenter,O,,O,1007,,,klarner_slers
-2014-NH-state_house-HI25,general,coffey-nh,Coffey,Coffey,R,,R,1825,1,1,klarner_slers
-2014-NH-state_house-HI25,general,parison,Parison,Parison,R,,R,1708,1,1,klarner_slers
-2014-NH-state_house-HI26,general,flanagan,Flanagan,Flanagan,R,,R,1509,1,1,klarner_slers
+2014-NH-state_house-HI25,general,james-coffey,James Coffey,Coffey,R,,R,1825,1,1,klarner_slers
+2014-NH-state_house-HI25,general,jim-parison,Jim Parison,Parison,R,,R,1708,1,1,klarner_slers
+2014-NH-state_house-HI26,general,jack-flanagan,Jack Flanagan,Flanagan,R,,R,1509,1,1,klarner_slers
 2014-NH-state_house-HI26,general,adams-nh,Adams,Adams,R,,R,1389,,1,klarner_slers
-2014-NH-state_house-HI26,general,levesque,Levesque,Levesque,D,,D,1254,1,,klarner_slers
-2014-NH-state_house-HI26,general,taylor,Taylor,Taylor,D,,D,1011,,,klarner_slers
-2014-NH-state_house-HI27,general,belanger,Belanger,Belanger,R,,R,2423,1,1,klarner_slers
-2014-NH-state_house-HI27,general,gargasz,Gargasz,Gargasz,R,,R,2235,1,1,klarner_slers
-2014-NH-state_house-HI27,general,mcghee,McGhee,McGhee,D,,D,1413,,,klarner_slers
+2014-NH-state_house-HI26,general,melanie-levesque,Melanie Levesque,Levesque,D,,D,1254,1,,klarner_slers
+2014-NH-state_house-HI26,general,gale-taylor,Gale Taylor,Taylor,D,,D,1011,,,klarner_slers
+2014-NH-state_house-HI27,general,jim-belanger,Jim Belanger,Belanger,R,,R,2423,1,1,klarner_slers
+2014-NH-state_house-HI27,general,carolyn-gargasz,Carolyn Gargasz,Gargasz,R,,R,2235,1,1,klarner_slers
+2014-NH-state_house-HI27,general,kat-mcghee,Kat McGhee,McGhee,D,,D,1413,,,klarner_slers
 2014-NH-state_house-HI27,general,bettilyn,Bettilyn,Bettilyn,D,,D,1020,,,klarner_slers
-2014-NH-state_house-HI28,general,seidel,Seidel,Seidel,R,,R,1932,,1,klarner_slers
-2014-NH-state_house-HI28,general,ferreira,Ferreira,Ferreira,R,,R,1798,,1,klarner_slers
-2014-NH-state_house-HI28,general,eastman,Eastman,Eastman,R,,R,1646,,1,klarner_slers
-2014-NH-state_house-HI28,general,gale,Gale,Gale,D,,D,1640,1,,klarner_slers
-2014-NH-state_house-HI28,general,schmidt,Schmidt,Schmidt,D,,D,1632,1,,klarner_slers
+2014-NH-state_house-HI28,general,carl-seidel,Carl Seidel,Seidel,R,,R,1932,,1,klarner_slers
+2014-NH-state_house-HI28,general,elizabeth-ferreira,Elizabeth Ferreira,Ferreira,R,,R,1798,,1,klarner_slers
+2014-NH-state_house-HI28,general,eric-eastman,Eric Eastman,Eastman,R,,R,1646,,1,klarner_slers
+2014-NH-state_house-HI28,general,sylvia-gale,Sylvia Gale,Gale,D,,D,1640,1,,klarner_slers
+2014-NH-state_house-HI28,general,jan-schmidt,Jan Schmidt,Schmidt,D,,D,1632,1,,klarner_slers
 2014-NH-state_house-HI28,general,woodward,Woodward,Woodward,D,,D,1561,,,klarner_slers
-2014-NH-state_house-HI29,general,harvey,Harvey,Harvey,D,,D,1503,,1,klarner_slers
-2014-NH-state_house-HI29,general,mccarthy-nh,McCarthy,McCarthy,R,,R,1493,,1,klarner_slers
-2014-NH-state_house-HI29,general,mcclarren,McClarren,McClarren,R,,R,1343,,1,klarner_slers
+2014-NH-state_house-HI29,general,suzanne-harvey,Suzanne Harvey,Harvey,D,,D,1503,,1,klarner_slers
+2014-NH-state_house-HI29,general,michael-mccarthy,Michael McCarthy,McCarthy,R,,R,1493,,1,klarner_slers
+2014-NH-state_house-HI29,general,donald-mcclarren,Donald McClarren,McClarren,R,,R,1343,,1,klarner_slers
 2014-NH-state_house-HI29,general,ziehm-iii,Ziehm III,Ziehm III,R,,R,1317,,,klarner_slers
-2014-NH-state_house-HI29,general,vail,Vail,Vail,D,,D,1259,1,,klarner_slers
-2014-NH-state_house-HI29,general,shaff,Shaff,Shaff,D,,D,1122,,,klarner_slers
-2014-NH-state_house-HI3,general,manley,Manley,Manley,D,,D,1126,1,1,klarner_slers
-2014-NH-state_house-HI3,general,bedard,Bedard,Bedard,R,,R,969,,,klarner_slers
-2014-NH-state_house-HI30,general,rosenwald,Rosenwald,Rosenwald,D,,D,1460,1,1,klarner_slers
-2014-NH-state_house-HI30,general,scontsas,Scontsas,Scontsas,R,,R,1450,,1,klarner_slers
+2014-NH-state_house-HI29,general,sue-vail,Sue Vail,Vail,D,,D,1259,1,,klarner_slers
+2014-NH-state_house-HI29,general,ward-shaff,Ward Shaff,Shaff,D,,D,1122,,,klarner_slers
+2014-NH-state_house-HI3,general,jonathan-manley,Jonathan Manley,Manley,D,,D,1126,1,1,klarner_slers
+2014-NH-state_house-HI3,general,david-bedard,David Bedard,Bedard,R,,R,969,,,klarner_slers
+2014-NH-state_house-HI30,general,cindy-rosenwald,Cindy Rosenwald,Rosenwald,D,,D,1460,1,1,klarner_slers
+2014-NH-state_house-HI30,general,lisa-scontsas,Lisa Scontsas,Scontsas,R,,R,1450,,1,klarner_slers
 2014-NH-state_house-HI30,general,cohen,Cohen,Cohen,D,,D,1306,,1,klarner_slers
-2014-NH-state_house-HI30,general,mackay,MacKay,MacKay,D,,D,1236,1,,klarner_slers
-2014-NH-state_house-HI30,general,coffman,Coffman,Coffman,R,,R,1087,,,klarner_slers
+2014-NH-state_house-HI30,general,mariellen-mackay,Mariellen MacKay,MacKay,D,,D,1236,1,,klarner_slers
+2014-NH-state_house-HI30,general,howard-coffman,Howard Coffman,Coffman,R,,R,1087,,,klarner_slers
 2014-NH-state_house-HI30,general,creem,Creem,Creem,R,,R,1012,,,klarner_slers
-2014-NH-state_house-HI31,general,cote,Cote,Cote,D,,D,949,1,1,klarner_slers
-2014-NH-state_house-HI31,general,gorman,Gorman,Gorman,D,,D,948,1,1,klarner_slers
-2014-NH-state_house-HI31,general,brown-nh,Brown,Brown,D,,D,886,,1,klarner_slers
+2014-NH-state_house-HI31,general,david-cote,David Cote,Cote,D,,D,949,1,1,klarner_slers
+2014-NH-state_house-HI31,general,mary-gorman,Mary Gorman,Gorman,D,,D,948,1,1,klarner_slers
+2014-NH-state_house-HI31,general,pam-brown-nh,Pam Brown,Brown,D,,D,886,,1,klarner_slers
 2014-NH-state_house-HI31,general,van-twuyver,Van Twuyver,Van Twuyver,R,,R,554,,,klarner_slers
 2014-NH-state_house-HI31,general,austin-hogan,Austin Hogan,Austin Hogan,R,,R,498,,,klarner_slers
 2014-NH-state_house-HI31,general,alicen-hogan,Alicen Hogan,Alicen Hogan,R,,R,497,,,klarner_slers
-2014-NH-state_house-HI32,general,murotake,Murotake,Murotake,R,,R,1933,1,1,klarner_slers
-2014-NH-state_house-HI32,general,lebrun,Lebrun,Lebrun,R,,R,1900,1,1,klarner_slers
+2014-NH-state_house-HI32,general,david-murotake,David Murotake,Murotake,R,,R,1933,1,1,klarner_slers
+2014-NH-state_house-HI32,general,don-lebrun,Don Lebrun,Lebrun,R,,R,1900,1,1,klarner_slers
 2014-NH-state_house-HI32,general,palmer,Palmer,Palmer,R,,R,1652,,1,klarner_slers
-2014-NH-state_house-HI32,general,pedersen,Pedersen,Pedersen,D,,D,1533,,,klarner_slers
-2014-NH-state_house-HI32,general,labrecque,Labrecque,Labrecque,D,,D,1473,,,klarner_slers
-2014-NH-state_house-HI32,general,macauslan,MacAuslan,MacAuslan,D,,D,1298,,,klarner_slers
-2014-NH-state_house-HI33,general,gidge,Gidge,Gidge,D,,D,1340,1,1,klarner_slers
-2014-NH-state_house-HI33,general,booras,Booras,Booras,D,,D,1055,1,1,klarner_slers
+2014-NH-state_house-HI32,general,michael-pedersen,Michael Pedersen,Pedersen,D,,D,1533,,,klarner_slers
+2014-NH-state_house-HI32,general,ray-labrecque,Ray Labrecque,Labrecque,D,,D,1473,,,klarner_slers
+2014-NH-state_house-HI32,general,rita-gail-macauslan,Rita Gail MacAuslan,MacAuslan,D,,D,1298,,,klarner_slers
+2014-NH-state_house-HI33,general,ken-gidge,Ken Gidge,Gidge,D,,D,1340,1,1,klarner_slers
+2014-NH-state_house-HI33,general,efstathia-booras,Efstathia Booras,Booras,D,,D,1055,1,1,klarner_slers
 2014-NH-state_house-HI33,general,guerette,Guerette,Guerette,D,,D,1055,,1,klarner_slers
 2014-NH-state_house-HI33,general,simoneau,Simoneau,Simoneau,R,,R,1020,,,klarner_slers
-2014-NH-state_house-HI33,general,saunders,Saunders,Saunders,R,,R,967,,,klarner_slers
+2014-NH-state_house-HI33,general,troy-saunders,Troy Saunders,Saunders,R,,R,967,,,klarner_slers
 2014-NH-state_house-HI33,general,reed-nh,Reed,Reed,R,,R,951,,,klarner_slers
-2014-NH-state_house-HI34,general,soucy,Soucy,Soucy,D,,D,1227,1,1,klarner_slers
-2014-NH-state_house-HI34,general,twombly,Twombly,Twombly,R,,R,1118,,1,klarner_slers
+2014-NH-state_house-HI34,general,timothy-soucy,Timothy Soucy,Soucy,D,,D,1227,1,1,klarner_slers
+2014-NH-state_house-HI34,general,timothy-twombly,Timothy Twombly,Twombly,R,,R,1118,,1,klarner_slers
 2014-NH-state_house-HI34,general,hogan,Hogan,Hogan,R,,R,1100,,1,klarner_slers
-2014-NH-state_house-HI34,general,nutting-wong,Nutting-Wong,Nutting-Wong,D,,D,1072,,,klarner_slers
-2014-NH-state_house-HI34,general,erickson,Erickson,Erickson,R,,R,998,,,klarner_slers
-2014-NH-state_house-HI34,general,garcia-nh,Garcia,Garcia,D,,D,754,1,,klarner_slers
-2014-NH-state_house-HI35,general,mangipudi,Mangipudi,Mangipudi,D,,D,1573,,1,klarner_slers
-2014-NH-state_house-HI35,general,silva,Silva,Silva,R,,R,1450,,1,klarner_slers
-2014-NH-state_house-HI35,general,hansberry,Hansberry,Hansberry,D,,D,1406,1,1,klarner_slers
-2014-NH-state_house-HI35,general,stebbins,Stebbins,Stebbins,R,,R,1322,,,klarner_slers
+2014-NH-state_house-HI34,general,allison-nutting-wong,Allison Nutting-Wong,Nutting-Wong,D,,D,1072,,,klarner_slers
+2014-NH-state_house-HI34,general,duane-erickson,Duane Erickson,Erickson,R,,R,998,,,klarner_slers
+2014-NH-state_house-HI34,general,michael-garcia,Michael Garcia,Garcia,D,,D,754,1,,klarner_slers
+2014-NH-state_house-HI35,general,latha-mangipudi,Latha Mangipudi,Mangipudi,D,,D,1573,,1,klarner_slers
+2014-NH-state_house-HI35,general,peter-silva,Peter Silva,Silva,R,,R,1450,,1,klarner_slers
+2014-NH-state_house-HI35,general,daniel-hansberry,Daniel Hansberry,Hansberry,D,,D,1406,1,1,klarner_slers
+2014-NH-state_house-HI35,general,ed-stebbins,Ed Stebbins,Stebbins,R,,R,1322,,,klarner_slers
 2014-NH-state_house-HI35,general,jean,Jean,Jean,D,,D,1261,,,klarner_slers
 2014-NH-state_house-HI35,general,brophy-ii,Brophy II,Brophy II,R,,R,1208,,,klarner_slers
-2014-NH-state_house-HI36,general,ohm,Ohm,Ohm,R,,R,1532,,1,klarner_slers
+2014-NH-state_house-HI36,general,bill-ohm,Bill Ohm,Ohm,R,,R,1532,,1,klarner_slers
 2014-NH-state_house-HI36,general,obrien-sr,Obrien Sr.,Obrien Sr.,D,,D,1509,1,1,klarner_slers
-2014-NH-state_house-HI36,general,jack,Jack,Jack,D,,D,1415,1,1,klarner_slers
+2014-NH-state_house-HI36,general,marty-jack,Marty Jack,Jack,D,,D,1415,1,1,klarner_slers
 2014-NH-state_house-HI36,general,krasucki,Krasucki,Krasucki,R,,R,1333,,,klarner_slers
-2014-NH-state_house-HI36,general,harriott-gathright,Harriott-Gathright,Harriott-Gathright,D,,D,1330,1,,klarner_slers
+2014-NH-state_house-HI36,general,linda-harriott-gathright,Linda Harriott-Gathright,Harriott-Gathright,D,,D,1330,1,,klarner_slers
 2014-NH-state_house-HI36,general,brown-nh,Brown,Brown,R,,R,1272,,,klarner_slers
 2014-NH-state_house-HI37,general,lynne-ober,Lynne Ober,L. Ober,R,,R,7083,1,1,klarner_slers
-2014-NH-state_house-HI37,general,rice,Rice,Rice,R,,R,6665,,1,klarner_slers
+2014-NH-state_house-HI37,general,kim-rice,Kim Rice,Rice,R,,R,6665,,1,klarner_slers
 2014-NH-state_house-HI37,general,russell-ober,Russell Ober,R. Ober,R,,R,6363,1,1,klarner_slers
 2014-NH-state_house-HI37,general,smith-nh,Smith,Smith,R,,R,6324,,1,klarner_slers
-2014-NH-state_house-HI37,general,takesian,Takesian,Takesian,R,,R,6247,1,1,klarner_slers
-2014-NH-state_house-HI37,general,christiansen,Christiansen,Christiansen,R,,R,6220,1,1,klarner_slers
-2014-NH-state_house-HI37,general,jasper,Jasper,Jasper,R,,R,6219,1,1,klarner_slers
-2014-NH-state_house-HI37,general,haefner,Haefner,Haefner,R,,R,5983,1,1,klarner_slers
+2014-NH-state_house-HI37,general,charlene-takesian,Charlene Takesian,Takesian,R,,R,6247,1,1,klarner_slers
+2014-NH-state_house-HI37,general,lars-christiansen,Lars Christiansen,Christiansen,R,,R,6220,1,1,klarner_slers
+2014-NH-state_house-HI37,general,shawn-jasper,Shawn Jasper,Jasper,R,,R,6219,1,1,klarner_slers
+2014-NH-state_house-HI37,general,bob-haefner,Bob Haefner,Haefner,R,,R,5983,1,1,klarner_slers
 2014-NH-state_house-HI37,general,estevez,Estevez,Estevez,R,,R,5881,,1,klarner_slers
-2014-NH-state_house-HI37,general,ulery,Ulery,Ulery,R,,R,5804,1,1,klarner_slers
-2014-NH-state_house-HI37,general,schleien,Schleien,Schleien,R,,R,5557,,1,klarner_slers
-2014-NH-state_house-HI37,general,lynde,Lynde,Lynde,D,,D,4421,,,klarner_slers
-2014-NH-state_house-HI37,general,kennedy,Kennedy,Kennedy,D,,D,4262,,,klarner_slers
+2014-NH-state_house-HI37,general,jordan-ulery,Jordan Ulery,Ulery,R,,R,5804,1,1,klarner_slers
+2014-NH-state_house-HI37,general,eric-schleien,Eric Schleien,Schleien,R,,R,5557,,1,klarner_slers
+2014-NH-state_house-HI37,general,harold-lynde,Harold Lynde,Lynde,D,,D,4421,,,klarner_slers
+2014-NH-state_house-HI37,general,grace-kennedy,Grace Kennedy,Kennedy,D,,D,4262,,,klarner_slers
 2014-NH-state_house-HI37,general,marceau,Marceau,Marceau,D,,D,4165,,,klarner_slers
 2014-NH-state_house-HI37,general,riley,Riley,Riley,D,,D,4070,,,klarner_slers
 2014-NH-state_house-HI37,general,serino,Serino,Serino,D,,D,3680,,,klarner_slers
-2014-NH-state_house-HI37,general,muller,Muller,Muller,D,,D,3514,,,klarner_slers
-2014-NH-state_house-HI37,general,urrutia,Urrutia,Urrutia,D,,D,3312,,,klarner_slers
-2014-NH-state_house-HI38,general,edelblut,Edelblut,Edelblut,R,,R,4058,,1,klarner_slers
-2014-NH-state_house-HI38,general,mcnamara,McNamara,McNamara,D,,D,4057,1,1,klarner_slers
+2014-NH-state_house-HI37,general,jeremy-muller,Jeremy Muller,Muller,D,,D,3514,,,klarner_slers
+2014-NH-state_house-HI37,general,alejandro-urrutia,Alejandro Urrutia,Urrutia,D,,D,3312,,,klarner_slers
+2014-NH-state_house-HI38,general,frank-edelblut,Frank Edelblut,Edelblut,R,,R,4058,,1,klarner_slers
+2014-NH-state_house-HI38,general,richard-mcnamara,Richard McNamara,McNamara,D,,D,4057,1,1,klarner_slers
 2014-NH-state_house-HI38,general,hahn,Hahn,Hahn,D,,D,3964,,,klarner_slers
-2014-NH-state_house-HI38,general,kofalt,Kofalt,Kofalt,R,,R,3781,,,klarner_slers
-2014-NH-state_house-HI39,general,burt,Burt,Burt,R,,R,5266,1,1,klarner_slers
+2014-NH-state_house-HI38,general,jim-kofalt,Jim Kofalt,Kofalt,R,,R,3781,,,klarner_slers
+2014-NH-state_house-HI39,general,john-burt,John Burt,Burt,R,,R,5266,1,1,klarner_slers
 2014-NH-state_house-HI39,general,connor,Connor,Connor,D,,D,4236,1,,klarner_slers
-2014-NH-state_house-HI4,general,williams-nh,Williams,Williams,D,,D,1767,1,1,klarner_slers
-2014-NH-state_house-HI4,general,roberts,Roberts,Roberts,D,,D,1734,,1,klarner_slers
-2014-NH-state_house-HI4,general,schwanke,Schwanke,Schwanke,R,,R,1706,,,klarner_slers
-2014-NH-state_house-HI4,general,sawin-nh,Sawin,Sawin,R,,R,1542,,,klarner_slers
-2014-NH-state_house-HI40,general,ammon,Ammon,Ammon,R,,R,6821,,1,klarner_slers
-2014-NH-state_house-HI40,general,mullaney,Mullaney,Mullaney,D,,D,5015,,,klarner_slers
-2014-NH-state_house-HI41,general,sanborn,Sanborn,Sanborn,R,,R,9068,1,1,klarner_slers
-2014-NH-state_house-HI41,general,shonle,Shonle,Shonle,D,,D,4983,,,klarner_slers
-2014-NH-state_house-HI42,general,sullivan,Sullivan,Sullivan,D,,D,4325,1,1,klarner_slers
-2014-NH-state_house-HI42,general,snow,Snow,Snow,D,,D,3831,,1,klarner_slers
+2014-NH-state_house-HI4,general,kermit-williams,Kermit Williams,Williams,D,,D,1767,1,1,klarner_slers
+2014-NH-state_house-HI4,general,carol-roberts,Carol Roberts,Roberts,D,,D,1734,,1,klarner_slers
+2014-NH-state_house-HI4,general,merrilee-schwanke,Merrilee Schwanke,Schwanke,R,,R,1706,,,klarner_slers
+2014-NH-state_house-HI4,general,donnie-sawin,Donnie Sawin,Sawin,R,,R,1542,,,klarner_slers
+2014-NH-state_house-HI40,general,keith-ammon,Keith Ammon,Ammon,R,,R,6821,,1,klarner_slers
+2014-NH-state_house-HI40,general,henry-mullaney,Henry Mullaney,Mullaney,D,,D,5015,,,klarner_slers
+2014-NH-state_house-HI41,general,laurie-sanborn,Laurie Sanborn,Sanborn,R,,R,9068,1,1,klarner_slers
+2014-NH-state_house-HI41,general,john-shonle,John Shonle,Shonle,D,,D,4983,,,klarner_slers
+2014-NH-state_house-HI42,general,daniel-sullivan,Daniel Sullivan,Sullivan,D,,D,4325,1,1,klarner_slers
+2014-NH-state_house-HI42,general,kendall-snow,Kendall Snow,Snow,D,,D,3831,,1,klarner_slers
 2014-NH-state_house-HI42,general,ross-nh,Ross,Ross,R,,R,3371,,,klarner_slers
-2014-NH-state_house-HI42,general,harris-nh,Harris,Harris,R,,R,3296,,,klarner_slers
-2014-NH-state_house-HI43,general,souza,Souza,Souza,R,,R,3987,1,1,klarner_slers
-2014-NH-state_house-HI43,general,baroody,Baroody,Baroody,D,,D,3759,,1,klarner_slers
-2014-NH-state_house-HI43,general,herbert,Herbert,Herbert,D,,D,3664,,1,klarner_slers
+2014-NH-state_house-HI42,general,phillip-harris,Phillip Harris,Harris,R,,R,3296,,,klarner_slers
+2014-NH-state_house-HI43,general,kathleen-souza,Kathleen Souza,Souza,R,,R,3987,1,1,klarner_slers
+2014-NH-state_house-HI43,general,ben-baroody,Ben Baroody,Baroody,D,,D,3759,,1,klarner_slers
+2014-NH-state_house-HI43,general,chris-herbert,Chris Herbert,Herbert,D,,D,3664,,1,klarner_slers
 2014-NH-state_house-HI43,general,oflaherty,Oflaherty,Oflaherty,D,,D,3638,1,,klarner_slers
-2014-NH-state_house-HI43,general,prescott,Prescott,Prescott,R,,R,3339,,,klarner_slers
+2014-NH-state_house-HI43,general,tim-prescott,Tim Prescott,Prescott,R,,R,3339,,,klarner_slers
 2014-NH-state_house-HI43,general,olson-jr,Olson Jr.,Olson Jr.,R,,R,3153,,,klarner_slers
-2014-NH-state_house-HI44,general,proulx,Proulx,Proulx,R,,R,4579,,1,klarner_slers
-2014-NH-state_house-HI44,general,martel,Martel,Martel,R,,R,4421,1,1,klarner_slers
+2014-NH-state_house-HI44,general,mark-proulx,Mark Proulx,Proulx,R,,R,4579,,1,klarner_slers
+2014-NH-state_house-HI44,general,andre-martel,Andre Martel,Martel,R,,R,4421,1,1,klarner_slers
 2014-NH-state_house-HI44,general,koustas,Koustas,Koustas,D,,D,3151,,,klarner_slers
-2014-NH-state_house-HI44,general,curran,Curran,Curran,D,,D,3010,,,klarner_slers
-2014-NH-state_house-HI45,general,beaulieu,Beaulieu,Beaulieu,D,,D,3345,1,1,klarner_slers
-2014-NH-state_house-HI45,general,gonzalez-nh,Gonzalez,Gonzalez,R,,R,2893,,1,klarner_slers
+2014-NH-state_house-HI44,general,robert-curran,Robert Curran,Curran,D,,D,3010,,,klarner_slers
+2014-NH-state_house-HI45,general,jane-beaulieu,Jane Beaulieu,Beaulieu,D,,D,3345,1,1,klarner_slers
+2014-NH-state_house-HI45,general,carlos-gonzalez-nh,Carlos Gonzalez,Gonzalez,R,,R,2893,,1,klarner_slers
 2014-NH-state_house-HI45,general,bergevin,Bergevin,Bergevin,R,,R,2701,,,klarner_slers
 2014-NH-state_house-HI45,general,burns-nh,Burns,Burns,D,,D,2544,,,klarner_slers
-2014-NH-state_house-HI5,general,obrien,Obrien,Obrien,R,,R,1745,1,1,klarner_slers
-2014-NH-state_house-HI5,general,woodbury,Woodbury,Woodbury,D,,D,1637,1,1,klarner_slers
-2014-NH-state_house-HI5,general,foster-nh,Foster,Foster,R,,R,1557,,,klarner_slers
+2014-NH-state_house-HI5,general,bill-o-brien-nh-2,Bill O'Brien,Obrien,R,,R,1745,1,1,klarner_slers
+2014-NH-state_house-HI5,general,david-woodbury,David Woodbury,Woodbury,D,,D,1637,1,1,klarner_slers
+2014-NH-state_house-HI5,general,william-foster,William Foster,Foster,R,,R,1557,,,klarner_slers
 2014-NH-state_house-HI5,general,lachance,Lachance,Lachance,D,,D,1341,,,klarner_slers
-2014-NH-state_house-HI6,general,griffin,Griffin,Griffin,R,,R,3483,,1,klarner_slers
-2014-NH-state_house-HI6,general,pierce,Pierce,Pierce,R,,R,3271,,1,klarner_slers
-2014-NH-state_house-HI6,general,rouillard,Rouillard,Rouillard,R,,R,3123,,1,klarner_slers
-2014-NH-state_house-HI6,general,christie,Christie,Christie,R,,R,3084,,1,klarner_slers
-2014-NH-state_house-HI6,general,zaricki,Zaricki,Zaricki,R,,R,2873,,1,klarner_slers
-2014-NH-state_house-HI6,general,gage,Gage,Gage,D,,D,2592,1,,klarner_slers
-2014-NH-state_house-HI6,general,macgregor,MacGregor,MacGregor,D,,D,2298,,,klarner_slers
+2014-NH-state_house-HI6,general,barbara-griffin,Barbara Griffin,Griffin,R,,R,3483,,1,klarner_slers
+2014-NH-state_house-HI6,general,david-w-pierce,David W. Pierce,Pierce,R,,R,3271,,1,klarner_slers
+2014-NH-state_house-HI6,general,claire-rouillard,Claire Rouillard,Rouillard,R,,R,3123,,1,klarner_slers
+2014-NH-state_house-HI6,general,richard-christie-nh,Richard Christie,Christie,R,,R,3084,,1,klarner_slers
+2014-NH-state_house-HI6,general,nick-zaricki,Nick Zaricki,Zaricki,R,,R,2873,,1,klarner_slers
+2014-NH-state_house-HI6,general,ruth-gage,Ruth Gage,Gage,D,,D,2592,1,,klarner_slers
+2014-NH-state_house-HI6,general,reta-macgregor,Reta MacGregor,MacGregor,D,,D,2298,,,klarner_slers
 2014-NH-state_house-HI6,general,varee,Varee,Varee,D,,D,1925,,,klarner_slers
-2014-NH-state_house-HI7,general,gould,Gould,Gould,R,,R,5807,,1,klarner_slers
-2014-NH-state_house-HI7,general,danielson,Danielson,Danielson,R,,R,5709,1,1,klarner_slers
-2014-NH-state_house-HI7,general,wolf,Wolf,Wolf,R,,R,5568,,1,klarner_slers
+2014-NH-state_house-HI7,general,linda-gould,Linda Gould,Gould,R,,R,5807,,1,klarner_slers
+2014-NH-state_house-HI7,general,david-danielson,David Danielson,Danielson,R,,R,5709,1,1,klarner_slers
+2014-NH-state_house-HI7,general,terry-wolf,Terry Wolf,Wolf,R,,R,5568,,1,klarner_slers
 2014-NH-state_house-HI7,general,peterson-nh,Peterson,Peterson,R,,R,5490,,1,klarner_slers
 2014-NH-state_house-HI7,general,murphy,Murphy,Murphy,R,,R,5170,1,1,klarner_slers
-2014-NH-state_house-HI7,general,fromuth,Fromuth,Fromuth,R,,R,4905,,1,klarner_slers
-2014-NH-state_house-HI7,general,hanauer,Hanauer,Hanauer,D,,D,2966,,,klarner_slers
-2014-NH-state_house-HI7,general,dupuis,Dupuis,Dupuis,D,,D,2910,,,klarner_slers
+2014-NH-state_house-HI7,general,bart-fromuth,Bart Fromuth,Fromuth,R,,R,4905,,1,klarner_slers
+2014-NH-state_house-HI7,general,jerry-hanauer,Jerry Hanauer,Hanauer,D,,D,2966,,,klarner_slers
+2014-NH-state_house-HI7,general,jeremy-dupuis,Jeremy Dupuis,Dupuis,D,,D,2910,,,klarner_slers
 2014-NH-state_house-HI7,general,browne,Browne,Browne,D,,D,2820,,,klarner_slers
-2014-NH-state_house-HI8,general,goley,Goley,Goley,D,,D,2014,1,1,klarner_slers
-2014-NH-state_house-HI8,general,lachance,Lachance,Lachance,R,,R,1834,,1,klarner_slers
+2014-NH-state_house-HI8,general,jeff-goley,Jeff Goley,Goley,D,,D,2014,1,1,klarner_slers
+2014-NH-state_house-HI8,general,joseph-lachance,Joseph Lachance,Lachance,R,,R,1834,,1,klarner_slers
 2014-NH-state_house-HI8,general,doyle,Doyle,Doyle,D,,D,1663,,,klarner_slers
 2014-NH-state_house-HI8,general,rosa,Rosa,Rosa,R,,R,1466,,,klarner_slers
-2014-NH-state_house-HI9,general,oneil,Oneil,Oneil,D,,D,1484,,1,klarner_slers
-2014-NH-state_house-HI9,general,disilvestro,Disilvestro,Disilvestro,D,,D,1442,1,1,klarner_slers
-2014-NH-state_house-HI9,general,hutchinson,Hutchinson,Hutchinson,R,,R,1422,,,klarner_slers
-2014-NH-state_house-HI9,general,whitfield,Whitfield,Whitfield,R,,R,1196,,,klarner_slers
-2014-NH-state_house-ME1,general,ratzki,Ratzki,Ratzki,D,,D,1053,1,1,klarner_slers
-2014-NH-state_house-ME1,general,copp,Copp,Copp,R,,R,873,,,klarner_slers
-2014-NH-state_house-ME10,general,wallner,Wallner,Wallner,D,,D,2653,1,1,klarner_slers
-2014-NH-state_house-ME10,general,myler,Myler,Myler,D,,D,2489,1,1,klarner_slers
+2014-NH-state_house-HI9,general,william-oneil,William Oneil,Oneil,D,,D,1484,,1,klarner_slers
+2014-NH-state_house-HI9,general,linda-disilvestro,Linda DiSilvestro,Disilvestro,D,,D,1442,1,1,klarner_slers
+2014-NH-state_house-HI9,general,win-hutchinson,Win Hutchinson,Hutchinson,R,,R,1422,,,klarner_slers
+2014-NH-state_house-HI9,general,doug-whitfield,Doug Whitfield,Whitfield,R,,R,1196,,,klarner_slers
+2014-NH-state_house-ME1,general,mario-ratzki,Mario Ratzki,Ratzki,D,,D,1053,1,1,klarner_slers
+2014-NH-state_house-ME1,general,anne-copp,Anne Copp,Copp,R,,R,873,,,klarner_slers
+2014-NH-state_house-ME10,general,mary-jane-wallner,Mary Jane Wallner,Wallner,D,,D,2653,1,1,klarner_slers
+2014-NH-state_house-ME10,general,mel-myler,Mel Myler,Myler,D,,D,2489,1,1,klarner_slers
 2014-NH-state_house-ME10,general,luneau,Luneau,Luneau,O,,O,2293,,1,klarner_slers
 2014-NH-state_house-ME10,general,langwasser,Langwasser,Langwasser,D,,D,1829,,,klarner_slers
 2014-NH-state_house-ME10,general,mitera,Mitera,Mitera,R,,R,1574,,,klarner_slers
-2014-NH-state_house-ME11,general,shurtleff,Shurtleff,Shurtleff,D,,D,829,1,1,klarner_slers
+2014-NH-state_house-ME11,general,steve-shurtleff,Steve Shurtleff,Shurtleff,D,,D,829,1,1,klarner_slers
 2014-NH-state_house-ME11,general,tasker,Tasker,Tasker,R,,R,674,,,klarner_slers
-2014-NH-state_house-ME12,general,henle,Henle,Henle,D,,D,745,1,1,klarner_slers
+2014-NH-state_house-ME12,general,paul-henle,Paul Henle,Henle,D,,D,745,1,1,klarner_slers
 2014-NH-state_house-ME12,general,moore-nh,Moore,Moore,R,,R,502,,,klarner_slers
-2014-NH-state_house-ME13,general,frazer,Frazer,Frazer,D,,D,847,1,1,klarner_slers
-2014-NH-state_house-ME14,general,mackay,MacKay,MacKay,D,,D,984,1,1,klarner_slers
-2014-NH-state_house-ME15,general,kenison,Kenison,Kenison,D,,D,807,,1,klarner_slers
+2014-NH-state_house-ME13,general,june-frazer,June Frazer,Frazer,D,,D,847,1,1,klarner_slers
+2014-NH-state_house-ME14,general,jim-mackay,Jim MacKay,MacKay,D,,D,984,1,1,klarner_slers
+2014-NH-state_house-ME15,general,linda-kenison,Linda Kenison,Kenison,D,,D,807,,1,klarner_slers
 2014-NH-state_house-ME16,general,deloge,Deloge,Deloge,D,,D,1388,,1,klarner_slers
-2014-NH-state_house-ME17,general,patten,Patten,Patten,D,,D,761,1,1,klarner_slers
-2014-NH-state_house-ME17,general,wood-nh,Wood,Wood,R,,R,540,,,klarner_slers
+2014-NH-state_house-ME17,general,dick-patten,Dick Patten,Patten,D,,D,761,1,1,klarner_slers
+2014-NH-state_house-ME17,general,chris-wood,Chris Wood,Wood,R,,R,540,,,klarner_slers
 2014-NH-state_house-ME18,general,bradley,Bradley,Bradley,D,,D,826,,1,klarner_slers
-2014-NH-state_house-ME19,general,bartlett,Bartlett,Bartlett,D,,D,1387,1,1,klarner_slers
-2014-NH-state_house-ME2,general,horn-nh,Horn,Horn,R,,R,853,,1,klarner_slers
+2014-NH-state_house-ME19,general,christy-bartlett,Christy Bartlett,Bartlett,D,,D,1387,1,1,klarner_slers
+2014-NH-state_house-ME2,general,werner-horn,Werner Horn,Horn,R,,R,853,,1,klarner_slers
 2014-NH-state_house-ME2,general,french,French,French,R,,R,844,,1,klarner_slers
-2014-NH-state_house-ME2,general,burns-nh,Burns,Burns,D,,D,841,1,,klarner_slers
+2014-NH-state_house-ME2,general,scott-burns,Scott Burns,Burns,D,,D,841,1,,klarner_slers
 2014-NH-state_house-ME2,general,natkiel,Natkiel,Natkiel,D,,D,746,,,klarner_slers
-2014-NH-state_house-ME20,general,seaworth,Seaworth,Seaworth,R,,R,1815,,1,klarner_slers
-2014-NH-state_house-ME20,general,schuett,Schuett,Schuett,D,,D,1766,1,1,klarner_slers
-2014-NH-state_house-ME20,general,doherty,Doherty,Doherty,D,,D,1701,,1,klarner_slers
+2014-NH-state_house-ME20,general,brian-seaworth,Brian Seaworth,Seaworth,R,,R,1815,,1,klarner_slers
+2014-NH-state_house-ME20,general,dianne-schuett,Dianne Schuett,Schuett,D,,D,1766,1,1,klarner_slers
+2014-NH-state_house-ME20,general,david-doherty,David Doherty,Doherty,D,,D,1701,,1,klarner_slers
 2014-NH-state_house-ME20,general,bolt,Bolt,Bolt,R,,R,1654,,,klarner_slers
 2014-NH-state_house-ME20,general,debold,Debold,Debold,D,,D,1647,,,klarner_slers
 2014-NH-state_house-ME20,general,goldthwaite,Goldthwaite,Goldthwaite,R,,R,1545,,,klarner_slers
-2014-NH-state_house-ME21,general,mcguire,McGuire,McGuire,R,,R,1558,1,1,klarner_slers
-2014-NH-state_house-ME21,general,brewster,Brewster,Brewster,R,,R,1278,,1,klarner_slers
-2014-NH-state_house-ME21,general,frambach,Frambach,Frambach,D,,D,1150,1,,klarner_slers
+2014-NH-state_house-ME21,general,dan-mcguire,Dan McGuire,McGuire,R,,R,1558,1,1,klarner_slers
+2014-NH-state_house-ME21,general,michael-brewster,Michael Brewster,Brewster,R,,R,1278,,1,klarner_slers
+2014-NH-state_house-ME21,general,mary-frambach,Mary Frambach,Frambach,D,,D,1150,1,,klarner_slers
 2014-NH-state_house-ME21,general,beaudoin-sr,Beaudoin Sr.,Beaudoin Sr.,D,,D,1145,,,klarner_slers
-2014-NH-state_house-ME22,general,turcotte,Turcotte,Turcotte,D,,D,737,1,1,klarner_slers
-2014-NH-state_house-ME22,general,mcdonald,McDonald,McDonald,R,,R,616,,,klarner_slers
-2014-NH-state_house-ME23,general,martin-nh,Martin,Martin,R,,R,2469,,1,klarner_slers
-2014-NH-state_house-ME23,general,kuch,Kuch,Kuch,R,,R,2450,,1,klarner_slers
-2014-NH-state_house-ME23,general,hoell,Hoell,Hoell,R,,R,2442,1,1,klarner_slers
+2014-NH-state_house-ME22,general,al-turcotte,Al Turcotte,Turcotte,D,,D,737,1,1,klarner_slers
+2014-NH-state_house-ME22,general,scott-mcdonald,Scott McDonald,McDonald,R,,R,616,,,klarner_slers
+2014-NH-state_house-ME23,general,john-martin-nh,John Martin,Martin,R,,R,2469,,1,klarner_slers
+2014-NH-state_house-ME23,general,bill-kuch,Bill Kuch,Kuch,R,,R,2450,,1,klarner_slers
+2014-NH-state_house-ME23,general,hoell-jr,Hoell Jr.,Hoell,R,,R,2442,1,1,klarner_slers
 2014-NH-state_house-ME23,general,baier,Baier,Baier,D,,D,2352,,,klarner_slers
-2014-NH-state_house-ME23,general,dovidio,Dovidio,Dovidio,D,,D,2176,,,klarner_slers
-2014-NH-state_house-ME23,general,martel,Martel,Martel,D,,D,2153,,,klarner_slers
-2014-NH-state_house-ME24,general,walsh,Walsh,Walsh,R,,R,3164,1,1,klarner_slers
-2014-NH-state_house-ME24,general,hess,Hess,Hess,R,,R,3161,1,1,klarner_slers
-2014-NH-state_house-ME24,general,kotowski,Kotowski,Kotowski,R,,R,3109,1,1,klarner_slers
-2014-NH-state_house-ME24,general,marple,Marple,Marple,R,,R,2779,,1,klarner_slers
-2014-NH-state_house-ME25,general,karrick,Karrick,Karrick,D,,D,2148,1,1,klarner_slers
+2014-NH-state_house-ME23,general,dennis-dovidio,Dennis Dovidio,Dovidio,D,,D,2176,,,klarner_slers
+2014-NH-state_house-ME23,general,robert-martel,Robert Martel,Martel,D,,D,2153,,,klarner_slers
+2014-NH-state_house-ME24,general,tom-walsh-nh,Tom Walsh,Walsh,R,,R,3164,1,1,klarner_slers
+2014-NH-state_house-ME24,general,david-hess,David Hess,Hess,R,,R,3161,1,1,klarner_slers
+2014-NH-state_house-ME24,general,frank-kotowski,Frank Kotowski,Kotowski,R,,R,3109,1,1,klarner_slers
+2014-NH-state_house-ME24,general,dick-marple,Dick Marple,Marple,R,,R,2779,,1,klarner_slers
+2014-NH-state_house-ME25,general,david-karrick,David Karrick,Karrick,D,,D,2148,1,1,klarner_slers
 2014-NH-state_house-ME25,general,danforth,Danforth,Danforth,R,,R,1708,,,klarner_slers
-2014-NH-state_house-ME26,general,parent,Parent,Parent,R,,R,3278,,1,klarner_slers
-2014-NH-state_house-ME26,general,carey,Carey,Carey,D,,D,3269,1,,klarner_slers
-2014-NH-state_house-ME27,general,gile,Gile,Gile,D,,D,5026,1,1,klarner_slers
-2014-NH-state_house-ME27,general,rice,Rice,Rice,D,,D,4308,1,1,klarner_slers
+2014-NH-state_house-ME26,general,jason-parent,Jason Parent,Parent,R,,R,3278,,1,klarner_slers
+2014-NH-state_house-ME26,general,lorrie-carey,Lorrie Carey,Carey,D,,D,3269,1,,klarner_slers
+2014-NH-state_house-ME27,general,mary-stuart-gile,Mary Stuart Gile,Gile,D,,D,5026,1,1,klarner_slers
+2014-NH-state_house-ME27,general,chip-rice,Chip Rice,Rice,D,,D,4308,1,1,klarner_slers
 2014-NH-state_house-ME27,general,mcconaha,McConaha,McConaha,R,,R,3040,,,klarner_slers
-2014-NH-state_house-ME28,general,rogers-nh,Rogers,Rogers,D,,D,3170,1,1,klarner_slers
-2014-NH-state_house-ME29,general,mcguire,McGuire,McGuire,R,,R,2360,1,1,klarner_slers
-2014-NH-state_house-ME29,general,heath,Heath,Heath,D,,D,1827,,,klarner_slers
-2014-NH-state_house-ME3,general,hill,Hill,Hill,R,,R,1200,,1,klarner_slers
-2014-NH-state_house-ME3,general,wheeler,Wheeler,Wheeler,D,,D,1101,,1,klarner_slers
-2014-NH-state_house-ME3,general,webb,Webb,Webb,D,,D,971,1,,klarner_slers
-2014-NH-state_house-ME3,general,virtue,Virtue,Virtue,R,,R,934,,,klarner_slers
-2014-NH-state_house-ME4,general,long,Long,Long,R,,R,783,,1,klarner_slers
-2014-NH-state_house-ME4,general,schamberg,Schamberg,Schamberg,D,,D,768,1,,klarner_slers
-2014-NH-state_house-ME5,general,kidder,Kidder,Kidder,R,,R,2895,1,1,klarner_slers
-2014-NH-state_house-ME5,general,ebel,Ebel,Ebel,D,,D,2730,1,1,klarner_slers
-2014-NH-state_house-ME6,general,french,French,French,D,,D,1298,1,1,klarner_slers
-2014-NH-state_house-ME6,general,hirsch,Hirsch,Hirsch,D,,D,1225,1,1,klarner_slers
-2014-NH-state_house-ME6,general,lindsley,Lindsley,Lindsley,R,,R,1215,,,klarner_slers
+2014-NH-state_house-ME28,general,katherine-rogers,Katherine Rogers,Rogers,D,,D,3170,1,1,klarner_slers
+2014-NH-state_house-ME29,general,carol-mcguire,Carol McGuire,McGuire,R,,R,2360,1,1,klarner_slers
+2014-NH-state_house-ME29,general,nancy-heath,Nancy Heath,Heath,D,,D,1827,,,klarner_slers
+2014-NH-state_house-ME3,general,greg-hill-nh,Greg Hill,Hill,R,,R,1200,,1,klarner_slers
+2014-NH-state_house-ME3,general,deborah-wheeler,Deborah Wheeler,Wheeler,D,,D,1101,,1,klarner_slers
+2014-NH-state_house-ME3,general,leigh-webb,Leigh Webb,Webb,D,,D,971,1,,klarner_slers
+2014-NH-state_house-ME3,general,carolyn-virtue,Carolyn Virtue,Virtue,R,,R,934,,,klarner_slers
+2014-NH-state_house-ME4,general,douglas-long,Douglas Long,Long,R,,R,783,,1,klarner_slers
+2014-NH-state_house-ME4,general,tom-schamberg,Tom Schamberg,Schamberg,D,,D,768,1,,klarner_slers
+2014-NH-state_house-ME5,general,david-kidder,David Kidder,Kidder,R,,R,2895,1,1,klarner_slers
+2014-NH-state_house-ME5,general,karen-ebel,Karen Ebel,Ebel,D,,D,2730,1,1,klarner_slers
+2014-NH-state_house-ME6,general,barbara-french,Barbara French,French,D,,D,1298,1,1,klarner_slers
+2014-NH-state_house-ME6,general,geoffrey-hirsch,Geoffrey Hirsch,Hirsch,D,,D,1225,1,1,klarner_slers
+2014-NH-state_house-ME6,general,mark-lindsley,Mark Lindsley,Lindsley,R,,R,1215,,,klarner_slers
 2014-NH-state_house-ME6,general,humboldt,Humboldt,Humboldt,R,,R,940,,,klarner_slers
-2014-NH-state_house-ME7,general,carson,Carson,Carson,D,,D,1149,1,1,klarner_slers
+2014-NH-state_house-ME7,general,clyde-carson,Clyde Carson,Carson,D,,D,1149,1,1,klarner_slers
 2014-NH-state_house-ME7,general,page,Page,Page,R,,R,827,,,klarner_slers
 2014-NH-state_house-ME8,general,alicia,Alicia,Alicia,D,,D,645,1,1,klarner_slers
-2014-NH-state_house-ME8,general,forsythe,Forsythe,Forsythe,R,,R,528,,,klarner_slers
+2014-NH-state_house-ME8,general,robert-forsythe,Robert Forsythe,Forsythe,R,,R,528,,,klarner_slers
 2014-NH-state_house-ME9,general,howard-moffett,Howard Moffett,H. Moffett,D,,D,1670,1,1,klarner_slers
-2014-NH-state_house-ME9,general,saunderson,Saunderson,Saunderson,D,,D,1484,,1,klarner_slers
-2014-NH-state_house-ME9,general,moffett,Moffett,Moffett,R,,R,1478,,,klarner_slers
+2014-NH-state_house-ME9,general,george-saunderson,George Saunderson,Saunderson,D,,D,1484,,1,klarner_slers
+2014-NH-state_house-ME9,general,mike-moffett,Mike Moffett,Moffett,R,,R,1478,,,klarner_slers
 2014-NH-state_house-ME9,general,kreis-sr,Kreis Sr.,Kreis Sr.,R,,R,1402,,,klarner_slers
-2014-NH-state_house-RO1,general,hodgdon,Hodgdon,Hodgdon,R,,R,965,1,1,klarner_slers
-2014-NH-state_house-RO1,general,chase,Chase,Chase,D,,D,701,,,klarner_slers
-2014-NH-state_house-RO10,general,itse,Itse,Itse,R,,R,1218,1,1,klarner_slers
-2014-NH-state_house-RO11,general,cook-nh,Cook,Cook,R,,R,1224,,1,klarner_slers
-2014-NH-state_house-RO12,general,sanders-nh,Sanders,Sanders,R,,R,1043,1,1,klarner_slers
+2014-NH-state_house-RO1,general,bruce-hodgdon,Bruce Hodgdon,Hodgdon,R,,R,965,1,1,klarner_slers
+2014-NH-state_house-RO1,general,tom-chase,Tom Chase,Chase,D,,D,701,,,klarner_slers
+2014-NH-state_house-RO10,general,daniel-itse,Daniel Itse,Itse,R,,R,1218,1,1,klarner_slers
+2014-NH-state_house-RO11,general,allen-cook,Allen Cook,Cook,R,,R,1224,,1,klarner_slers
+2014-NH-state_house-RO12,general,betsy-sanders,Betsy Sanders,Sanders,R,,R,1043,1,1,klarner_slers
 2014-NH-state_house-RO12,general,seals,Seals,Seals,D,,D,466,,,klarner_slers
-2014-NH-state_house-RO13,general,guthrie,Guthrie,Guthrie,R,,R,3607,,1,klarner_slers
-2014-NH-state_house-RO13,general,weyler,Weyler,Weyler,R,,R,3506,1,1,klarner_slers
+2014-NH-state_house-RO13,general,joe-guthrie,Joe Guthrie,Guthrie,R,,R,3607,,1,klarner_slers
+2014-NH-state_house-RO13,general,ken-weyler,Ken Weyler,Weyler,R,,R,3506,1,1,klarner_slers
 2014-NH-state_house-RO13,general,hower,Hower,Hower,R,,R,3421,,1,klarner_slers
-2014-NH-state_house-RO13,general,welch,Welch,Welch,R,,R,3398,,1,klarner_slers
-2014-NH-state_house-RO13,general,croteau,Croteau,Croteau,D,,D,2032,,,klarner_slers
-2014-NH-state_house-RO13,general,fronterotta,Fronterotta,Fronterotta,D,,D,1682,,,klarner_slers
+2014-NH-state_house-RO13,general,david-welch,David Welch,Welch,R,,R,3398,,1,klarner_slers
+2014-NH-state_house-RO13,general,carol-croteau,Carol Croteau,Croteau,D,,D,2032,,,klarner_slers
+2014-NH-state_house-RO13,general,karen-fronterotta,Karen Fronterotta,Fronterotta,D,,D,1682,,,klarner_slers
 2014-NH-state_house-RO13,general,coffin,Coffin,Coffin,D,,D,1624,,,klarner_slers
 2014-NH-state_house-RO13,general,cox,Cox,Cox,D,,D,1617,,,klarner_slers
-2014-NH-state_house-RO14,general,major,Major,Major,R,,R,3658,1,1,klarner_slers
-2014-NH-state_house-RO14,general,desimone,Desimone,Desimone,R,,R,3545,1,1,klarner_slers
-2014-NH-state_house-RO14,general,friel,Friel,Friel,R,,R,3176,1,1,klarner_slers
+2014-NH-state_house-RO14,general,norman-major,Norman Major,Major,R,,R,3658,1,1,klarner_slers
+2014-NH-state_house-RO14,general,debra-desimone,Debra DeSimone,Desimone,R,,R,3545,1,1,klarner_slers
+2014-NH-state_house-RO14,general,william-friel,William Friel,Friel,R,,R,3176,1,1,klarner_slers
 2014-NH-state_house-RO14,general,kellogg,Kellogg,Kellogg,R,,R,3089,,1,klarner_slers
-2014-NH-state_house-RO14,general,galloway,Galloway,Galloway,D,,D,2132,,,klarner_slers
-2014-NH-state_house-RO14,general,sanders-nh,Sanders,Sanders,D,,D,1690,,,klarner_slers
+2014-NH-state_house-RO14,general,kay-galloway,Kay Galloway,Galloway,D,,D,2132,,,klarner_slers
+2014-NH-state_house-RO14,general,jean-sanders,Jean Sanders,Sanders,D,,D,1690,,,klarner_slers
 2014-NH-state_house-RO14,general,cheney,Cheney,Cheney,D,,D,1484,,,klarner_slers
-2014-NH-state_house-RO14,general,mcvay,McVay,McVay,D,,D,1427,,,klarner_slers
-2014-NH-state_house-RO15,general,allen-nh,Allen,Allen,R,,R,1253,1,1,klarner_slers
-2014-NH-state_house-RO16,general,nigrello,Nigrello,Nigrello,R,,R,1557,1,1,klarner_slers
-2014-NH-state_house-RO16,general,webber,Webber,Webber,D,,D,899,,,klarner_slers
-2014-NH-state_house-RO17,general,moody-nh,Moody,Moody,D,,D,2138,1,1,klarner_slers
-2014-NH-state_house-RO17,general,cahill,Cahill,Cahill,D,,D,2097,1,1,klarner_slers
-2014-NH-state_house-RO17,general,schroadter,Schroadter,Schroadter,R,,R,2091,1,1,klarner_slers
+2014-NH-state_house-RO14,general,peter-owen-mcvay,Peter Owen McVay,McVay,D,,D,1427,,,klarner_slers
+2014-NH-state_house-RO15,general,mary-allen-nh,Mary Allen,Allen,R,,R,1253,1,1,klarner_slers
+2014-NH-state_house-RO16,general,bob-nigrello,Bob Nigrello,Nigrello,R,,R,1557,1,1,klarner_slers
+2014-NH-state_house-RO16,general,james-webber,James Webber,Webber,D,,D,899,,,klarner_slers
+2014-NH-state_house-RO17,general,marcia-moody,Marcia Moody,Moody,D,,D,2138,1,1,klarner_slers
+2014-NH-state_house-RO17,general,michael-cahill,Michael Cahill,Cahill,D,,D,2097,1,1,klarner_slers
+2014-NH-state_house-RO17,general,adam-schroadter,Adam Schroadter,Schroadter,R,,R,2091,1,1,klarner_slers
 2014-NH-state_house-RO17,general,walichnowska,Walichnowska,Walichnowska,D,,D,1776,,,klarner_slers
-2014-NH-state_house-RO17,general,davenport,Davenport,Davenport,R,,R,1650,,,klarner_slers
+2014-NH-state_house-RO17,general,josh-davenport,Josh Davenport,Davenport,R,,R,1650,,,klarner_slers
 2014-NH-state_house-RO18,general,simpson,Simpson,Simpson,D,,D,3316,,1,klarner_slers
-2014-NH-state_house-RO18,general,heffron,Heffron,Heffron,D,,D,3301,1,1,klarner_slers
-2014-NH-state_house-RO18,general,berrien,Berrien,Berrien,D,,D,3269,,1,klarner_slers
-2014-NH-state_house-RO18,general,francese,Francese,Francese,D,,D,3239,,1,klarner_slers
+2014-NH-state_house-RO18,general,frank-heffron,Frank Heffron,Heffron,D,,D,3301,1,1,klarner_slers
+2014-NH-state_house-RO18,general,skip-berrien,Skip Berrien,Berrien,D,,D,3269,,1,klarner_slers
+2014-NH-state_house-RO18,general,paula-francese,Paula Francese,Francese,D,,D,3239,,1,klarner_slers
 2014-NH-state_house-RO18,general,ferraro,Ferraro,Ferraro,R,,R,2613,,,klarner_slers
 2014-NH-state_house-RO18,general,nicholson,Nicholson,Nicholson,R,,R,2589,,,klarner_slers
 2014-NH-state_house-RO18,general,lourenco,Lourenco,Lourenco,R,,R,2232,,,klarner_slers
-2014-NH-state_house-RO18,general,goeman,Goeman,Goeman,R,,R,2227,,,klarner_slers
-2014-NH-state_house-RO19,general,abrami,Abrami,Abrami,R,,R,1940,1,1,klarner_slers
-2014-NH-state_house-RO19,general,ward-nh,Ward,Ward,R,,R,1709,,1,klarner_slers
+2014-NH-state_house-RO18,general,robert-goeman,Robert Goeman,Goeman,R,,R,2227,,,klarner_slers
+2014-NH-state_house-RO19,general,patrick-abrami,Patrick Abrami,Abrami,R,,R,1940,1,1,klarner_slers
+2014-NH-state_house-RO19,general,joanne-ward,Joanne Ward,Ward,R,,R,1709,,1,klarner_slers
 2014-NH-state_house-RO19,general,lamm,Lamm,Lamm,D,,D,1635,,,klarner_slers
 2014-NH-state_house-RO19,general,london,London,London,D,,D,1514,,,klarner_slers
-2014-NH-state_house-RO2,general,tasker,Tasker,Tasker,R,,R,3059,1,1,klarner_slers
-2014-NH-state_house-RO2,general,duarte,Duarte,Duarte,R,,R,2969,1,1,klarner_slers
-2014-NH-state_house-RO2,general,spillane,Spillane,Spillane,R,,R,2945,,1,klarner_slers
-2014-NH-state_house-RO2,general,levesque,Levesque,Levesque,D,,D,2253,,,klarner_slers
+2014-NH-state_house-RO2,general,kyle-tasker,Kyle Tasker,Tasker,R,,R,3059,1,1,klarner_slers
+2014-NH-state_house-RO2,general,joe-duarte,Joe Duarte,Duarte,R,,R,2969,1,1,klarner_slers
+2014-NH-state_house-RO2,general,jim-spillane,Jim Spillane,Spillane,R,,R,2945,,1,klarner_slers
+2014-NH-state_house-RO2,general,carol-ann-levesque,Carol Ann Levesque,Levesque,D,,D,2253,,,klarner_slers
 2014-NH-state_house-RO2,general,rafter,Rafter,Rafter,D,,D,1900,,,klarner_slers
-2014-NH-state_house-RO2,general,carr,Carr,Carr,D,,D,1747,,,klarner_slers
+2014-NH-state_house-RO2,general,lloyd-carr,Lloyd Carr,Carr,D,,D,1747,,,klarner_slers
 2014-NH-state_house-RO20,general,sweeney,Sweeney,Sweeney,R,,R,1977,,1,klarner_slers
-2014-NH-state_house-RO20,general,chase,Chase,Chase,R,,R,1912,,1,klarner_slers
-2014-NH-state_house-RO20,general,abramson,Abramson,Abramson,R,,R,1732,,1,klarner_slers
-2014-NH-state_house-RO20,general,preston,Preston,Preston,D,,D,1416,,,klarner_slers
+2014-NH-state_house-RO20,general,francis-chase,Francis Chase,Chase,R,,R,1912,,1,klarner_slers
+2014-NH-state_house-RO20,general,max-abramson,Max Abramson,Abramson,R,,R,1732,,1,klarner_slers
+2014-NH-state_house-RO20,general,mark-preston,Mark Preston,Preston,D,,D,1416,,,klarner_slers
 2014-NH-state_house-RO20,general,ahearn,Ahearn,Ahearn,D,,D,1283,,,klarner_slers
-2014-NH-state_house-RO21,general,rice,Rice,Rice,R,,R,3676,1,1,klarner_slers
-2014-NH-state_house-RO21,general,emerick,Emerick,Emerick,R,,R,3513,1,1,klarner_slers
+2014-NH-state_house-RO21,general,frederick-rice,Frederick Rice,Rice,R,,R,3676,1,1,klarner_slers
+2014-NH-state_house-RO21,general,tracy-emerick,Tracy Emerick,Emerick,R,,R,3513,1,1,klarner_slers
 2014-NH-state_house-RO21,general,wood-nh,Wood,Wood,R,,R,3125,,1,klarner_slers
-2014-NH-state_house-RO21,general,cushing,Cushing,Cushing,D,,D,3030,1,1,klarner_slers
-2014-NH-state_house-RO21,general,sheffert,Sheffert,Sheffert,R,,R,3025,,,klarner_slers
-2014-NH-state_house-RO21,general,edgar,Edgar,Edgar,D,,D,2776,,,klarner_slers
+2014-NH-state_house-RO21,general,robert-cushing,Robert Cushing,Cushing,D,,D,3030,1,1,klarner_slers
+2014-NH-state_house-RO21,general,ken-sheffert,Ken Sheffert,Sheffert,R,,R,3025,,,klarner_slers
+2014-NH-state_house-RO21,general,mike-edgar,Mike Edgar,Edgar,D,,D,2776,,,klarner_slers
 2014-NH-state_house-RO21,general,deluca,Deluca,Deluca,D,,D,2635,,,klarner_slers
 2014-NH-state_house-RO21,general,harvey,Harvey,Harvey,D,,D,2347,,,klarner_slers
-2014-NH-state_house-RO22,general,peckham,Peckham,Peckham,R,,R,1290,1,1,klarner_slers
-2014-NH-state_house-RO22,general,day,Day,Day,D,,D,893,,,klarner_slers
-2014-NH-state_house-RO23,general,tucker,Tucker,Tucker,R,,R,1432,1,1,klarner_slers
+2014-NH-state_house-RO22,general,michele-peckham,Michele Peckham,Peckham,R,,R,1290,1,1,klarner_slers
+2014-NH-state_house-RO22,general,judith-day,Judith Day,Day,D,,D,893,,,klarner_slers
+2014-NH-state_house-RO23,general,pamela-tucker,Pamela Tucker,Tucker,R,,R,1432,1,1,klarner_slers
 2014-NH-state_house-RO23,general,whitmyer,Whitmyer,Whitmyer,D,,D,823,,,klarner_slers
-2014-NH-state_house-RO24,general,sherman,Sherman,Sherman,D,,D,1925,1,1,klarner_slers
-2014-NH-state_house-RO24,general,borden,Borden,Borden,D,,D,1890,1,1,klarner_slers
-2014-NH-state_house-RO24,general,tweedie,Tweedie,Tweedie,R,,R,1610,,,klarner_slers
+2014-NH-state_house-RO24,general,tom-sherman,Tom Sherman,Sherman,D,,D,1925,1,1,klarner_slers
+2014-NH-state_house-RO24,general,david-borden,David Borden,Borden,D,,D,1890,1,1,klarner_slers
+2014-NH-state_house-RO24,general,raymond-tweedie,Raymond Tweedie,Tweedie,R,,R,1610,,,klarner_slers
 2014-NH-state_house-RO24,general,hughes,Hughes,Hughes,R,,R,1600,,,klarner_slers
-2014-NH-state_house-RO25,general,pantelakos,Pantelakos,Pantelakos,D,,D,1338,1,1,klarner_slers
-2014-NH-state_house-RO26,general,mcbeath,McBeath,McBeath,D,,D,1525,,1,klarner_slers
+2014-NH-state_house-RO25,general,laura-pantelakos,Laura Pantelakos,Pantelakos,D,,D,1338,1,1,klarner_slers
+2014-NH-state_house-RO26,general,rebecca-mcbeath,Rebecca McBeath,McBeath,D,,D,1525,,1,klarner_slers
 2014-NH-state_house-RO27,general,difranco,Difranco,Difranco,D,,D,1106,,1,klarner_slers
-2014-NH-state_house-RO28,general,ward-nh,Ward,Ward,D,,D,984,1,1,klarner_slers
-2014-NH-state_house-RO29,general,gordon,Gordon,Gordon,D,,D,1360,,1,klarner_slers
-2014-NH-state_house-RO3,general,hoelzel,Hoelzel,Hoelzel,R,,R,2015,1,1,klarner_slers
-2014-NH-state_house-RO3,general,kappler,Kappler,Kappler,R,,R,2011,1,1,klarner_slers
-2014-NH-state_house-RO3,general,matthews,Matthews,Matthews,R,,R,1967,,1,klarner_slers
-2014-NH-state_house-RO30,general,cali-pitts,Cali-Pitts,Cali-Pitts,D,,D,4051,1,1,klarner_slers
+2014-NH-state_house-RO28,general,gerald-ward,Gerald Ward,Ward,D,,D,984,1,1,klarner_slers
+2014-NH-state_house-RO29,general,pamela-gordon-nh,Pamela Gordon,Gordon,D,,D,1360,,1,klarner_slers
+2014-NH-state_house-RO3,general,kathleen-hoelzel,Kathleen Hoelzel,Hoelzel,R,,R,2015,1,1,klarner_slers
+2014-NH-state_house-RO3,general,mike-kappler,Mike Kappler,Kappler,R,,R,2011,1,1,klarner_slers
+2014-NH-state_house-RO3,general,carolyn-matthews,Carolyn Matthews,Matthews,R,,R,1967,,1,klarner_slers
+2014-NH-state_house-RO30,general,jacqueline-cali-pitts,Jacqueline Cali-Pitts,Cali-Pitts,D,,D,4051,1,1,klarner_slers
 2014-NH-state_house-RO30,general,thorsen,Thorsen,Thorsen,O,,O,2351,,,klarner_slers
-2014-NH-state_house-RO31,general,bush,Bush,Bush,R,,R,3100,,1,klarner_slers
-2014-NH-state_house-RO31,general,,Le,Le,D,,D,2767,,,klarner_slers
+2014-NH-state_house-RO31,general,carol-bush-nh,Carol Bush,Bush,R,,R,3100,,1,klarner_slers
+2014-NH-state_house-RO31,general,tamara-le,Tamara le,Le,D,,D,2767,,,klarner_slers
 2014-NH-state_house-RO32,general,dobson,Dobson,Dobson,R,,R,3934,,1,klarner_slers
-2014-NH-state_house-RO32,general,mann,Mann,Mann,D,,D,3256,1,,klarner_slers
+2014-NH-state_house-RO32,general,maureen-mann,Maureen Mann,Mann,D,,D,3256,1,,klarner_slers
 2014-NH-state_house-RO33,general,woitkun,Woitkun,Woitkun,R,,R,3167,,1,klarner_slers
-2014-NH-state_house-RO33,general,manos,Manos,Manos,D,,D,1664,,,klarner_slers
-2014-NH-state_house-RO34,general,oligny,Oligny,Oligny,R,,R,7351,1,1,klarner_slers
+2014-NH-state_house-RO33,general,george-manos,George Manos,Manos,D,,D,1664,,,klarner_slers
+2014-NH-state_house-RO34,general,jeffrey-oligny,Jeffrey Oligny,Oligny,R,,R,7351,1,1,klarner_slers
 2014-NH-state_house-RO34,general,saren,Saren,Saren,D,,D,3742,,,klarner_slers
-2014-NH-state_house-RO35,general,gordon,Gordon,Gordon,R,,R,2533,1,1,klarner_slers
-2014-NH-state_house-RO35,general,hall-nh,Hall,Hall,D,,D,1524,,,klarner_slers
-2014-NH-state_house-RO36,general,lovejoy,Lovejoy,Lovejoy,D,,D,7840,1,1,klarner_slers
+2014-NH-state_house-RO35,general,richard-gordon-nh,Richard Gordon,Gordon,R,,R,2533,1,1,klarner_slers
+2014-NH-state_house-RO35,general,robert-hall,Robert Hall,Hall,D,,D,1524,,,klarner_slers
+2014-NH-state_house-RO36,general,patricia-lovejoy,Patricia Lovejoy,Lovejoy,D,,D,7840,1,1,klarner_slers
 2014-NH-state_house-RO36,general,griset,Griset,Griset,R,,R,5759,,,klarner_slers
 2014-NH-state_house-RO37,general,christie-jr,Christie Jr.,Christie Jr.,R,,R,6035,,1,klarner_slers
-2014-NH-state_house-RO37,general,andrews-ahearn,Andrews-Ahearn,Andrews-Ahearn,D,,D,4016,1,,klarner_slers
+2014-NH-state_house-RO37,general,elaine-andrews-ahearn,Elaine Andrews-Ahearn,Andrews-Ahearn,D,,D,4016,1,,klarner_slers
 2014-NH-state_house-RO4,general,gannon,Gannon,Gannon,R,,R,3979,,1,klarner_slers
-2014-NH-state_house-RO4,general,true,True,True,R,,R,3816,,1,klarner_slers
-2014-NH-state_house-RO4,general,hagan-nh,Hagan,Hagan,R,,R,3786,1,1,klarner_slers
-2014-NH-state_house-RO4,general,devine,Devine,Devine,R,,R,3756,1,1,klarner_slers
-2014-NH-state_house-RO4,general,osborne,Osborne,Osborne,R,,R,3536,,1,klarner_slers
+2014-NH-state_house-RO4,general,chris-true,Chris True,True,R,,R,3816,,1,klarner_slers
+2014-NH-state_house-RO4,general,joseph-hagan,Joseph Hagan,Hagan,R,,R,3786,1,1,klarner_slers
+2014-NH-state_house-RO4,general,james-devine,James Devine,Devine,R,,R,3756,1,1,klarner_slers
+2014-NH-state_house-RO4,general,jason-osborne,Jason Osborne,Osborne,R,,R,3536,,1,klarner_slers
 2014-NH-state_house-RO4,general,dangelo,Dangelo,Dangelo,D,,D,2252,,,klarner_slers
-2014-NH-state_house-RO4,general,lister,Lister,Lister,D,,D,2174,,,klarner_slers
-2014-NH-state_house-RO5,general,baldasaro,Baldasaro,Baldasaro,R,,R,5164,1,1,klarner_slers
-2014-NH-state_house-RO5,general,lundgren,Lundgren,Lundgren,R,,R,5009,1,1,klarner_slers
-2014-NH-state_house-RO5,general,mckinney,McKinney,McKinney,R,,R,4935,1,1,klarner_slers
-2014-NH-state_house-RO5,general,introne,Introne,Introne,R,,R,4636,1,1,klarner_slers
-2014-NH-state_house-RO5,general,packard,Packard,Packard,R,,R,4542,1,1,klarner_slers
-2014-NH-state_house-RO5,general,tamburello,Tamburello,Tamburello,R,,R,4322,1,1,klarner_slers
-2014-NH-state_house-RO5,general,thomas,Thomas,Thomas,R,,R,4271,,1,klarner_slers
-2014-NH-state_house-RO5,general,whittemore,Whittemore,Whittemore,D,,D,3536,1,,klarner_slers
+2014-NH-state_house-RO4,general,charlotte-lister,Charlotte Lister,Lister,D,,D,2174,,,klarner_slers
+2014-NH-state_house-RO5,general,al-baldasaro,Al Baldasaro,Baldasaro,R,,R,5164,1,1,klarner_slers
+2014-NH-state_house-RO5,general,david-lundgren,David Lundgren,Lundgren,R,,R,5009,1,1,klarner_slers
+2014-NH-state_house-RO5,general,betsy-mckinney,Betsy McKinney,McKinney,R,,R,4935,1,1,klarner_slers
+2014-NH-state_house-RO5,general,robert-introne,Robert Introne,Introne,R,,R,4636,1,1,klarner_slers
+2014-NH-state_house-RO5,general,sherman-packard,Sherman Packard,Packard,R,,R,4542,1,1,klarner_slers
+2014-NH-state_house-RO5,general,daniel-tamburello,Daniel Tamburello,Tamburello,R,,R,4322,1,1,klarner_slers
+2014-NH-state_house-RO5,general,doug-thomas,Doug Thomas,Thomas,R,,R,4271,,1,klarner_slers
+2014-NH-state_house-RO5,general,lisa-whittemore,Lisa Whittemore,Whittemore,D,,D,3536,1,,klarner_slers
 2014-NH-state_house-RO5,general,grady,Grady,Grady,D,,D,2874,,,klarner_slers
-2014-NH-state_house-RO5,general,combes,Combes,Combes,D,,D,2759,,,klarner_slers
+2014-NH-state_house-RO5,general,ted-combes,Ted Combes,Combes,D,,D,2759,,,klarner_slers
 2014-NH-state_house-RO5,general,robin-skudlarek,Robin Skudlarek,R. Skudlarek,D,,D,2623,,,klarner_slers
-2014-NH-state_house-RO5,general,vermillion,Vermillion,Vermillion,D,,D,2597,,,klarner_slers
+2014-NH-state_house-RO5,general,gary-vermillion,Gary Vermillion,Vermillion,D,,D,2597,,,klarner_slers
 2014-NH-state_house-RO5,general,siekmann,Siekmann,Siekmann,D,,D,2537,,,klarner_slers
 2014-NH-state_house-RO5,general,paul-skudlarek,Paul Skudlarek,P. Skudlarek,D,,D,2397,,,klarner_slers
-2014-NH-state_house-RO6,general,katsakiores,Katsakiores,Katsakiores,R,,R,5582,,1,klarner_slers
-2014-NH-state_house-RO6,general,ferrante,Ferrante,Ferrante,R,,R,5313,1,1,klarner_slers
-2014-NH-state_house-RO6,general,webb,Webb,Webb,R,,R,5277,1,1,klarner_slers
-2014-NH-state_house-RO6,general,oconnor,Oconnor,Oconnor,R,,R,5206,1,1,klarner_slers
-2014-NH-state_house-RO6,general,chirichiello,Chirichiello,Chirichiello,R,,R,5113,1,1,klarner_slers
-2014-NH-state_house-RO6,general,prudhomme-obrien,Prudhomme-Obrien,Prudhomme-Obrien,R,,R,5079,,1,klarner_slers
-2014-NH-state_house-RO6,general,potucek,Potucek,Potucek,R,,R,4853,,1,klarner_slers
-2014-NH-state_house-RO6,general,fesh,Fesh,Fesh,R,,R,4767,1,1,klarner_slers
-2014-NH-state_house-RO6,general,milz,Milz,Milz,R,,R,4697,1,1,klarner_slers
+2014-NH-state_house-RO6,general,phyllis-katsakiores,Phyllis Katsakiores,Katsakiores,R,,R,5582,,1,klarner_slers
+2014-NH-state_house-RO6,general,beverly-ferrante,Beverly Ferrante,Ferrante,R,,R,5313,1,1,klarner_slers
+2014-NH-state_house-RO6,general,jim-webb,Jim Webb,Webb,R,,R,5277,1,1,klarner_slers
+2014-NH-state_house-RO6,general,john-t-oconnor,John T. Oconnor,Oconnor,R,,R,5206,1,1,klarner_slers
+2014-NH-state_house-RO6,general,brian-chirichiello,Brian Chirichiello,Chirichiello,R,,R,5113,1,1,klarner_slers
+2014-NH-state_house-RO6,general,katherine-prudhomme-o-brien,Katherine Prudhomme-O'Brien,Prudhomme-Obrien,R,,R,5079,,1,klarner_slers
+2014-NH-state_house-RO6,general,john-potucek,John Potucek,Potucek,R,,R,4853,,1,klarner_slers
+2014-NH-state_house-RO6,general,bob-fesh,Bob Fesh,Fesh,R,,R,4767,1,1,klarner_slers
+2014-NH-state_house-RO6,general,david-milz,David Milz,Milz,R,,R,4697,1,1,klarner_slers
 2014-NH-state_house-RO6,general,cardon,Cardon,Cardon,R,,R,4546,,1,klarner_slers
-2014-NH-state_house-RO6,general,till,Till,Till,D,,D,3899,1,,klarner_slers
-2014-NH-state_house-RO6,general,eisner,Eisner,Eisner,D,,D,3888,,,klarner_slers
+2014-NH-state_house-RO6,general,mary-till,Mary Till,Till,D,,D,3899,1,,klarner_slers
+2014-NH-state_house-RO6,general,mary-eisner,Mary Eisner,Eisner,D,,D,3888,,,klarner_slers
 2014-NH-state_house-RO6,general,jones-nh,Jones,Jones,D,,D,3356,,,klarner_slers
-2014-NH-state_house-RO6,general,bates,Bates,Bates,D,,D,3338,,,klarner_slers
-2014-NH-state_house-RO7,general,griffin,Griffin,Griffin,R,,R,3815,1,1,klarner_slers
-2014-NH-state_house-RO7,general,mcmahon,McMahon,McMahon,R,,R,3590,1,1,klarner_slers
-2014-NH-state_house-RO7,general,kolodziej,Kolodziej,Kolodziej,R,,R,3210,1,1,klarner_slers
-2014-NH-state_house-RO7,general,bates,Bates,Bates,R,,R,3093,,1,klarner_slers
+2014-NH-state_house-RO6,general,fred-bates,Fred Bates,Bates,D,,D,3338,,,klarner_slers
+2014-NH-state_house-RO7,general,mary-griffin,Mary Griffin,Griffin,R,,R,3815,1,1,klarner_slers
+2014-NH-state_house-RO7,general,charles-mcmahon,Charles McMahon,McMahon,R,,R,3590,1,1,klarner_slers
+2014-NH-state_house-RO7,general,walter-kolodziej,Walter Kolodziej,Kolodziej,R,,R,3210,1,1,klarner_slers
+2014-NH-state_house-RO7,general,david-bates-nh,David Bates,Bates,R,,R,3093,,1,klarner_slers
 2014-NH-state_house-RO7,general,brown-nh,Brown,Brown,D,,D,1632,1,,klarner_slers
-2014-NH-state_house-RO7,general,mavrellis,Mavrellis,Mavrellis,D,,D,1476,,,klarner_slers
+2014-NH-state_house-RO7,general,stephen-mavrellis,Stephen Mavrellis,Mavrellis,D,,D,1476,,,klarner_slers
 2014-NH-state_house-RO7,general,difruscia,Difruscia,Difruscia,O,,O,1357,,,klarner_slers
-2014-NH-state_house-RO7,general,azibert,Azibert,Azibert,D,,D,1153,,,klarner_slers
-2014-NH-state_house-RO8,general,azarian,Azarian,Azarian,R,,R,5492,1,1,klarner_slers
-2014-NH-state_house-RO8,general,belanger,Belanger,Belanger,R,,R,5309,1,1,klarner_slers
-2014-NH-state_house-RO8,general,elliott,Elliott,Elliott,R,,R,5207,1,1,klarner_slers
-2014-NH-state_house-RO8,general,sytek,Sytek,Sytek,R,,R,5127,1,1,klarner_slers
-2014-NH-state_house-RO8,general,sweeney,Sweeney,Sweeney,R,,R,5078,1,1,klarner_slers
-2014-NH-state_house-RO8,general,priestley,Priestley,Priestley,R,,R,4945,1,1,klarner_slers
+2014-NH-state_house-RO7,general,henri-azibert,Henri Azibert,Azibert,D,,D,1153,,,klarner_slers
+2014-NH-state_house-RO8,general,gary-azarian,Gary Azarian,Azarian,R,,R,5492,1,1,klarner_slers
+2014-NH-state_house-RO8,general,ronald-belanger,Ronald Belanger,Belanger,R,,R,5309,1,1,klarner_slers
+2014-NH-state_house-RO8,general,bob-elliott,Bob Elliott,Elliott,R,,R,5207,1,1,klarner_slers
+2014-NH-state_house-RO8,general,john-sytek,John Sytek,Sytek,R,,R,5127,1,1,klarner_slers
+2014-NH-state_house-RO8,general,joe-sweeney,Joe Sweeney,Sweeney,R,,R,5078,1,1,klarner_slers
+2014-NH-state_house-RO8,general,anne-priestley,Anne Priestley,Priestley,R,,R,4945,1,1,klarner_slers
 2014-NH-state_house-RO8,general,barnes-iii,Barnes III,Barnes III,R,,R,4910,,1,klarner_slers
-2014-NH-state_house-RO8,general,doucette,Doucette,Doucette,R,,R,4718,,1,klarner_slers
+2014-NH-state_house-RO8,general,fred-doucette,Fred Doucette,Doucette,R,,R,4718,,1,klarner_slers
 2014-NH-state_house-RO8,general,manning-jr,Manning Jr.,Manning Jr.,R,,R,4587,,1,klarner_slers
 2014-NH-state_house-RO8,general,roth,Roth,Roth,D,,D,3946,,,klarner_slers
 2014-NH-state_house-RO8,general,micklon,Micklon,Micklon,D,,D,3186,,,klarner_slers
 2014-NH-state_house-RO8,general,lang,Lang,Lang,D,,D,3040,,,klarner_slers
-2014-NH-state_house-RO8,general,featherston,Featherston,Featherston,D,,D,2491,,,klarner_slers
+2014-NH-state_house-RO8,general,harley-featherston,Harley Featherston,Featherston,D,,D,2491,,,klarner_slers
 2014-NH-state_house-RO8,general,camron-iannalfo,Camron Iannalfo,C. Iannalfo,D,,D,2432,,,klarner_slers
 2014-NH-state_house-RO8,general,d-iannalfo,D. Iannalfo,D. Iannalfo,D,,D,2429,,,klarner_slers
-2014-NH-state_house-RO8,general,brouse,Brouse,Brouse,D,,D,2385,,,klarner_slers
-2014-NH-state_house-RO9,general,harris-nh,Harris,Harris,R,,R,1235,1,1,klarner_slers
-2014-NH-state_house-RO9,general,vose,Vose,Vose,R,,R,1200,,1,klarner_slers
-2014-NH-state_house-RO9,general,helmstetter,Helmstetter,Helmstetter,D,,D,1029,1,,klarner_slers
+2014-NH-state_house-RO8,general,lawson-brouse,Lawson Brouse,Brouse,D,,D,2385,,,klarner_slers
+2014-NH-state_house-RO9,general,jeffrey-harris-nh,Jeffrey Harris,Harris,R,,R,1235,1,1,klarner_slers
+2014-NH-state_house-RO9,general,michael-vose,Michael Vose,Vose,R,,R,1200,,1,klarner_slers
+2014-NH-state_house-RO9,general,barbara-helmstetter,Barbara Helmstetter,Helmstetter,D,,D,1029,1,,klarner_slers
 2014-NH-state_house-RO9,general,hardy,Hardy,Hardy,D,,D,872,,,klarner_slers
 2014-NH-state_house-ST1,general,mullen-jr,Mullen Jr.,Mullen Jr.,R,,R,1119,1,1,klarner_slers
-2014-NH-state_house-ST1,general,parsons,Parsons,Parsons,R,,R,1091,1,1,klarner_slers
-2014-NH-state_house-ST1,general,brown-nh,Brown,Brown,D,,D,823,,,klarner_slers
-2014-NH-state_house-ST1,general,cole-mccrea,Cole-McCrea,Cole-McCrea,D,,D,698,,,klarner_slers
-2014-NH-state_house-ST10,general,groen,Groen,Groen,R,,R,823,1,1,klarner_slers
-2014-NH-state_house-ST10,general,dubois,Dubois,Dubois,D,,D,682,,,klarner_slers
-2014-NH-state_house-ST11,general,delemus,Delemus,Delemus,R,,R,771,,1,klarner_slers
+2014-NH-state_house-ST1,general,robbie-parsons,Robbie Parsons,Parsons,R,,R,1091,1,1,klarner_slers
+2014-NH-state_house-ST1,general,larry-brown-nh,Larry Brown,Brown,D,,D,823,,,klarner_slers
+2014-NH-state_house-ST1,general,candace-cole-mccrea,Candace Cole-McCrea,Cole-McCrea,D,,D,698,,,klarner_slers
+2014-NH-state_house-ST10,general,warren-groen,Warren Groen,Groen,R,,R,823,1,1,klarner_slers
+2014-NH-state_house-ST10,general,dennis-dubois,Dennis Dubois,Dubois,D,,D,682,,,klarner_slers
+2014-NH-state_house-ST11,general,sue-delemus,Sue DeLemus,Delemus,R,,R,771,,1,klarner_slers
 2014-NH-state_house-ST11,general,grassie,Grassie,Grassie,D,,D,726,1,,klarner_slers
 2014-NH-state_house-ST12,general,knowles,Knowles,Knowles,R,,R,786,,1,klarner_slers
-2014-NH-state_house-ST12,general,hubbard-nh,Hubbard,Hubbard,D,,D,760,1,,klarner_slers
-2014-NH-state_house-ST13,general,verschueren,Verschueren,Verschueren,D,,D,1095,1,1,klarner_slers
+2014-NH-state_house-ST12,general,pamela-hubbard,Pamela Hubbard,Hubbard,D,,D,760,1,,klarner_slers
+2014-NH-state_house-ST13,general,james-verschueren,James Verschueren,Verschueren,D,,D,1095,1,1,klarner_slers
 2014-NH-state_house-ST13,general,bickford,Bickford,Bickford,R,,R,524,,,klarner_slers
-2014-NH-state_house-ST14,general,baber,Baber,Baber,D,,D,1048,1,1,klarner_slers
+2014-NH-state_house-ST14,general,bill-baber,Bill Baber,Baber,D,,D,1048,1,1,klarner_slers
 2014-NH-state_house-ST14,general,elia,Elia,Elia,R,,R,530,,,klarner_slers
-2014-NH-state_house-ST15,general,gardner,Gardner,Gardner,D,,D,1213,1,1,klarner_slers
-2014-NH-state_house-ST15,general,coulp,Coulp,Coulp,R,,R,1027,,,klarner_slers
+2014-NH-state_house-ST15,general,janice-gardner,Janice Gardner,Gardner,D,,D,1213,1,1,klarner_slers
+2014-NH-state_house-ST15,general,marga-coulp,Marga Coulp,Coulp,R,,R,1027,,,klarner_slers
 2014-NH-state_house-ST16,general,disesa,Disesa,Disesa,D,,D,1176,,1,klarner_slers
 2014-NH-state_house-ST16,general,seiler,Seiler,Seiler,R,,R,754,,,klarner_slers
 2014-NH-state_house-ST17,general,cheney,Cheney,Cheney,R,,R,1858,,1,klarner_slers
-2014-NH-state_house-ST17,general,treleaven,Treleaven,Treleaven,D,,D,1791,,1,klarner_slers
-2014-NH-state_house-ST17,general,bixby,Bixby,Bixby,D,,D,1703,1,1,klarner_slers
+2014-NH-state_house-ST17,general,susan-treleaven,Susan Treleaven,Treleaven,D,,D,1791,,1,klarner_slers
+2014-NH-state_house-ST17,general,peter-bixby,Peter Bixby,Bixby,D,,D,1703,1,1,klarner_slers
 2014-NH-state_house-ST17,general,fraser,Fraser,Fraser,R,,R,1518,,,klarner_slers
 2014-NH-state_house-ST17,general,cama,Cama,Cama,D,,D,1469,,,klarner_slers
-2014-NH-state_house-ST17,general,andolina,Andolina,Andolina,R,,R,1429,,,klarner_slers
-2014-NH-state_house-ST18,general,berube,Berube,Berube,D,,D,1884,1,1,klarner_slers
-2014-NH-state_house-ST18,general,sprague,Sprague,Sprague,D,,D,1880,,1,klarner_slers
-2014-NH-state_house-ST18,general,rollo,Rollo,Rollo,D,,D,1737,1,1,klarner_slers
-2014-NH-state_house-ST18,general,lavoie-carnes,Lavoie-Carnes,Lavoie-Carnes,R,,R,1617,,,klarner_slers
+2014-NH-state_house-ST17,general,donald-andolina,Donald Andolina,Andolina,R,,R,1429,,,klarner_slers
+2014-NH-state_house-ST18,general,roger-berube,Roger Berube,Berube,D,,D,1884,1,1,klarner_slers
+2014-NH-state_house-ST18,general,dale-sprague,Dale Sprague,Sprague,D,,D,1880,,1,klarner_slers
+2014-NH-state_house-ST18,general,deanna-rollo,Deanna Rollo,Rollo,D,,D,1737,1,1,klarner_slers
+2014-NH-state_house-ST18,general,jodi-lavoie-carnes,Jodi Lavoie-Carnes,Lavoie-Carnes,R,,R,1617,,,klarner_slers
 2014-NH-state_house-ST18,general,rhode,Rhode,Rhode,R,,R,1519,,,klarner_slers
-2014-NH-state_house-ST19,general,schmidt,Schmidt,Schmidt,D,,D,2055,1,1,klarner_slers
-2014-NH-state_house-ST19,general,eaton,Eaton,Eaton,R,,R,1134,,,klarner_slers
+2014-NH-state_house-ST19,general,peter-schmidt-nh,Peter Schmidt,Schmidt,D,,D,2055,1,1,klarner_slers
+2014-NH-state_house-ST19,general,guy-eaton,Guy Eaton,Eaton,R,,R,1134,,,klarner_slers
 2014-NH-state_house-ST2,general,whitehouse,Whitehouse,Whitehouse,R,,R,1028,,1,klarner_slers
-2014-NH-state_house-ST2,general,pitre,Pitre,Pitre,R,,R,910,1,1,klarner_slers
-2014-NH-state_house-ST2,general,burke,Burke,Burke,D,,D,775,1,,klarner_slers
+2014-NH-state_house-ST2,general,joe-pitre,Joe Pitre,Pitre,R,,R,910,1,1,klarner_slers
+2014-NH-state_house-ST2,general,rachel-burke-nh,Rachel Burke,Burke,D,,D,775,1,,klarner_slers
 2014-NH-state_house-ST2,general,laferte,Laferte,Laferte,D,,D,627,,,klarner_slers
-2014-NH-state_house-ST20,general,southworth,Southworth,Southworth,D,,D,2228,,1,klarner_slers
+2014-NH-state_house-ST20,general,tom-southworth,Tom Southworth,Southworth,D,,D,2228,,1,klarner_slers
 2014-NH-state_house-ST20,general,martin-nh,Martin,Martin,R,,R,1878,,,klarner_slers
-2014-NH-state_house-ST21,general,ward-nh,Ward,Ward,D,,D,3821,1,1,klarner_slers
+2014-NH-state_house-ST21,general,kenneth-ward,Kenneth Ward,Ward,D,,D,3821,1,1,klarner_slers
 2014-NH-state_house-ST21,general,cheney,Cheney,Cheney,R,,R,3183,,,klarner_slers
 2014-NH-state_house-ST22,general,kaczynski-jr,Kaczynski Jr.,Kaczynski Jr.,R,,R,1457,,1,klarner_slers
-2014-NH-state_house-ST22,general,rogers-nh,Rogers,Rogers,D,,D,1405,1,,klarner_slers
-2014-NH-state_house-ST23,general,leeman,Leeman,Leeman,R,,R,1612,,1,klarner_slers
+2014-NH-state_house-ST22,general,rose-marie-rogers,Rose Marie Rogers,Rogers,D,,D,1405,1,,klarner_slers
+2014-NH-state_house-ST23,general,don-leeman,Don Leeman,Leeman,R,,R,1612,,1,klarner_slers
 2014-NH-state_house-ST23,general,ransom,Ransom,Ransom,D,,D,1446,,,klarner_slers
-2014-NH-state_house-ST24,general,jones-nh,Jones,Jones,R,,R,1770,1,1,klarner_slers
+2014-NH-state_house-ST24,general,laura-jones-nh,Laura Jones,Jones,R,,R,1770,1,1,klarner_slers
 2014-NH-state_house-ST24,general,stiles,Stiles,Stiles,D,,D,1266,,,klarner_slers
-2014-NH-state_house-ST25,general,hannon,Hannon,Hannon,R,,R,2548,,1,klarner_slers
+2014-NH-state_house-ST25,general,joe-hannon,Joe Hannon,Hannon,R,,R,2548,,1,klarner_slers
 2014-NH-state_house-ST25,general,menear-iii,Menear III,Menear III,D,,D,2434,1,,klarner_slers
-2014-NH-state_house-ST3,general,bickford,Bickford,Bickford,R,,R,1503,1,1,klarner_slers
-2014-NH-state_house-ST3,general,wuelper,Wuelper,Wuelper,R,,R,1452,,1,klarner_slers
-2014-NH-state_house-ST3,general,perry,Perry,Perry,D,,D,1213,1,,klarner_slers
-2014-NH-state_house-ST3,general,phillips,Phillips,Phillips,D,,D,1190,,,klarner_slers
-2014-NH-state_house-ST4,general,cilley,Cilley,Cilley,D,,D,1740,,1,klarner_slers
-2014-NH-state_house-ST4,general,turcotte,Turcotte,Turcotte,R,,R,1589,,1,klarner_slers
-2014-NH-state_house-ST4,general,wilson-nh,Wilson,Wilson,R,,R,1523,,,klarner_slers
-2014-NH-state_house-ST4,general,malloy,Malloy,Malloy,D,,D,1489,1,,klarner_slers
-2014-NH-state_house-ST5,general,kaen,Kaen,Kaen,D,,D,1368,1,1,klarner_slers
-2014-NH-state_house-ST6,general,wall,Wall,Wall,D,,D,4228,1,1,klarner_slers
-2014-NH-state_house-ST6,general,smith-nh,Smith,Smith,D,,D,3105,1,1,klarner_slers
-2014-NH-state_house-ST6,general,horrigan,Horrigan,Horrigan,D,,D,3022,1,1,klarner_slers
-2014-NH-state_house-ST6,general,burton,Burton,Burton,D,,D,2943,,1,klarner_slers
-2014-NH-state_house-ST6,general,spang,Spang,Spang,D,,D,2940,1,1,klarner_slers
-2014-NH-state_house-ST6,general,childs,Childs,Childs,R,,R,1701,,,klarner_slers
-2014-NH-state_house-ST7,general,stevens,Stevens,Stevens,D,,D,864,1,1,klarner_slers
+2014-NH-state_house-ST3,general,david-bickford,David Bickford,Bickford,R,,R,1503,1,1,klarner_slers
+2014-NH-state_house-ST3,general,kurt-wuelper,Kurt Wuelper,Wuelper,R,,R,1452,,1,klarner_slers
+2014-NH-state_house-ST3,general,bob-perry,Bob Perry,Perry,D,,D,1213,1,,klarner_slers
+2014-NH-state_house-ST3,general,ellen-phillips,Ellen Phillips,Phillips,D,,D,1190,,,klarner_slers
+2014-NH-state_house-ST4,general,jackie-cilley,Jackie Cilley,Cilley,D,,D,1740,,1,klarner_slers
+2014-NH-state_house-ST4,general,len-turcotte,Len Turcotte,Turcotte,R,,R,1589,,1,klarner_slers
+2014-NH-state_house-ST4,general,jenny-wilson-nh,Jenny Wilson,Wilson,R,,R,1523,,,klarner_slers
+2014-NH-state_house-ST4,general,dennis-malloy,Dennis Malloy,Malloy,D,,D,1489,1,,klarner_slers
+2014-NH-state_house-ST5,general,naida-kaen,Naida Kaen,Kaen,D,,D,1368,1,1,klarner_slers
+2014-NH-state_house-ST6,general,janet-wall,Janet Wall,Wall,D,,D,4228,1,1,klarner_slers
+2014-NH-state_house-ST6,general,marjorie-smith,Marjorie Smith,Smith,D,,D,3105,1,1,klarner_slers
+2014-NH-state_house-ST6,general,timothy-horrigan,Timothy Horrigan,Horrigan,D,,D,3022,1,1,klarner_slers
+2014-NH-state_house-ST6,general,wayne-burton,Wayne Burton,Burton,D,,D,2943,,1,klarner_slers
+2014-NH-state_house-ST6,general,judith-spang,Judith Spang,Spang,D,,D,2940,1,1,klarner_slers
+2014-NH-state_house-ST6,general,david-childs,David Childs,Childs,R,,R,1701,,,klarner_slers
+2014-NH-state_house-ST7,general,audrey-stevens,Audrey Stevens,Stevens,D,,D,864,1,1,klarner_slers
 2014-NH-state_house-ST7,general,leonard,Leonard,Leonard,R,,R,800,,,klarner_slers
-2014-NH-state_house-ST8,general,gray,Gray,Gray,R,,R,706,1,1,klarner_slers
+2014-NH-state_house-ST8,general,james-gray-nh,James Gray,Gray,R,,R,706,1,1,klarner_slers
 2014-NH-state_house-ST8,general,sears,Sears,Sears,D,,D,532,,,klarner_slers
-2014-NH-state_house-ST9,general,beaudoin,Beaudoin,Beaudoin,R,,R,901,1,1,klarner_slers
-2014-NH-state_house-ST9,general,keans,Keans,Keans,D,,D,813,,,klarner_slers
-2014-NH-state_house-SU1,general,schmidt,Schmidt,Schmidt,D,,D,2176,1,1,klarner_slers
-2014-NH-state_house-SU1,general,oxenham,Oxenham,Oxenham,D,,D,2017,,1,klarner_slers
-2014-NH-state_house-SU1,general,walker-nh,Walker,Walker,R,,R,1479,,,klarner_slers
+2014-NH-state_house-ST9,general,steven-beaudoin,Steven Beaudoin,Beaudoin,R,,R,901,1,1,klarner_slers
+2014-NH-state_house-ST9,general,sandra-keans,Sandra Keans,Keans,D,,D,813,,,klarner_slers
+2014-NH-state_house-SU1,general,andy-schmidt,Andy Schmidt,Schmidt,D,,D,2176,1,1,klarner_slers
+2014-NH-state_house-SU1,general,lee-oxenham,Lee Oxenham,Oxenham,D,,D,2017,,1,klarner_slers
+2014-NH-state_house-SU1,general,bill-walker-nh,Bill Walker,Walker,R,,R,1479,,,klarner_slers
 2014-NH-state_house-SU1,general,wenz,Wenz,Wenz,R,,R,1474,,,klarner_slers
-2014-NH-state_house-SU10,general,cloutier,Cloutier,Cloutier,D,,D,2041,1,1,klarner_slers
+2014-NH-state_house-SU10,general,john-cloutier,John Cloutier,Cloutier,D,,D,2041,1,1,klarner_slers
 2014-NH-state_house-SU10,general,osgood,Osgood,Osgood,R,,R,1662,,,klarner_slers
-2014-NH-state_house-SU11,general,smith-nh,Smith,Smith,R,,R,1754,1,1,klarner_slers
+2014-NH-state_house-SU11,general,steven-smith-nh,Steven Smith,Smith,R,,R,1754,1,1,klarner_slers
 2014-NH-state_house-SU11,general,wooddell,Wooddell,Wooddell,D,,D,1370,,,klarner_slers
-2014-NH-state_house-SU2,general,gottling,Gottling,Gottling,D,,D,937,1,1,klarner_slers
-2014-NH-state_house-SU2,general,bowers-nh,Bowers,Bowers,R,,R,857,,,klarner_slers
-2014-NH-state_house-SU3,general,ohearne,Ohearne,Ohearne,D,,D,566,1,1,klarner_slers
+2014-NH-state_house-SU2,general,sue-gottling,Sue Gottling,Gottling,D,,D,937,1,1,klarner_slers
+2014-NH-state_house-SU2,general,spec-bowers,Spec Bowers,Bowers,R,,R,857,,,klarner_slers
+2014-NH-state_house-SU3,general,andrew-o-hearne,Andrew O'Hearne,Ohearne,D,,D,566,1,1,klarner_slers
 2014-NH-state_house-SU3,general,ward-nh,Ward,Ward,R,,R,429,,,klarner_slers
-2014-NH-state_house-SU4,general,converse,Converse,Converse,D,,D,703,,1,klarner_slers
+2014-NH-state_house-SU4,general,larry-converse,Larry Converse,Converse,D,,D,703,,1,klarner_slers
 2014-NH-state_house-SU4,general,caccavaro-jr,Caccavaro Jr.,Caccavaro Jr.,R,,R,693,,,klarner_slers
-2014-NH-state_house-SU5,general,gagnon,Gagnon,Gagnon,D,,D,709,1,1,klarner_slers
+2014-NH-state_house-SU5,general,raymond-gagnon,Raymond Gagnon,Gagnon,D,,D,709,1,1,klarner_slers
 2014-NH-state_house-SU5,general,madigan,Madigan,Madigan,R,,R,486,,,klarner_slers
-2014-NH-state_house-SU6,general,rollins,Rollins,Rollins,R,,R,1758,1,1,klarner_slers
+2014-NH-state_house-SU6,general,skip-rollins,Skip Rollins,Rollins,R,,R,1758,1,1,klarner_slers
 2014-NH-state_house-SU6,general,bridge,Bridge,Bridge,R,,R,1125,,1,klarner_slers
 2014-NH-state_house-SU6,general,connell,Connell,Connell,D,,D,942,,,klarner_slers
 2014-NH-state_house-SU6,general,lloyd,Lloyd,Lloyd,D,,D,670,,,klarner_slers
-2014-NH-state_house-SU7,general,grenier,Grenier,Grenier,R,,R,1225,1,1,klarner_slers
-2014-NH-state_house-SU8,general,laware,Laware,Laware,R,,R,743,,1,klarner_slers
-2014-NH-state_house-SU8,general,sweeney,Sweeney,Sweeney,D,,D,655,1,,klarner_slers
+2014-NH-state_house-SU7,general,jim-grenier,Jim Grenier,Grenier,R,,R,1225,1,1,klarner_slers
+2014-NH-state_house-SU8,general,tom-laware,Tom Laware,Laware,R,,R,743,,1,klarner_slers
+2014-NH-state_house-SU8,general,cynthia-page-sweeney,Cynthia Page Sweeney,Sweeney,D,,D,655,1,,klarner_slers
 2014-NH-state_house-SU9,general,irwin,Irwin,Irwin,D,,D,4273,1,1,klarner_slers
-2014-NH-state_house-SU9,general,howard,Howard,Howard,R,,R,3710,,,klarner_slers
+2014-NH-state_house-SU9,general,thomas-howard,Thomas Howard,Howard,R,,R,3710,,,klarner_slers
 2014-NH-state_senate-1,general,jeff-woodburn,Jeff Woodburn,Jeff Woodburn,D,,D,10829,1,1,klarner_slers
 2014-NH-state_senate-1,general,mark-evans,Mark Evans,Mark Evans,R,,R,7166,,,klarner_slers
 2014-NH-state_senate-10,general,molly-kelly,Molly Kelly,Molly Kelly,D,,D,14034,1,1,klarner_slers
@@ -7679,7 +7709,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-NV-house-1,general,,Other candidates,,O,,O,4243,,,medsl
 2014-NV-house-2,general,kristen-spees,Kristen Spees,Kristen Spees,D,,D,52016,,,medsl
 2014-NV-house-2,general,mark-amodei,Mark Amodei,Mark Amodei,R,,R,122402,1,1,medsl
-2014-NV-house-2,general,,Other candidates,,O,,O,11792,,,medsl
+2014-NV-house-2,general,janine-hansen,Janine Hansen,Janine Hansen,O,,O,11792,,,medsl
 2014-NV-house-3,general,erin-bilbray,Erin Bilbray,Erin Bilbray,D,,D,52644,,,medsl
 2014-NV-house-3,general,joe-heck,Joe Heck,Joe Heck,R,,R,88528,1,1,medsl
 2014-NV-house-3,general,,Other candidates,,O,,O,4547,,,medsl
@@ -8288,7 +8318,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-OH-house-7,general,bob-gibbs,Bob Gibbs,Bob Gibbs,R,,R,143959,1,1,medsl
 2014-OH-house-8,general,tom-poetter,Tom Poetter,Tom Poetter,D,,D,51534,,,medsl
 2014-OH-house-8,general,john-boehner,John Boehner,John A Boehner,R,,R,126539,1,1,medsl
-2014-OH-house-8,general,,Other candidates,,O,,O,10257,,,medsl
+2014-OH-house-8,general,james-condit,James Condit,James J. Condit Jr.,O,,O,10257,,,medsl
 2014-OH-house-9,general,marcy-kaptur,Marcy Kaptur,Marcy Kaptur,D,,D,108870,1,1,medsl
 2014-OH-house-9,general,richard-may,Richard May,Richard May,R,,R,51704,,,medsl
 2014-OH-house-9,general,,Other candidates,,O,,O,141,,,medsl
@@ -8525,10 +8555,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-OK-governor,general,joe-dorman,Joe Dorman,Joe Dorman,D,,D,338239,,,site_files_2026-12
 2014-OK-governor,general,mary-fallin,Mary Fallin,Mary Fallin,R,,R,460298,1,1,site_files_2026-12
 2014-OK-governor,general,,Other candidates,,O,,O,26316,,,site_files_2026-12
-2014-OK-house-1,general,jim-bridenstine,Jim Bridenstine,Jim Bridenstine,R,,R,1,1,1,medsl
+2014-OK-house-1,general,jim-bridenstine,Jim Bridenstine,Jim Bridenstine,R,,R,0,1,1,medsl
 2014-OK-house-2,general,earl-everett,Earl Everett,Earl E Everett,D,,D,38964,,,medsl
 2014-OK-house-2,general,markwayne-mullin,Markwayne Mullin,Markwayne Mullin,R,,R,110925,1,1,medsl
-2014-OK-house-2,general,,Other candidates,,O,,O,8518,,,medsl
+2014-OK-house-2,general,jon-douthitt,Jon Douthitt,Jon Douthitt,I,,O,8518,,,medsl
 2014-OK-house-3,general,frankie-robbins,Frankie Robbins,Frankie Robbins,D,,D,36270,,,medsl
 2014-OK-house-3,general,frank-lucas,Frank Lucas,Frank Lucas,R,,R,133335,1,1,medsl
 2014-OK-house-4,general,bert-smith,Bert Smith,Bert Smith,D,,D,40998,,,medsl
@@ -8719,8 +8749,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-OK-state_senate-46,general,kay-floyd,Kay Floyd,Kay Floyd,D,,D,,,1,klarner_slers
 2014-OK-state_senate-48,general,anastasia-pittman,Anastasia Pittman,Anastasia A. Pittman,D,,D,14254,,1,klarner_slers
 2014-OK-state_senate-48,general,duane-crumbacher,Duane Crumbacher,Duane Crumbacher,R,,R,2917,,,klarner_slers
-2014-OK-state_senate-5,general,,Democratic candidates,,D,,D,7159,,,klarner_slers
-2014-OK-state_senate-5,general,,Republican candidates,,R,,R,8505,,,klarner_slers
+2014-OK-state_senate-5,general,joseph-silk,Joseph Silk,Joseph Silk,R,,R,8505,,1,klarner_slers
+2014-OK-state_senate-5,general,curtis-mcdaniel,Curtis McDaniel,Curtis McDaniel,D,,D,7159,,,klarner_slers
 2014-OK-state_senate-6,general,josh-brecheen,Josh Brecheen,Josh Brecheen,R,,R,9523,1,1,klarner_slers
 2014-OK-state_senate-6,general,joe-hill,Joe Hill,Joe B. Hill,D,,D,7904,,,klarner_slers
 2014-OK-state_senate-8,general,roger-thompson,Roger Thompson,Roger Thompson,R,,R,9055,,1,klarner_slers
@@ -8739,13 +8769,19 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-OR-house-2,general,,Other candidates,,O,,O,11266,,,medsl
 2014-OR-house-3,general,earl-blumenauer,Earl Blumenauer,Earl Blumenauer,D,,D,211748,1,1,medsl
 2014-OR-house-3,general,james-buchal,James Buchal,James Buchal,R,,R,57424,,,medsl
-2014-OR-house-3,general,,Other candidates,,O,,O,23585,,,medsl
+2014-OR-house-3,general,david-walker,David Walker,David Walker,O,,O,4009,,,medsl
+2014-OR-house-3,general,jeffrey-langan,Jeffrey Langan,Jeffrey J Langan,L,Libertarian,O,6381,,,medsl
+2014-OR-house-3,general,michael-meo,Michael Meo,Michael Meo,G,Green,O,12106,,,medsl
+2014-OR-house-3,general,,Other candidates,,O,,O,1089,,,medsl
 2014-OR-house-4,general,peter-defazio,Peter DeFazio,Peter DeFazio,D,,D,181624,1,1,medsl
 2014-OR-house-4,general,art-robinson,Art Robinson,Art Robinson,R,,R,116534,,,medsl
 2014-OR-house-4,general,,Other candidates,,O,,O,12021,,,medsl
 2014-OR-house-5,general,kurt-schrader,Kurt Schrader,Kurt Schrader,D,,D,150944,1,1,medsl
 2014-OR-house-5,general,tootie-smith,Tootie Smith,Tootie Smith,R,,R,110332,,,medsl
-2014-OR-house-5,general,,Other candidates,,O,,O,19812,,,medsl
+2014-OR-house-5,general,daniel-souza,Daniel Souza,Daniel K Souza,L,Libertarian,O,5198,,,medsl
+2014-OR-house-5,general,marvin-sannes,Marvin Sannes,Marvin Sannes,I,,O,7674,,,medsl
+2014-OR-house-5,general,raymond-baldwin,Raymond Baldwin,Raymond Baldwin,O,,O,6208,,,medsl
+2014-OR-house-5,general,,Other candidates,,O,,O,732,,,medsl
 2014-OR-senate,general,jeff-merkley,Jeff Merkley,Jeff Merkley,D,,D,814537,1,1,site_files_2026-12
 2014-OR-senate,general,monica-wehby,Monica Wehby,Monica Wehby,R,,R,538847,,,site_files_2026-12
 2014-OR-senate,general,,Other candidates,,O,,O,108234,,,site_files_2026-12
@@ -9252,7 +9288,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-PA-state_senate-26,general,john-kane-pa,John Kane,John I. Kane Sr.,D,,D,42170,,,klarner_slers
 2014-PA-state_senate-28,general,scott-wagner,Scott Wagner,Scott R. Wagner,R,,R,46247,,1,klarner_slers
 2014-PA-state_senate-28,general,linda-small,Linda Small,Linda E. Small,D,,D,25205,,,klarner_slers
-2014-PA-state_senate-28-special,general,,Scott Wagner (Write-in),Scott Wagner (Write-in),R,,R,10654,,1,ballotpedia
+2014-PA-state_senate-28-special,general,scott-wagner,Scott Wagner,Scott Wagner (Write-in),R,,R,10654,,1,ballotpedia
 2014-PA-state_senate-28-special,general,ron-miller,Ron Miller,Ron Miller,R,,O,5951,,,ballotpedia
 2014-PA-state_senate-28-special,general,linda-small,Linda Small,Linda E. Small,D,,D,5744,,,ballotpedia
 2014-PA-state_senate-30,general,john-eichelberger,John Eichelberger,John H. Eichelberger Jr.,R,,R,52042,1,1,klarner_slers
@@ -9277,9 +9313,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-PA-state_senate-6,general,robert-tomlinson,Robert Tomlinson,Robert M. Tomlinson,R,,R,45361,1,1,klarner_slers
 2014-PA-state_senate-6,general,kimberly-yeager-rose,Kimberly Yeager-Rose,Kimberly Yeager-Rose,D,,D,27997,,,klarner_slers
 2014-PA-state_senate-8,general,tony-williams,Tony Williams,Anthony Hardy Williams,D,,D,58547,1,1,klarner_slers
-2014-RI-attorney_general,general,peter-kilmartin,Peter Kilmartin,Peter Kilmartin,D,,D,177977,,1,openelections
-2014-RI-attorney_general,general,dawson-hodgson,Dawson Hodgson,Dawson Hodgson,R,,R,134444,,,openelections
-2014-RI-attorney_general,general,,Other candidates,,O,,O,580,,,openelections
+2014-RI-attorney_general,general,peter-kilmartin,Peter Kilmartin,Peter Kilmartin,D,,D,177981,,1,state_election_office
+2014-RI-attorney_general,general,dawson-hodgson,Dawson Hodgson,Dawson Hodgson,R,,R,134444,,,state_election_office
+2014-RI-attorney_general,general,,Other candidates,,O,,O,580,,,state_election_office
 2014-RI-governor,general,gina-raimondo,Gina Raimondo,Gina Raimondo,D,,D,131899,,1,site_files_2026-12
 2014-RI-governor,general,allan-fung,Allan Fung,Allan Fung,R,,R,117428,,,site_files_2026-12
 2014-RI-governor,general,robert-healey,Robert Healey,Robert Healey,O,,O,69278,,,state_election_office
@@ -9290,12 +9326,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-RI-house-2,general,james-langevin,James Langevin,James Langevin,D,,D,105716,1,1,medsl
 2014-RI-house-2,general,rhue-reis,Rhue Reis,Rhue Reis,R,,R,63844,,,medsl
 2014-RI-house-2,general,,Other candidates,,O,,O,344,,,medsl
-2014-RI-lieutenant_governor,general,dan-mckee,Dan McKee,Daniel McKee,D,,D,169074,,1,openelections
-2014-RI-lieutenant_governor,general,catherine-terry-taylor,Catherine Terry Taylor,Catherine Terry Taylor,R,,R,105305,,,openelections
-2014-RI-lieutenant_governor,general,,Other candidates,,O,,O,37078,,,openelections
-2014-RI-secretary_of_state,general,nellie-gorbea,Nellie Gorbea,Nellie Gorbea,D,,D,186894,,1,openelections
-2014-RI-secretary_of_state,general,john-carlevale,John Carlevale,John Carlevale,R,,R,121466,,,openelections
-2014-RI-secretary_of_state,general,,Other candidates,,O,,O,770,,,openelections
+2014-RI-lieutenant_governor,general,dan-mckee,Dan McKee,Daniel McKee,D,,D,169078,,1,state_election_office
+2014-RI-lieutenant_governor,general,catherine-terry-taylor,Catherine Terry Taylor,Catherine Terry Taylor,R,,R,105305,,,state_election_office
+2014-RI-lieutenant_governor,general,,Other candidates,,O,,O,37078,,,state_election_office
+2014-RI-secretary_of_state,general,nellie-gorbea,Nellie Gorbea,Nellie Gorbea,D,,D,186899,,1,state_election_office
+2014-RI-secretary_of_state,general,john-carlevale,John Carlevale,John Carlevale,R,,R,121466,,,state_election_office
+2014-RI-secretary_of_state,general,,Other candidates,,O,,O,770,,,state_election_office
 2014-RI-senate,general,jack-reed,Jack Reed,Jack Reed,D,,D,223675,1,1,site_files_2026-12
 2014-RI-senate,general,mark-zaccaria,Mark Zaccaria,Mark Zaccaria,R,,R,92684,,,site_files_2026-12
 2014-RI-senate,general,,Other candidates,,O,,O,539,,,site_files_2026-12
@@ -9465,9 +9501,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-RI-state_senate-8,general,james-doyle,James Doyle,James E. Doyle II,D,,D,4388,1,1,klarner_slers
 2014-RI-state_senate-9,general,adam-satchell,Adam Satchell,Adam J. Satchell,D,,D,4090,1,1,klarner_slers
 2014-RI-state_senate-9,general,michael-pinga,Michael Pinga,Michael J. Pinga,O,,O,3241,,,klarner_slers
-2014-RI-treasurer,general,seth-magaziner,Seth Magaziner,Seth Magaziner,D,,D,175897,,1,openelections
-2014-RI-treasurer,general,ernest-almonte,Ernest Almonte,Ernest Almonte,I,,R,131423,,,openelections
-2014-RI-treasurer,general,,Other candidates,,O,,O,588,,,openelections
+2014-RI-treasurer,general,seth-magaziner,Seth Magaziner,Seth Magaziner,D,,D,175902,,1,state_election_office
+2014-RI-treasurer,general,ernest-almonte,Ernest Almonte,Ernest Almonte,I,,R,131423,,,state_election_office
+2014-RI-treasurer,general,,Other candidates,,O,,O,588,,,state_election_office
 2014-SC-agriculture_commissioner,general,dave-edmond,Dave Edmond,Dave Edmond,I,United Citizens,D,106223,,,openelections
 2014-SC-agriculture_commissioner,general,hugh-weathers,Hugh Weathers,Hugh Weathers,R,,R,759640,,1,openelections
 2014-SC-agriculture_commissioner,general,,Other candidates,,O,,O,87753,,,openelections
@@ -9505,7 +9541,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-SC-secretary_of_state,general,,Other candidates,,O,,O,788,,,openelections
 2014-SC-senate,general,brad-hutto,Brad Hutto,Brad Hutto,D,,D,480933,,,site_files_2026-12
 2014-SC-senate,general,lindsey-graham,Lindsey Graham,Lindsey Graham,R,,R,672941,1,1,site_files_2026-12
-2014-SC-senate,general,,Other candidates,,O,,O,86201,,,site_files_2026-12
+2014-SC-senate,general,thomas-ravenel,Thomas Ravenel,Thomas Ravenel,O,,O,47588,,,medsl
+2014-SC-senate,general,victor-kocher,Victor Kocher,Victor Kocher,L,Libertarian,O,33839,,,medsl
+2014-SC-senate,general,,Other candidates,,O,,O,4774,,,site_files_2026-12
 2014-SC-senate-special,general,joyce-dickerson,Joyce Dickerson,Joyce Dickerson,D,,D,459583,,,site_files_2026-12
 2014-SC-senate-special,general,tim-scott,Tim Scott,Tim Scott,R,,R,757215,appointed,1,wikipedia
 2014-SC-senate-special,general,,Other candidates,,O,,O,22184,,,site_files_2026-12
@@ -9864,7 +9902,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-TN-governor,general,,Other candidates,,O,,O,92687,,,site_files_2026-12
 2014-TN-house-1,general,robert-franklin-tn,Robert Franklin,Robert D Franklin,I,,D,9906,,,medsl
 2014-TN-house-1,general,david-roe,David Roe,David Roe,R,,R,115533,1,1,medsl
-2014-TN-house-1,general,,Other candidates,,O,,O,14031,,,medsl
+2014-TN-house-1,general,robert-smith-tn,Robert Smith,Robert N. Smith,G,Green,O,9869,,,medsl
+2014-TN-house-1,general,,Other candidates,,O,,O,4162,,,medsl
 2014-TN-house-2,general,bob-scott,Bob Scott,Bob Scott,D,,D,37612,,,medsl
 2014-TN-house-2,general,john-duncan,John Duncan,John Duncan,R,,R,120883,1,1,medsl
 2014-TN-house-2,general,,Other candidates,,O,,O,8256,,,medsl
@@ -9873,13 +9912,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-TN-house-3,general,,Other candidates,,O,,O,4770,,,medsl
 2014-TN-house-4,general,lenda-sherrell,Lenda Sherrell,Lenda Sherrell,D,,D,51357,,,medsl
 2014-TN-house-4,general,scott-desjarlais,Scott DesJarlais,Scott Des Jarlais,R,,R,84815,,1,medsl
-2014-TN-house-4,general,,Other candidates,,O,,O,9246,,,medsl
+2014-TN-house-4,general,robert-rankin-doggart,Robert Rankin Doggart,Robert Rankin Doggart,I,,O,9246,,,medsl
 2014-TN-house-5,general,jim-cooper,Jim Cooper,Jim Cooper,D,,D,96148,1,1,medsl
 2014-TN-house-5,general,bob-ries,Bob Ries,Bob Ries,R,,R,55078,,,medsl
 2014-TN-house-5,general,,Other candidates,,O,,O,3050,,,medsl
 2014-TN-house-6,general,amos-scott-powers,Amos Scott Powers,Amos Scott Powers,D,,D,37232,,,medsl
 2014-TN-house-6,general,diane-black,Diane Black,Diane Black,R,,R,115231,1,1,medsl
-2014-TN-house-6,general,,Other candidates,,O,,O,9634,,,medsl
+2014-TN-house-6,general,mike-winton,Mike Winton,Mike Winton,I,,O,9634,,,medsl
 2014-TN-house-7,general,daniel-cramer,Daniel Cramer,Daniel Cramer,D,,D,42280,,,medsl
 2014-TN-house-7,general,marsha-blackburn,Marsha Blackburn,Marsha Blackburn,R,,R,110534,1,1,medsl
 2014-TN-house-7,general,,Other candidates,,O,,O,5093,,,medsl
@@ -10055,8 +10094,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-TN-state_senate-29,general,lee-harris,Lee Harris,Lee Harris,D,,D,27707,,1,klarner_slers
 2014-TN-state_senate-29,general,james-finney,James Finney,James R. Finney,R,,R,6123,,,klarner_slers
 2014-TN-state_senate-3,general,rusty-crowe,Rusty Crowe,Rusty Crowe,R,,R,32508,1,1,klarner_slers
-2014-TN-state_senate-30,general,,Democratic candidates,,D,,D,18377,,,klarner_slers
-2014-TN-state_senate-30,general,,Republican candidates,,R,,R,7044,,,klarner_slers
+2014-TN-state_senate-30,general,sara-kyle,Sara Kyle,Sara Kyle,D,,D,18377,,1,klarner_slers
+2014-TN-state_senate-30,general,george-flinn,George Flinn,George Flinn,R,,R,7044,,,klarner_slers
 2014-TN-state_senate-31,general,brian-kelsey,Brian Kelsey,Brian Kelsey,R,,R,39646,1,1,klarner_slers
 2014-TN-state_senate-33,general,reginald-tate,Reginald Tate,Reginald Tate,D,,D,24839,1,1,klarner_slers
 2014-TN-state_senate-5,general,randy-mcnally,Randy McNally,Randy McNally,R,,R,37302,1,1,klarner_slers
@@ -10140,7 +10179,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-TX-house-3,general,sam-johnson,Sam Johnson,Sam Johnson,R,,R,113404,1,1,medsl
 2014-TX-house-30,general,eddie-bernice-johnson,Eddie Bernice Johnson,Eddie Bernice Johnson,D,,D,93041,1,1,medsl
 2014-TX-house-30,general,max-koch,Max Koch,Max W Koch III,I,L,R,7154,,,medsl
-2014-TX-house-30,general,,Other candidates,,O,,O,5598,,,medsl
+2014-TX-house-30,general,eric-lemonte-williams,Eric LeMonte Williams,Eric LeMonte Williams,I,,O,5598,,,medsl
 2014-TX-house-31,general,louie-minor,Louie Minor,Louie Minor,D,,D,45715,,,medsl
 2014-TX-house-31,general,john-carter,John Carter,John Carter,R,,R,91607,1,1,medsl
 2014-TX-house-31,general,,Other candidates,,O,,O,5706,,,medsl
@@ -10482,7 +10521,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-UT-attorney_general-special,general,,Other candidates,,O,,O,56163,,,state_election_office
 2014-UT-house-1,general,donna-mcaleer,Donna McAleer,Donna McAleer,D,,D,36422,,,medsl
 2014-UT-house-1,general,rob-bishop,Rob Bishop,Rob Bishop,R,,R,84231,1,1,medsl
-2014-UT-house-1,general,,Other candidates,,O,,O,9381,,,medsl
+2014-UT-house-1,general,craig-bowden,Craig Bowden,Craig Bowden,L,Libertarian,O,4847,,,medsl
+2014-UT-house-1,general,dwayne-vance,Dwayne Vance,Dwayne A Vance,I,,O,4534,,,medsl
 2014-UT-house-2,general,luz-robles,Luz Robles,Luz Robles,D,,D,47585,,,medsl
 2014-UT-house-2,general,chris-stewart,Chris Stewart,Chris Stewart,R,,R,88915,1,1,medsl
 2014-UT-house-2,general,,Other candidates,,O,,O,9688,,,medsl
@@ -10732,7 +10772,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-VT-auditor,general,,Other candidates,,O,,O,323,,,openelections
 2014-VT-governor,general,peter-shumlin,Peter Shumlin,Peter Shumlin,D,,D,89509,1,1,wikipedia
 2014-VT-governor,general,scott-milne,Scott Milne,Scott Milne,R,,R,87075,,,wikipedia
-2014-VT-governor,general,,Other candidates,,O,,O,16503,,,wikipedia
+2014-VT-governor,general,bernard-peters,Bernard Peters,Bernard Peters,I,,O,1434,,,medsl
+2014-VT-governor,general,cris-ericson,Cris Ericson,Cris Ericson,I,,O,1089,,,medsl
+2014-VT-governor,general,dan-feliciano,Dan Feliciano,Dan Feliciano,L,Libertarian,O,8428,,,medsl
+2014-VT-governor,general,emily-peyton,Emily Peyton,Emily Peyton,I,,O,3157,,,medsl
+2014-VT-governor,general,pete-diamondstone,Pete Diamondstone,Pete Diamondstone,L,Libertarian,O,1673,,,medsl
+2014-VT-governor,general,,Other candidates,,O,,O,722,,,wikipedia
 2014-VT-house-1,general,peter-welch,Peter Welch,Peter Welch,D,,D,123349,1,1,medsl
 2014-VT-house-1,general,mark-donka,Mark Donka,Mark Donka,R,,R,59432,,,medsl
 2014-VT-house-1,general,,Other candidates,,O,,O,8723,,,medsl
@@ -11240,8 +11285,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-WA-state_senate-21,general,dan-matthews,Dan Matthews,Dan Matthews,R,,R,16871,,,klarner_slers
 2014-WA-state_senate-26,general,jan-angel,Jan Angel,Jan Angel,R,,R,29077,,1,klarner_slers
 2014-WA-state_senate-26,general,judy-arbogast,Judy Arbogast,Judy Arbogast,D,,D,20414,,,klarner_slers
-2014-WA-state_senate-28,general,,Democratic candidates,,D,,D,17503,,,klarner_slers
-2014-WA-state_senate-28,general,,Republican candidates,,R,,R,20945,,,klarner_slers
+2014-WA-state_senate-28,general,steve-oban,Steve Oban,Steve Oban,R,,R,20945,,1,klarner_slers
+2014-WA-state_senate-28,general,tami-green,Tami Green,Tami Green,D,,D,17503,,,klarner_slers
 2014-WA-state_senate-29,general,steve-conway,Steve Conway,Steve Conway,D,,D,13071,1,1,klarner_slers
 2014-WA-state_senate-29,general,terry-harder,Terry Harder,Terry Harder,R,,R,9277,,,klarner_slers
 2014-WA-state_senate-30,general,mark-miloscia,Mark Miloscia,Mark Miloscia,R,,R,17266,,1,klarner_slers
@@ -11742,16 +11787,20 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-WY-auditor,general,,Other candidates,,O,,O,1325,,,openelections
 2014-WY-governor,general,pete-gosar,Pete Gosar,Pete Gosar,D,,D,45752,,,site_files_2026-12
 2014-WY-governor,general,matt-mead,Matt Mead,Matt Mead,R,,R,99700,1,1,site_files_2026-12
-2014-WY-governor,general,,Other candidates,,O,,O,22425,,,site_files_2026-12
+2014-WY-governor,general,don-wills,Don Wills,Don Wills,I,,O,9895,,,medsl
+2014-WY-governor,general,,Other candidates,,O,,O,12530,,,site_files_2026-12
 2014-WY-house-1,general,richard-grayson,Richard Grayson,Richard Grayson,D,,D,37803,,,medsl
 2014-WY-house-1,general,cynthia-lummis,Cynthia Lummis,Cynthia Lummis,R,,R,113038,1,1,medsl
-2014-WY-house-1,general,,Other candidates,,O,,O,14259,,,medsl
+2014-WY-house-1,general,daniel-clyde-cummings,Daniel Clyde Cummings,Daniel Clyde Cummings,O,,O,6749,,,medsl
+2014-WY-house-1,general,richard-brubaker,Richard Brubaker,Richard Brubaker,L,Libertarian,O,7112,,,medsl
+2014-WY-house-1,general,,Other candidates,,O,,O,398,,,medsl
 2014-WY-secretary_of_state,general,jennifer-young,Jennifer Young,Jennifer Young,I,Constitution,D,18918,,,openelections
 2014-WY-secretary_of_state,general,ed-murray-wy,Ed Murray,Ed Murray,R,,R,119772,,1,openelections
 2014-WY-secretary_of_state,general,,Other candidates,,O,,O,17717,,,openelections
 2014-WY-senate,general,charlie-hardy,Charlie Hardy,Charlie Hardy,D,,D,29377,,,site_files_2026-12
 2014-WY-senate,general,michael-enzi,Michael Enzi,Michael Enzi,R,,R,121554,1,1,site_files_2026-12
-2014-WY-senate,general,,Other candidates,,O,,O,17459,,,site_files_2026-12
+2014-WY-senate,general,curt-gottshall,Curt Gottshall,Curt Gottshall,I,,O,13311,,,medsl
+2014-WY-senate,general,,Other candidates,,O,,O,4148,,,site_files_2026-12
 2014-WY-state_house-1,general,tyler-lindholm,Tyler Lindholm,Tyler Lindholm,R,,R,3173,,1,klarner_slers
 2014-WY-state_house-10,general,john-eklund-wy,John Eklund,John Eklund,R,,R,2282,1,1,klarner_slers
 2014-WY-state_house-10,general,gaylan-wright,Gaylan Wright,Gaylan D. Wright Sr.,D,,D,774,,,klarner_slers

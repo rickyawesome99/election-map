@@ -2013,7 +2013,20 @@
     "demVotes": 24374,
     "repVotes": 34971,
     "othVotes": 0,
-    "totalVotes": 59345
+    "totalVotes": 59345,
+    "candidates": [
+     {
+      "name": "Keith Wagoner",
+      "party": "R",
+      "votes": 34971,
+      "winner": true
+     },
+     {
+      "name": "Claus Joens",
+      "party": "D",
+      "votes": 24374
+     }
+    ]
    },
    "42": {
     "demVotes": 36295,

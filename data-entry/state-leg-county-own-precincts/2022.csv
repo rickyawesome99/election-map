@@ -10,6 +10,7 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2022-AK-state_house-11,rcv_first,02020,Julie Coulombe,R,2952,mit_precinct_returns,
 2022-AK-state_house-11,rcv_first,02020,Ross P. Bieling,R,1177,mit_precinct_returns,
 2022-AK-state_house-11,rcv_first,02020,Walter T. Featherly,O,3476,mit_precinct_returns,
+2022-AK-state_house-11,rcv_first,02020,Write-in,O,40,mit_precinct_returns,
 2022-AK-state_house-12,general,02020,Calvin R. Schrage,O,3820,mit_precinct_returns,
 2022-AK-state_house-12,general,02020,Jay McDonald,R,2652,mit_precinct_returns,
 2022-AK-state_house-13,general,02020,Andy Josephson,D,2901,mit_precinct_returns,
@@ -23,6 +24,7 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2022-AK-state_house-18,rcv_first,02020,Cliff Groh,D,743,mit_precinct_returns,
 2022-AK-state_house-18,rcv_first,02020,David Nelson,R,927,mit_precinct_returns,
 2022-AK-state_house-18,rcv_first,02020,Lyn D. Franks,D,426,mit_precinct_returns,
+2022-AK-state_house-18,rcv_first,02020,Write-in,O,9,mit_precinct_returns,
 2022-AK-state_house-19,general,02020,Genevieve G. Mina,D,2245,mit_precinct_returns,
 2022-AK-state_house-19,general,02020,Russell O. Wyatt,D,669,mit_precinct_returns,
 2022-AK-state_house-2,general,02105,Kenny Skaflestad,R,303,mit_precinct_returns,1
@@ -58,6 +60,7 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2022-AK-state_house-28,rcv_first,02170,Jessica Wright,R,853,mit_precinct_returns,
 2022-AK-state_house-28,rcv_first,02170,Rachel M. Allen,R,1273,mit_precinct_returns,
 2022-AK-state_house-28,rcv_first,02170,Steve Menard,R,1523,mit_precinct_returns,
+2022-AK-state_house-28,rcv_first,02170,Write-in,O,107,mit_precinct_returns,
 2022-AK-state_house-29,general,02170,Elijah D. Haase,O,1324,mit_precinct_returns,1
 2022-AK-state_house-29,general,02170,George Rauscher,R,4663,mit_precinct_returns,1
 2022-AK-state_house-29,general,02261,Elijah D. Haase,O,566,mit_precinct_returns,1
@@ -69,12 +72,15 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2022-AK-state_house-30,rcv_first,02068,Doyle E. Holmes,R,174,mit_precinct_returns,1
 2022-AK-state_house-30,rcv_first,02068,Kevin J. McCabe,R,361,mit_precinct_returns,1
 2022-AK-state_house-30,rcv_first,02068,L. Joy Mindiola,D,353,mit_precinct_returns,1
+2022-AK-state_house-30,rcv_first,02068,Write-in,O,13,mit_precinct_returns,1
 2022-AK-state_house-30,rcv_first,02170,Doyle E. Holmes,R,2421,mit_precinct_returns,1
 2022-AK-state_house-30,rcv_first,02170,Kevin J. McCabe,R,3030,mit_precinct_returns,1
 2022-AK-state_house-30,rcv_first,02170,L. Joy Mindiola,D,1153,mit_precinct_returns,1
+2022-AK-state_house-30,rcv_first,02170,Write-in,O,33,mit_precinct_returns,1
 2022-AK-state_house-31,rcv_first,02090,Barton S. Lebon,R,1479,mit_precinct_returns,
 2022-AK-state_house-31,rcv_first,02090,Kelly Nash,R,1040,mit_precinct_returns,
 2022-AK-state_house-31,rcv_first,02090,Maxine L. Dibert,D,2469,mit_precinct_returns,
+2022-AK-state_house-31,rcv_first,02090,Write-in,O,39,mit_precinct_returns,
 2022-AK-state_house-32,general,02090,Timothy W. Givens,R,488,mit_precinct_returns,
 2022-AK-state_house-32,general,02090,Van Lawrence,D,1026,mit_precinct_returns,
 2022-AK-state_house-32,general,02090,Will B. Stapp,R,1630,mit_precinct_returns,
@@ -82,6 +88,7 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2022-AK-state_house-34,rcv_first,02090,Frank J. Tomaszewski,R,3607,mit_precinct_returns,
 2022-AK-state_house-34,rcv_first,02090,Grier H. Hopkins,D,3172,mit_precinct_returns,
 2022-AK-state_house-34,rcv_first,02090,Nate DeMars,R,575,mit_precinct_returns,
+2022-AK-state_house-34,rcv_first,02090,Write-in,O,16,mit_precinct_returns,
 2022-AK-state_house-35,general,02090,Ashley E. Carrick,D,3977,mit_precinct_returns,
 2022-AK-state_house-35,general,02090,Kevin McKinley,R,2093,mit_precinct_returns,
 2022-AK-state_house-35,general,02090,Ruben A. McNeill Jr.,R,1098,mit_precinct_returns,
@@ -156,6 +163,7 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2022-AK-state_senate-D,rcv_first,02122,Andy Cizek,O,1768,mit_precinct_returns,
 2022-AK-state_senate-D,rcv_first,02122,Jesse J. Bjorkman,R,6950,mit_precinct_returns,
 2022-AK-state_senate-D,rcv_first,02122,Tuckerman Babcock,R,6311,mit_precinct_returns,
+2022-AK-state_senate-D,rcv_first,02122,Write-in,O,140,mit_precinct_returns,
 2022-AK-state_senate-F,general,02020,James D. Kaufman,R,7795,mit_precinct_returns,
 2022-AK-state_senate-F,general,02020,Janice L. Park,D,6476,mit_precinct_returns,
 2022-AK-state_senate-G,general,02020,Elvi Gray-Jackson,D,6325,mit_precinct_returns,
@@ -176,6 +184,7 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2022-AK-state_senate-N,rcv_first,02170,David S. Wilson,R,5133,mit_precinct_returns,
 2022-AK-state_senate-N,rcv_first,02170,Scott D. Clayton,R,2923,mit_precinct_returns,
 2022-AK-state_senate-N,rcv_first,02170,Stephen Wright,R,3347,mit_precinct_returns,
+2022-AK-state_senate-N,rcv_first,02170,Write-in,O,141,mit_precinct_returns,
 2022-AK-state_senate-O,general,02068,Doug A. Massie,R,347,mit_precinct_returns,1
 2022-AK-state_senate-O,general,02068,Michael K. Shower,R,327,mit_precinct_returns,1
 2022-AK-state_senate-O,general,02170,Doug A. Massie,R,5646,mit_precinct_returns,1
@@ -13907,7 +13916,7 @@ race_id,round,county_fips,candidate,slot,votes,source,estimated
 2022-UT-state_senate-19,general,49049,Kirk Cullimore,R,4053,mit_precinct_returns,
 2022-UT-state_senate-19,general,49049,Parker Bond,D,908,mit_precinct_returns,
 2022-UT-state_senate-19,general,49049,Tyler L. Peterson,O,332,mit_precinct_returns,
-2022-UT-state_senate-21,general,49049,,R,35671,mit_precinct_returns,
+2022-UT-state_senate-21,general,49049,Mike Kennedy,R,35671,mit_precinct_returns,
 2022-UT-state_senate-23,general,49049,Keith Grover,R,24931,mit_precinct_returns,
 2022-UT-state_senate-28,general,49001,Barry Evan Short,O,150,mit_precinct_returns,
 2022-UT-state_senate-28,general,49001,Evan J. Vickers,R,2102,mit_precinct_returns,

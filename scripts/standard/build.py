@@ -555,6 +555,22 @@ def step_races():
     tfr, pfr = M.first_round_file(ROOT, names, races, totals)
     check("the first-round file names a race and a round the race does not already hold", pfr)
     totals = totals + tfr
+    # The certified mark for 2026 races outside the 2026 results file (tracked statewide offices, specials), since
+    # 2027-01-01: set where every line of the race rests on a state source (kind state_certified in sources.csv)
+    # and the state has certified (data-entry/certification_2026.csv, or RULED_CERTIFIED_2026). A race on a
+    # compiled or press source (Ballotpedia, Wikipedia) stays blank until a state source holds it.
+    src_kind = {r["source"]: r["kind"] for r in read_csv(os.path.join(EDITS, "sources.csv"))}
+    cert_states = {x["state"] for x in read_csv(os.path.join(ROOT, "data-entry", "certification_2026.csv")) if x["status"] == "certified"} | M.RULED_CERTIFIED_2026
+    kinds_of = collections.defaultdict(set)
+    for t in totals:
+        if t[0].startswith("2026-"):
+            kinds_of[t[0]].add(src_kind.get(t[11], ""))
+    marked = 0
+    for r in races:
+        if str(r[1]) == "2026" and r[12] in ("", None) and r[0] not in M.NOT_CERTIFIED_2026 and r[3] in cert_states and kinds_of[r[0]] == {"state_certified"}:
+            r[12] = 1
+            marked += 1
+    print(f"2026 certified mark set on {marked} statewide and special races (state sources in certified states)")
     seat_gaps = [x for x in p26 + psp if "districts list" in x or "no statewide race" in x]
     check("every 2026 and special-election seat is a district on the list", seat_gaps)
     problems += [x for x in p26 + psw + psp if x not in seat_gaps]
@@ -724,7 +740,15 @@ def step_county():
     third_base = rows + hp
     # A named candidate can be taken out of a special's "other" figure too (since 2026-12-31): the special list's
     # county rows are in the index, and their "other" row is lowered in place (sp keeps its own place in rows below).
-    added, tc, tf, p5 = C.third_candidates(ROOT, RR, third_base + sp, lambda n, st, y, rid: (lambda cid: (cid, names.name.get(cid, n)))(names.resolve(n, st, y, rid) or ""))
+    # The statewide offices' county rows likewise since 2027-01-01 (sw: Louisiana's primaries, North Dakota 2018).
+    # A county correction to the "Other candidates" row of a race that also names third candidates in its counties
+    # is applied first (since 2027-01-01), so the named person comes out of the corrected figure: the correction's
+    # `old` is the row as the source holds it. The county pass below leaves those corrections alone.
+    import corrections as K
+    third_rids = {C._race_for(RR, c["year"], c["state"], c["office"], special=c["special"] == "1", district=(int(c["district"]) if c["district"].isdigit() else c["district"]) if c["district"] else None)
+                  for c in read_csv(os.path.join(ROOT, "data-entry", "county_third_candidates.csv"))} - {None}
+    early_corrections = K.apply_before_third(read_csv(os.path.join(EDITS, "corrections.csv")), third_base + sp + sw, third_rids, C.OTHER)
+    added, tc, tf, p5 = C.third_candidates(ROOT, RR, third_base + sp + sw, lambda n, st, y, rid: (lambda cid: (cid, names.name.get(cid, n)))(names.resolve(n, st, y, rid) or ""))
     r26, c26, f26, p6, rounds26 = C.results_2026(ROOT, RR, counties, alias["2026 results key"], race_source)
     fr, fr_used, p7 = C.first_rounds(ROOT, RR, counties, alias["past results key"], rounds26)
     # One round of a race is held once: per-candidate rows are kept over the same round's two-side rows.
@@ -732,7 +756,13 @@ def step_county():
     store_of.update({(d[0], d[1]): d[9] for d in pieces})
     sides, dup = C.prefer_candidate_rows(third_base + added, r26 + fr, lambda rid, rnd: store_of.get((rid, rnd), ""))
     rows = sides + sw + sp + r26 + fr + pd_rows + frf
-    lop, p10 = C.leg_own_precincts(ROOT, RR, counties, {(r[0], r[1]) for r in rows})
+    # A round whose only rows in the first-round county file are third candidates (a named write-in the race's own
+    # county files do not give; since 2027-01-01) keeps its legislative county rows: those rows are added to them.
+    frf_sides = collections.defaultdict(set)
+    for r in frf:
+        frf_sides[(r[0], r[1])].add(r[6])
+    held = {(r[0], r[1]) for r in sides + sw + sp + r26 + fr + pd_rows} | {k for k, s in frf_sides.items() if s != {"O"}}
+    lop, p10 = C.leg_own_precincts(ROOT, RR, counties, held)
     rows += lop
     rows, lone = C.name_lone_other(RR, rows)
     print(f"county rows: 'Other candidates' named as the round's one other candidate in {len(lone):,} race-rounds")
@@ -769,8 +799,10 @@ def step_county():
         # A Senate special's rows from the special list's county file (labelled as that file's usual origin) are open
         # to a line that names the special: its counties may have been entered from the state's own table (2026-12-27).
         senate_special = p[2] == "senate" and p[0] != "2026" and (race_of.get(r[0]) or {}).get("type") == "special"
-        # A legislative special's rows from the same file are open to a line that names its district (2026-12-28).
-        leg_special = p[2] in ("state_senate", "state_house") and p[0] != "2026" and (race_of.get(r[0]) or {}).get("type") == "special" and r[9] == "wikipedia"
+        # A legislative special's rows from the same file are open to a line that names its district (2026-12-28);
+        # 2026's too (2026-12-31: one-county specials whose county row is the race's total, from Ballotpedia), and a
+        # 2026 U.S. House special's (build 190: OK-1, whose counties are the regular race's, from the state's file).
+        leg_special = p[2] in ("state_senate", "state_house", "house") and (race_of.get(r[0]) or {}).get("type") == "special" and r[9] == "wikipedia"
         if not labelled or (p[2] == "house" and p[0] != "2026") or senate_special or leg_special:
             x = race_of.get(r[0]) or {"office": p[2], "year": p[0], "type": "regular", "state": p[1], "district": p[3] if len(p) > 3 else ""}
             by_scope[(x["office"], x["year"], x["type"], x["state"])].append((r, x, labelled))
@@ -790,7 +822,8 @@ def step_county():
         if not n:
             unused.append(f'line {i + 2}: {a["office"]} {a["year"]} {a["states"][:20]} {a["districts"]} {a["places"]}')
     check("every known-source line names rows on file", unused)
-    k_on_file, k_applied, k_aside = K.apply("county", read_csv(os.path.join(EDITS, "corrections.csv")), rows, {c: i for i, c in enumerate(["race_id", "round", "place_id", "candidate_id", "candidate", "party", "slot", "votes", "estimated", "source"])})
+    k_on_file, k_applied, k_aside = K.apply("county", [c for c in read_csv(os.path.join(EDITS, "corrections.csv")) if c["id"] not in early_corrections], rows, {c: i for i, c in enumerate(["race_id", "round", "place_id", "candidate_id", "candidate", "party", "slot", "votes", "estimated", "source"])})
+    k_applied += len(early_corrections)
     check("corrections to county figures are on file or applied", k_aside)
     # Counties against the certified total, per race and round; the gaps a written rule explains are counted, the rest listed (after corrections).
     sums = collections.Counter()
@@ -921,6 +954,7 @@ def step_precinct_reported():
     files, counts, problems, _ = PR.reported(ROOT, STAGE, C.Races(race_rows, total_rows), PC.Cache(WORK, "reported"), PC.state_sigs(race_rows, total_rows))
     check("every office in an as-reported table is a known office", problems)
     check("candidates whose as-reported precinct lines add up to over 105% of their race total", counts.pop("candidates over their race total"), stop=False)
+    check("races whose counted as-reported precinct lines are more than 1% from the certified D and R (a table missing counties, mostly)", counts.pop("counted off"), stop=False)
     n, lines, diffs = counts.pop("roundtrip")
     check(f"every as-reported table is rebuilt from the rows, line for line ({n} tables, {lines:,} lines)", diffs)
     write_csv("precinct/files.csv", PR.FILE_COLS, sorted(files, key=lambda f: [str(x) for x in f]))
@@ -1432,6 +1466,30 @@ def after_accept(written):
     if states:
         r = subprocess.run([sys.executable, os.path.join("scripts", "standard", "write-precinct-files.py"), "--write"] + states, cwd=ROOT, capture_output=True, text=True)
         print("public/precincts/results/: " + ((r.stdout.strip().splitlines() or ["written"])[-1] if r.returncode == 0 else "FAILED\n" + (r.stderr + r.stdout)[-3000:]))
+    # Two page files made from the standard's precincts by scripts that need raw files kept out of git (the
+    # 2026 district shares), so they cannot run in `prebuild` on the server: they follow the accepted tables here
+    # (since 2027-01-01). The 2024 House and president vote in each county piece of the 2026 districts reads
+    # public/precincts/results/{ST}/2024.json, rewritten just above; the 2026 Senate and governor by legislative
+    # district read data/standard/precinct/2026.
+    if any(w.startswith(("precinct_converted/2024/", "precinct_splits/2024/")) for w in written):
+        r = subprocess.run([sys.executable, os.path.join("scripts", "build-house-2024-on-2026-lines.py")], cwd=ROOT, capture_output=True, text=True)
+        print("data-entry/house_2024_pieces_2026_lines.csv: " + ("rewritten" if r.returncode == 0 else "FAILED\n" + (r.stderr + r.stdout)[-3000:]))
+    if any(w.startswith("precinct/2026/") for w in written):
+        r = subprocess.run([sys.executable, os.path.join("scripts", "statewide", "build_leg_gov_senate_2026.py"), "--write"], cwd=ROOT, capture_output=True, text=True)
+        print("data-entry/state-leg-statewide-2026-own/: " + ((r.stdout.strip().splitlines() or ["written"])[-1] if r.returncode == 0 else "FAILED\n" + (r.stderr + r.stdout)[-3000:]))
+    # One more reads the standard's Parquet files, which the server's Python has no reader for (no pyarrow): the 2012
+    # president on today's House lines (county/ and district/; it reads the standard cache, rewritten first).
+    if any(w.startswith(("county/", "district/", "races/", "totals/")) for w in written):
+        r = subprocess.run(["npm", "run", "standard-cache"], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode == 0:
+            r = subprocess.run([sys.executable, os.path.join("scripts", "project2012", "build-pres-2012-on-current-lines.py"), "--write"], cwd=ROOT, capture_output=True, text=True)
+        print("data/districtPres2012.ts: " + ("rewritten" if r.returncode == 0 else "FAILED\n" + (r.stderr + r.stdout)[-3000:]))
+    # Legislative seats summed from each year's own precincts (legislative WAR's own-year baseline, since 2027-01-02):
+    # the as-reported layer's counted lines, the county rows' fill, the race list's districts and totals' slots.
+    # About eight minutes; `npm run state-leg-ballot` in `prebuild` puts the file into the ballot table.
+    if any(w.startswith(("precinct/", "county/", "races/", "totals/")) for w in written):
+        r = subprocess.run([sys.executable, "build_native_seat_ballot.py"], cwd=os.path.join(ROOT, "scripts", "precincts"), capture_output=True, text=True)
+        print("data/precincts/state-leg-ballot-native.json: " + ("rewritten" if r.returncode == 0 and "FAILED" not in r.stdout else "FAILED\n" + (r.stderr + r.stdout)[-3000:]))
     if written:
         print("next: `npm run prebuild` rebuilds the candidate and county page data; restart the dev server to drop its cached tables.")
 

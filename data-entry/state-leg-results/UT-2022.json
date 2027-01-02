@@ -1660,7 +1660,15 @@
     "repVotes": 35671,
     "othVotes": 0,
     "totalVotes": 35671,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mike Kennedy",
+      "party": "R",
+      "votes": 35671,
+      "winner": true
+     }
+    ]
    },
    "23": {
     "demVotes": 0,

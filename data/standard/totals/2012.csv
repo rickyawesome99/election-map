@@ -1,7 +1,9 @@
 race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
 2012-AK-house-1,general,sharon-cissna,Sharon Cissna,Sharon M Cissna,D,,D,82927,,,medsl
 2012-AK-house-1,general,don-young,Don Young,Don Young,R,,R,185296,1,1,medsl
-2012-AK-house-1,general,,Other candidates,,O,,O,21581,,,medsl
+2012-AK-house-1,general,jim-mcdermott-ak,Jim McDermott,Jim McDermott,L,Libertarian,O,15028,,,medsl
+2012-AK-house-1,general,ted-gianoutsos,Ted Gianoutsos,Ted Gianoutsos,O,,O,5589,,,medsl
+2012-AK-house-1,general,,Other candidates,,O,,O,964,,,medsl
 2012-AK-president,general,barack-obama,Barack Obama,Barack Obama,D,,D,122640,1,,wikipedia
 2012-AK-president,general,mitt-romney,Mitt Romney,Mitt Romney,R,,R,164676,,1,wikipedia
 2012-AK-president,general,,Other candidates,,O,,O,13179,,,wikipedia
@@ -143,10 +145,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-AR-house-1,general,,Other candidates,,O,,O,11442,,,medsl
 2012-AR-house-2,general,herb-rule,Herb Rule,Herb Rule,D,,D,113156,,,medsl
 2012-AR-house-2,general,tim-griffin,Tim Griffin,Tim Griffin,R,,R,158175,1,1,medsl
-2012-AR-house-2,general,,Other candidates,,O,,O,15267,,,medsl
+2012-AR-house-2,general,barbara-ward-ar,Barbara Ward,Barbara Ward,G,Green,O,8566,,,medsl
+2012-AR-house-2,general,chris-hayes,Chris Hayes,Chris Hayes,O,,O,6701,,,medsl
 2012-AR-house-3,general,rebekah-kennedy,Rebekah Kennedy,Rebekah J Kennedy,I,G,D,39318,,,medsl
 2012-AR-house-3,general,steve-womack,Steve Womack,Steve Womack,R,,R,186467,1,1,medsl
-2012-AR-house-3,general,,Other candidates,,O,,O,19875,,,medsl
+2012-AR-house-3,general,david-pangrac,David Pangrac,David Pangrac,O,,O,19875,,,medsl
 2012-AR-house-4,general,gene-jeffress,Gene Jeffress,Gene Jeffress,D,,D,95013,,,medsl
 2012-AR-house-4,general,tom-cotton,Tom Cotton,Tom Cotton,R,,R,154149,,1,medsl
 2012-AR-house-4,general,,Other candidates,,O,,O,9791,,,medsl
@@ -365,7 +368,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-AR-state_senate-9,general,tracy-pennartz,Tracy Pennartz,Tracy Pennartz,D,,D,10472,,,klarner_slers
 2012-AZ-house-1,general,ann-kirkpatrick,Ann Kirkpatrick,Ann Kirkpatrick,D,,D,122774,,1,medsl
 2012-AZ-house-1,general,jonathan-paton,Jonathan Paton,Jonathan Paton,R,,R,113594,,,medsl
-2012-AZ-house-1,general,,Other candidates,,O,,O,15227,,,medsl
+2012-AZ-house-1,general,kim-allen,Kim Allen,Kim Allen,O,,O,15227,,,medsl
 2012-AZ-house-2,general,ron-barber,Ron Barber,Ron Barber,D,,D,147338,1,1,medsl
 2012-AZ-house-2,general,martha-mcsally,Martha McSally,Martha McSally,R,,R,144884,,,medsl
 2012-AZ-house-2,general,,Other candidates,,O,,O,57,,,medsl
@@ -387,7 +390,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-AZ-house-8,general,,Other candidates,,O,,O,4347,,,medsl
 2012-AZ-house-9,general,kyrsten-sinema,Kyrsten Sinema,Kyrsten Sinema,D,,D,121881,,1,medsl
 2012-AZ-house-9,general,vernon-parker,Vernon Parker,Vernon B Parker,R,,R,111630,,,medsl
-2012-AZ-house-9,general,,Other candidates,,O,,O,16620,,,medsl
+2012-AZ-house-9,general,powell-gammill,Powell Gammill,Powell Gammill,L,Libertarian,O,16620,,,medsl
 2012-AZ-president,general,barack-obama,Barack Obama,Barack Obama,D,,D,1025232,1,,wikipedia
 2012-AZ-president,general,mitt-romney,Mitt Romney,Mitt Romney,R,,R,1233654,,1,wikipedia
 2012-AZ-president,general,,Other candidates,,O,,O,40368,,,wikipedia
@@ -853,7 +856,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-CO-house-1,general,,Other candidates,,O,,O,17414,,,medsl
 2012-CO-house-2,general,jared-polis,Jared Polis,Jared Polis,D,,D,234758,1,1,medsl
 2012-CO-house-2,general,kevin-lundberg,Kevin Lundberg,Kevin Lundberg,R,,R,162639,,,medsl
-2012-CO-house-2,general,,Other candidates,,O,,O,24183,,,medsl
+2012-CO-house-2,general,randy-luallin,Randy Luallin,Randy Luallin,L,Libertarian,O,13770,,,medsl
+2012-CO-house-2,general,susan-hall,Susan Hall,Susan P. Hall,G,Green,O,10413,,,medsl
 2012-CO-house-3,general,sal-pace,Sal Pace,Sal Pace,D,,D,142619,,,medsl
 2012-CO-house-3,general,scott-tipton,Scott Tipton,Scott Tipton,R,,R,185291,1,1,medsl
 2012-CO-house-3,general,,Other candidates,,O,,O,19337,,,medsl
@@ -862,13 +866,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-CO-house-4,general,,Other candidates,,O,,O,16530,,,medsl
 2012-CO-house-5,general,dave-anderson,Dave Anderson,Dave Anderson,I,,D,53318,,,medsl
 2012-CO-house-5,general,doug-lamborn,Doug Lamborn,Doug Lamborn,R,,R,199639,1,1,medsl
-2012-CO-house-5,general,,Other candidates,,O,,O,54274,,,medsl
+2012-CO-house-5,general,jim-pirtle,Jim Pirtle,Jim Pirtle,L,Libertarian,O,22778,,,medsl
+2012-CO-house-5,general,misha-luzov,Misha Luzov,Misha Luzov,G,Green,O,18284,,,medsl
+2012-CO-house-5,general,,Other candidates,,O,,O,13212,,,medsl
 2012-CO-house-6,general,joe-miklosi,Joe Miklosi,Joe Miklosi,D,,D,156937,,,medsl
 2012-CO-house-6,general,mike-coffman,Mike Coffman,Mike Coffman,R,,R,163938,1,1,medsl
-2012-CO-house-6,general,,Other candidates,,O,,O,22039,,,medsl
+2012-CO-house-6,general,kathy-polhemus,Kathy Polhemus,Kathy Polhemus,I,,O,13442,,,medsl
+2012-CO-house-6,general,patrick-provost,Patrick Provost,Patrick E. Provost,L,Libertarian,O,8597,,,medsl
 2012-CO-house-7,general,ed-perlmutter,Ed Perlmutter,Ed Perlmutter,D,,D,182460,1,1,medsl
 2012-CO-house-7,general,joe-coors,Joe Coors,Joe Coors,R,,R,139066,,,medsl
-2012-CO-house-7,general,,Other candidates,,O,,O,19444,,,medsl
+2012-CO-house-7,general,buck-bailey,Buck Bailey,Buck Bailey,L,Libertarian,O,9148,,,medsl
+2012-CO-house-7,general,dayhorse-campbell,Dayhorse Campbell,"Douglas ""Dayhorse"" Campbell",O,,O,10296,,,medsl
 2012-CO-president,general,barack-obama,Barack Obama,Barack Obama,D,,D,1323102,1,1,wikipedia
 2012-CO-president,general,mitt-romney,Mitt Romney,Mitt Romney,R,,R,1185243,,,wikipedia
 2012-CO-president,general,,Other candidates,,O,,O,61173,,,wikipedia
@@ -1039,8 +1047,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-CO-state_senate-19,general,lloyd-sweeny,Lloyd Sweeny,Lloyd A. Sweeny,O,,O,5104,,,klarner_slers
 2012-CO-state_senate-21,general,jessie-ulibarri,Jessie Ulibarri,Jessie Ulibarri,D,,D,30308,,1,klarner_slers
 2012-CO-state_senate-21,general,francine-bigelow,Francine Bigelow,Francine R. Bigelow,R,,R,16373,,,klarner_slers
-2012-CO-state_senate-22,general,,Democratic candidates,,D,,D,38845,,,klarner_slers
-2012-CO-state_senate-22,general,,Republican candidates,,R,,R,35008,,,klarner_slers
+2012-CO-state_senate-22,general,andy-kerr,Andy Kerr,Andy Kerr,D,,D,38845,,1,klarner_slers
+2012-CO-state_senate-22,general,ken-summers-co,Ken Summers,Ken Summers,R,,R,35008,,,klarner_slers
 2012-CO-state_senate-23,general,vicki-marble,Vicki Marble,Vicki Marble,R,,R,43949,,1,klarner_slers
 2012-CO-state_senate-23,general,lee-kemp,Lee Kemp,Lee Kemp,D,,D,34252,,,klarner_slers
 2012-CO-state_senate-25,general,mary-hodge,Mary Hodge,Mary Hodge,D,,D,27961,1,1,klarner_slers
@@ -1055,8 +1063,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-CO-state_senate-29,general,william-ross,William Ross,William D. Ross II,R,,R,18745,,,klarner_slers
 2012-CO-state_senate-31,general,patrick-steadman,Patrick Steadman,M. Patrick Steadman,D,,D,54390,1,1,klarner_slers
 2012-CO-state_senate-31,general,michael-carr,Michael Carr,Michael Carr,R,,R,23425,,,klarner_slers
-2012-CO-state_senate-32,general,,Democratic candidates,,D,,D,47995,,,klarner_slers
-2012-CO-state_senate-32,general,,Republican candidates,,R,,R,20505,,,klarner_slers
+2012-CO-state_senate-32,general,irene-aguilar,Irene Aguilar,Irene Aguilar,D,,D,47995,,1,klarner_slers
+2012-CO-state_senate-32,general,roger-logan,Roger Logan,Roger D. Logan,R,,R,20505,,,klarner_slers
 2012-CO-state_senate-33,general,mike-johnston,Mike Johnston,Mike Johnston,D,,D,51357,1,1,klarner_slers
 2012-CO-state_senate-33,general,jason-deberry,Jason Deberry,Jason Deberry,R,,R,8456,,,klarner_slers
 2012-CO-state_senate-35,general,larry-crowder,Larry Crowder,Larry W. Crowder,R,,R,31117,,1,klarner_slers
@@ -1566,7 +1574,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-FL-house-13,general,bill-w-young,Bill W. Young,C W Bill Young,R,,R,189605,1,1,medsl
 2012-FL-house-14,general,kathy-castor,Kathy Castor,Kathy Castor,D,,D,197121,1,1,medsl
 2012-FL-house-14,general,e-j-otero,E. J. Otero,E J Otero,R,,R,83480,,,medsl
-2012-FL-house-15,general,dennis-ross,Dennis Ross,Dennis Ross,R,,R,1,1,1,medsl
+2012-FL-house-15,general,dennis-ross,Dennis Ross,Dennis Ross,R,,R,0,1,1,medsl
 2012-FL-house-16,general,keith-fitzgerald,Keith Fitzgerald,Keith Fitzgerald,D,,D,161929,,,medsl
 2012-FL-house-16,general,vern-buchanan,Vern Buchanan,Vern Buchanan,R,,R,187147,1,1,medsl
 2012-FL-house-17,general,will-bronson,Will Bronson,William Bronson,D,,D,116766,,,medsl
@@ -1586,16 +1594,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-FL-house-20,general,,Other candidates,,O,,O,5,,,medsl
 2012-FL-house-21,general,theodore-deutch,Theodore Deutch,Theodore Deutch,D,,D,221263,1,1,medsl
 2012-FL-house-21,general,mike-trout,Mike Trout,Mike Trout,I,,R,37776,,,medsl
-2012-FL-house-21,general,,Other candidates,,O,,O,25361,,,medsl
+2012-FL-house-21,general,cesar-henao,Cesar Henao,Cesar Henao,I,,O,25361,,,medsl
 2012-FL-house-22,general,lois-frankel,Lois Frankel,Lois Frankel,D,,D,171021,,1,medsl
 2012-FL-house-22,general,adam-hasner,Adam Hasner,Adam Hasner,R,,R,142050,,,medsl
 2012-FL-house-23,general,debbie-wasserman-schultz,Debbie Wasserman Schultz,Debbie Wasserman Schultz,D,,D,174205,1,1,medsl
 2012-FL-house-23,general,karen-harrington,Karen Harrington,Karen Harrington,R,,R,98096,,,medsl
 2012-FL-house-23,general,,Other candidates,,O,,O,3129,,,medsl
-2012-FL-house-24,general,frederica-wilson,Frederica Wilson,Frederica Wilson,D,,D,1,1,1,medsl
+2012-FL-house-24,general,frederica-wilson,Frederica Wilson,Frederica Wilson,D,,D,0,1,1,medsl
 2012-FL-house-25,general,stanley-blumenthal,Stanley Blumenthal,Stanley Blumenthal,I,,D,31664,,,medsl
 2012-FL-house-25,general,mario-diaz-balart,Mario Diaz-Balart,Mario Diaz-Balart,R,,R,151466,1,1,medsl
-2012-FL-house-25,general,,Other candidates,,O,,O,17099,,,medsl
+2012-FL-house-25,general,voteforeddie-com,VoteForEddie.com,VoteForEddie.com,I,,O,17099,,,medsl
 2012-FL-house-26,general,joe-garcia,Joe Garcia,Joe Garcia,D,,D,135694,,1,medsl
 2012-FL-house-26,general,david-rivera,David Rivera,David Rivera,R,,R,108820,1,,medsl
 2012-FL-house-26,general,,Other candidates,,O,,O,8443,,,medsl
@@ -2565,8 +2573,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-IA-state_senate-46,general,shawn-hamerlinck,Shawn Hamerlinck,Shawn Hamerlinck,R,,R,13950,1,,klarner_slers
 2012-IA-state_senate-48,general,dan-zumbach,Dan Zumbach,Dan Zumbach,R,,R,16415,,1,klarner_slers
 2012-IA-state_senate-48,general,nate-willems,Nate Willems,Nate Willems,D,,D,15858,,,klarner_slers
-2012-IA-state_senate-49,general,,Democratic candidates,,D,,D,17305,,,klarner_slers
-2012-IA-state_senate-49,general,,Republican candidates,,R,,R,14398,,,klarner_slers
+2012-IA-state_senate-49,general,rita-hart,Rita Hart,Rita Hart,D,,D,17305,,1,klarner_slers
+2012-IA-state_senate-49,general,andrew-naeve,Andrew Naeve,Andrew Naeve,R,,R,14398,,,klarner_slers
 2012-IA-state_senate-50,general,pam-jochum,Pam Jochum,Pam Jochum,D,,D,20808,1,1,klarner_slers
 2012-IA-state_senate-50,general,william-johnson-ia,William Johnson,William Johnson,R,,R,9790,,,klarner_slers
 2012-IA-state_senate-6,general,mark-segebart,Mark Segebart,Mark Segebart,R,,R,16023,,1,klarner_slers
@@ -2575,7 +2583,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-IA-state_senate-8,general,al-ringgenberg,Al Ringgenberg,Al Ringgenberg,R,,R,10198,,,klarner_slers
 2012-ID-house-1,general,jimmy-farris,Jimmy Farris,Jimmy Farris,D,,D,97450,,,medsl
 2012-ID-house-1,general,raul-labrador,Raúl Labrador,Raúl Labrador,R,,R,199402,1,1,medsl
-2012-ID-house-1,general,,Other candidates,,O,,O,19872,,,medsl
+2012-ID-house-1,general,pro-life,Pro-Life,Pro-Life,I,,O,7607,,,medsl
+2012-ID-house-1,general,rob-oates,Rob Oates,Rob Oates,L,Libertarian,O,12265,,,medsl
 2012-ID-house-2,general,nicole-lefavour,Nicole Lefavour,Nicole Lefavour,D,,D,110847,,,medsl
 2012-ID-house-2,general,michael-simpson,Michael Simpson,Michael Simpson,R,,R,207412,1,1,medsl
 2012-ID-house-2,general,,Other candidates,,O,,O,235,,,medsl
@@ -2815,7 +2824,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-IL-house-4,general,,Other candidates,,O,,O,4,,,medsl
 2012-IL-house-5,general,mike-quigley,Mike Quigley,Mike Quigley,D,,D,177729,1,1,medsl
 2012-IL-house-5,general,dan-schmitt,Dan Schmitt,Dan Schmitt,R,,R,77289,,,medsl
-2012-IL-house-5,general,,Other candidates,,O,,O,15359,,,medsl
+2012-IL-house-5,general,nancy-wade,Nancy Wade,Nancy Wade,G,Green,O,14218,,,medsl
+2012-IL-house-5,general,,Other candidates,,O,,O,1141,,,medsl
 2012-IL-house-6,general,leslie-coolidge,Leslie Coolidge,Leslie Coolidge,D,,D,132991,,,medsl
 2012-IL-house-6,general,peter-roskam,Peter Roskam,Peter Roskam,R,,R,193138,1,1,medsl
 2012-IL-house-7,general,danny-davis,Danny Davis,Danny Davis,D,,D,242439,1,1,medsl
@@ -3145,7 +3155,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-IN-state_house-22,general,rebecca-kubacki,Rebecca Kubacki,Rebecca Kubacki,R,,R,17895,1,1,klarner_slers
 2012-IN-state_house-22,general,john-bonitati,John Bonitati,John Bonitati,D,,D,5787,,,klarner_slers
 2012-IN-state_house-23,general,william-friend,William Friend,William C. Friend,R,,R,14473,1,1,klarner_slers
-2012-IN-state_house-23,general,worthington,Worthington,Worthington,D,,D,6864,,,klarner_slers
+2012-IN-state_house-23,general,kerry-worthington,Kerry Worthington,Worthington,D,,D,6864,,,klarner_slers
 2012-IN-state_house-24,general,steven-braun,Steven Braun,Steven Braun,R,,R,26048,,1,klarner_slers
 2012-IN-state_house-25,general,don-lehe,Don Lehe,Donald J. Lehe,R,,R,15468,1,1,klarner_slers
 2012-IN-state_house-25,general,shane-evans,Shane Evans,Shane Evans,D,,D,10000,,,klarner_slers
@@ -3169,7 +3179,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-IN-state_house-35,general,jack-lutz,Jack Lutz,L. Jack Lutz,R,,R,14676,1,1,klarner_slers
 2012-IN-state_house-35,general,melanie-wright,Melanie Wright,Melanie Wright,D,,D,14229,,,klarner_slers
 2012-IN-state_house-36,general,terri-jo-austin,Terri Jo Austin,Terri Jo Austin,D,,D,15842,1,1,klarner_slers
-2012-IN-state_house-36,general,lycan,Lycan,Lycan,R,,R,8976,,,klarner_slers
+2012-IN-state_house-36,general,jim-lycan,Jim Lycan,Lycan,R,,R,8976,,,klarner_slers
 2012-IN-state_house-37,general,todd-huston,Todd Huston,Todd Huston,R,,R,23735,,1,klarner_slers
 2012-IN-state_house-38,general,heath-vannatter,Heath VanNatter,Heath van Natter,R,,R,19066,1,1,klarner_slers
 2012-IN-state_house-39,general,jerry-torr,Jerry Torr,Jerry Torr,R,,R,26432,1,1,klarner_slers
@@ -3326,7 +3336,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-IN-state_senate-42,general,jean-leising,Jean Leising,Jean Leising,R,,R,37152,1,1,klarner_slers
 2012-IN-state_senate-44,general,brent-steele,Brent Steele,Brent Steele,R,,R,38691,1,1,klarner_slers
 2012-IN-state_senate-5,general,ed-charbonneau,Ed Charbonneau,Ed Charbonneau,R,,R,30039,1,1,klarner_slers
-2012-IN-state_senate-5,general,porter-in,Porter,Porter,D,,D,24766,,,klarner_slers
+2012-IN-state_senate-5,general,debora-porter,Debora Porter,Porter,D,,D,24766,,,klarner_slers
 2012-IN-state_senate-50,general,vaneta-becker,Vaneta Becker,Vaneta Becker,R,,R,31126,1,1,klarner_slers
 2012-IN-state_senate-50,general,terry-white,Terry White,Terry A. White,D,,D,21038,,,klarner_slers
 2012-IN-state_senate-7,general,brandt-hershman,Brandt Hershman,Brandt Hershman,R,,R,29212,1,1,klarner_slers
@@ -3344,7 +3354,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-KS-house-3,general,kevin-yoder,Kevin Yoder,Kevin Yoder,R,,R,201087,1,1,medsl
 2012-KS-house-4,general,robert-leon-tillman,Robert Leon Tillman,Robert Leon Tillman,D,,D,81770,,,medsl
 2012-KS-house-4,general,mike-pompeo,Mike Pompeo,Mike Pompeo,R,,R,161094,1,1,medsl
-2012-KS-house-4,general,,Other candidates,,O,,O,16058,,,medsl
+2012-KS-house-4,general,thomas-jefferson,Thomas Jefferson,Thomas Jefferson,L,Libertarian,O,16058,,,medsl
 2012-KS-president,general,barack-obama,Barack Obama,Barack Obama,D,,D,440726,1,,wikipedia
 2012-KS-president,general,mitt-romney,Mitt Romney,Mitt Romney,R,,R,692634,,1,wikipedia
 2012-KS-president,general,,Other candidates,,O,,O,26611,,,wikipedia
@@ -3894,7 +3904,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MA-house-8,general,,Other candidates,,O,,O,570,,,medsl
 2012-MA-house-9,general,william-keating,William Keating,William Keating,D,,D,212754,1,1,medsl
 2012-MA-house-9,general,christopher-sheldon,Christopher Sheldon,Christopher Sheldon,R,,R,116531,,,medsl
-2012-MA-house-9,general,,Other candidates,,O,,O,33120,,,medsl
+2012-MA-house-9,general,daniel-botelho,Daniel Botelho,Daniel S. Botelho,I,,O,32655,,,medsl
+2012-MA-house-9,general,,Other candidates,,O,,O,465,,,medsl
 2012-MA-president,general,barack-obama,Barack Obama,Barack Obama,D,,D,1921290,1,1,wikipedia
 2012-MA-president,general,mitt-romney,Mitt Romney,Mitt Romney,R,,R,1188314,,,wikipedia
 2012-MA-president,general,,Other candidates,,O,,O,58163,,,wikipedia
@@ -4185,7 +4196,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MA-state_senate-worcesternorfolk,general,richard-moore,Richard Moore,Richard T. Moore,D,,D,59561,1,1,klarner_slers
 2012-MD-house-1,general,wendy-rosen,Wendy Rosen,Wendy Rosen,D,,D,92812,,,medsl
 2012-MD-house-1,general,andy-harris,Andy Harris,Andy Harris,R,,R,214204,1,1,medsl
-2012-MD-house-1,general,,Other candidates,,O,,O,30744,,,medsl
+2012-MD-house-1,general,muir-wayne-boda,Muir Wayne Boda,Muir Wayne Boda,L,Libertarian,O,12857,,,medsl
+2012-MD-house-1,general,,Other candidates,,O,,O,17887,,,medsl
 2012-MD-house-2,general,dutch-ruppersberger,Dutch Ruppersberger,C A Dutch Ruppersberger,D,,D,194088,1,1,medsl
 2012-MD-house-2,general,nancy-jacobs,Nancy Jacobs,Nancy C Jacobs,R,,R,92071,,,medsl
 2012-MD-house-2,general,,Other candidates,,O,,O,9781,,,medsl
@@ -5353,7 +5365,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MO-house-6,general,,Other candidates,,O,,O,8279,,,medsl
 2012-MO-house-7,general,jim-evans,Jim Evans,Jim Evans,D,,D,98498,,,medsl
 2012-MO-house-7,general,billy-long,Billy Long,Billy Long,R,,R,203565,1,1,medsl
-2012-MO-house-7,general,,Other candidates,,O,,O,16677,,,medsl
+2012-MO-house-7,general,kevin-craig,Kevin Craig,Kevin Craig,O,,O,16677,,,medsl
 2012-MO-house-8,general,jack-rushin,Jack Rushin,Jack Rushin,D,,D,73755,,,medsl
 2012-MO-house-8,general,jo-ann-emerson,Jo Ann Emerson,Jo Ann Emerson,R,,R,216083,1,1,medsl
 2012-MO-house-8,general,,Other candidates,,O,,O,10553,,,medsl
@@ -5368,7 +5380,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MO-secretary_of_state,general,,Other candidates,,O,,O,98371,,,state_election_office
 2012-MO-senate,general,claire-mccaskill,Claire McCaskill,Claire McCaskill,D,,D,1494125,1,1,site_files_2026-12
 2012-MO-senate,general,todd-akin,Todd Akin,Todd Akin,R,,R,1066159,,,site_files_2026-12
-2012-MO-senate,general,,Other candidates,,O,,O,165509,,,site_files_2026-12
+2012-MO-senate,general,jonathan-dine,Jonathan Dine,Jonathan Dine,O,,O,165509,,,medsl
 2012-MO-state_house-1,general,mike-thomson,Mike Thomson,Mike Thomson,R,,R,13831,1,1,klarner_slers
 2012-MO-state_house-10,general,pat-conway,Pat Conway,Pat Conway,D,,D,10244,1,1,klarner_slers
 2012-MO-state_house-100,general,sue-allen,Sue Allen,Sue Allen,R,,R,16814,1,1,klarner_slers
@@ -5659,7 +5671,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MS-house-3,general,gregg-harper,Gregg Harper,Gregg Harper,R,,R,234717,1,1,medsl
 2012-MS-house-4,general,matt-moore,Matt Moore,Matt Moore,D,,D,82344,,,medsl
 2012-MS-house-4,general,steven-palazzo,Steven Palazzo,Steven Palazzo,R,,R,182998,1,1,medsl
-2012-MS-house-4,general,,Other candidates,,O,,O,20090,,,medsl
+2012-MS-house-4,general,robert-claunch,Robert Claunch,Robert Claunch,O,,O,2108,,,medsl
+2012-MS-house-4,general,ron-williams,Ron Williams,Ron Williams,L,Libertarian,O,17982,,,medsl
 2012-MS-president,general,barack-obama,Barack Obama,Barack Obama,D,,D,562949,1,,wikipedia
 2012-MS-president,general,mitt-romney,Mitt Romney,Mitt Romney,R,,R,710746,,1,wikipedia
 2012-MS-president,general,,Other candidates,,O,,O,11889,,,wikipedia
@@ -5697,7 +5710,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MT-secretary_of_state,general,,Other candidates,,O,,O,16622,,,openelections
 2012-MT-senate,general,jon-tester,Jon Tester,Jon Tester,D,,D,236123,1,1,site_files_2026-12
 2012-MT-senate,general,denny-rehberg,Denny Rehberg,Denny Rehberg,R,,R,218051,,,site_files_2026-12
-2012-MT-senate,general,,Other candidates,,O,,O,31892,,,site_files_2026-12
+2012-MT-senate,general,dan-cox-mt,Dan Cox,Dan Cox,L,Libertarian,O,31892,,,medsl
 2012-MT-state_house-1,general,gerald-bennett,Gerald Bennett,Gerald Bennett,R,,R,3165,1,1,klarner_slers
 2012-MT-state_house-10,general,mark-blasdel,Mark Blasdel,Mark Blasdel,R,,R,4602,1,1,klarner_slers
 2012-MT-state_house-10,general,alexander-schaeffer,Alexander Schaeffer,Alexander William Schaeffer,D,,D,1550,,,klarner_slers
@@ -5886,8 +5899,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MT-state_senate-10,general,brad-hamlett,Brad Hamlett,Brad Hamlett,D,,D,4078,1,1,klarner_slers
 2012-MT-state_senate-10,general,wendy-mckamey,Wendy McKamey,Wendy McKamey,R,,R,3907,,,klarner_slers
 2012-MT-state_senate-16,general,jonathan-windy-boy,Jonathan Windy Boy,Jonathan Windy Boy,D,,D,4658,1,1,klarner_slers
-2012-MT-state_senate-17,general,,Democratic candidates,,D,,D,3823,,,klarner_slers
-2012-MT-state_senate-17,general,,Republican candidates,,R,,R,3391,,,klarner_slers
+2012-MT-state_senate-17,general,greg-jergeson,Greg Jergeson,Greg Jergeson,D,,D,3823,,1,klarner_slers
+2012-MT-state_senate-17,general,don-richman,Don Richman,Don Richman,R,,R,3391,,,klarner_slers
 2012-MT-state_senate-18,general,john-brenden,John Brenden,John Brenden,R,,R,5476,1,1,klarner_slers
 2012-MT-state_senate-18,general,julie-french,Julie French,Julie E. French,D,,D,3572,,,klarner_slers
 2012-MT-state_senate-19,general,matt-rosendale,Matt Rosendale,Matthew M. Rosendale Sr.,R,,R,5929,,1,klarner_slers
@@ -7617,8 +7630,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NV-state_senate-1,general,gregory-hughes,Gregory Hughes,Gregory Hughes,O,,O,13221,,,klarner_slers
 2012-NV-state_senate-11,general,aaron-ford,Aaron Ford,Aaron D. Ford,D,,D,22188,,1,klarner_slers
 2012-NV-state_senate-11,general,john-drake,John Drake,John Drake,R,,R,13453,,,klarner_slers
-2012-NV-state_senate-13,general,,Democratic candidates,,D,,D,25975,,,klarner_slers
-2012-NV-state_senate-13,general,,Republican candidates,,R,,R,14151,,,klarner_slers
+2012-NV-state_senate-13,general,debbie-smith,Debbie Smith,Debbie Smith,D,,D,25975,,1,klarner_slers
+2012-NV-state_senate-13,general,kathy-martin,Kathy Martin,Kathy Martin,R,,R,14151,,,klarner_slers
 2012-NV-state_senate-15,general,greg-brower,Greg Brower,Greg Brower,R,,R,29352,,1,klarner_slers
 2012-NV-state_senate-15,general,sheila-leslie,Sheila Leslie,Sheila Leslie,D,,D,29086,1,,klarner_slers
 2012-NV-state_senate-18,general,scott-hammond-nv,Scott Hammond,Scott T. Hammond,R,,R,27364,,1,klarner_slers
@@ -7636,8 +7649,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NV-state_senate-6,general,benny-yerushalmi,Benny Yerushalmi,Benny Yerushalmi,D,,D,26598,,,klarner_slers
 2012-NV-state_senate-7,general,david-parks,David Parks,David Parks,D,,D,25567,1,1,klarner_slers
 2012-NV-state_senate-7,general,trish-marsh,Trish Marsh,Trish Marsh,R,,R,14285,,,klarner_slers
-2012-NV-state_senate-9,general,,Democratic candidates,,D,,D,21849,,,klarner_slers
-2012-NV-state_senate-9,general,,Republican candidates,,R,,R,21548,,,klarner_slers
+2012-NV-state_senate-9,general,justin-jones-nv,Justin Jones,Justin Jones,D,,D,21849,,1,klarner_slers
+2012-NV-state_senate-9,general,mari-st-martin,Mari St. Martin,Mari St. Martin,R,,R,21548,,,klarner_slers
 2012-NY-house-1,general,timothy-bishop,Timothy Bishop,Timothy H Bishop,D,,D,146179,1,1,medsl
 2012-NY-house-1,general,randy-altschuler,Randy Altschuler,Randy Altschuler,R,,R,132304,,,medsl
 2012-NY-house-1,general,,Other candidates,,O,,O,176,,,medsl
@@ -7688,7 +7701,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-house-23,general,,Other candidates,,O,,O,78,,,medsl
 2012-NY-house-24,general,daniel-maffei,Daniel Maffei,Daniel B Maffei,D,,D,143044,,1,medsl
 2012-NY-house-24,general,ann-marie-buerkle,Ann Marie Buerkle,Ann Marie Buerkle,R,,R,127054,1,,medsl
-2012-NY-house-24,general,,Other candidates,,O,,O,22890,,,medsl
+2012-NY-house-24,general,ursula-rozum,Ursula Rozum,Ursula E. Rozum,O,,O,22670,,,medsl
+2012-NY-house-24,general,,Other candidates,,O,,O,220,,,medsl
 2012-NY-house-25,general,louise-mcintosh-slaughter,Louise McIntosh Slaughter,Louise McIntosh Slaughter,D,,D,179810,1,1,medsl
 2012-NY-house-25,general,maggie-brooks,Maggie Brooks,Maggie Brooks,R,,R,133389,,,medsl
 2012-NY-house-25,general,,Other candidates,,O,,O,253,,,medsl
@@ -7703,7 +7717,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NY-house-3,general,,Other candidates,,O,,O,2084,,,medsl
 2012-NY-house-4,general,carolyn-mccarthy,Carolyn McCarthy,Carolyn McCarthy,D,,D,163955,1,1,medsl
 2012-NY-house-4,general,francis-becker,Francis Becker,Francis X Becker,R,,R,85693,,,medsl
-2012-NY-house-4,general,,Other candidates,,O,,O,15652,,,medsl
+2012-NY-house-4,general,frank-scaturro,Frank Scaturro,Frank J. Scaturro,O,,O,15603,,,medsl
+2012-NY-house-4,general,,Other candidates,,O,,O,49,,,medsl
 2012-NY-house-5,general,gregory-meeks,Gregory Meeks,Gregory Meeks,D,,D,167835,1,1,medsl
 2012-NY-house-5,general,allan-jennings,Allan Jennings,Allan W Jennings,R,,R,17875,,,medsl
 2012-NY-house-5,general,,Other candidates,,O,,O,1430,,,medsl
@@ -8124,7 +8139,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OH-house-3,general,,Other candidates,,O,,O,15854,,,medsl
 2012-OH-house-4,general,jim-slone,Jim Slone,Jim Slone,D,,D,114214,,,medsl
 2012-OH-house-4,general,jim-jordan,Jim Jordan,Jim Jordan,R,,R,182643,1,1,medsl
-2012-OH-house-4,general,,Other candidates,,O,,O,16141,,,medsl
+2012-OH-house-4,general,chris-kalla,Chris Kalla,Chris Kalla,L,Libertarian,O,16141,,,medsl
 2012-OH-house-5,general,angela-zimmann,Angela Zimmann,Angela Zimmann,D,,D,137806,,,medsl
 2012-OH-house-5,general,robert-latta,Robert Latta,Robert Latta,R,,R,201514,1,1,medsl
 2012-OH-house-5,general,,Other candidates,,O,,O,12558,,,medsl
@@ -8702,8 +8717,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-OR-state_senate-12,general,annette-frank,Annette Frank,Annette Frank,D,,D,22535,,,klarner_slers
 2012-OR-state_senate-14,general,mark-hass,Mark Hass,Mark Hass,D,,D,32372,1,1,klarner_slers
 2012-OR-state_senate-14,general,gary-coe,Gary Coe,Gary Coe,R,,R,19694,,,klarner_slers
-2012-OR-state_senate-17,general,,Democratic candidates,,D,,D,37545,,,klarner_slers
-2012-OR-state_senate-17,general,,Republican candidates,,R,,R,18879,,,klarner_slers
+2012-OR-state_senate-17,general,elizabeth-steiner-hayward,Elizabeth Steiner Hayward,Elizabeth Steiner Hayward,D,,D,37545,,1,klarner_slers
+2012-OR-state_senate-17,general,john-verbeek,John Verbeek,John Verbeek,R,,R,18879,,,klarner_slers
 2012-OR-state_senate-18,general,ginny-burdick,Ginny Burdick,Ginny Burdick,D,,D,43412,1,1,klarner_slers
 2012-OR-state_senate-18,general,suzanne-gallagher,Suzanne Gallagher,Suzanne Gallagher,R,,R,19037,,,klarner_slers
 2012-OR-state_senate-2,general,herman-baertschiger,Herman Baertschiger,Herman Baertschiger Jr.,R,,R,34420,,1,klarner_slers
@@ -9138,10 +9153,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-PA-treasurer,general,,Other candidates,,O,,O,190443,,,openelections
 2012-RI-house-1,general,david-cicilline,David Cicilline,David Cicilline,D,,D,108612,1,1,medsl
 2012-RI-house-1,general,brendan-doherty,Brendan Doherty,Brendan P Doherty,R,,R,83737,,,medsl
-2012-RI-house-1,general,,Other candidates,,O,,O,12766,,,medsl
+2012-RI-house-1,general,david-vogel,David Vogel,David S. Vogel,I,,O,12494,,,medsl
+2012-RI-house-1,general,,Other candidates,,O,,O,272,,,medsl
 2012-RI-house-2,general,james-langevin,James Langevin,James Langevin,D,,D,124067,1,1,medsl
 2012-RI-house-2,general,michael-riley,Michael Riley,Michael G Riley,R,,R,78189,,,medsl
-2012-RI-house-2,general,,Other candidates,,O,,O,20404,,,medsl
+2012-RI-house-2,general,abel-collins,Abel Collins,Abel G. Collins,I,,O,20207,,,medsl
+2012-RI-house-2,general,,Other candidates,,O,,O,197,,,medsl
 2012-RI-president,general,barack-obama,Barack Obama,Barack Obama,D,,D,279677,1,1,wikipedia
 2012-RI-president,general,mitt-romney,Mitt Romney,Mitt Romney,R,,R,157204,,,wikipedia
 2012-RI-president,general,,Other candidates,,O,,O,9168,,,wikipedia
@@ -9795,10 +9812,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-TN-house-5,general,,Other candidates,,O,,O,5234,,,medsl
 2012-TN-house-6,general,scott-beasley,Scott Beasley,Scott Beasley,I,,D,34766,,,medsl
 2012-TN-house-6,general,diane-black,Diane Black,Diane Black,R,,R,184383,1,1,medsl
-2012-TN-house-6,general,,Other candidates,,O,,O,22092,,,medsl
+2012-TN-house-6,general,pat-riley,Pat Riley,Pat Riley,G,Green,O,21633,,,medsl
+2012-TN-house-6,general,,Other candidates,,O,,O,459,,,medsl
 2012-TN-house-7,general,credo-amouzouvik,Credo Amouzouvik,Credo Amouzouvik,D,,D,61679,,,medsl
 2012-TN-house-7,general,marsha-blackburn,Marsha Blackburn,Marsha Blackburn,R,,R,182730,1,1,medsl
-2012-TN-house-7,general,,Other candidates,,O,,O,12897,,,medsl
+2012-TN-house-7,general,howard-switzer,Howard Switzer,Howard Switzer,G,Green,O,4640,,,medsl
+2012-TN-house-7,general,jack-arnold,Jack Arnold,Jack Arnold,I,,O,4256,,,medsl
+2012-TN-house-7,general,lenny-ladner,Lenny Ladner,"Leonard D. ""Lenny"" Ladner",I,,O,1261,,,medsl
+2012-TN-house-7,general,wm-ryan-akin,Wm Ryan Akin,Wm Ryan Akin,I,,O,2740,,,medsl
 2012-TN-house-8,general,timothy-dixon,Timothy Dixon,Timothy D Dixon,D,,D,79490,,,medsl
 2012-TN-house-8,general,stephen-lee-fincher,Stephen Lee Fincher,Stephen Lee Fincher,R,,R,190923,1,1,medsl
 2012-TN-house-8,general,,Other candidates,,O,,O,9009,,,medsl
@@ -10623,8 +10644,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-UT-state_senate-25,general,lyle-hillyard,Lyle Hillyard,Lyle W. Hillyard,R,,R,30220,1,1,klarner_slers
 2012-UT-state_senate-27,general,david-hinkins,David Hinkins,David P. Hinkins,R,,R,25111,1,1,klarner_slers
 2012-UT-state_senate-27,general,michael-binyon,Michael Binyon,Michael L. Binyon,D,,D,9673,,,klarner_slers
-2012-UT-state_senate-28,general,,Democratic candidates,,D,,D,5894,,,klarner_slers
-2012-UT-state_senate-28,general,,Republican candidates,,R,,R,28073,,,klarner_slers
+2012-UT-state_senate-28,general,evan-vickers,Evan Vickers,Evan Vickers,R,,R,28073,,1,klarner_slers
+2012-UT-state_senate-28,general,geoffrey-chesnut,Geoffrey Chesnut,Geoffrey Chesnut,D,,D,5894,,,klarner_slers
 2012-UT-state_senate-29,general,steve-urquhart,Steve Urquhart,Steve Urquhart,R,,R,28174,1,1,klarner_slers
 2012-UT-state_senate-29,general,terence-moore,Terence Moore,Terence W. Moore,D,,D,8398,,,klarner_slers
 2012-UT-state_senate-6,general,wayne-harper,Wayne Harper,Wayne A. Harper,R,,R,19961,,1,klarner_slers
@@ -11238,7 +11259,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-WA-state_senate-40,general,john-swapp,John Swapp,John Swapp,R,,R,23959,,,klarner_slers
 2012-WA-state_senate-41,general,steve-litzow,Steve Litzow,Steve Litzow,R,,R,37314,1,1,klarner_slers
 2012-WA-state_senate-41,general,maureen-judge,Maureen Judge,Maureen Judge,D,,D,31734,,,klarner_slers
-2012-WA-state_senate-46,general,,Democratic candidates,,D,,D,56124,,,klarner_slers
+2012-WA-state_senate-46,general,david-frockt,David Frockt,David Frockt,D,,D,56124,,1,klarner_slers
 2012-WA-state_senate-49,general,annette-cleveland,Annette Cleveland,Annette Cleveland,D,,D,30390,,1,klarner_slers
 2012-WA-state_senate-49,general,eileen-qutub,Eileen Qutub,Eileen Qutub,R,,R,21634,,,klarner_slers
 2012-WA-state_senate-5,general,mark-mullet,Mark Mullet,Mark Mullet,D,,D,36765,,1,klarner_slers
@@ -11717,7 +11738,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-WV-treasurer,general,mike-hall,Mike Hall,Mike Hall,R,,R,280316,,,heda
 2012-WY-house-1,general,chris-henrichsen,Chris Henrichsen,Chris Henrichsen,D,,D,57573,,,medsl
 2012-WY-house-1,general,cynthia-lummis,Cynthia Lummis,Cynthia Lummis,R,,R,166452,1,1,medsl
-2012-WY-house-1,general,,Other candidates,,O,,O,17596,,,medsl
+2012-WY-house-1,general,daniel-clyde-cummings,Daniel Clyde Cummings,Daniel Clyde Cummings,O,,O,4963,,,medsl
+2012-WY-house-1,general,don-wills,Don Wills,Don Wills,O,,O,3775,,,medsl
+2012-WY-house-1,general,richard-brubaker,Richard Brubaker,Richard P. Brubaker,L,Libertarian,O,8442,,,medsl
+2012-WY-house-1,general,,Other candidates,,O,,O,416,,,medsl
 2012-WY-president,general,barack-obama,Barack Obama,Barack Obama,D,,D,69286,1,,wikipedia
 2012-WY-president,general,mitt-romney,Mitt Romney,Mitt Romney,R,,R,170962,,1,wikipedia
 2012-WY-president,general,,Other candidates,,O,,O,8813,,,wikipedia

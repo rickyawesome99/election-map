@@ -1,36 +1,47 @@
 import "server-only";
 // The 2012 presidential vote on the district lines each chamber's 2012-2015 elections were run on,
-// read from data/standard/district/ (stores leg_pres2012_era_{era}; lib/standard/districtFiles.ts):
-// state -> chamber -> map era (the keys of lib/stateLegPresByEra.ts) -> district code ->
-// [margin (R - D, points of the total vote), two-party votes].
+// read from data/standard/district/ (lib/standard/districtFiles.ts), in the stores' rank
+// (data/edits/district_stores.csv): that year's own precincts (leg_pres_own), then the count by district
+// Daily Kos Elections published (leg_pres2012_published), then the area overlay (leg_pres2012_era).
+// state -> chamber -> map era (the keys of lib/stateLegPresByEra.ts; an era is the one lib/stateLegWar.ts
+// reads for the election year) -> district code -> [margin (R - D, points of the total vote), two-party votes].
 //
-// The source's 2012 "Total" is the two-party vote (its later years carry the other votes too), so a
-// margin on it runs a little wide of the site's margins, which are shares of every vote cast. Each
-// state's margins are scaled by its certified two-party share of the total vote, the same for every
-// district of the state (scripts/project2012/build-state-leg-pres-2012-by-era.py).
+// The overlay's 2012 "Total" is the two-party vote, so a margin on it runs a little wide of the site's
+// margins, which are shares of every vote cast. Each state's overlay margins are scaled by its certified
+// two-party share of the total vote, the same for every district of the state
+// (scripts/project2012/build-state-leg-pres-2012-by-era.py). The other two stores carry the other votes.
 import { presPastResults } from "@/lib/raceData";
-import { legPres2012ByEraDocs, legPresOwnDocs } from "@/lib/standard/districtFiles";
+import { legPres2012ByEraDocs, legPres2012PublishedDocs, legPresOwnDocs } from "@/lib/standard/districtFiles";
 
-function build(): Record<string, Record<string, Record<string, Record<string, [number, number]>>>> {
-  const out: Record<string, Record<string, Record<string, Record<string, [number, number]>>>> = {};
-  const own = legPresOwnDocs();
-  for (const [st, doc] of Object.entries(legPres2012ByEraDocs())) {
+type Doc = Record<string, Record<string, Record<string, Record<string, [number, number]>>>>;
+const counted = (v: { demVotes: number; repVotes: number; totalVotes: number }): [number, number] =>
+  [Number((100 * (v.repVotes - v.demVotes) / v.totalVotes).toFixed(1)), v.demVotes + v.repVotes];
+
+function build(): Doc {
+  const out: Doc = {};
+  const overlay = legPres2012ByEraDocs(), published = legPres2012PublishedDocs(), own = legPresOwnDocs();
+  for (const st of [...new Set([...Object.keys(overlay), ...Object.keys(published)])].sort()) {
     const cert = presPastResults[st]?.find((r) => r.year === 2012);
     const share = cert && cert.totalVotes ? ((cert.demVotes ?? 0) + (cert.repVotes ?? 0)) / cert.totalVotes : 1;
     out[st] = {};
-    for (const [chamber, eras] of Object.entries(doc)) {
+    for (const chamber of ["house", "senate"] as const) {
+      const eras = new Set([...Object.keys(overlay[st]?.[chamber] ?? {}), ...Object.keys(published[st]?.[chamber] ?? {})]);
+      if (!eras.size) continue;
       out[st][chamber] = {};
-      for (const [era, rows] of Object.entries(eras ?? {})) {
-        out[st][chamber][era] = {};
-        for (const [code, e] of Object.entries(rows)) {
+      for (const era of [...eras].sort()) {
+        const rows: Record<string, [number, number]> = (out[st][chamber][era] = {});
+        for (const [code, e] of Object.entries(overlay[st]?.[chamber]?.[era] ?? {})) {
           const twoParty = (e.othVotes ?? 0) <= 0.002 * e.totalVotes;
-          out[st][chamber][era][code] = [Number((100 * (e.repVotes - e.demVotes) / e.totalVotes * (twoParty ? share : 1)).toFixed(1)), e.totalVotes];
+          rows[code] = [Number((100 * (e.repVotes - e.demVotes) / e.totalVotes * (twoParty ? share : 1)).toFixed(1)), e.totalVotes];
         }
-        // 2012 from that year's own precincts where the store holds the chamber: it ranks above the overlay
-        // (data/edits/district_stores.csv). Those figures carry the other votes, so the margin needs no scaling.
-        for (const [code, d] of Object.entries(own[st]?.[chamber as "house" | "senate"]?.[era] ?? {})) {
+        for (const [code, d] of Object.entries(published[st]?.[chamber]?.[era] ?? {})) {
           const v = d["2012"];
-          if (v && out[st][chamber][era][code] && v.totalVotes) out[st][chamber][era][code] = [Number((100 * (v.repVotes - v.demVotes) / v.totalVotes).toFixed(1)), v.demVotes + v.repVotes];
+          if (v && v.totalVotes) rows[code] = counted(v);
+        }
+        // that year's own precincts rank first where the store holds the chamber
+        for (const [code, d] of Object.entries(own[st]?.[chamber]?.[era] ?? {})) {
+          const v = d["2012"];
+          if (v && rows[code] && v.totalVotes) rows[code] = counted(v);
         }
       }
     }
@@ -38,4 +49,4 @@ function build(): Record<string, Record<string, Record<string, Record<string, [n
   return out;
 }
 
-export const stateLegPres2012ByEra: Record<string, Record<string, Record<string, Record<string, [number, number]>>>> = build();
+export const stateLegPres2012ByEra: Doc = build();

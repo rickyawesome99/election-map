@@ -363,9 +363,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-AR-state_senate-5,general,terry-rice,Terry Rice,Terry Rice,R,,R,31823,1,1,medsl_precinct_2024
 2024-AR-state_senate-6,general,matt-mckee,Matt McKee,Matt McKee,R,,R,29248,1,1,medsl_precinct_2024
 2024-AR-state_senate-8,general,stephanie-flowers,Stephanie Flowers,Stephanie Flowers,D,,D,20253,1,1,medsl_precinct_2024
-2024-AR-treasurer-special,general,john-pagan,John Pagan,John Pagan,D,,D,350138,,,medsl
-2024-AR-treasurer-special,general,john-thurston,John Thurston,John Thurston,R,,R,755051,,1,medsl
-2024-AR-treasurer-special,general,,Other candidates,,O,,O,49840,,,medsl
+2024-AR-treasurer-special,general,john-pagan,John Pagan,John Pagan,D,,D,350210,,,state_election_office
+2024-AR-treasurer-special,general,john-thurston,John Thurston,John Thurston,R,,R,755156,,1,state_election_office
+2024-AR-treasurer-special,general,,Other candidates,,O,,O,49847,,,state_election_office
 2024-AZ-house-1,general,amish-shah,Amish Shah,Amish Shah,D,,D,208966,,,site_files_2026-12
 2024-AZ-house-1,general,david-schweikert,David Schweikert,David Schweikert,R,,R,225538,1,1,site_files_2026-12
 2024-AZ-house-2,general,jonathan-nez,Jonathan Nez,Jonathan Nez,D,,D,184963,,,site_files_2026-12
@@ -2620,7 +2620,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-IA-state_house-62,general,ervin-sabic,Ervin Sabic,Ervin Sabic,O,,O,2273,,,wikipedia
 2024-IA-state_house-62,general,,Write-in,Write-in,O,,O,67,,,wikipedia
 2024-IA-state_house-63,general,michael-bergan,Michael Bergan,Michael Bergan,R,,R,13566,1,1,wikipedia
-2024-IA-state_house-63,general,,Write-in,Write-in,O,,O,1272,,,wikipedia
+2024-IA-state_house-63,general,kayla-koether,Kayla Koether,Kayla Koether,O,,O,984,,,wikipedia
+2024-IA-state_house-63,general,,Write-in,Write-in,O,,O,288,,,wikipedia
 2024-IA-state_house-64,general,jason-gearhart,Jason Gearhart,Jason Gearhart,R,,R,10824,,1,wikipedia
 2024-IA-state_house-64,general,ian-zahren,Ian Zahren,Ian Zahren,O,,O,5114,,,wikipedia
 2024-IA-state_house-64,general,,Write-in,Write-in,O,,O,45,,,wikipedia
@@ -2778,7 +2779,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-ID-house-1,general,,Other candidates,,O,,O,16537,,,site_files_2026-12
 2024-ID-house-2,general,david-roth,David Roth,David Roth,D,,D,126229,,,site_files_2026-12
 2024-ID-house-2,general,michael-simpson,Michael Simpson,Michael Simpson,R,,R,250119,1,1,site_files_2026-12
-2024-ID-house-2,general,,Other candidates,,O,,O,31114,,,site_files_2026-12
+2024-ID-house-2,general,idaho-sierra-law,Idaho Sierra Law,Idaho Sierra Law,O,,O,9804,,,medsl
+2024-ID-house-2,general,todd-corsetti,Todd Corsetti,Todd Corsetti,L,Libertarian,O,21310,,,medsl
 2024-ID-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,274972,,,site_files_2026-12
 2024-ID-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,605246,,1,site_files_2026-12
 2024-ID-president,general,,Other candidates,,O,,O,24839,,,site_files_2026-12
@@ -3007,7 +3009,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-IL-house-3,general,,Other candidates,,O,,O,96,,,site_files_2026-12
 2024-IL-house-4,general,chuy-garcia,Chuy García,Chuy García,D,,D,139343,1,1,site_files_2026-12
 2024-IL-house-4,general,lupe-castillo,Lupe Castillo,Lupe Castillo,R,,R,56323,,,site_files_2026-12
-2024-IL-house-4,general,,Other candidates,,O,,O,10730,,,site_files_2026-12
+2024-IL-house-4,general,ed-hershey,Ed Hershey,Ed Hershey,O,,O,10730,,,medsl
 2024-IL-house-5,general,mike-quigley,Mike Quigley,Mike Quigley,D,,D,251025,1,1,site_files_2026-12
 2024-IL-house-5,general,tom-hanson,Tom Hanson,Tommy Hanson,R,,R,112931,,,site_files_2026-12
 2024-IL-house-5,general,,Other candidates,,O,,O,9,,,site_files_2026-12
@@ -3855,7 +3857,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-KY-house-3,general,mike-craven,Mike Craven,Mike Craven,R,,R,124713,,,site_files_2026-12
 2024-KY-house-3,general,,Other candidates,,O,,O,51,,,site_files_2026-12
 2024-KY-house-4,general,thomas-massie,Thomas Massie,Thomas Massie,R,,R,278386,1,1,site_files_2026-12
-2024-KY-house-4,general,,Other candidates,,O,,O,1131,,,site_files_2026-12
+2024-KY-house-4,general,benjamin-middendorf,Benjamin Middendorf,Benjamin August Middendorf,I,,O,1131,,,medsl
 2024-KY-house-5,general,harold-rogers,Harold Rogers,Harold Rogers,R,,R,261407,1,1,site_files_2026-12
 2024-KY-house-6,general,randy-cravens,Randy Cravens,Randy Cravens,D,,D,130345,,,site_files_2026-12
 2024-KY-house-6,general,andy-barr,Andy Barr,Andy Barr,R,,R,222293,1,1,site_files_2026-12
@@ -4084,7 +4086,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MA-house-3,general,lori-trahan,Lori Trahan,Lori Trahan,D,,D,264698,1,1,site_files_2026-12
 2024-MA-house-3,general,,Other candidates,,O,,O,6861,,,site_files_2026-12
 2024-MA-house-4,general,jake-auchincloss,Jake Auchincloss,Jake Auchincloss,D,,D,289347,1,1,site_files_2026-12
-2024-MA-house-4,general,,Other candidates,,O,,O,8378,,,site_files_2026-12
+2024-MA-house-4,general,sana-fadel,Sana Fadel,Sana A Fadel,I,,O,1099,,,medsl
+2024-MA-house-4,general,,Other candidates,,O,,O,7279,,,site_files_2026-12
 2024-MA-house-5,general,katherine-clark,Katherine Clark,Katherine Clark,D,,D,286689,1,1,site_files_2026-12
 2024-MA-house-5,general,,Other candidates,,O,,O,5201,,,site_files_2026-12
 2024-MA-house-6,general,seth-moulton,Seth Moulton,Seth Moulton,D,,D,321186,1,1,site_files_2026-12
@@ -5699,7 +5702,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MO-governor,general,,Other candidates,,O,,O,63291,,,site_files_2026-12
 2024-MO-house-1,general,wesley-bell,Wesley Bell,Wesley Bell,D,,D,233312,,1,site_files_2026-12
 2024-MO-house-1,general,andrew-jones,Andrew Jones,Andrew Jones,R,,R,56453,,,site_files_2026-12
-2024-MO-house-1,general,,Other candidates,,O,,O,17500,,,site_files_2026-12
+2024-MO-house-1,general,blake-ashby,Blake Ashby,Blake Ashby,O,,O,2279,,,medsl
+2024-MO-house-1,general,don-fitz,Don Fitz,Don Fitz,O,,O,5151,,,medsl
+2024-MO-house-1,general,rochelle-riggins,Rochelle Riggins,Rochelle A Riggins,L,Libertarian,O,10070,,,medsl
 2024-MO-house-2,general,ray-hartmann,Ray Hartmann,Ray Hartmann,D,,D,182056,,,site_files_2026-12
 2024-MO-house-2,general,ann-wagner,Ann Wagner,Ann Wagner,R,,R,233444,1,1,site_files_2026-12
 2024-MO-house-2,general,,Other candidates,,O,,O,12892,,,site_files_2026-12
@@ -6328,14 +6333,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MT-state_senate-7,general,craig-pablo,Craig Pablo,Craig Pablo,D,,D,3472,,,medsl_precinct_2024
 2024-MT-superintendent,general,shannon-o-brien,Shannon O'Brien,Shannon O'Brien,D,,D,238880,,,wikipedia
 2024-MT-superintendent,general,susie-hedalen,Susie Hedalen,Susie Hedalen,R,,R,348360,,1,wikipedia
-2024-NC-agriculture_commissioner,general,sarah-taber,Sarah Taber,Sarah Taber,D,,D,2495650,,,medsl
-2024-NC-agriculture_commissioner,general,steve-troxler,Steve Troxler,Steve Troxler,R,,R,2922264,,1,medsl
-2024-NC-agriculture_commissioner,general,,Other candidates,,O,,O,135410,,,medsl
-2024-NC-attorney_general,general,jeff-jackson,Jeff Jackson,Jeff Jackson,D,,D,2874059,,1,medsl
-2024-NC-attorney_general,general,dan-bishop,Dan Bishop,Dan Bishop,R,,R,2715157,,,medsl
-2024-NC-auditor,general,jessica-holmes,Jessica Holmes,Jessica Holmes,D,,D,2632760,,,medsl
-2024-NC-auditor,general,dave-boliek,Dave Boliek,Dave Boliek,R,,R,2729583,,1,medsl
-2024-NC-auditor,general,,Other candidates,,O,,O,167613,,,medsl
+2024-NC-agriculture_commissioner,general,sarah-taber,Sarah Taber,Sarah Taber,D,,D,2496475,,,state_election_office
+2024-NC-agriculture_commissioner,general,steve-troxler,Steve Troxler,Steve Troxler,R,,R,2922486,,1,state_election_office
+2024-NC-agriculture_commissioner,general,,Other candidates,,O,,O,135513,,,state_election_office
+2024-NC-attorney_general,general,jeff-jackson,Jeff Jackson,Jeff Jackson,D,,D,2874963,,1,state_election_office
+2024-NC-attorney_general,general,dan-bishop,Dan Bishop,Dan Bishop,R,,R,2715412,,,state_election_office
+2024-NC-auditor,general,jessica-holmes,Jessica Holmes,Jessica Holmes,D,,D,2633610,,,state_election_office
+2024-NC-auditor,general,dave-boliek,Dave Boliek,Dave Boliek,R,,R,2729781,,1,state_election_office
+2024-NC-auditor,general,,Other candidates,,O,,O,167701,,,state_election_office
 2024-NC-governor,general,josh-stein,Josh Stein,Josh Stein,D,,D,3069496,,1,site_files_2026-12
 2024-NC-governor,general,mark-robinson,Mark Robinson,Mark Robinson,R,,R,2241309,,,site_files_2026-12
 2024-NC-governor,general,,Other candidates,,O,,O,280679,,,site_files_2026-12
@@ -6371,19 +6376,19 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-NC-house-8,general,mark-harris,Mark Harris,Mark Harris,R,,R,238640,,1,site_files_2026-12
 2024-NC-house-9,general,nigel-william-bristow,Nigel William Bristow,Nigel William Bristow,D,,D,140852,,,site_files_2026-12
 2024-NC-house-9,general,richard-hudson,Richard Hudson,Richard Hudson,R,,R,210042,1,1,site_files_2026-12
-2024-NC-house-9,general,,Other candidates,,O,,O,22183,,,site_files_2026-12
-2024-NC-insurance_commissioner,general,natasha-marcus,Natasha Marcus,Natasha Marcus,D,,D,2648484,,,medsl
-2024-NC-insurance_commissioner,general,mike-causey,Mike Causey,Mike Causey,R,,R,2883744,,1,medsl
-2024-NC-labor_commissioner,general,braxton-winston,Braxton Winston,Braxton Winston II,D,,D,2600423,,,medsl
-2024-NC-labor_commissioner,general,luke-farley,Luke Farley,Luke Farley,R,,R,2904058,,1,medsl
-2024-NC-lieutenant_governor,general,rachel-hunt,Rachel Hunt,Rachel Hunt,D,,D,2767682,,1,medsl
-2024-NC-lieutenant_governor,general,hal-weatherman,Hal Weatherman,Hal Weatherman,R,,R,2662988,,,medsl
-2024-NC-lieutenant_governor,general,,Other candidates,,O,,O,158019,,,medsl
+2024-NC-house-9,general,shelane-etchison,Shelane Etchison,Shelane Etchison,O,,O,22183,,,medsl
+2024-NC-insurance_commissioner,general,natasha-marcus,Natasha Marcus,Natasha Marcus,D,,D,2649356,,,state_election_office
+2024-NC-insurance_commissioner,general,mike-causey,Mike Causey,Mike Causey,R,,R,2883997,,1,state_election_office
+2024-NC-labor_commissioner,general,braxton-winston,Braxton Winston,Braxton Winston II,D,,D,2601258,,,state_election_office
+2024-NC-labor_commissioner,general,luke-farley,Luke Farley,Luke Farley,R,,R,2904332,,1,state_election_office
+2024-NC-lieutenant_governor,general,rachel-hunt,Rachel Hunt,Rachel Hunt,D,,D,2768542,,1,state_election_office
+2024-NC-lieutenant_governor,general,hal-weatherman,Hal Weatherman,Hal Weatherman,R,,R,2663184,,,state_election_office
+2024-NC-lieutenant_governor,general,,Other candidates,,O,,O,158130,,,state_election_office
 2024-NC-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,2715375,,,site_files_2026-12
 2024-NC-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,2898423,,1,site_files_2026-12
 2024-NC-president,general,,Other candidates,,O,,O,85343,,,site_files_2026-12
-2024-NC-secretary_of_state,general,elaine-marshall,Elaine Marshall,Elaine Marshall,D,,D,2837096,,1,medsl
-2024-NC-secretary_of_state,general,chad-brown-nc,Chad Brown,Chad Brown,R,,R,2722537,,,medsl
+2024-NC-secretary_of_state,general,elaine-marshall,Elaine Marshall,Elaine Marshall,D,,D,2837996,,1,state_election_office
+2024-NC-secretary_of_state,general,chad-brown-nc,Chad Brown,Chad Brown,R,,R,2722796,,,state_election_office
 2024-NC-state_house-1,general,ed-goodwin,Ed Goodwin,Edward C Goodwin,R,,R,31950,1,1,medsl_precinct_2024
 2024-NC-state_house-1,general,susan-sawin,Susan Sawin,Susan A Sawin,D,,D,17160,,,medsl_precinct_2024
 2024-NC-state_house-10,general,john-bell-nc,John Bell,John Bell,R,,R,24475,1,1,medsl_precinct_2024
@@ -6723,16 +6728,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-NC-state_senate-8,general,katherine-randall,Katherine Randall,Katherine Randall,D,,D,58546,,,medsl_precinct_2024
 2024-NC-state_senate-9,general,brent-jackson,Brent Jackson,Brent Jackson,R,,R,68634,1,1,medsl_precinct_2024
 2024-NC-state_senate-9,general,jamie-campbell-bowles,Jamie Campbell Bowles,Jamie Campbell Bowles,D,,D,36900,,,medsl_precinct_2024
-2024-NC-superintendent,general,mo-green,Mo Green,Mo Green,D,,D,2836723,,1,medsl
-2024-NC-superintendent,general,michele-morrow,Michele Morrow,Michele Morrow,R,,R,2706689,,,medsl
-2024-NC-treasurer,general,wesley-harris,Wesley Harris,Wesley Harris,D,,D,2628589,,,medsl
-2024-NC-treasurer,general,brad-briner,Brad Briner,Brad Briner,R,,R,2899778,,1,medsl
+2024-NC-superintendent,general,mo-green,Mo Green,Mo Green,D,,D,2837608,,1,state_election_office
+2024-NC-superintendent,general,michele-morrow,Michele Morrow,Michele Morrow,R,,R,2706955,,,state_election_office
+2024-NC-treasurer,general,wesley-harris,Wesley Harris,Wesley Harris,D,,D,2629447,,,state_election_office
+2024-NC-treasurer,general,brad-briner,Brad Briner,Brad Briner,R,,R,2900060,,1,state_election_office
 2024-ND-auditor,general,tim-lamb,Tim Lamb,Timothy Lamb,D,,D,108962,,,openelections
 2024-ND-auditor,general,josh-gallion,Josh Gallion,Josh Gallion,R,,R,241270,,1,openelections
 2024-ND-auditor,general,,Other candidates,,O,,O,761,,,openelections
 2024-ND-governor,general,merrill-piepkorn,Merrill Piepkorn,Merrill Piepkorn,D,,D,94043,,,site_files_2026-12
 2024-ND-governor,general,kelly-armstrong,Kelly Armstrong,Kelly Armstrong,R,,R,247056,,1,site_files_2026-12
-2024-ND-governor,general,,Other candidates,,O,,O,20837,,,site_files_2026-12
+2024-ND-governor,general,,Other candidates,,O,,O,20852,,,site_files_2026-12
 2024-ND-house-1,general,trygve-hammer,Trygve Hammer,Trygve Hammer,D,,D,109231,,,site_files_2026-12
 2024-ND-house-1,general,julie-fedorchak,Julie Fedorchak,Julie Fedorchak,R,,R,249101,,1,site_files_2026-12
 2024-ND-house-1,general,,Other candidates,,O,,O,1455,,,site_files_2026-12
@@ -8166,8 +8171,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-NM-state_house-54,general,christian-scott-ehmling,Christian Scott Ehmling,Christian Scott Ehmling,O,,O,1678,,,nm_sos
 2024-NM-state_house-55,general,cathrynn-brown,Cathrynn Brown,Cathrynn Brown,R,,R,9919,1,1,nm_sos
 2024-NM-state_house-56,general,harlan-vincent,Harlan Vincent,Harlan Vincent,R,,R,10951,1,1,nm_sos
-2024-NM-state_house-57,general,,Democratic candidates,,D,,D,8244,,,nm_sos
-2024-NM-state_house-57,general,,Republican candidates,,R,,R,8374,,,nm_sos
+2024-NM-state_house-57,general,catherine-cullen,Catherine Cullen,Catherine Cullen,R,,R,8374,,1,nm_sos
+2024-NM-state_house-57,general,michelle-eleanor-sandoval,Michelle Eleanor Sandoval,Michelle Sandoval,D,,D,8244,,,nm_sos
 2024-NM-state_house-58,general,angelita-meija,Angelita Meija,Angelita Meija,R,,R,5823,,1,nm_sos
 2024-NM-state_house-59,general,jared-hembree,Jared Hembree,Jared Hembree,R,,R,9547,1,1,nm_sos
 2024-NM-state_house-6,general,eliseo-alcon,Eliseo Alcon,Eliseo Alcon,D,,D,5946,1,1,nm_sos
@@ -8185,7 +8190,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-NM-state_house-68,general,nathan-brooks,Nathan Brooks,Nathan T. Brooks,R,,R,7007,,,nm_sos
 2024-NM-state_house-69,general,michelle-abeyta,Michelle Abeyta,Michelle Paulene Abeyta,D,,D,6303,,1,nm_sos
 2024-NM-state_house-7,general,tanya-mirabal-moya,Tanya Mirabal Moya,Tanya Mirabal Moya,R,,R,7789,1,1,nm_sos
-2024-NM-state_house-70,general,,Democratic candidates,,D,,D,8342,,,nm_sos
+2024-NM-state_house-70,general,anita-gonzales,Anita Gonzales,Anita Gonzales,D,,D,8342,,1,nm_sos
 2024-NM-state_house-8,general,brian-baca,Brian Baca,Brian Baca,R,,R,11123,1,1,nm_sos
 2024-NM-state_house-9,general,patty-lundstrom,Patty Lundstrom,Patricia Lundstrom,D,,D,7019,1,1,nm_sos
 2024-NM-state_senate-1,general,bill-sharer,Bill Sharer,William Sharer,R,,R,14505,1,1,nm_sos
@@ -9280,14 +9285,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-OH-state_senate-8,general,ty-hogan,Ty Hogan,Ty Hogan,D,,D,82775,,,medsl_precinct_2024
 2024-OK-house-1,general,dennis-baker,Dennis Baker,Dennis Baker,D,,D,107903,,,site_files_2026-12
 2024-OK-house-1,general,kevin-hern,Kevin Hern,Kevin Hern,R,,R,188832,1,1,site_files_2026-12
-2024-OK-house-1,general,,Other candidates,,O,,O,15766,,,site_files_2026-12
+2024-OK-house-1,general,mark-david-garcia-sanders,Mark David Garcia Sanders,Mark David Garcia Sanders,O,,O,15766,,,medsl
 2024-OK-house-2,general,brandon-wade,Brandon Wade,Brandon Wade,D,,D,68841,,,site_files_2026-12
 2024-OK-house-2,general,josh-brecheen,Josh Brecheen,Josh Brecheen,R,,R,238123,1,1,site_files_2026-12
 2024-OK-house-2,general,,Other candidates,,O,,O,14061,,,site_files_2026-12
 2024-OK-house-3,general,frank-lucas,Frank Lucas,Frank Lucas,R,,R,0,1,1,site_files_2026-12
 2024-OK-house-4,general,mary-brannon,Mary Brannon,Mary Brannon,D,,D,86641,,,site_files_2026-12
 2024-OK-house-4,general,tom-cole,Tom Cole,Tom Cole,R,,R,199962,1,1,site_files_2026-12
-2024-OK-house-4,general,,Other candidates,,O,,O,19870,,,site_files_2026-12
+2024-OK-house-4,general,james-stacy,James Stacy,James Stacy,O,,O,19870,,,medsl
 2024-OK-house-5,general,madison-horn,Madison Horn,Madison Horn,D,,D,134471,,,site_files_2026-12
 2024-OK-house-5,general,stephanie-bice,Stephanie Bice,Stephanie Bice,R,,R,207636,1,1,site_files_2026-12
 2024-OK-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,499599,,,site_files_2026-12
@@ -11178,7 +11183,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-house-18-special,general,kevin-dural,Kevin Dural,Kevin Dural,R,Republican,O,21257,,,wikipedia
 2024-TX-house-19,general,nathan-lewis,Nathan Lewis,Nathan Lewis,I,,D,27461,,,house_clerk
 2024-TX-house-19,general,jodey-arrington,Jodey Arrington,Jodey Arrington,R,,R,214950,1,1,house_clerk
-2024-TX-house-19,general,,Other candidates,,O,,O,23964,,,house_clerk
+2024-TX-house-19,general,bernard-johnson,Bernard Johnson,Bernard Johnson,L,Libertarian,O,23964,,,medsl
 2024-TX-house-2,general,peter-filler,Peter Filler,Peter Filler,D,,D,112252,,,site_files_2026-12
 2024-TX-house-2,general,dan-crenshaw,Dan Crenshaw,Dan Crenshaw,R,,R,214631,1,1,site_files_2026-12
 2024-TX-house-20,general,joaquin-castro,Joaquin Castro,Joaquin Castro,D,,D,157890,1,1,site_files_2026-12
@@ -11187,7 +11192,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-house-21,general,,Other candidates,,O,,O,8914,,,site_files_2026-12
 2024-TX-house-22,general,marquette-greene-scott,Marquette Greene-Scott,Marquette Greene-Scott,D,,D,127604,,,site_files_2026-12
 2024-TX-house-22,general,troy-nehls,Troy Nehls,Troy Nehls,R,,R,209285,1,1,site_files_2026-12
-2024-TX-house-23,general,limon,Limon,Limon,D,,D,109373,,,site_files_2026-12
+2024-TX-house-23,general,santos-limon,Santos Limon,Limon,D,,D,109373,,,site_files_2026-12
 2024-TX-house-23,general,tony-gonzales,Tony Gonzales,Tony Gonzales,R,,R,180720,1,1,site_files_2026-12
 2024-TX-house-24,general,sam-eppler,Sam Eppler,Sam Eppler,D,,D,149518,,,site_files_2026-12
 2024-TX-house-24,general,beth-van-duyne,Beth Van Duyne,Beth Van Duyne,R,,R,227108,1,1,site_files_2026-12
@@ -11239,300 +11244,301 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,4835250,,,site_files_2026-12
 2024-TX-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,6393597,,1,site_files_2026-12
 2024-TX-president,general,,Other candidates,,O,,O,159827,,,site_files_2026-12
-2024-TX-railroad_commission-Seat_2,general,katherine-culbert,Katherine Culbert,Katherine Culbert,D,,D,4275865,,,medsl
-2024-TX-railroad_commission-Seat_2,general,christi-craddick,Christi Craddick,Christi Craddick,R,,R,6100181,,1,medsl
-2024-TX-railroad_commission-Seat_2,general,,Other candidates,,O,,O,591150,,,medsl
+2024-TX-railroad_commission-Seat_2,general,katherine-culbert,Katherine Culbert,Katherine Culbert,D,,D,4275865,,,state_election_office
+2024-TX-railroad_commission-Seat_2,general,christi-craddick,Christi Craddick,Christi Craddick,R,,R,6100181,,1,state_election_office
+2024-TX-railroad_commission-Seat_2,general,,Other candidates,,O,,O,591150,,,state_election_office
 2024-TX-senate,general,colin-allred,Colin Allred,Colin Allred,D,,D,5031249,,,site_files_2026-12
 2024-TX-senate,general,ted-cruz,Ted Cruz,Ted Cruz,R,,R,5990741,1,1,site_files_2026-12
 2024-TX-senate,general,,Other candidates,,O,,O,269864,,,site_files_2026-12
-2024-TX-state_house-1,general,vandeaver,Vandeaver,Vandeaver,R,,R,66843,,1,medsl_precinct_2024
-2024-TX-state_house-10,general,harrison,Harrison,Harrison,R,,R,68706,,1,medsl_precinct_2024
-2024-TX-state_house-10,general,brummell,Brummell,Brummell,O,,O,888,,,medsl_precinct_2024
-2024-TX-state_house-10,general,schroppel,Schroppel,Schroppel,O,,O,40,,,medsl_precinct_2024
-2024-TX-state_house-100,general,jones-tx,Jones,Jones,D,,D,34119,,1,medsl_precinct_2024
-2024-TX-state_house-101,general,turner-tx,Turner,Turner,D,,D,40337,,1,medsl_precinct_2024
-2024-TX-state_house-101,general,burgess,Burgess,Burgess,R,,R,21781,,,medsl_precinct_2024
-2024-TX-state_house-102,general,ramos,Ramos,Ramos,D,,D,35788,,1,medsl_precinct_2024
-2024-TX-state_house-103,general,anchia,Anchia,Anchia,D,,D,40330,,1,medsl_precinct_2024
-2024-TX-state_house-104,general,gonzalez-tx,Gonzalez,Gonzalez,D,,D,33295,,1,medsl_precinct_2024
-2024-TX-state_house-105,general,meza,Meza,Meza,D,,D,22850,,1,medsl_precinct_2024
-2024-TX-state_house-105,general,cannaday,Cannaday,Cannaday,R,,R,18928,,,medsl_precinct_2024
-2024-TX-state_house-106,general,patterson-tx,Patterson,Patterson,R,,R,61381,,1,medsl_precinct_2024
-2024-TX-state_house-106,general,johnston,Johnston,Johnston,D,,D,39941,,,medsl_precinct_2024
-2024-TX-state_house-107,general,garcia-tx,Garcia,Garcia,D,,D,29546,,1,medsl_precinct_2024
-2024-TX-state_house-108,general,meyer,Meyer,Meyer,R,,R,60227,,1,medsl_precinct_2024
-2024-TX-state_house-108,general,ginsberg,Ginsberg,Ginsberg,D,,D,44307,,,medsl_precinct_2024
-2024-TX-state_house-109,general,davis-tx,Davis,Davis,D,,D,56138,,1,medsl_precinct_2024
-2024-TX-state_house-11,general,shofner,Shofner,Shofner,R,,R,62338,,1,medsl_precinct_2024
-2024-TX-state_house-110,general,rose,Rose,Rose,D,,D,30618,,1,medsl_precinct_2024
-2024-TX-state_house-111,general,davis-tx,Davis,Davis,D,,D,53039,,1,medsl_precinct_2024
-2024-TX-state_house-112,general,button,Button,Button,R,,R,47456,,1,medsl_precinct_2024
-2024-TX-state_house-112,general,bishop,Bishop,Bishop,D,,D,40645,,,medsl_precinct_2024
-2024-TX-state_house-113,general,bowers-tx,Bowers,Bowers,D,,D,33547,,1,medsl_precinct_2024
-2024-TX-state_house-113,general,stanley,Stanley,Stanley,R,,R,25732,,,medsl_precinct_2024
-2024-TX-state_house-114,general,bryant,Bryant,Bryant,D,,D,43554,,1,medsl_precinct_2024
-2024-TX-state_house-114,general,ramsey,Ramsey,Ramsey,R,,R,25839,,,medsl_precinct_2024
+2024-TX-state_house-1,general,gary-vandeaver,Gary VanDeaver,Vandeaver,R,,R,66843,,1,medsl_precinct_2024
+2024-TX-state_house-10,general,brian-harrison-tx,Brian Harrison,Harrison,R,,R,68706,,1,medsl_precinct_2024
+2024-TX-state_house-10,general,jennifer-brummell,Jennifer Brummell,Brummell,O,,O,888,,,medsl_precinct_2024
+2024-TX-state_house-10,general,jeremy-schroppel,Jeremy Schroppel,Schroppel,O,,O,40,,,medsl_precinct_2024
+2024-TX-state_house-100,general,venton-jones,Venton Jones,Jones,D,,D,34119,,1,medsl_precinct_2024
+2024-TX-state_house-101,general,chris-turner-tx,Chris Turner,Turner,D,,D,40337,,1,medsl_precinct_2024
+2024-TX-state_house-101,general,clint-burgess,Clint Burgess,Burgess,R,,R,21781,,,medsl_precinct_2024
+2024-TX-state_house-102,general,ana-maria-rodriguez-ramos,Ana-Maria Rodriguez Ramos,Ramos,D,,D,35788,,1,medsl_precinct_2024
+2024-TX-state_house-103,general,rafael-anchia,Rafael Anchía,Anchia,D,,D,40330,,1,medsl_precinct_2024
+2024-TX-state_house-104,general,jessica-gonzalez,Jessica González,Gonzalez,D,,D,33295,,1,medsl_precinct_2024
+2024-TX-state_house-105,general,terry-meza,Terry Meza,Meza,D,,D,22850,,1,medsl_precinct_2024
+2024-TX-state_house-105,general,rose-cannaday,Rose Cannaday,Cannaday,R,,R,18928,,,medsl_precinct_2024
+2024-TX-state_house-106,general,jared-patterson,Jared Patterson,Patterson,R,,R,61381,,1,medsl_precinct_2024
+2024-TX-state_house-106,general,hava-johnston,Hava Johnston,Johnston,D,,D,39941,,,medsl_precinct_2024
+2024-TX-state_house-107,general,linda-garcia,Linda Garcia,Garcia,D,,D,29546,,1,medsl_precinct_2024
+2024-TX-state_house-108,general,morgan-meyer,Morgan Meyer,Meyer,R,,R,60227,,1,medsl_precinct_2024
+2024-TX-state_house-108,general,elizabeth-ginsberg,Elizabeth Ginsberg,Ginsberg,D,,D,44307,,,medsl_precinct_2024
+2024-TX-state_house-109,general,aicha-davis,Aicha Davis,Davis,D,,D,56138,,1,medsl_precinct_2024
+2024-TX-state_house-11,general,joanne-shofner,Joanne Shofner,Shofner,R,,R,62338,,1,medsl_precinct_2024
+2024-TX-state_house-110,general,toni-rose,Toni Rose,Rose,D,,D,30618,,1,medsl_precinct_2024
+2024-TX-state_house-111,general,yvonne-davis,Yvonne Davis,Davis,D,,D,53039,,1,medsl_precinct_2024
+2024-TX-state_house-112,general,angie-chen-button,Angie Chen Button,Button,R,,R,47456,,1,medsl_precinct_2024
+2024-TX-state_house-112,general,averie-bishop,Averie Bishop,Bishop,D,,D,40645,,,medsl_precinct_2024
+2024-TX-state_house-113,general,rhetta-andrews-bowers,Rhetta Andrews Bowers,Bowers,D,,D,33547,,1,medsl_precinct_2024
+2024-TX-state_house-113,general,stephen-stanley-tx,Stephen Stanley,Stanley,R,,R,25732,,,medsl_precinct_2024
+2024-TX-state_house-114,general,john-bryant,John Bryant,Bryant,D,,D,43554,,1,medsl_precinct_2024
+2024-TX-state_house-114,general,aimee-ramsey,Aimee Ramsey,Ramsey,R,,R,25839,,,medsl_precinct_2024
 2024-TX-state_house-115,general,garcia-hernandez,Garcia Hernandez,Garcia Hernandez,D,,D,37692,,1,medsl_precinct_2024
-2024-TX-state_house-115,general,jun,Jun,Jun,R,,R,31709,,,medsl_precinct_2024
+2024-TX-state_house-115,general,john-jun,John Jun,Jun,R,,R,31709,,,medsl_precinct_2024
 2024-TX-state_house-116,general,martinez-fischer,Martinez Fischer,Martinez Fischer,D,,D,38044,,1,medsl_precinct_2024
-2024-TX-state_house-116,general,crain,Crain,Crain,R,,R,19596,,,medsl_precinct_2024
-2024-TX-state_house-117,general,cortez,Cortez,Cortez,D,,D,40066,,1,medsl_precinct_2024
-2024-TX-state_house-117,general,mostyn,Mostyn,Mostyn,R,,R,29021,,,medsl_precinct_2024
-2024-TX-state_house-118,general,lujan,Lujan,Lujan,R,,R,39246,,1,medsl_precinct_2024
-2024-TX-state_house-118,general,carranza,Carranza,Carranza,D,,D,36624,,,medsl_precinct_2024
-2024-TX-state_house-119,general,campos,Campos,Campos,D,,D,38160,,1,medsl_precinct_2024
-2024-TX-state_house-119,general,grable,Grable,Grable,R,,R,21763,,,medsl_precinct_2024
-2024-TX-state_house-12,general,wharton,Wharton,Wharton,R,,R,64105,,1,medsl_precinct_2024
+2024-TX-state_house-116,general,darryl-crain,Darryl Crain,Crain,R,,R,19596,,,medsl_precinct_2024
+2024-TX-state_house-117,general,philip-cortez,Philip Cortez,Cortez,D,,D,40066,,1,medsl_precinct_2024
+2024-TX-state_house-117,general,ben-mostyn,Ben Mostyn,Mostyn,R,,R,29021,,,medsl_precinct_2024
+2024-TX-state_house-118,general,john-lujan,John Lujan,Lujan,R,,R,39246,,1,medsl_precinct_2024
+2024-TX-state_house-118,general,kristian-carranza,Kristian Carranza,Carranza,D,,D,36624,,,medsl_precinct_2024
+2024-TX-state_house-119,general,liz-campos,Liz Campos,Campos,D,,D,38160,,1,medsl_precinct_2024
+2024-TX-state_house-119,general,brandon-grable,Brandon Grable,Grable,R,,R,21763,,,medsl_precinct_2024
+2024-TX-state_house-12,general,trey-wharton,Trey Wharton,Wharton,R,,R,64105,,1,medsl_precinct_2024
 2024-TX-state_house-12,general,howard-mullins,Howard Mullins,Howard Mullins,D,,D,19325,,,medsl_precinct_2024
 2024-TX-state_house-120,general,gervin-hawkins,Gervin Hawkins,Gervin Hawkins,D,,D,38208,,1,medsl_precinct_2024
-2024-TX-state_house-121,general,lahood,Lahood,Lahood,R,,R,51013,,1,medsl_precinct_2024
-2024-TX-state_house-121,general,swift,Swift,Swift,D,,D,46104,,,medsl_precinct_2024
-2024-TX-state_house-122,general,dorazio,Dorazio,Dorazio,R,,R,64018,,1,medsl_precinct_2024
-2024-TX-state_house-122,general,geary,Geary,Geary,D,,D,46180,,,medsl_precinct_2024
-2024-TX-state_house-123,general,bernal,Bernal,Bernal,D,,D,44043,,1,medsl_precinct_2024
-2024-TX-state_house-124,general,garcia-tx,Garcia,Garcia,D,,D,30345,,1,medsl_precinct_2024
-2024-TX-state_house-124,general,soto,Soto,Soto,R,,R,18981,,,medsl_precinct_2024
-2024-TX-state_house-125,general,lopez,Lopez,Lopez,D,,D,48251,,1,medsl_precinct_2024
-2024-TX-state_house-126,general,harless,Harless,Harless,R,,R,59749,,1,medsl_precinct_2024
-2024-TX-state_house-126,general,smith-tx,Smith,Smith,O,,O,616,,,medsl_precinct_2024
-2024-TX-state_house-127,general,cunningham,Cunningham,Cunningham,R,,R,55048,,1,medsl_precinct_2024
-2024-TX-state_house-127,general,lehr,Lehr,Lehr,D,,D,35932,,,medsl_precinct_2024
-2024-TX-state_house-128,general,cain,Cain,Cain,R,,R,45372,,1,medsl_precinct_2024
-2024-TX-state_house-128,general,crews,Crews,Crews,D,,D,19181,,,medsl_precinct_2024
-2024-TX-state_house-128,general,hagan-tx,Hagan,Hagan,O,,O,1932,,,medsl_precinct_2024
-2024-TX-state_house-129,general,paul,Paul,Paul,R,,R,52419,,1,medsl_precinct_2024
-2024-TX-state_house-129,general,peterson,Peterson,Peterson,D,,D,33758,,,medsl_precinct_2024
-2024-TX-state_house-13,general,orr-tx,Orr,Orr,R,,R,55317,,1,medsl_precinct_2024
-2024-TX-state_house-13,general,hunter,Hunter,Hunter,D,,D,17301,,,medsl_precinct_2024
-2024-TX-state_house-130,general,oliverson,Oliverson,Oliverson,R,,R,63270,,1,medsl_precinct_2024
-2024-TX-state_house-130,general,robinson,Robinson,Robinson,D,,D,28671,,,medsl_precinct_2024
-2024-TX-state_house-131,general,allen-tx,Allen,Allen,D,,D,36948,,1,medsl_precinct_2024
-2024-TX-state_house-132,general,schofield,Schofield,Schofield,R,,R,53928,,1,medsl_precinct_2024
-2024-TX-state_house-132,general,west,West,West,D,,D,37846,,,medsl_precinct_2024
-2024-TX-state_house-133,general,deayala,Deayala,Deayala,R,,R,54283,,1,medsl_precinct_2024
-2024-TX-state_house-134,general,johnson-tx,Johnson,Johnson,D,,D,61037,,1,medsl_precinct_2024
-2024-TX-state_house-134,general,douglas,Douglas,Douglas,R,,R,38480,,,medsl_precinct_2024
-2024-TX-state_house-135,general,rosenthal,Rosenthal,Rosenthal,D,,D,43114,,1,medsl_precinct_2024
-2024-TX-state_house-136,general,bucy,Bucy,Bucy,D,,D,45185,,1,medsl_precinct_2024
-2024-TX-state_house-136,general,salahuddin,Salahuddin,Salahuddin,R,,R,27665,,,medsl_precinct_2024
-2024-TX-state_house-137,general,,Wu,Wu,D,,D,19286,,1,medsl_precinct_2024
-2024-TX-state_house-137,general,sharp,Sharp,Sharp,O,,O,5988,,,medsl_precinct_2024
-2024-TX-state_house-138,general,hull-tx,Hull,Hull,R,,R,42022,,1,medsl_precinct_2024
-2024-TX-state_house-138,general,morales,Morales,Morales,D,,D,31671,,,medsl_precinct_2024
+2024-TX-state_house-121,general,marc-lahood,Marc LaHood,Lahood,R,,R,51013,,1,medsl_precinct_2024
+2024-TX-state_house-121,general,laurel-swift,Laurel Swift,Swift,D,,D,46104,,,medsl_precinct_2024
+2024-TX-state_house-122,general,mark-dorazio,Mark Dorazio,Dorazio,R,,R,64018,,1,medsl_precinct_2024
+2024-TX-state_house-122,general,kevin-geary,Kevin Geary,Geary,D,,D,46180,,,medsl_precinct_2024
+2024-TX-state_house-123,general,diego-bernal,Diego Bernal,Bernal,D,,D,44043,,1,medsl_precinct_2024
+2024-TX-state_house-124,general,josey-garcia,Josey Garcia,Garcia,D,,D,30345,,1,medsl_precinct_2024
+2024-TX-state_house-124,general,sylvia-soto,Sylvia Soto,Soto,R,,R,18981,,,medsl_precinct_2024
+2024-TX-state_house-125,general,ray-lopez,Ray Lopez,Lopez,D,,D,48251,,1,medsl_precinct_2024
+2024-TX-state_house-126,general,sam-harless,Sam Harless,Harless,R,,R,59749,,1,medsl_precinct_2024
+2024-TX-state_house-126,general,sarah-smith-tx,Sarah Smith,Smith,O,,O,616,,,medsl_precinct_2024
+2024-TX-state_house-127,general,charles-cunningham,Charles Cunningham,Cunningham,R,,R,55048,,1,medsl_precinct_2024
+2024-TX-state_house-127,general,john-lehr,John Lehr,Lehr,D,,D,35932,,,medsl_precinct_2024
+2024-TX-state_house-128,general,briscoe-cain,Briscoe Cain,Cain,R,,R,45372,,1,medsl_precinct_2024
+2024-TX-state_house-128,general,charles-crews,Charles Crews,Crews,D,,D,19181,,,medsl_precinct_2024
+2024-TX-state_house-128,general,kevin-hagan-tx,Kevin Hagan,Hagan,O,,O,1932,,,medsl_precinct_2024
+2024-TX-state_house-129,general,dennis-paul,Dennis Paul,Paul,R,,R,52419,,1,medsl_precinct_2024
+2024-TX-state_house-129,general,doug-peterson,Doug Peterson,Peterson,D,,D,33758,,,medsl_precinct_2024
+2024-TX-state_house-13,general,angelia-orr,Angelia Orr,Orr,R,,R,55317,,1,medsl_precinct_2024
+2024-TX-state_house-13,general,albert-hunter,Albert Hunter,Hunter,D,,D,17301,,,medsl_precinct_2024
+2024-TX-state_house-130,general,tom-oliverson,Tom Oliverson,Oliverson,R,,R,63270,,1,medsl_precinct_2024
+2024-TX-state_house-130,general,brett-robinson,Brett Robinson,Robinson,D,,D,28671,,,medsl_precinct_2024
+2024-TX-state_house-131,general,alma-allen,Alma Allen,Allen,D,,D,36948,,1,medsl_precinct_2024
+2024-TX-state_house-132,general,michael-schofield,Michael Schofield,Schofield,R,,R,53928,,1,medsl_precinct_2024
+2024-TX-state_house-132,general,chase-west,Chase West,West,D,,D,37846,,,medsl_precinct_2024
+2024-TX-state_house-133,general,mano-deayala,Mano DeAyala,Deayala,R,,R,54283,,1,medsl_precinct_2024
+2024-TX-state_house-134,general,ann-johnson,Ann Johnson,Johnson,D,,D,61037,,1,medsl_precinct_2024
+2024-TX-state_house-134,general,audrey-douglas,Audrey Douglas,Douglas,R,,R,38480,,,medsl_precinct_2024
+2024-TX-state_house-135,general,jon-rosenthal,Jon Rosenthal,Rosenthal,D,,D,43114,,1,medsl_precinct_2024
+2024-TX-state_house-136,general,john-bucy,John Bucy,Bucy,D,,D,45185,,1,medsl_precinct_2024
+2024-TX-state_house-136,general,amin-salahuddin,Amin Salahuddin,Salahuddin,R,,R,27665,,,medsl_precinct_2024
+2024-TX-state_house-137,general,gene-wu,Gene Wu,Wu,D,,D,19286,,1,medsl_precinct_2024
+2024-TX-state_house-137,general,lee-sharp,Lee Sharp,Sharp,O,,O,5988,,,medsl_precinct_2024
+2024-TX-state_house-138,general,lacey-hull,Lacey Hull,Hull,R,,R,42022,,1,medsl_precinct_2024
+2024-TX-state_house-138,general,stephanie-morales,Stephanie Morales,Morales,D,,D,31671,,,medsl_precinct_2024
 2024-TX-state_house-139,general,ward-johnson,Ward Johnson,Ward Johnson,D,,D,46196,,1,medsl_precinct_2024
-2024-TX-state_house-14,general,dyson,Dyson,Dyson,R,,R,40262,,1,medsl_precinct_2024
-2024-TX-state_house-14,general,medina,Medina,Medina,D,,D,26332,,,medsl_precinct_2024
-2024-TX-state_house-140,general,walle,Walle,Walle,D,,D,22272,,1,medsl_precinct_2024
-2024-TX-state_house-141,general,thompson,Thompson,Thompson,D,,D,32492,,1,medsl_precinct_2024
-2024-TX-state_house-142,general,dutton,Dutton,Dutton,D,,D,41430,,1,medsl_precinct_2024
-2024-TX-state_house-143,general,hernandez,Hernandez,Hernandez,D,,D,27796,,1,medsl_precinct_2024
-2024-TX-state_house-144,general,perez,Perez,Perez,D,,D,26617,,1,medsl_precinct_2024
-2024-TX-state_house-145,general,morales,Morales,Morales,D,,D,46104,,1,medsl_precinct_2024
-2024-TX-state_house-146,general,simmons-tx,Simmons,Simmons,D,,D,42840,,1,medsl_precinct_2024
-2024-TX-state_house-146,general,york,York,York,R,,R,12282,,,medsl_precinct_2024
-2024-TX-state_house-147,general,jones-tx,Jones,Jones,D,,D,47828,,1,medsl_precinct_2024
-2024-TX-state_house-147,general,gutierrez,Gutierrez,Gutierrez,R,,R,16332,,,medsl_precinct_2024
+2024-TX-state_house-14,general,paul-dyson,Paul Dyson,Dyson,R,,R,40262,,1,medsl_precinct_2024
+2024-TX-state_house-14,general,fred-medina,Fred Medina,Medina,D,,D,26332,,,medsl_precinct_2024
+2024-TX-state_house-140,general,armando-walle,Armando Walle,Walle,D,,D,22272,,1,medsl_precinct_2024
+2024-TX-state_house-141,general,senfronia-thompson,Senfronia Thompson,Thompson,D,,D,32492,,1,medsl_precinct_2024
+2024-TX-state_house-142,general,harold-dutton,Harold Dutton,Dutton,D,,D,41430,,1,medsl_precinct_2024
+2024-TX-state_house-143,general,ana-hernandez,Ana Hernandez,Hernandez,D,,D,27796,,1,medsl_precinct_2024
+2024-TX-state_house-144,general,mary-ann-perez,Mary Ann Perez,Perez,D,,D,26617,,1,medsl_precinct_2024
+2024-TX-state_house-145,general,christina-morales,Christina Morales,Morales,D,,D,46104,,1,medsl_precinct_2024
+2024-TX-state_house-146,general,lauren-simmons,Lauren Simmons,Simmons,D,,D,42840,,1,medsl_precinct_2024
+2024-TX-state_house-146,general,lance-york,Lance York,York,R,,R,12282,,,medsl_precinct_2024
+2024-TX-state_house-147,general,jolanda-jones,Jolanda Jones,Jones,D,,D,47828,,1,medsl_precinct_2024
+2024-TX-state_house-147,general,claudio-gutierrez,Claudio Gutierrez,Gutierrez,R,,R,16332,,,medsl_precinct_2024
 2024-TX-state_house-148,general,morales-shaw,Morales Shaw,Morales Shaw,D,,D,28341,,1,medsl_precinct_2024
-2024-TX-state_house-148,general,smith-tx,Smith,Smith,R,,R,23246,,,medsl_precinct_2024
-2024-TX-state_house-149,general,,Vo,Vo,D,,D,26921,,1,medsl_precinct_2024
-2024-TX-state_house-149,general,truong,Truong,Truong,R,,R,20291,,,medsl_precinct_2024
-2024-TX-state_house-15,general,toth,Toth,Toth,R,,R,73720,,1,medsl_precinct_2024
-2024-TX-state_house-150,general,swanson-tx,Swanson,Swanson,R,,R,48000,,1,medsl_precinct_2024
-2024-TX-state_house-150,general,jimenez,Jimenez,Jimenez,D,,D,32181,,,medsl_precinct_2024
-2024-TX-state_house-16,general,metcalf,Metcalf,Metcalf,R,,R,73385,,1,medsl_precinct_2024
-2024-TX-state_house-16,general,midler,Midler,Midler,D,,D,17930,,,medsl_precinct_2024
-2024-TX-state_house-17,general,gerdes,Gerdes,Gerdes,R,,R,53531,,1,medsl_precinct_2024
-2024-TX-state_house-17,general,venable,Venable,Venable,D,,D,27389,,,medsl_precinct_2024
-2024-TX-state_house-18,general,holt,Holt,Holt,R,,R,69326,,1,medsl_precinct_2024
-2024-TX-state_house-18,general,steele,Steele,Steele,O,,O,10749,,,medsl_precinct_2024
-2024-TX-state_house-19,general,troxclair,Troxclair,Troxclair,R,,R,87416,,1,medsl_precinct_2024
-2024-TX-state_house-19,general,handley,Handley,Handley,D,,D,31486,,,medsl_precinct_2024
-2024-TX-state_house-19,general,sawin,Sawin,Sawin,O,,O,4478,,,medsl_precinct_2024
-2024-TX-state_house-2,general,money,Money,Money,R,,R,71222,,1,medsl_precinct_2024
-2024-TX-state_house-2,general,washington,Washington,Washington,D,,D,17182,,,medsl_precinct_2024
-2024-TX-state_house-20,general,wilson-tx,Wilson,Wilson,R,,R,64086,,1,medsl_precinct_2024
-2024-TX-state_house-20,general,wyman,Wyman,Wyman,D,,D,43148,,,medsl_precinct_2024
-2024-TX-state_house-21,general,phelan,Phelan,Phelan,R,,R,66398,,1,medsl_precinct_2024
-2024-TX-state_house-22,general,manuel,Manuel,Manuel,D,,D,34336,,1,medsl_precinct_2024
+2024-TX-state_house-148,general,kay-smith,Kay Smith,Smith,R,,R,23246,,,medsl_precinct_2024
+2024-TX-state_house-149,general,hubert-vo,Hubert Vo,Vo,D,,D,26921,,1,medsl_precinct_2024
+2024-TX-state_house-149,general,lily-truong,Lily Truong,Truong,R,,R,20291,,,medsl_precinct_2024
+2024-TX-state_house-15,general,steve-toth,Steve Toth,Toth,R,,R,73720,,1,medsl_precinct_2024
+2024-TX-state_house-150,general,valoree-swanson,Valoree Swanson,Swanson,R,,R,48000,,1,medsl_precinct_2024
+2024-TX-state_house-150,general,marisela-jimenez,Marisela Jimenez,Jimenez,D,,D,32181,,,medsl_precinct_2024
+2024-TX-state_house-16,general,will-metcalf,Will Metcalf,Metcalf,R,,R,73385,,1,medsl_precinct_2024
+2024-TX-state_house-16,general,mike-midler,Mike Midler,Midler,D,,D,17930,,,medsl_precinct_2024
+2024-TX-state_house-17,general,stan-gerdes,Stan Gerdes,Gerdes,R,,R,53531,,1,medsl_precinct_2024
+2024-TX-state_house-17,general,desiree-venable,Desiree Venable,Venable,D,,D,27389,,,medsl_precinct_2024
+2024-TX-state_house-18,general,janis-holt,Janis Holt,Holt,R,,R,69326,,1,medsl_precinct_2024
+2024-TX-state_house-18,general,seth-steele,Seth Steele,Steele,O,,O,10749,,,medsl_precinct_2024
+2024-TX-state_house-19,general,ellen-troxclair,Ellen Troxclair,Troxclair,R,,R,87416,,1,medsl_precinct_2024
+2024-TX-state_house-19,general,dwain-handley,Dwain Handley,Handley,D,,D,31486,,,medsl_precinct_2024
+2024-TX-state_house-19,general,kodi-sawin,Kodi Sawin,Sawin,O,,O,4478,,,medsl_precinct_2024
+2024-TX-state_house-2,general,brent-money,Brent Money,Money,R,,R,71222,,1,medsl_precinct_2024
+2024-TX-state_house-2,general,kristen-washington,Kristen Washington,Washington,D,,D,17182,,,medsl_precinct_2024
+2024-TX-state_house-20,general,terry-wilson,Terry Wilson,Wilson,R,,R,64086,,1,medsl_precinct_2024
+2024-TX-state_house-20,general,stephen-wyman,Stephen Wyman,Wyman,D,,D,43148,,,medsl_precinct_2024
+2024-TX-state_house-21,general,dade-phelan,Dade Phelan,Phelan,R,,R,66398,,1,medsl_precinct_2024
+2024-TX-state_house-22,general,christian-manuel,Christian Manuel,Manuel,D,,D,34336,,1,medsl_precinct_2024
 2024-TX-state_house-23,general,leo-wilson,Leo Wilson,Leo Wilson,R,,R,53841,,1,medsl_precinct_2024
-2024-TX-state_house-23,general,merugumala,Merugumala,Merugumala,D,,D,26680,,,medsl_precinct_2024
-2024-TX-state_house-24,general,bonnen,Bonnen,Bonnen,R,,R,78761,,1,medsl_precinct_2024
-2024-TX-state_house-25,general,vasut,Vasut,Vasut,R,,R,47002,,1,medsl_precinct_2024
-2024-TX-state_house-25,general,daggett,Daggett,Daggett,D,,D,29999,,,medsl_precinct_2024
-2024-TX-state_house-26,general,morgan-tx,Morgan,Morgan,R,,R,48561,,1,medsl_precinct_2024
-2024-TX-state_house-26,general,lee-tx,Lee,Lee,D,,D,33505,,,medsl_precinct_2024
-2024-TX-state_house-27,general,reynolds,Reynolds,Reynolds,D,,D,57594,,1,medsl_precinct_2024
+2024-TX-state_house-23,general,dev-merugumala,Dev Merugumala,Merugumala,D,,D,26680,,,medsl_precinct_2024
+2024-TX-state_house-24,general,greg-bonnen,Greg Bonnen,Bonnen,R,,R,78761,,1,medsl_precinct_2024
+2024-TX-state_house-25,general,cody-vasut,Cody Vasut,Vasut,R,,R,47002,,1,medsl_precinct_2024
+2024-TX-state_house-25,general,j-daggett,J. Daggett,Daggett,D,,D,29999,,,medsl_precinct_2024
+2024-TX-state_house-26,general,matt-morgan-tx,Matt Morgan,Morgan,R,,R,48561,,1,medsl_precinct_2024
+2024-TX-state_house-26,general,daniel-lee,Daniel Lee,Lee,D,,D,33505,,,medsl_precinct_2024
+2024-TX-state_house-27,general,ron-reynolds,Ron Reynolds,Reynolds,D,,D,57594,,1,medsl_precinct_2024
 2024-TX-state_house-27,general,max-alalibo,Max Alalibo,Max Alalibo,R,,R,24908,,,medsl_precinct_2024
-2024-TX-state_house-28,general,gates,Gates,Gates,R,,R,56890,,1,medsl_precinct_2024
-2024-TX-state_house-28,general,rocha,Rocha,Rocha,D,,D,37058,,,medsl_precinct_2024
-2024-TX-state_house-29,general,barry-tx,Barry,Barry,R,,R,49655,,1,medsl_precinct_2024
-2024-TX-state_house-29,general,bell-tx,Bell,Bell,D,,D,31060,,,medsl_precinct_2024
-2024-TX-state_house-3,general,bell-tx,Bell,Bell,R,,R,85793,,1,medsl_precinct_2024
-2024-TX-state_house-30,general,louderback,Louderback,Louderback,R,,R,57180,,1,medsl_precinct_2024
-2024-TX-state_house-30,general,bassham,Bassham,Bassham,D,,D,17120,,,medsl_precinct_2024
-2024-TX-state_house-31,general,guillen,Guillen,Guillen,R,,R,50653,,1,medsl_precinct_2024
-2024-TX-state_house-32,general,hunter,Hunter,Hunter,R,,R,54091,,1,medsl_precinct_2024
-2024-TX-state_house-32,general,mcauliffe,McAuliffe,McAuliffe,D,,D,24656,,,medsl_precinct_2024
-2024-TX-state_house-33,general,pierson,Pierson,Pierson,R,,R,70996,,1,medsl_precinct_2024
-2024-TX-state_house-34,general,villalobos,Villalobos,Villalobos,R,,R,28553,,1,medsl_precinct_2024
-2024-TX-state_house-34,general,ortiz,Ortiz,Ortiz,D,,D,23013,,,medsl_precinct_2024
-2024-TX-state_house-35,general,longoria,Longoria,Longoria,D,,D,25896,,1,medsl_precinct_2024
-2024-TX-state_house-36,general,munoz,Munoz,Munoz,D,,D,32483,,1,medsl_precinct_2024
-2024-TX-state_house-37,general,lopez,Lopez,Lopez,R,,R,30590,,1,medsl_precinct_2024
-2024-TX-state_house-37,general,gracia,Gracia,Gracia,D,,D,25014,,,medsl_precinct_2024
-2024-TX-state_house-38,general,gamez,Gamez,Gamez,D,,D,33944,,1,medsl_precinct_2024
-2024-TX-state_house-39,general,martinez,Martinez,Martinez,D,,D,26962,,1,medsl_precinct_2024
-2024-TX-state_house-39,general,garcia-tx,Garcia,Garcia,R,,R,17308,,,medsl_precinct_2024
-2024-TX-state_house-4,general,bell-tx,Bell,Bell,R,,R,60287,,1,medsl_precinct_2024
+2024-TX-state_house-28,general,gary-gates,Gary Gates,Gates,R,,R,56890,,1,medsl_precinct_2024
+2024-TX-state_house-28,general,marty-rocha,Marty Rocha,Rocha,D,,D,37058,,,medsl_precinct_2024
+2024-TX-state_house-29,general,jeff-barry,Jeff Barry,Barry,R,,R,49655,,1,medsl_precinct_2024
+2024-TX-state_house-29,general,adrienne-bell,Adrienne Bell,Bell,D,,D,31060,,,medsl_precinct_2024
+2024-TX-state_house-3,general,cecil-bell,Cecil Bell,Bell,R,,R,85793,,1,medsl_precinct_2024
+2024-TX-state_house-30,general,a-j-louderback,A.J. Louderback,Louderback,R,,R,57180,,1,medsl_precinct_2024
+2024-TX-state_house-30,general,stephanie-bassham,Stephanie Bassham,Bassham,D,,D,17120,,,medsl_precinct_2024
+2024-TX-state_house-31,general,ryan-guillen,Ryan Guillen,Guillen,R,,R,50653,,1,medsl_precinct_2024
+2024-TX-state_house-32,general,todd-hunter,Todd Hunter,Hunter,R,,R,54091,,1,medsl_precinct_2024
+2024-TX-state_house-32,general,cathy-mcauliffe,Cathy McAuliffe,McAuliffe,D,,D,24656,,,medsl_precinct_2024
+2024-TX-state_house-33,general,katrina-pierson,Katrina Pierson,Pierson,R,,R,70996,,1,medsl_precinct_2024
+2024-TX-state_house-34,general,denise-villalobos,Denise Villalobos,Villalobos,R,,R,28553,,1,medsl_precinct_2024
+2024-TX-state_house-34,general,solomon-ortiz,Solomon Ortiz,Ortiz,D,,D,23013,,,medsl_precinct_2024
+2024-TX-state_house-35,general,oscar-longoria,Oscar Longoria,Longoria,D,,D,25896,,1,medsl_precinct_2024
+2024-TX-state_house-36,general,sergio-munoz,Sergio Muñoz,Munoz,D,,D,32483,,1,medsl_precinct_2024
+2024-TX-state_house-37,general,janie-lopez,Janie Lopez,Lopez,R,,R,30590,,1,medsl_precinct_2024
+2024-TX-state_house-37,general,jonathan-gracia,Jonathan Gracia,Gracia,D,,D,25014,,,medsl_precinct_2024
+2024-TX-state_house-38,general,erin-gamez,Erin Gámez,Gamez,D,,D,33944,,1,medsl_precinct_2024
+2024-TX-state_house-39,general,armando-martinez,Armando Martinez,Martinez,D,,D,26962,,1,medsl_precinct_2024
+2024-TX-state_house-39,general,jimmie-garcia,Jimmie Garcia,Garcia,R,,R,17308,,,medsl_precinct_2024
+2024-TX-state_house-4,general,keith-bell,Keith Bell,Bell,R,,R,60287,,1,medsl_precinct_2024
 2024-TX-state_house-4,general,bar-sela,Bar Sela,Bar Sela,D,,D,26240,,,medsl_precinct_2024
-2024-TX-state_house-40,general,canales,Canales,Canales,D,,D,34671,,1,medsl_precinct_2024
+2024-TX-state_house-40,general,terry-canales,Terry Canales,Canales,D,,D,34671,,1,medsl_precinct_2024
 2024-TX-state_house-41,general,bobby-guerra,Bobby Guerra,Bobby Guerra,D,,D,30589,,1,medsl_precinct_2024
 2024-TX-state_house-41,general,john-guerra,John Guerra,John Robert Guerra,R,,R,26618,,,medsl_precinct_2024
-2024-TX-state_house-42,general,raymond-tx,Raymond,Raymond,D,,D,38584,,1,medsl_precinct_2024
-2024-TX-state_house-43,general,lozano,Lozano,Lozano,R,,R,43812,,1,medsl_precinct_2024
-2024-TX-state_house-43,general,casarez,Casarez,Casarez,D,,D,21842,,,medsl_precinct_2024
-2024-TX-state_house-44,general,schoolcraft,Schoolcraft,Schoolcraft,R,,R,57466,,1,medsl_precinct_2024
-2024-TX-state_house-44,general,norman,Norman,Norman,D,,D,30780,,,medsl_precinct_2024
-2024-TX-state_house-45,general,zwiener,Zwiener,Zwiener,D,,D,52912,,1,medsl_precinct_2024
-2024-TX-state_house-45,general,moreno,Moreno,Moreno,R,,R,40312,,,medsl_precinct_2024
-2024-TX-state_house-46,general,cole,Cole,Cole,D,,D,60832,,1,medsl_precinct_2024
-2024-TX-state_house-46,general,kosich,Kosich,Kosich,R,,R,22223,,,medsl_precinct_2024
-2024-TX-state_house-47,general,goodwin,Goodwin,Goodwin,D,,D,59016,,1,medsl_precinct_2024
-2024-TX-state_house-47,general,firsing,Firsing,Firsing,R,,R,39066,,,medsl_precinct_2024
-2024-TX-state_house-48,general,howard-tx,Howard,Howard,D,,D,72631,,1,medsl_precinct_2024
-2024-TX-state_house-48,general,mccarthy-tx,McCarthy,McCarthy,O,,O,14871,,,medsl_precinct_2024
-2024-TX-state_house-49,general,hinojosa,Hinojosa,Hinojosa,D,,D,80498,,1,medsl_precinct_2024
-2024-TX-state_house-5,general,hefner,Hefner,Hefner,R,,R,74381,,1,medsl_precinct_2024
-2024-TX-state_house-5,general,nichols,Nichols,Nichols,O,,O,910,,,medsl_precinct_2024
-2024-TX-state_house-50,general,talarico,Talarico,Talarico,D,,D,48289,,1,medsl_precinct_2024
-2024-TX-state_house-51,general,flores,Flores,Flores,D,,D,52801,,1,medsl_precinct_2024
-2024-TX-state_house-52,general,harris-tx,Harris,Harris,R,,R,62830,,1,medsl_precinct_2024
-2024-TX-state_house-52,general,birkholz,Birkholz,Birkholz,D,,D,48884,,,medsl_precinct_2024
-2024-TX-state_house-53,general,virdell,Virdell,Virdell,R,,R,76176,,1,medsl_precinct_2024
-2024-TX-state_house-53,general,herrera,Herrera,Herrera,D,,D,21058,,,medsl_precinct_2024
-2024-TX-state_house-53,general,holk,Holk,Holk,O,,O,2230,,,medsl_precinct_2024
-2024-TX-state_house-54,general,buckley,Buckley,Buckley,R,,R,34526,,1,medsl_precinct_2024
-2024-TX-state_house-54,general,richardson-tx,Richardson,Richardson,D,,D,21993,,,medsl_precinct_2024
-2024-TX-state_house-55,general,hickland,Hickland,Hickland,R,,R,39455,,1,medsl_precinct_2024
-2024-TX-state_house-55,general,lee-tx,Lee,Lee,D,,D,29269,,,medsl_precinct_2024
+2024-TX-state_house-42,general,richard-raymond,Richard Raymond,Raymond,D,,D,38584,,1,medsl_precinct_2024
+2024-TX-state_house-43,general,jose-lozano,Jose Lozano,Lozano,R,,R,43812,,1,medsl_precinct_2024
+2024-TX-state_house-43,general,mariana-casarez,Mariana Casarez,Casarez,D,,D,21842,,,medsl_precinct_2024
+2024-TX-state_house-44,general,alan-schoolcraft,Alan Schoolcraft,Schoolcraft,R,,R,57466,,1,medsl_precinct_2024
+2024-TX-state_house-44,general,eric-norman,Eric Norman,Norman,D,,D,30780,,,medsl_precinct_2024
+2024-TX-state_house-45,general,erin-zwiener,Erin Zwiener,Zwiener,D,,D,52912,,1,medsl_precinct_2024
+2024-TX-state_house-45,general,tennyson-moreno,Tennyson Moreno,Moreno,R,,R,40312,,,medsl_precinct_2024
+2024-TX-state_house-46,general,sheryl-cole,Sheryl Cole,Cole,D,,D,60832,,1,medsl_precinct_2024
+2024-TX-state_house-46,general,nikki-kosich,Nikki Kosich,Kosich,R,,R,22223,,,medsl_precinct_2024
+2024-TX-state_house-47,general,vikki-goodwin,Vikki Goodwin,Goodwin,D,,D,59016,,1,medsl_precinct_2024
+2024-TX-state_house-47,general,scott-firsing,Scott Firsing,Firsing,R,,R,39066,,,medsl_precinct_2024
+2024-TX-state_house-48,general,donna-howard,Donna Howard,Howard,D,,D,72631,,1,medsl_precinct_2024
+2024-TX-state_house-48,general,daniel-jerome-mccarthy,Daniel Jerome McCarthy,McCarthy,O,,O,14871,,,medsl_precinct_2024
+2024-TX-state_house-49,general,gina-hinojosa,Gina Hinojosa,Hinojosa,D,,D,80498,,1,medsl_precinct_2024
+2024-TX-state_house-5,general,cole-hefner,Cole Hefner,Hefner,R,,R,74381,,1,medsl_precinct_2024
+2024-TX-state_house-5,general,nancy-nichols,Nancy Nichols,Nichols,O,,O,910,,,medsl_precinct_2024
+2024-TX-state_house-50,general,james-talarico,James Talarico,Talarico,D,,D,48289,,1,medsl_precinct_2024
+2024-TX-state_house-51,general,maria-luisa-flores,Maria Luisa Flores,Flores,D,,D,52801,,1,medsl_precinct_2024
+2024-TX-state_house-52,general,caroline-harris-davila,Caroline Harris Davila,Harris,R,,R,62830,,1,medsl_precinct_2024
+2024-TX-state_house-52,general,jennie-birkholz,Jennie Birkholz,Birkholz,D,,D,48884,,,medsl_precinct_2024
+2024-TX-state_house-53,general,wes-virdell,Wes Virdell,Virdell,R,,R,76176,,1,medsl_precinct_2024
+2024-TX-state_house-53,general,joe-herrera,Joe Herrera,Herrera,D,,D,21058,,,medsl_precinct_2024
+2024-TX-state_house-53,general,brian-holk,Brian Holk,Holk,O,,O,2230,,,medsl_precinct_2024
+2024-TX-state_house-54,general,brad-buckley,Brad Buckley,Buckley,R,,R,34526,,1,medsl_precinct_2024
+2024-TX-state_house-54,general,dawn-richardson,Dawn Richardson,Richardson,D,,D,21993,,,medsl_precinct_2024
+2024-TX-state_house-55,general,hillary-hickland,Hillary Hickland,Hickland,R,,R,39455,,1,medsl_precinct_2024
+2024-TX-state_house-55,general,jennifer-lee,Jennifer Lee,Lee,D,,D,29269,,,medsl_precinct_2024
 2024-TX-state_house-56,general,pat-curry,Pat Curry,Pat Curry,R,,R,56195,,1,medsl_precinct_2024
 2024-TX-state_house-56,general,erin-shank,Erin Shank,Erin Shank,D,,D,25733,,,medsl_precinct_2024
 2024-TX-state_house-56-special,general,pat-curry,Pat Curry,Pat Curry,R,,R,56001,,1,ballotpedia
 2024-TX-state_house-56-special,general,erin-shank,Erin Shank,Erin Shank,D,,D,25762,,,ballotpedia
-2024-TX-state_house-57,general,hayes,Hayes,Hayes,R,,R,51865,,1,medsl_precinct_2024
-2024-TX-state_house-57,general,johnson-tx,Johnson,Johnson,D,,D,34279,,,medsl_precinct_2024
-2024-TX-state_house-57,general,hamilton,Hamilton,Hamilton,O,,O,2870,,,medsl_precinct_2024
-2024-TX-state_house-58,general,kerwin,Kerwin,Kerwin,R,,R,63760,,1,medsl_precinct_2024
-2024-TX-state_house-58,general,windmann,Windmann,Windmann,O,,O,13935,,,medsl_precinct_2024
-2024-TX-state_house-59,general,slawson,Slawson,Slawson,R,,R,64147,,1,medsl_precinct_2024
-2024-TX-state_house-59,general,bohm,Bohm,Bohm,D,,D,15367,,,medsl_precinct_2024
-2024-TX-state_house-6,general,alders,Alders,Alders,R,,R,56497,,1,medsl_precinct_2024
-2024-TX-state_house-6,general,grace,Grace,Grace,D,,D,22158,,,medsl_precinct_2024
-2024-TX-state_house-60,general,olcott,Olcott,Olcott,R,,R,93326,,1,medsl_precinct_2024
-2024-TX-state_house-61,general,richardson-tx,Richardson,Richardson,R,,R,58513,,1,medsl_precinct_2024
-2024-TX-state_house-61,general,adams-tx,Adams,Adams,D,,D,39632,,,medsl_precinct_2024
-2024-TX-state_house-62,general,luther-tx,Luther,Luther,R,,R,67062,,1,medsl_precinct_2024
-2024-TX-state_house-62,general,drake-tx,Drake,Drake,D,,D,19240,,,medsl_precinct_2024
-2024-TX-state_house-63,general,bumgarner,Bumgarner,Bumgarner,R,,R,46861,,1,medsl_precinct_2024
-2024-TX-state_house-63,general,beckley,Beckley,Beckley,D,,D,37326,,,medsl_precinct_2024
-2024-TX-state_house-64,general,hopper-tx,Hopper,Hopper,R,,R,59542,,1,medsl_precinct_2024
-2024-TX-state_house-64,general,brewer,Brewer,Brewer,D,,D,34786,,,medsl_precinct_2024
-2024-TX-state_house-65,general,little,Little,Little,R,,R,60284,,1,medsl_precinct_2024
-2024-TX-state_house-65,general,deburr,Deburr,Deburr,D,,D,39686,,,medsl_precinct_2024
-2024-TX-state_house-66,general,shaheen,Shaheen,Shaheen,R,,R,58294,,1,medsl_precinct_2024
-2024-TX-state_house-66,general,carstens,Carstens,Carstens,D,,D,37098,,,medsl_precinct_2024
-2024-TX-state_house-67,general,leach,Leach,Leach,R,,R,56107,,1,medsl_precinct_2024
-2024-TX-state_house-67,general,washington,Washington,Washington,D,,D,37051,,,medsl_precinct_2024
-2024-TX-state_house-68,general,spiller,Spiller,Spiller,R,,R,79554,,1,medsl_precinct_2024
-2024-TX-state_house-68,general,swann,Swann,Swann,D,,D,11705,,,medsl_precinct_2024
-2024-TX-state_house-69,general,frank,Frank,Frank,R,,R,53583,,1,medsl_precinct_2024
-2024-TX-state_house-69,general,coppage,Coppage,Coppage,D,,D,14518,,,medsl_precinct_2024
-2024-TX-state_house-7,general,dean,Dean,Dean,R,,R,59056,,1,medsl_precinct_2024
-2024-TX-state_house-7,general,cooper,Cooper,Cooper,D,,D,20520,,,medsl_precinct_2024
-2024-TX-state_house-70,general,plesa,Plesa,Plesa,D,,D,38183,,1,medsl_precinct_2024
-2024-TX-state_house-70,general,kinard,Kinard,Kinard,R,,R,34933,,,medsl_precinct_2024
-2024-TX-state_house-71,general,lambert,Lambert,Lambert,R,,R,58413,,1,medsl_precinct_2024
-2024-TX-state_house-71,general,goolsbee,Goolsbee,Goolsbee,D,,D,13678,,,medsl_precinct_2024
-2024-TX-state_house-72,general,darby,Darby,Darby,R,,R,57821,,1,medsl_precinct_2024
-2024-TX-state_house-73,general,isaac,Isaac,Isaac,R,,R,91924,,1,medsl_precinct_2024
-2024-TX-state_house-73,general,duval-tx,Duval,Duval,D,,D,36686,,,medsl_precinct_2024
-2024-TX-state_house-74,general,morales,Morales,Morales,D,,D,28203,,1,medsl_precinct_2024
-2024-TX-state_house-74,general,garza,Garza,Garza,R,,R,26378,,,medsl_precinct_2024
-2024-TX-state_house-75,general,gonzalez-tx,Gonzalez,Gonzalez,D,,D,35033,,1,medsl_precinct_2024
-2024-TX-state_house-76,general,lalani,Lalani,Lalani,D,,D,39770,,1,medsl_precinct_2024
-2024-TX-state_house-76,general,simmons-tx,Simmons,Simmons,R,,R,30615,,,medsl_precinct_2024
-2024-TX-state_house-77,general,perez,Perez,Perez,D,,D,35427,,1,medsl_precinct_2024
-2024-TX-state_house-78,general,moody-tx,Moody,Moody,D,,D,45474,,1,medsl_precinct_2024
+2024-TX-state_house-57,general,richard-hayes,Richard Hayes,Hayes,R,,R,51865,,1,medsl_precinct_2024
+2024-TX-state_house-57,general,collin-johnson-tx,Collin Johnson,Johnson,D,,D,34279,,,medsl_precinct_2024
+2024-TX-state_house-57,general,darren-hamilton,Darren Hamilton,Hamilton,O,,O,2870,,,medsl_precinct_2024
+2024-TX-state_house-58,general,helen-kerwin,Helen Kerwin,Kerwin,R,,R,63760,,1,medsl_precinct_2024
+2024-TX-state_house-58,general,richard-windmann,Richard Windmann,Windmann,O,,O,13935,,,medsl_precinct_2024
+2024-TX-state_house-59,general,shelby-slawson,Shelby Slawson,Slawson,R,,R,64147,,1,medsl_precinct_2024
+2024-TX-state_house-59,general,hannah-bohm,Hannah Bohm,Bohm,D,,D,15367,,,medsl_precinct_2024
+2024-TX-state_house-6,general,daniel-alders,Daniel Alders,Alders,R,,R,56497,,1,medsl_precinct_2024
+2024-TX-state_house-6,general,cody-grace,Cody Grace,Grace,D,,D,22158,,,medsl_precinct_2024
+2024-TX-state_house-60,general,mike-olcott,Mike Olcott,Olcott,R,,R,93326,,1,medsl_precinct_2024
+2024-TX-state_house-61,general,keresa-richardson,Keresa Richardson,Richardson,R,,R,58513,,1,medsl_precinct_2024
+2024-TX-state_house-61,general,tony-adams-tx,Tony Adams,Adams,D,,D,39632,,,medsl_precinct_2024
+2024-TX-state_house-62,general,shelley-luther,Shelley Luther,Luther,R,,R,67062,,1,medsl_precinct_2024
+2024-TX-state_house-62,general,tiffany-drake-tx,Tiffany Drake,Drake,D,,D,19240,,,medsl_precinct_2024
+2024-TX-state_house-63,general,ben-bumgarner,Ben Bumgarner,Bumgarner,R,,R,46861,,1,medsl_precinct_2024
+2024-TX-state_house-63,general,michelle-beckley,Michelle Beckley,Beckley,D,,D,37326,,,medsl_precinct_2024
+2024-TX-state_house-64,general,andy-hopper,Andy Hopper,Hopper,R,,R,59542,,1,medsl_precinct_2024
+2024-TX-state_house-64,general,angela-brewer,Angela Brewer,Brewer,D,,D,34786,,,medsl_precinct_2024
+2024-TX-state_house-65,general,mitch-little,Mitch Little,Little,R,,R,60284,,1,medsl_precinct_2024
+2024-TX-state_house-65,general,detrick-deburr,Detrick Deburr,Deburr,D,,D,39686,,,medsl_precinct_2024
+2024-TX-state_house-66,general,matt-shaheen,Matt Shaheen,Shaheen,R,,R,58294,,1,medsl_precinct_2024
+2024-TX-state_house-66,general,david-carstens,David Carstens,Carstens,D,,D,37098,,,medsl_precinct_2024
+2024-TX-state_house-67,general,jeff-leach,Jeff Leach,Leach,R,,R,56107,,1,medsl_precinct_2024
+2024-TX-state_house-67,general,makala-washington,Makala Washington,Washington,D,,D,37051,,,medsl_precinct_2024
+2024-TX-state_house-68,general,david-spiller,David Spiller,Spiller,R,,R,79554,,1,medsl_precinct_2024
+2024-TX-state_house-68,general,stacey-swann,Stacey Swann,Swann,D,,D,11705,,,medsl_precinct_2024
+2024-TX-state_house-69,general,james-frank,James Frank,Frank,R,,R,53583,,1,medsl_precinct_2024
+2024-TX-state_house-69,general,walter-coppage,Walter Coppage,Coppage,D,,D,14518,,,medsl_precinct_2024
+2024-TX-state_house-7,general,jay-dean,Jay Dean,Dean,R,,R,59056,,1,medsl_precinct_2024
+2024-TX-state_house-7,general,marlena-cooper,Marlena Cooper,Cooper,D,,D,20520,,,medsl_precinct_2024
+2024-TX-state_house-70,general,mihaela-plesa,Mihaela Pleșa,Plesa,D,,D,38183,,1,medsl_precinct_2024
+2024-TX-state_house-70,general,steve-kinard,Steve Kinard,Kinard,R,,R,34933,,,medsl_precinct_2024
+2024-TX-state_house-71,general,stan-lambert,Stan Lambert,Lambert,R,,R,58413,,1,medsl_precinct_2024
+2024-TX-state_house-71,general,linda-goolsbee,Linda Goolsbee,Goolsbee,D,,D,13678,,,medsl_precinct_2024
+2024-TX-state_house-72,general,drew-darby,Drew Darby,Darby,R,,R,57821,,1,medsl_precinct_2024
+2024-TX-state_house-73,general,carrie-isaac,Carrie Isaac,Isaac,R,,R,91924,,1,medsl_precinct_2024
+2024-TX-state_house-73,general,sally-duval-tx,Sally Duval,Duval,D,,D,36686,,,medsl_precinct_2024
+2024-TX-state_house-74,general,eddie-morales,Eddie Morales,Morales,D,,D,28203,,1,medsl_precinct_2024
+2024-TX-state_house-74,general,robert-garza,Robert Garza,Garza,R,,R,26378,,,medsl_precinct_2024
+2024-TX-state_house-75,general,mary-gonzalez,Mary González,Gonzalez,D,,D,35033,,1,medsl_precinct_2024
+2024-TX-state_house-76,general,suleman-lalani,Suleman Lalani,Lalani,D,,D,39770,,1,medsl_precinct_2024
+2024-TX-state_house-76,general,lea-simmons,Lea Simmons,Simmons,R,,R,30615,,,medsl_precinct_2024
+2024-TX-state_house-77,general,vince-perez,Vince Perez,Perez,D,,D,35427,,1,medsl_precinct_2024
+2024-TX-state_house-78,general,joe-moody,Joe Moody,Moody,D,,D,45474,,1,medsl_precinct_2024
 2024-TX-state_house-79,general,ordaz-perez,Ordaz Perez,Ordaz Perez,D,,D,41652,,1,medsl_precinct_2024
-2024-TX-state_house-8,general,harris-tx,Harris,Harris,R,,R,60938,,1,medsl_precinct_2024
-2024-TX-state_house-8,general,salter,Salter,Salter,D,,D,13961,,,medsl_precinct_2024
-2024-TX-state_house-80,general,mclaughlin-tx,McLaughlin,McLaughlin,R,,R,31182,,1,medsl_precinct_2024
-2024-TX-state_house-80,general,castellano,Castellano,Castellano,D,,D,21231,,,medsl_precinct_2024
-2024-TX-state_house-81,general,landgraf,Landgraf,Landgraf,R,,R,41508,,1,medsl_precinct_2024
-2024-TX-state_house-82,general,craddick,Craddick,Craddick,R,,R,50546,,1,medsl_precinct_2024
-2024-TX-state_house-82,general,schafersman,Schafersman,Schafersman,D,,D,10555,,,medsl_precinct_2024
-2024-TX-state_house-83,general,burrows,Burrows,Burrows,R,,R,69899,,1,medsl_precinct_2024
-2024-TX-state_house-84,general,tepper,Tepper,Tepper,R,,R,37021,,1,medsl_precinct_2024
-2024-TX-state_house-84,general,lopez,Lopez,Lopez,D,,D,20733,,,medsl_precinct_2024
-2024-TX-state_house-85,general,kitzman,Kitzman,Kitzman,R,,R,75040,,1,medsl_precinct_2024
-2024-TX-state_house-86,general,smithee,Smithee,Smithee,R,,R,68942,,1,medsl_precinct_2024
-2024-TX-state_house-87,general,fairly,Fairly,Fairly,R,,R,42317,,1,medsl_precinct_2024
-2024-TX-state_house-87,general,gassaway,Gassaway,Gassaway,D,,D,11048,,,medsl_precinct_2024
-2024-TX-state_house-87,general,mcgunegle,McGunegle,McGunegle,O,,O,55,,,medsl_precinct_2024
-2024-TX-state_house-88,general,king,King,King,R,,R,54093,,1,medsl_precinct_2024
-2024-TX-state_house-89,general,noble,Noble,Noble,R,,R,55900,,1,medsl_precinct_2024
-2024-TX-state_house-89,general,evans,Evans,Evans,D,,D,36292,,,medsl_precinct_2024
-2024-TX-state_house-9,general,ashby,Ashby,Ashby,R,,R,74006,,1,medsl_precinct_2024
-2024-TX-state_house-90,general,romero,Romero,Romero,D,,D,35674,,1,medsl_precinct_2024
-2024-TX-state_house-91,general,lowe,Lowe,Lowe,R,,R,53970,,1,medsl_precinct_2024
-2024-TX-state_house-92,general,bhojani,Bhojani,Bhojani,D,,D,35274,,1,medsl_precinct_2024
-2024-TX-state_house-93,general,schatzline,Schatzline,Schatzline,R,,R,53532,,1,medsl_precinct_2024
-2024-TX-state_house-93,general,bojorquez,Bojorquez,Bojorquez,D,,D,34871,,,medsl_precinct_2024
-2024-TX-state_house-94,general,tinderholt,Tinderholt,Tinderholt,R,,R,43785,,1,medsl_precinct_2024
-2024-TX-state_house-94,general,wilkerson,Wilkerson,Wilkerson,D,,D,34937,,,medsl_precinct_2024
-2024-TX-state_house-95,general,collier,Collier,Collier,D,,D,43827,,1,medsl_precinct_2024
-2024-TX-state_house-96,general,cook-tx,Cook,Cook,R,,R,48814,,1,medsl_precinct_2024
-2024-TX-state_house-96,general,turner-tx,Turner,Turner,D,,D,36276,,,medsl_precinct_2024
-2024-TX-state_house-97,general,mcqueeney,McQueeney,McQueeney,R,,R,51432,,1,medsl_precinct_2024
-2024-TX-state_house-97,general,walker-tx,Walker,Walker,D,,D,37132,,,medsl_precinct_2024
-2024-TX-state_house-98,general,capriglione,Capriglione,Capriglione,R,,R,64833,,1,medsl_precinct_2024
-2024-TX-state_house-98,general,white-tx,White,White,D,,D,33845,,,medsl_precinct_2024
-2024-TX-state_house-99,general,geren,Geren,Geren,R,,R,47708,,1,medsl_precinct_2024
-2024-TX-state_house-99,general,coffey-tx,Coffey,Coffey,D,,D,28233,,,medsl_precinct_2024
-2024-TX-state_senate-10,general,king,King,King,R,,R,227475,,1,medsl_precinct_2024
-2024-TX-state_senate-10,general,morris,Morris,Morris,D,,D,141163,,,medsl_precinct_2024
-2024-TX-state_senate-12,general,parker-tx,Parker,Parker,R,,R,277734,,1,medsl_precinct_2024
-2024-TX-state_senate-12,general,draper,Draper,Draper,D,,D,174875,,,medsl_precinct_2024
-2024-TX-state_senate-14,general,eckhardt,Eckhardt,Eckhardt,D,,D,321035,,1,medsl_precinct_2024
-2024-TX-state_senate-15,general,cook-tx,Cook,Cook,D,,D,200680,,1,medsl_precinct_2024
-2024-TX-state_senate-15,general,trahan,Trahan,Trahan,R,,R,123515,,,medsl_precinct_2024
+2024-TX-state_house-8,general,cody-harris,Cody Harris,Harris,R,,R,60938,,1,medsl_precinct_2024
+2024-TX-state_house-8,general,carolyn-salter,Carolyn Salter,Salter,D,,D,13961,,,medsl_precinct_2024
+2024-TX-state_house-80,general,don-mclaughlin,Don McLaughlin,McLaughlin,R,,R,31182,,1,medsl_precinct_2024
+2024-TX-state_house-80,general,cecilia-castellano,Cecilia Castellano,Castellano,D,,D,21231,,,medsl_precinct_2024
+2024-TX-state_house-81,general,brooks-landgraf,Brooks Landgraf,Landgraf,R,,R,41508,,1,medsl_precinct_2024
+2024-TX-state_house-82,general,tom-craddick,Tom Craddick,Craddick,R,,R,50546,,1,medsl_precinct_2024
+2024-TX-state_house-82,general,steven-schafersman,Steven Schafersman,Schafersman,D,,D,10555,,,medsl_precinct_2024
+2024-TX-state_house-83,general,dustin-burrows,Dustin Burrows,Burrows,R,,R,69899,,1,medsl_precinct_2024
+2024-TX-state_house-84,general,carl-tepper,Carl Tepper,Tepper,R,,R,37021,,1,medsl_precinct_2024
+2024-TX-state_house-84,general,noah-lopez,Noah Lopez,Lopez,D,,D,20733,,,medsl_precinct_2024
+2024-TX-state_house-85,general,stan-kitzman,Stan Kitzman,Kitzman,R,,R,75040,,1,medsl_precinct_2024
+2024-TX-state_house-86,general,john-smithee,John Smithee,Smithee,R,,R,68942,,1,medsl_precinct_2024
+2024-TX-state_house-87,general,caroline-fairly,Caroline Fairly,Fairly,R,,R,42317,,1,medsl_precinct_2024
+2024-TX-state_house-87,general,timothy-gassaway,Timothy Gassaway,Gassaway,D,,D,11048,,,medsl_precinct_2024
+2024-TX-state_house-87,general,jeffrey-mcgunegle,Jeffrey McGunegle,McGunegle,O,,O,55,,,medsl_precinct_2024
+2024-TX-state_house-88,general,ken-king,Ken King,King,R,,R,54093,,1,medsl_precinct_2024
+2024-TX-state_house-89,general,candy-noble,Candy Noble,Noble,R,,R,55900,,1,medsl_precinct_2024
+2024-TX-state_house-89,general,darrel-evans,Darrel Evans,Evans,D,,D,36292,,,medsl_precinct_2024
+2024-TX-state_house-9,general,trent-ashby,Trent Ashby,Ashby,R,,R,74006,,1,medsl_precinct_2024
+2024-TX-state_house-90,general,ramon-romero,Ramon Romero,Romero,D,,D,35674,,1,medsl_precinct_2024
+2024-TX-state_house-91,general,david-lowe,David Lowe,Lowe,R,,R,53970,,1,medsl_precinct_2024
+2024-TX-state_house-92,general,salman-bhojani,Salman Bhojani,Bhojani,D,,D,35274,,1,medsl_precinct_2024
+2024-TX-state_house-93,general,nate-schatzline,Nate Schatzline,Schatzline,R,,R,53532,,1,medsl_precinct_2024
+2024-TX-state_house-93,general,perla-bojorquez,Perla Bojorquez,Bojorquez,D,,D,34871,,,medsl_precinct_2024
+2024-TX-state_house-94,general,tony-tinderholt,Tony Tinderholt,Tinderholt,R,,R,43785,,1,medsl_precinct_2024
+2024-TX-state_house-94,general,denise-wilkerson,Denise Wilkerson,Wilkerson,D,,D,34937,,,medsl_precinct_2024
+2024-TX-state_house-95,general,nicole-collier,Nicole Collier,Collier,D,,D,43827,,1,medsl_precinct_2024
+2024-TX-state_house-96,general,david-cook-tx,David Cook,Cook,R,,R,48814,,1,medsl_precinct_2024
+2024-TX-state_house-96,general,ebony-turner,Ebony Turner,Turner,D,,D,36276,,,medsl_precinct_2024
+2024-TX-state_house-97,general,john-mcqueeney,John McQueeney,McQueeney,R,,R,51432,,1,medsl_precinct_2024
+2024-TX-state_house-97,general,carlos-walker-tx,Carlos Walker,Walker,D,,D,37132,,,medsl_precinct_2024
+2024-TX-state_house-98,general,giovanni-capriglione,Giovanni Capriglione,Capriglione,R,,R,64833,,1,medsl_precinct_2024
+2024-TX-state_house-98,general,scott-white-tx,Scott White,White,D,,D,33845,,,medsl_precinct_2024
+2024-TX-state_house-99,general,charlie-geren,Charlie Geren,Geren,R,,R,47708,,1,medsl_precinct_2024
+2024-TX-state_house-99,general,mimi-coffey,Mimi Coffey,Coffey,D,,D,28233,,,medsl_precinct_2024
+2024-TX-state_senate-10,general,phil-king,Phil King,King,R,,R,227475,,1,medsl_precinct_2024
+2024-TX-state_senate-10,general,andy-morris,Andy Morris,Morris,D,,D,141163,,,medsl_precinct_2024
+2024-TX-state_senate-12,general,tan-parker,Tan Parker,Parker,R,,R,277734,,1,medsl_precinct_2024
+2024-TX-state_senate-12,general,stephanie-draper,Stephanie Draper,Draper,D,,D,174875,,,medsl_precinct_2024
+2024-TX-state_senate-14,general,sarah-eckhardt,Sarah Eckhardt,Eckhardt,D,,D,321035,,1,medsl_precinct_2024
+2024-TX-state_senate-15,general,molly-cook,Molly Cook,Cook,D,,D,200680,,1,medsl_precinct_2024
+2024-TX-state_senate-15,general,joseph-trahan,Joseph Trahan,Trahan,R,,R,123515,,,medsl_precinct_2024
 2024-TX-state_senate-15-special,general,molly-cook,Molly Cook,Molly Cook,D,,D,9370,,1,ballotpedia
 2024-TX-state_senate-15-special,general,jarvis-johnson,Jarvis Johnson,Jarvis Johnson,D,,O,7052,,,ballotpedia
-2024-TX-state_senate-16,general,johnson-tx,Johnson,Johnson,D,,D,187557,,1,medsl_precinct_2024
-2024-TX-state_senate-17,general,huffman,Huffman,Huffman,R,,R,238328,,1,medsl_precinct_2024
-2024-TX-state_senate-17,general,cheng,Cheng,Cheng,D,,D,133127,,,medsl_precinct_2024
-2024-TX-state_senate-20,general,hinojosa,Hinojosa,Hinojosa,D,,D,178987,,1,medsl_precinct_2024
-2024-TX-state_senate-23,general,west,West,West,D,,D,253413,,1,medsl_precinct_2024
-2024-TX-state_senate-25,general,campbell,Campbell,Campbell,R,,R,321653,,1,medsl_precinct_2024
-2024-TX-state_senate-25,general,fox,Fox,Fox,D,,D,184312,,,medsl_precinct_2024
-2024-TX-state_senate-27,general,hinojosa,Hinojosa,Hinojosa,R,,R,126073,,1,medsl_precinct_2024
-2024-TX-state_senate-27,general,lamantia,Lamantia,Lamantia,D,,D,123305,,,medsl_precinct_2024
-2024-TX-state_senate-27,general,vargas,Vargas,Vargas,O,,O,5956,,,medsl_precinct_2024
-2024-TX-state_senate-29,general,blanco,Blanco,Blanco,D,,D,174731,,1,medsl_precinct_2024
-2024-TX-state_senate-30,general,hagenbuch,Hagenbuch,Hagenbuch,R,,R,289981,,1,medsl_precinct_2024
-2024-TX-state_senate-30,general,frey,Frey,Frey,D,,D,155949,,,medsl_precinct_2024
-2024-TX-state_senate-6,general,alvarado,Alvarado,Alvarado,D,,D,119280,,1,medsl_precinct_2024
-2024-TX-state_senate-6,general,fierro,Fierro,Fierro,R,,R,70013,,,medsl_precinct_2024
-2024-TX-state_senate-7,general,bettencort,Bettencort,Bettencort,R,,R,251489,,1,medsl_precinct_2024
-2024-TX-state_senate-7,general,gwinn,Gwinn,Gwinn,D,,D,145100,,,medsl_precinct_2024
-2024-TX-state_senate-8,general,paxton,Paxton,Paxton,R,,R,269743,,1,medsl_precinct_2024
-2024-TX-state_senate-8,general,mello,Mello,Mello,D,,D,184642,,,medsl_precinct_2024
-2024-UT-attorney_general,general,rudy-bautista,Rudy Bautista,Rudy Bautista,D,,D,401128,,,medsl
-2024-UT-attorney_general,general,derek-brown,Derek Brown,Derek Brown,R,,R,838085,,1,medsl
-2024-UT-attorney_general,general,,Other candidates,,O,,O,209749,,,medsl
-2024-UT-auditor,general,catherine-voutaz,Catherine Voutaz,Catherine Voutaz,D,,D,446490,,,medsl
-2024-UT-auditor,general,tina-cannon,Tina Cannon,Tina Cannon,R,,R,906159,,1,medsl
-2024-UT-auditor,general,,Other candidates,,O,,O,73707,,,medsl
+2024-TX-state_senate-16,general,nathan-johnson,Nathan Johnson,Johnson,D,,D,187557,,1,medsl_precinct_2024
+2024-TX-state_senate-17,general,joan-huffman,Joan Huffman,Huffman,R,,R,238328,,1,medsl_precinct_2024
+2024-TX-state_senate-17,general,kathy-cheng,Kathy Cheng,Cheng,D,,D,133127,,,medsl_precinct_2024
+2024-TX-state_senate-20,general,juan-hinojosa-tx,Juan Hinojosa,Hinojosa,D,,D,178987,,1,medsl_precinct_2024
+2024-TX-state_senate-23,general,royce-west,Royce West,West,D,,D,253413,,1,medsl_precinct_2024
+2024-TX-state_senate-25,general,donna-campbell,Donna Campbell,Campbell,R,,R,321653,,1,medsl_precinct_2024
+2024-TX-state_senate-25,general,merrie-fox,Merrie Fox,Fox,D,,D,184312,,,medsl_precinct_2024
+2024-TX-state_senate-27,general,adam-hinojosa,Adam Hinojosa,Hinojosa,R,,R,126073,,1,medsl_precinct_2024
+2024-TX-state_senate-27,general,morgan-lamantia,Morgan Lamantia,Lamantia,D,,D,123305,,,medsl_precinct_2024
+2024-TX-state_senate-27,general,robin-vargas,Robin Vargas,Vargas,O,,O,5956,,,medsl_precinct_2024
+2024-TX-state_senate-29,general,cesar-blanco,César Blanco,Blanco,D,,D,174731,,1,medsl_precinct_2024
+2024-TX-state_senate-30,general,brent-hagenbuch,Brent Hagenbuch,Hagenbuch,R,,R,289981,,1,medsl_precinct_2024
+2024-TX-state_senate-30,general,dale-frey,Dale Frey,Frey,D,,D,155949,,,medsl_precinct_2024
+2024-TX-state_senate-6,general,carol-alvarado,Carol Alvarado,Alvarado,D,,D,119280,,1,medsl_precinct_2024
+2024-TX-state_senate-6,general,martha-fierro,Martha Fierro,Fierro,R,,R,70013,,,medsl_precinct_2024
+2024-TX-state_senate-7,general,paul-bettencourt,Paul Bettencourt,Bettencort,R,,R,251489,,1,medsl_precinct_2024
+2024-TX-state_senate-7,general,michelle-gwinn,Michelle Gwinn,Gwinn,D,,D,145100,,,medsl_precinct_2024
+2024-TX-state_senate-8,general,angela-paxton,Angela Paxton,Paxton,R,,R,269743,,1,medsl_precinct_2024
+2024-TX-state_senate-8,general,rachel-mello,Rachel Mello,Mello,D,,D,184642,,,medsl_precinct_2024
+2024-UT-attorney_general,general,rudy-bautista,Rudy Bautista,Rudy Bautista,D,,D,401234,,,state_election_office
+2024-UT-attorney_general,general,derek-brown,Derek Brown,Derek Brown,R,,R,838445,,1,state_election_office
+2024-UT-attorney_general,general,michelle-quist,Michelle Quist,Michelle Quist,O,,O,103801,,,medsl
+2024-UT-attorney_general,general,,Other candidates,,O,,O,106015,,,state_election_office
+2024-UT-auditor,general,catherine-voutaz,Catherine Voutaz,Catherine Voutaz,D,,D,446608,,,state_election_office
+2024-UT-auditor,general,tina-cannon,Tina Cannon,Tina Cannon,R,,R,906531,,1,state_election_office
+2024-UT-auditor,general,jeffrey-ostler,Jeffrey Ostler,Jeffrey L Ostler,O,,O,73741,,,medsl
 2024-UT-governor,general,brian-king,Brian King,Brian King,D,,D,420514,,,site_files_2026-12
 2024-UT-governor,general,spencer-cox,Spencer Cox,Spencer Cox,R,,R,781431,1,1,site_files_2026-12
 2024-UT-governor,general,phil-lyman,Phil Lyman,Phil Lyman,I,No party,O,200551,,,state_election_office
@@ -11542,7 +11548,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-UT-house-1,general,,Other candidates,,O,,O,17601,,,site_files_2026-12
 2024-UT-house-2,general,nathaniel-woodward,Nathaniel Woodward,Nathaniel Woodward,D,,D,121114,,,site_files_2026-12
 2024-UT-house-2,general,celeste-maloy,Celeste Maloy,Celeste Maloy,R,,R,205234,1,1,site_files_2026-12
-2024-UT-house-2,general,,Other candidates,,O,,O,27490,,,site_files_2026-12
+2024-UT-house-2,general,cassie-easley,Cassie Easley,Cassie Easley,O,,O,19648,,,medsl
+2024-UT-house-2,general,,Other candidates,,O,,O,7842,,,site_files_2026-12
 2024-UT-house-3,general,glenn-wright,Glenn Wright,Glenn Wright,D,,D,122780,,,site_files_2026-12
 2024-UT-house-3,general,mike-kennedy,Mike Kennedy,Mike Kennedy,R,,R,242496,,1,site_files_2026-12
 2024-UT-house-4,general,katrina-fallick-wang,Katrina Fallick-Wang,Katrina Fallick-Wang,D,,D,109838,,,site_files_2026-12
@@ -11553,7 +11560,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-UT-president,general,,Other candidates,,O,,O,42110,,,site_files_2026-12
 2024-UT-senate,general,caroline-gleich,Caroline Gleich,Caroline Gleich,D,,D,464515,,,site_files_2026-12
 2024-UT-senate,general,john-curtis,John Curtis,John Curtis,R,,R,914700,,1,site_files_2026-12
-2024-UT-senate,general,,Other candidates,,O,,O,84294,,,site_files_2026-12
+2024-UT-senate,general,carlton-bowen,Carlton Bowen,Carlton E Bowen,O,,O,84294,,,medsl
 2024-UT-state_house-1,general,tom-peterson,Tom Peterson,Thomas Peterson,R,,R,17308,,1,medsl_precinct_2024
 2024-UT-state_house-1,general,claudia-bigler,Claudia Bigler,Claudia Bigler,D,,D,3707,,,medsl_precinct_2024
 2024-UT-state_house-10,general,jill-koford,Jill Koford,Jill Koford,R,,R,8018,,1,medsl_precinct_2024
@@ -11721,9 +11728,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-UT-state_senate-8,general,aaron-wiley,Aaron Wiley,Aaron Wiley,D,,D,16552,,,medsl_precinct_2024
 2024-UT-state_senate-8,general,alisa-cox-van-langeveld,Alisa Cox van Langeveld,Alisa Cox van Langeveld,O,,O,8807,,,medsl_precinct_2024
 2024-UT-state_senate-8,general,laren-livingston,Laren Livingston,Laren C Livingston,O,,O,1736,,,medsl_precinct_2024
-2024-UT-treasurer,general,neil-hansen,Neil Hansen,Neil Hansen,D,,D,420763,,,medsl
-2024-UT-treasurer,general,marlo-oaks,Marlo Oaks,Marlo Oaks,R,,R,920388,,1,medsl
-2024-UT-treasurer,general,,Other candidates,,O,,O,76185,,,medsl
+2024-UT-treasurer,general,neil-hansen,Neil Hansen,Neil Hansen,D,,D,420883,,,state_election_office
+2024-UT-treasurer,general,marlo-oaks,Marlo Oaks,Marlo Oaks,R,,R,920760,,1,state_election_office
+2024-UT-treasurer,general,miles-pomeroy,Miles Pomeroy,Miles Pomeroy,O,,O,76212,,,medsl
 2024-VA-house-1,general,leslie-mehta,Leslie Mehta,Leslie Mehta,D,,D,208445,,,site_files_2026-12
 2024-VA-house-1,general,robert-wittman,Robert Wittman,Robert Wittman,R,,R,269657,1,1,site_files_2026-12
 2024-VA-house-1,general,,Other candidates,,O,,O,804,,,site_files_2026-12
@@ -11769,27 +11776,27 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-VA-state_senate-9-special,general,tammy-mulchi,Tammy Mulchi,Tammy Mulchi,R,,R,13243,,1,ballotpedia
 2024-VA-state_senate-9-special,general,tina-younger,Tina Younger,Tina Younger,D,,D,7836,,,ballotpedia
 2024-VA-state_senate-9-special,general,,Other candidates,,O,,O,28,,,ballotpedia
-2024-VT-attorney_general,general,charity-clark,Charity Clark,Charity Clark,D,,D,200711,,1,medsl
-2024-VT-attorney_general,general,ture-nelson,Ture Nelson,Ture Nelson,R,,R,128798,,,medsl
-2024-VT-attorney_general,general,,Other candidates,,O,,O,17649,,,medsl
-2024-VT-auditor,general,doug-hoffer,Doug Hoffer,Doug Hoffer,D,D/P,D,207195,,1,medsl
-2024-VT-auditor,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,134066,,,medsl
-2024-VT-auditor,general,,Other candidates,,O,,O,532,,,medsl
+2024-VT-attorney_general,general,charity-clark,Charity Clark,Charity Clark,D,,D,200711,,1,state_election_office
+2024-VT-attorney_general,general,ture-nelson,Ture Nelson,Ture Nelson,R,,R,128798,,,state_election_office
+2024-VT-attorney_general,general,,Other candidates,,O,,O,17649,,,state_election_office
+2024-VT-auditor,general,doug-hoffer,Doug Hoffer,Doug Hoffer,D,D/P,D,207195,,1,state_election_office
+2024-VT-auditor,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,134066,,,state_election_office
+2024-VT-auditor,general,,Other candidates,,O,,O,532,,,state_election_office
 2024-VT-governor,general,esther-charlestin,Esther Charlestin,Esther Charlestin,D,,D,79217,,,site_files_2026-12
 2024-VT-governor,general,phil-scott,Phil Scott,Phil Scott,R,,R,266439,1,1,site_files_2026-12
 2024-VT-governor,general,,Other candidates,,O,,O,17181,,,site_files_2026-12
 2024-VT-house-1,general,becca-balint,Becca Balint,Becca Balint,D,,D,218398,1,1,site_files_2026-12
 2024-VT-house-1,general,mark-coester,Mark Coester,Mark Coester,R,,R,104451,,,site_files_2026-12
 2024-VT-house-1,general,,Other candidates,,O,,O,27767,,,site_files_2026-12
-2024-VT-lieutenant_governor,general,david-zuckerman,David Zuckerman,David Zuckerman,D,P/D,D,165876,,,medsl
-2024-VT-lieutenant_governor,general,john-rodgers-vt,John Rodgers,John Rodgers,R,,R,171854,,1,medsl
-2024-VT-lieutenant_governor,general,,Other candidates,,O,,O,14684,,,medsl
+2024-VT-lieutenant_governor,general,david-zuckerman,David Zuckerman,David Zuckerman,D,P/D,D,165876,,,state_election_office
+2024-VT-lieutenant_governor,general,john-rodgers-vt,John Rodgers,John Rodgers,R,,R,171854,,1,state_election_office
+2024-VT-lieutenant_governor,general,,Other candidates,,O,,O,14684,,,state_election_office
 2024-VT-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,235791,,1,site_files_2026-12
 2024-VT-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,119395,,,site_files_2026-12
 2024-VT-president,general,,Other candidates,,O,,O,14236,,,site_files_2026-12
-2024-VT-secretary_of_state,general,sarah-copeland-hanzas,Sarah Copeland Hanzas,Sarah Copeland Hanzas,D,,D,205378,,1,medsl
-2024-VT-secretary_of_state,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,138673,,,medsl
-2024-VT-secretary_of_state,general,,Other candidates,,O,,O,473,,,medsl
+2024-VT-secretary_of_state,general,sarah-copeland-hanzas,Sarah Copeland Hanzas,Sarah Copeland Hanzas,D,,D,205378,,1,state_election_office
+2024-VT-secretary_of_state,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,138673,,,state_election_office
+2024-VT-secretary_of_state,general,,Other candidates,,O,,O,473,,,state_election_office
 2024-VT-senate,general,bernie-sanders,Bernie Sanders,Bernie Sanders,I,,D,229429,1,1,site_files_2026-12
 2024-VT-senate,general,gerald-malloy,Gerald Malloy,Gerald Malloy,R,,R,116512,,,site_files_2026-12
 2024-VT-senate,general,,Other candidates,,O,,O,17312,,,site_files_2026-12
@@ -12196,15 +12203,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-VT-state_senate-Windsor,general,jonathan-gleason,Jonathan Gleason,Jonathan Gleason,R,,R,10720,,,medsl_precinct_2024
 2024-VT-state_senate-Windsor,general,marc-nemeth,Marc Nemeth,Marc Nemeth,O,,O,2903,,,medsl_precinct_2024
 2024-VT-state_senate-Windsor,general,,Write-In,Write-In,O,,O,118,,,medsl_precinct_2024
-2024-VT-treasurer,general,mike-pieciak,Mike Pieciak,Mike Pieciak,D,,D,211134,,1,medsl
-2024-VT-treasurer,general,joshua-bechhoefer,Joshua Bechhoefer,Joshua Bechhoefer,R,,R,135763,,,medsl
-2024-VT-treasurer,general,,Other candidates,,O,,O,415,,,medsl
-2024-WA-attorney_general,general,nick-brown,Nick Brown,Nick Brown,D,,D,2092245,,1,medsl
-2024-WA-attorney_general,general,pete-serrano,Pete Serrano,Pete Serrano,R,,R,1667563,,,medsl
-2024-WA-attorney_general,general,,Other candidates,,O,,O,3614,,,medsl
-2024-WA-auditor,general,pat-mccarthy,Pat McCarthy,Pat McCarthy,D,,D,2169618,,1,medsl
-2024-WA-auditor,general,matt-hawkins,Matt Hawkins,Matt Hawkins,R,,R,1567597,,,medsl
-2024-WA-auditor,general,,Other candidates,,O,,O,3261,,,medsl
+2024-VT-treasurer,general,mike-pieciak,Mike Pieciak,Mike Pieciak,D,,D,211134,,1,state_election_office
+2024-VT-treasurer,general,joshua-bechhoefer,Joshua Bechhoefer,Joshua Bechhoefer,R,,R,135763,,,state_election_office
+2024-VT-treasurer,general,,Other candidates,,O,,O,415,,,state_election_office
+2024-WA-attorney_general,general,nick-brown,Nick Brown,Nick Brown,D,,D,2093570,,1,state_election_office
+2024-WA-attorney_general,general,pete-serrano,Pete Serrano,Pete Serrano,R,,R,1669884,,,state_election_office
+2024-WA-attorney_general,general,,Other candidates,,O,,O,3616,,,state_election_office
+2024-WA-auditor,general,pat-mccarthy,Pat McCarthy,Pat McCarthy,D,,D,2170306,,1,state_election_office
+2024-WA-auditor,general,matt-hawkins,Matt Hawkins,Matt Hawkins,R,,R,1568750,,,state_election_office
+2024-WA-auditor,general,,Other candidates,,O,,O,3262,,,state_election_office
 2024-WA-governor,general,bob-ferguson,Bob Ferguson,Bob Ferguson,D,,D,2143368,,1,site_files_2026-12
 2024-WA-governor,general,dave-reichert,Dave Reichert,Dave Reichert,R,,R,1709818,,,site_files_2026-12
 2024-WA-governor,general,,Other candidates,,O,,O,8073,,,site_files_2026-12
@@ -12238,21 +12245,21 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-WA-house-9,general,adam-smith,Adam Smith,Adam Smith,D,,D,182780,1,1,site_files_2026-12
 2024-WA-house-9,general,melissa-chaudhry,Melissa Chaudhry,Melissa Chaudhry,D,,R,90601,,,wikipedia
 2024-WA-house-9,general,,Other candidates,,O,,O,5917,,,site_files_2026-12
-2024-WA-insurance_commissioner,general,patty-kuderer,Patty Kuderer,Patty Kuderer,D,,D,2090717,,1,medsl
-2024-WA-insurance_commissioner,general,phil-fortunato,Phil Fortunato,Phil Fortunato,R,,R,1596086,,,medsl
-2024-WA-insurance_commissioner,general,,Other candidates,,O,,O,4429,,,medsl
-2024-WA-land_commissioner,general,dave-upthegrove,Dave Upthegrove,Dave Upthegrove,D,,D,1968259,,1,medsl
-2024-WA-land_commissioner,general,jaime-herrera-beutler,Jaime Herrera Beutler,Jaime Herrera Beutler,R,,R,1762236,,,medsl
-2024-WA-land_commissioner,general,,Other candidates,,O,,O,8382,,,medsl
-2024-WA-lieutenant_governor,general,denny-heck,Denny Heck,Denny Heck,D,,D,2110119,,1,medsl
-2024-WA-lieutenant_governor,general,dan-matthews,Dan Matthews,Dan Matthews,R,,R,1670437,,,medsl
-2024-WA-lieutenant_governor,general,,Other candidates,,O,,O,4364,,,medsl
+2024-WA-insurance_commissioner,general,patty-kuderer,Patty Kuderer,Patty Kuderer,D,,D,2091969,,1,state_election_office
+2024-WA-insurance_commissioner,general,phil-fortunato,Phil Fortunato,Phil Fortunato,R,,R,1598032,,,state_election_office
+2024-WA-insurance_commissioner,general,,Other candidates,,O,,O,4430,,,state_election_office
+2024-WA-land_commissioner,general,dave-upthegrove,Dave Upthegrove,Dave Upthegrove,D,,D,1969936,,1,state_election_office
+2024-WA-land_commissioner,general,jaime-herrera-beutler,Jaime Herrera Beutler,Jaime Herrera Beutler,R,,R,1765121,,,state_election_office
+2024-WA-land_commissioner,general,,Other candidates,,O,,O,8394,,,state_election_office
+2024-WA-lieutenant_governor,general,denny-heck,Denny Heck,Denny Heck,D,,D,2112132,,1,state_election_office
+2024-WA-lieutenant_governor,general,dan-matthews,Dan Matthews,Dan Matthews,R,,R,1674025,,,state_election_office
+2024-WA-lieutenant_governor,general,,Other candidates,,O,,O,4376,,,state_election_office
 2024-WA-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,2245849,,1,site_files_2026-12
 2024-WA-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,1530923,,,site_files_2026-12
 2024-WA-president,general,,Other candidates,,O,,O,147471,,,site_files_2026-12
-2024-WA-secretary_of_state,general,steve-hobbs,Steve Hobbs,Steve Hobbs,D,,D,2233529,,1,medsl
-2024-WA-secretary_of_state,general,dale-whitaker,Dale Whitaker,Dale Whitaker,R,,R,1534681,,,medsl
-2024-WA-secretary_of_state,general,,Other candidates,,O,,O,3950,,,medsl
+2024-WA-secretary_of_state,general,steve-hobbs,Steve Hobbs,Steve Hobbs,D,,D,2234420,,1,state_election_office
+2024-WA-secretary_of_state,general,dale-whitaker,Dale Whitaker,Dale Whitaker,R,,R,1535977,,,state_election_office
+2024-WA-secretary_of_state,general,,Other candidates,,O,,O,3958,,,state_election_office
 2024-WA-senate,general,maria-cantwell,Maria Cantwell,Maria Cantwell,D,,D,2252577,1,1,site_files_2026-12
 2024-WA-senate,general,raul-garcia,Raul Garcia,Raul Garcia,R,,R,1549187,,,site_files_2026-12
 2024-WA-senate,general,,Other candidates,,O,,O,10627,,,site_files_2026-12
@@ -12553,9 +12560,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-WA-state_senate-5,general,,Write-In,Write-In,O,,O,66,,,medsl_precinct_2024
 2024-WA-state_senate-9,general,mark-schoesler,Mark Schoesler,Mark G Schoesler,R,,R,57974,1,1,medsl_precinct_2024
 2024-WA-state_senate-9,general,,Write-In,Write-In,O,,O,2967,,,medsl_precinct_2024
-2024-WA-treasurer,general,mike-pellicciotti,Mike Pellicciotti,Mike Pellicciotti,D,,D,2146703,,1,medsl
-2024-WA-treasurer,general,sharon-hanek,Sharon Hanek,Sharon Hanek,R,,R,1597280,,,medsl
-2024-WA-treasurer,general,,Other candidates,,O,,O,3258,,,medsl
+2024-WA-treasurer,general,mike-pellicciotti,Mike Pellicciotti,Mike Pellicciotti,D,,D,2148764,,1,state_election_office
+2024-WA-treasurer,general,sharon-hanek,Sharon Hanek,Sharon Hanek,R,,R,1600370,,,state_election_office
+2024-WA-treasurer,general,,Other candidates,,O,,O,3261,,,state_election_office
 2024-WI-house-1,general,peter-barca,Peter Barca,Peter Barca,D,,D,172402,,,site_files_2026-12
 2024-WI-house-1,general,bryan-steil,Bryan Steil,Bryan Steil,R,,R,212515,1,1,site_files_2026-12
 2024-WI-house-1,general,,Other candidates,,O,,O,8191,,,site_files_2026-12
@@ -12924,7 +12931,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-WV-governor,general,,Other candidates,,O,,O,47650,,,site_files_2026-12
 2024-WV-house-1,general,chris-bob-reed,Chris Bob Reed,Chris Bob Reed,D,,D,90038,,,site_files_2026-12
 2024-WV-house-1,general,carol-miller,Carol Miller,Carol Miller,R,,R,228491,1,1,site_files_2026-12
-2024-WV-house-1,general,,Other candidates,,O,,O,25790,,,site_files_2026-12
+2024-WV-house-1,general,wes-holden,Wes Holden,Wes Holden,O,,O,25616,,,medsl
+2024-WV-house-1,general,,Other candidates,,O,,O,174,,,site_files_2026-12
 2024-WV-house-2,general,steven-wendelin,Steven Wendelin,Steven Wendelin,D,,D,110775,,,site_files_2026-12
 2024-WV-house-2,general,riley-moore,Riley Moore,Riley Moore,R,,R,268190,,1,site_files_2026-12
 2024-WV-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,214309,,,site_files_2026-12

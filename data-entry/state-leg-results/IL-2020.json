@@ -2198,7 +2198,15 @@
     "repVotes": 0,
     "othVotes": 0,
     "totalVotes": 106220,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Sara Feigenholtz",
+      "party": "D",
+      "votes": 106220,
+      "winner": true
+     }
+    ]
    },
    "7": {
     "demVotes": 90009,

@@ -59,7 +59,8 @@ function build(): Record<string, FirstRound> {
       for (let i = 0; i < c.rows; i++) {
         if (c.race_id[i] !== f.race_id || c.round[i] !== f.round || (source && c.source![i] !== source)) continue;
         const p = places.get(c.place_id[i]) ?? places.set(c.place_id[i], { votes: list.map(() => 0), total: 0 }).get(c.place_id[i])!;
-        const k = at.get(c.candidate[i]);
+        // the county rows' "Write-in" is the list's "Write-ins" (Alaska 2026, built from the state's precinct table, build 192)
+        const k = at.get(c.candidate[i]) ?? (c.candidate[i] === "Write-in" ? at.get("Write-ins") : undefined);
         if (k !== undefined) p.votes[k] += c.votes[i];
         p.total += c.votes[i];
       }

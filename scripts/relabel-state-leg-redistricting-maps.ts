@@ -4,7 +4,7 @@
  * the first year it was used ("2012"), per lib/stateLegMapLabel.ts. Rewrites only "the <label> "
  * phrases (the only way scripts/build-state-leg-redistricting.py writes a map label), so a bare
  * year such as "2020 presidential margin" is untouched. Idempotent. Rebuild data/stateLegRedistricting.ts after:
- *   npx tsx scripts/relabel-state-leg-redistricting-maps.ts && node scripts/build-state-leg-redistricting.mjs
+ *   npx tsx scripts/relabel-state-leg-redistricting-maps.ts && npm run state-leg-redistricting
  */
 import { readFileSync, writeFileSync, readdirSync } from "fs";
 import { join } from "path";

@@ -2,13 +2,15 @@
 """Alaska legislative ranked-choice races, final round by borough, from the Division of Elections' cast vote
 record (2026-12-30).
 
-Reads   data-entry/precincts/raw/official/ak_cvr/{year}/CVR_Export.zip (the Division's CVR export, 2022 and 2024)
+Reads   data-entry/precincts/raw/official/ak_cvr/{year}/CVR_Export.zip (the Division's CVR export, 2022, 2024 and 2026)
 Writes  data-entry/state-leg-county-state-files/raw/AK/{year}-rcv-final.csv
         (race_id, county_fips, candidate as the CVR names them, ballots, spread)
         and {year}-rcv-first.csv, the same for the first round (each ballot's first choice; 2026-12-31), which the
         state-file reader takes only for the races it names (AK_FIRST_FROM_CVR)
 
-Only the House and Senate contests that went past round 1. The ballots are read and cleaned and the contest is
+Only the House and Senate contests that went past round 1, and the U.S. House at large (2026-12-31: its rows, under
+2026-AK-house-1, are not read by the state-file reader, which takes legislative races only; the 2026 final round by
+borough, scaled to the certified figures, is rows of data-entry/first_rounds/counties.csv). The ballots are read and cleaned and the contest is
 tabulated as in scripts/precincts/build_alaska_rcv.py (Alaska's rules: an overvote or two skipped ranks end a
 ranking; the last-place candidate is eliminated until one holds a majority of active ballots). Each ballot then
 counts for its highest-ranked final-round candidate, in the borough of its precinct (the CVR's precinct portion
@@ -20,7 +22,7 @@ The CVR is not the certified count (it lacks the hand-counted ballots, and the 2
 certification), so the state-file reader scales each candidate's borough ballots to the certified final round
 and marks every row of a race in more than one borough as estimated.
 
-  python3 scripts/build-alaska-leg-rcv-boroughs.py 2022 2024
+  python3 scripts/build-alaska-leg-rcv-boroughs.py 2022 2024 2026
 """
 from __future__ import annotations
 
@@ -66,12 +68,12 @@ def run(year: int) -> None:
     rows, first_rows = [], []
     for cid, c in sorted(contests.items()):
         oc = R.office_of(c["Description"])
-        if not oc or oc[0] not in ("SLDU", "SLDL"):
+        if not oc or oc[0] not in ("SLDU", "SLDL", "USH"):  # the U.S. House at large too (2026-12-31)
             continue
         final, rounds = R.tabulate(by_contest[cid])
         if len(rounds) == 1:
             continue
-        rid = f"{year}-AK-state_{'senate' if oc[0] == 'SLDU' else 'house'}-{oc[1].lstrip('0') if oc[0] == 'SLDL' else oc[1]}"
+        rid = f"{year}-AK-house-1" if oc[0] == "USH" else f"{year}-AK-state_{'senate' if oc[0] == 'SLDU' else 'house'}-{oc[1].lstrip('0') if oc[0] == 'SLDL' else oc[1]}"
         for kind, alive, into in (("final", final, rows), ("first", sorted(rounds[0]), first_rows)):
             tally: dict = defaultdict(Counter)  # portion -> candidate -> ballots
             for (cid2, portion, group, seq), k in ballots.items():

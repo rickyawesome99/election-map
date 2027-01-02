@@ -1806,7 +1806,20 @@
     "demVotes": 17503,
     "repVotes": 20945,
     "othVotes": 0,
-    "totalVotes": 38448
+    "totalVotes": 38448,
+    "candidates": [
+     {
+      "name": "Steve Oban",
+      "party": "R",
+      "votes": 20945,
+      "winner": true
+     },
+     {
+      "name": "Tami Green",
+      "party": "D",
+      "votes": 17503
+     }
+    ]
    },
    "29": {
     "demVotes": 13071,

@@ -193,3 +193,26 @@ def apply_precinct(corrections, stage, std, write):
                 t = t.filter(pa.array(keep))
             write(rel, t)
     return on_file, applied, aside
+
+
+def apply_before_third(corrections, rows, races, other):
+    """County corrections to the "Other candidates" row of the races in `races` (those that name third candidates
+    in their counties, data-entry/county_third_candidates.csv), applied before the named candidates are taken out
+    of that row: the correction gives the whole other vote of the county, the named candidates come out of it.
+    Applied where the one row holds `old` (its source is not matched here: rows are labelled later); returns the
+    ids applied, which the county pass then leaves alone. `rows` are the county rows as lists, changed in place."""
+    by = collections.defaultdict(list)
+    for r in rows:
+        if r[4] == other and r[0] in races:
+            by[(r[0], r[1], r[2])].append(r)
+    done = set()
+    for c in corrections:
+        if c["level"] != "county" or c["candidate"] != other or c["race_id"] not in races:
+            continue
+        hit = by.get((c["race_id"], c["round"], c["place_id"]), [])
+        new = _num(c["new"])
+        if len(hit) == 1 and new is not None and hit[0][7] == _num(c["old"]):
+            hit[0][7] = new
+            done.add(c["id"])
+            _log(c)
+    return done

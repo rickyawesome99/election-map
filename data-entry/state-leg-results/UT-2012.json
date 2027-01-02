@@ -1765,7 +1765,20 @@
     "demVotes": 5894,
     "repVotes": 28073,
     "othVotes": 0,
-    "totalVotes": 33967
+    "totalVotes": 33967,
+    "candidates": [
+     {
+      "name": "Evan Vickers",
+      "party": "R",
+      "votes": 28073,
+      "winner": true
+     },
+     {
+      "name": "Geoffrey Chesnut",
+      "party": "D",
+      "votes": 5894
+     }
+    ]
    },
    "29": {
     "demVotes": 8398,

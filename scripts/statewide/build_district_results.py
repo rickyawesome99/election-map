@@ -315,6 +315,21 @@ def house_labels(rows):
     return g
 
 
+def medsl_office(rows, winner: str, runner: str | None) -> str | None:
+    """The MEDSL office whose candidates include the race's winner and runner-up (the most votes if several)."""
+    if rows is None:
+        return None
+    best = None
+    for office, g in rows.groupby("office", dropna=False):
+        names = set(g["candidate"])
+        w = S.matches(winner, names)
+        if w and (not runner or S.matches(runner, names) - w):
+            v = g["votes"].sum()
+            if best is None or v > best[0]:
+                best = (v, office)
+    return best[1] if best else None
+
+
 def race_votes(rows, office_name: str | None, winner: str, runner: str | None, winner_is_dem: bool):
     """Per precinct: the race's dem-slot, rep-slot and total votes. With no office name (2026, where each
     state words its contests its own way) the contest is found by its candidates."""
@@ -571,11 +586,15 @@ def build():
             log.append((rid, "none", "no House districts on file for the year"))
             continue
         else:
-            if (r["source"] == "medsl" and m and year % 2 == 0) or year == 2026:
+            # A race read from the state's own file (2016-2024) keeps its county figures; MEDSL's precinct rows for
+            # the office, found by its candidates, only divide the counties a district line crosses.
+            from_state = r["source"] == "state" and year % 2 == 0 and year < 2026
+            if (r["source"] == "medsl" and m and year % 2 == 0) or year == 2026 or from_state:
                 rows = medsl_rows(st, year)
                 win_dem = r["winner_slot"] == "dem"
                 winner, runner = (r["dem_candidate"], r["rep_candidate"]) if win_dem else (r["rep_candidate"], r["dem_candidate"])
-                frame = race_votes(rows, m.group(1).upper() if year != 2026 else None, winner, runner or None, win_dem) if rows is not None else None
+                office = None if year == 2026 else medsl_office(rows, winner, runner) if from_state else m.group(1).upper()
+                frame = race_votes(rows, office, winner, runner or None, win_dem) if rows is not None and (office or year == 2026) else None
                 if frame is not None:
                     res, note = allocate_with_precincts(st, year, cv, frame)
                     if res is not None and "own precinct votes in" in note:

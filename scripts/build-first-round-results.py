@@ -19,7 +19,9 @@ every candidate, by county. `mode` says which: "rcv" went to a ranked-choice tab
 was won on first choices (Alaska's top-four ballot can still carry several candidates of one party).
   Alaska 2022   MEDSL's state precinct file (data-entry/precincts/raw/medsl/2022/by_state/AK.parquet).
   Alaska 2024   MEDSL's House precinct file (data-entry/medsl/house_2024_precinct.csv).
-  Alaska 2026   data-entry/results-2026/counties.csv (`npm run results-2026`), every candidate by borough.
+  Alaska 2026   the Division's precinct results as the 2026 results build keeps them
+                (data-entry/results-2026/precincts/AK.csv.gz), placed in boroughs as for 2022 and 2024 (2026-12-31;
+                before, the election-night feed's borough rows, which ran short of the certified count).
   Maine         MEDSL state precinct files; the candidates' totals are the Secretary of State's
                 certified first round (the precinct file leaves out overseas ballots).
   Alaska files its absentee, early and questioned ballots by state House district, not precinct.
@@ -280,14 +282,16 @@ def read_ak2024(race):
 
 
 def read_2026(race):
-    table = defaultdict(lambda: defaultdict(float))
-    with open(os.path.join(ROOT, "data-entry/results-2026/counties.csv"), newline="") as f:
+    """The Division's precinct results (first choices), every candidate and the write-ins, placed in boroughs."""
+    import gzip
+    rows = []
+    with gzip.open(os.path.join(ROOT, "data-entry/results-2026/precincts/AK.csv.gz"), "rt", newline="") as f:
         for r in csv.DictReader(f):
-            if r["office"] == race["office"] and r["state"] == race["state"] and r["race_id"] == race["race_id"] and int(r["votes"] or 0) > 0:
+            if r["office"] == race["office"] and r["race_id"] == race["race_id"] and int(r["votes"] or 0) > 0:
                 p = r["party_simple"]
                 who = ("Write-ins", "W") if p == "W" else (pretty(r["candidate"]), p if p in ("D", "R", "L", "G", "I", "N") else "O")
-                table[AK_MERGE.get(r["county_fips"], r["county_fips"])][who] += int(r["votes"])
-    return settle(table)
+                rows.append((r["precinct_name"], who, int(r["votes"])))
+    return settle(ak_rows(rows))
 
 
 def read_me(race):
@@ -355,17 +359,12 @@ def main():
     with open(OUT, encoding="utf-8") as f:
         on_file = json.load(f)
     for race in RACES:
-        if race["kind"] == "r2026" and race.get("mode") == "rcv":
-            # The first choices were saved before the certified final round took their place in the 2026 results
-            # file, so they cannot be read again from it: the entry on file is kept as it is.
-            result[race["key"]] = on_file[race["key"]]
-            print(f"{race['key']:26} kept as on file")
-            continue
         cands, counties = READERS[race["kind"]](race) if race["kind"] in READERS else (read_la if race["kind"] == "la" else read_medsl)(race)
         totals = [sum(v[i] for v in counties.values()) for i in range(len(cands))]
         official = race.get("official")
-        if race["kind"] == "r2026":
-            # The borough rows run a few votes short of the race's own count: the candidates' totals are the race's.
+        if race["kind"] == "r2026" and race.get("mode") != "rcv":
+            # The candidates' totals are the race's own count (the precinct rows give them back exactly). A ranked-choice
+            # race's file lines are its final round: its first choices are the precincts' own sums.
             with open(os.path.join(ROOT, "data-entry/results-2026/candidates.csv"), newline="") as f:
                 official = {pretty(r["candidate"]): int(r["votes"]) for r in csv.DictReader(f)
                             if r["office"] == race["office"] and r["state"] == race["state"] and r["race_id"] == race["race_id"] and r["party_simple"] != "W"}
@@ -411,38 +410,6 @@ def main():
         json.dump(result, f, separators=(",", ":"))
         f.write("\n")
     print(f"wrote {os.path.relpath(OUT, ROOT)} ({os.path.getsize(OUT) / 1024:.0f} KB)")
-    write_party_vote(result)
-
-
-def write_party_vote(result):
-    """data/rcvPartyVote.ts: the first-choice party vote of each ranked-choice race through 2025, which the
-    TPL model reads in place of the result shown (user rule 2026-12-14: results are the leader over the
-    runner-up, TPL is party against party). Left out: a race whose two leaders share a party (Alaska's 2022
-    Senate final was Republican against Republican; the model imputes it like any same-party race), and
-    2026, which the model reads from the results snapshot (tpl_margin in data-entry/results_2026_seats.csv)."""
-    rows = []
-    for key, e in result.items():
-        if not e.get("mode") or e["year"] > 2025:
-            continue
-        c = e["candidates"]
-        if c[0]["party"] == c[1]["party"]:
-            continue
-        dem = [x for x in c if x["party"] == "D"]
-        rep = [x for x in c if x["party"] == "R"]
-        seat = key.split("-", 1)[1].rsplit("-", 1)[0]
-        rows.append({"year": e["year"], "office": {"house": "H", "senate": "S", "governor": "G"}[e["office"]], "seat": seat,
-                     "dem": sum(x["votes"] for x in dem), "rep": sum(x["votes"] for x in rep), "total": e["total"], "demCandidates": len(dem), "repCandidates": len(rep)})
-    rows.sort(key=lambda r: (r["year"], r["office"], r["seat"]))
-    path = os.path.join(ROOT, "data/rcvPartyVote.ts")
-    with open(path, "w") as f:
-        f.write("// GENERATED by scripts/build-first-round-results.py from data/firstRoundResults.json. Do not edit by hand.\n"
-                "// The first-choice party vote of each ranked-choice race (every Democrat, every Republican), read by the\n"
-                "// TPL model in place of the final round. seat: the district (\"AK-01\") or the state (\"AK\").\n"
-                "export interface RcvPartyVote { year: number; office: \"H\" | \"S\" | \"G\"; seat: string; dem: number; rep: number; total: number; demCandidates: number; repCandidates: number }\n"
-                "export const rcvPartyVote: RcvPartyVote[] = [\n" + ",\n".join("  " + json.dumps(r) for r in rows) + ",\n];\n")
-    for r in rows:
-        m = (r["rep"] - r["dem"]) / r["total"] * 100
-        print(f"  party vote {r['office']} {r['seat']} {r['year']}: {'R' if m > 0 else 'D'}+{abs(m):.2f}")
 
 
 if __name__ == "__main__":

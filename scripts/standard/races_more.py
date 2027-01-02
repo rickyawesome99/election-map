@@ -14,7 +14,7 @@ import os
 import re
 
 import ids as I
-from races import FIRST_ROUND_SOURCES, NON_CANDIDATE, SOURCE_TODAY, election_day
+from races import FIRST_ROUND_SOURCES, NON_CANDIDATE, SOURCE_TODAY, election_day, third_lines
 
 PARTY_ROW = {"D": "Democratic candidates", "R": "Republican candidates", "O": "Other candidates"}
 NH_COUNTY = {"belknap": "BE", "carroll": "CA", "cheshire": "CH", "coos": "CO", "grafton": "GR", "hillsborough": "HI",
@@ -78,6 +78,13 @@ FILE_2026_COLS = ["office", "state", "seat", "special", "race_id", "label", "con
 # arrives before data-entry/certification_2026.csv says "certified".
 RULED_CERTIFIED_2026 = {"IN", "NH"}
 
+# 2026 races on AP's count that the state has not certified yet (user, 2026-12-31: keep AP's totals and county
+# rows, marked unofficial). Each is held under `ap_unofficial`, not certified, with the reason in its note; take a
+# race off this list when the state's certified count arrives (a direct file, as for every other state).
+NOT_CERTIFIED_2026 = {
+    "2026-TN-governor": "AP's count, not certified: Tennessee's General Assembly certifies the governor's race in January 2027",
+}
+
 
 def results_2026(root, names, seats, fips_state, file_rows=None, slots=None, first_rounds=None, leg_first_rounds=None):
     # `certified`: a race on AP's certified count, or one read from the state's own office in a state that has certified
@@ -109,7 +116,7 @@ def results_2026(root, names, seats, fips_state, file_rows=None, slots=None, fir
             district, post = hit
         rid = I.race_id(2026, st, office, district or None, post=post or None, kind=kind)
         total = _int(r["total_votes"])
-        source = KIND_SOURCE[r["source_kind"]]
+        source = "ap_unofficial" if rid in NOT_CERTIFIED_2026 else KIND_SOURCE[r["source_kind"]]
         rows, listed = [], 0
         # A race decided in a later round (data/firstRoundResults.json, as for 2012 to 2025): the file's lines are
         # the deciding round, and the earlier count is added from the first-round file. Where the first choices
@@ -174,7 +181,7 @@ def results_2026(root, names, seats, fips_state, file_rows=None, slots=None, fir
         seats_n = max(_int(r["vote_for"]), 1)
         if r["flags"]:
             note = "; ".join(x for x in (note, "flags in the 2026 results file: " + r["flags"]) if x)
-        note = "; ".join(x for x in (note, win_note) if x)  # last, so the names run to the end of the note
+        note = "; ".join(x for x in (NOT_CERTIFIED_2026.get(rid, ""), note, win_note) if x)  # win_note last, so the names run to the end of the note
         if first_name:
             fr_source = "la_sos" if "Louisiana" in fr["source"] else "ak_doe" if "Alaska" in fr["source"] else source
             inc = {x[2]: x[9] for x in rows if x[2]}
@@ -197,7 +204,7 @@ def results_2026(root, names, seats, fips_state, file_rows=None, slots=None, fir
                 cid = names.resolve(c["candidate"], st, 2026, rid)
                 rows.append([rid, c["round"], cid, names.name.get(cid, c["candidate"]), c["candidate"], p if p in "DRLG" else "I" if p in ("I", "N") else "O", "",
                              slots.get((rid, cid)) or (p if p in "DR" else "O"), int(c["votes"]), inc.get(cid, ""), "", FIRST_ROUND_SOURCES[c["source"]]])
-        races.append([rid, 2026, date, st, office, district, post, seats_n, kind, rnd, total or "", status, 1 if r["source_kind"] == "certified" or (r["source_kind"] == "direct" and st in state_certified) else "", note])
+        races.append([rid, 2026, date, st, office, district, post, seats_n, kind, rnd, total or "", status, 1 if rid not in NOT_CERTIFIED_2026 and (r["source_kind"] == "certified" or (r["source_kind"] == "direct" and st in state_certified)) else "", note])
         totals += rows
         aliases.append([f'results2026-{office}-{r["race_id"]}', rid, "2026 results key"])
         details.append([rid, r["source"], r["source_url"], r["fetched_at"], r["source_kind"], r["flags"], ""])
@@ -275,6 +282,11 @@ def statewide(root, names, carried=None, as_written=None):
     carried = [] if carried is None else carried
     as_written = [] if as_written is None else as_written
     races, totals, aliases, problems, details = [], [], [], [], []
+    third = collections.defaultdict(list)
+    tp = os.path.join(root, "data-entry", "race_third_candidates.csv")
+    for r in (csv.DictReader(open(tp, encoding="utf-8")) if os.path.exists(tp) else []):
+        third[(int(r["year"]), r["state"], r["office"], r["district"], r["type"] or "regular")].append(
+            {"candidate": r["candidate"], "party": r["party"], "votes": int(r["votes"]), "source": r["source"]})
     for r in csv.DictReader(open(os.path.join(root, "data-entry", "statewide", "statewide_races.csv"), encoding="utf-8")):
         st, year = r["state"], int(r["year"])
         office, post = _sw_office(r["office"]), _sw_post(r["seat"])
@@ -299,8 +311,13 @@ def statewide(root, names, carried=None, as_written=None):
             party = lab if lab in PARTY_CODES else raw if raw in PARTY_CODES else ("O" if nm else slot)
             totals.append([rid, rnd, cid, names.name.get(cid, nm or PARTY_ROW[slot]), nm, party, lab if lab not in PARTY_CODES else "", slot,
                            votes if counted else "", "", 1 if r["winner_slot"] == key else "", source])
-        if counted and total - dem - rep > 0:
-            totals.append([rid, rnd, "", "Other candidates", "", "O", "", "O", total - dem - rep, "", "", source])
+        other = total - dem - rep if counted else 0
+        # Candidates named inside the "other" figure: rows of data-entry/race_third_candidates.csv, office as the standard's.
+        other = third_lines(third.get((year, st, office, post or "", kind), []), rid, rnd, st, year, names, other, totals)
+        if other < 0:
+            problems.append(f"{rid}: the named third candidates exceed the other votes by {-other}")
+        if other > 0:
+            totals.append([rid, rnd, "", "Other candidates", "", "O", "", "O", other, "", "", source])
         status = "no_count" if not counted else "contested" if r["dem_candidate"] and r["rep_candidate"] else "uncontested"
         races.append([rid, year, r["date"], st, office, "", post, 1, kind, rnd, total if counted else "", status, "", note])
         aliases.append([r["race_id"], rid, "statewide race id"])

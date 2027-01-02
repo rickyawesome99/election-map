@@ -71,7 +71,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,CO,state_house,D,1081874,37,65,55
 2012,CO,state_house,R,1130740,28,65,55
 2012,CO,state_house,O,107371,0,65,55
-2012,CO,state_senate,D,704795,11,20,18
+2012,CO,state_senate,D,704795,13,20,18
 2012,CO,state_senate,R,587261,7,20,18
 2012,CO,state_senate,O,44900,0,20,18
 2012,CO,university_regent,D,1092164,1,1,1
@@ -119,8 +119,8 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,DE,state_senate,D,225241,13,21,11
 2012,DE,state_senate,R,127505,8,21,11
 2012,DE,state_senate,O,6104,0,21,11
-2012,FL,house,D,3392403,10,27,25
-2012,FL,house,R,3826523,17,27,25
+2012,FL,house,D,3392402,10,27,25
+2012,FL,house,R,3826522,17,27,25
 2012,FL,house,O,294610,0,27,25
 2012,FL,president,D,4237756,1,1,1
 2012,FL,president,R,4163447,0,1,1
@@ -173,7 +173,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,IA,state_house,D,682390,47,100,69
 2012,IA,state_house,R,710279,53,100,69
 2012,IA,state_house,O,22281,0,100,69
-2012,IA,state_senate,D,341191,12,26,22
+2012,IA,state_senate,D,341191,13,26,22
 2012,IA,state_senate,R,409884,13,26,22
 2012,IA,state_senate,O,0,0,26,22
 2012,ID,house,D,208297,0,2,2
@@ -386,7 +386,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,MT,state_house,D,180446,39,100,77
 2012,MT,state_house,R,256264,61,100,77
 2012,MT,state_house,O,7931,0,100,77
-2012,MT,state_senate,D,113235,12,26,23
+2012,MT,state_senate,D,113235,13,26,23
 2012,MT,state_senate,R,113364,13,26,23
 2012,MT,state_senate,O,1662,0,26,23
 2012,MT,superintendent,D,235397,1,1,1
@@ -530,7 +530,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,NV,state_house,D,441929,27,42,31
 2012,NV,state_house,R,455576,15,42,31
 2012,NV,state_house,O,7842,0,42,31
-2012,NV,state_senate,D,292296,6,12,11
+2012,NV,state_senate,D,292296,8,12,11
 2012,NV,state_senate,R,216441,4,12,11
 2012,NV,state_senate,O,21896,0,12,11
 2012,NY,house,D,4138290,21,27,27
@@ -593,7 +593,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,OR,state_house,D,768193,34,60,47
 2012,OR,state_house,R,741110,26,60,47
 2012,OR,state_house,O,26375,0,60,47
-2012,OR,state_senate,D,434590,7,16,12
+2012,OR,state_senate,D,434590,8,16,12
 2012,OR,state_senate,R,399077,8,16,12
 2012,OR,state_senate,O,15152,0,16,12
 2012,OR,treasurer,D,955213,1,1,1
@@ -713,8 +713,8 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,US,governor,D,7992718,7,11,11
 2012,US,governor,R,8305687,4,11,11
 2012,US,governor,O,405749,0,11,11
-2012,US,house,D,59581128,201,435,422
-2012,US,house,R,58140115,234,435,422
+2012,US,house,D,59581127,201,435,422
+2012,US,house,R,58140114,234,435,422
 2012,US,house,O,3410122,0,435,422
 2012,US,insurance_commissioner,D,4231910,3,4,4
 2012,US,insurance_commissioner,R,3587428,1,4,4
@@ -746,8 +746,8 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,US,state_house,D,49823801,2269,4354,2612
 2012,US,state_house,R,50257129,2436,4354,2612
 2012,US,state_house,O,1653528,12,4354,2612
-2012,US,state_senate,D,34728463,612,1284,782
-2012,US,state_senate,R,35401530,675,1284,782
+2012,US,state_senate,D,34728463,620,1284,782
+2012,US,state_senate,R,35401530,676,1284,782
 2012,US,state_senate,O,1317675,4,1284,782
 2012,US,superintendent,D,3904593,3,3,3
 2012,US,superintendent,R,3394931,0,3,3
@@ -780,7 +780,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,UT,state_house,R,660073,61,75,61
 2012,UT,state_house,O,19234,0,75,61
 2012,UT,state_senate,D,94675,1,16,9
-2012,UT,state_senate,R,406835,14,16,9
+2012,UT,state_senate,R,406835,15,16,9
 2012,UT,state_senate,O,6445,0,16,9
 2012,UT,treasurer,D,270638,0,1,1
 2012,UT,treasurer,R,649061,1,1,1
@@ -860,7 +860,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2012,WA,state_house,D,2892897,55,98,76
 2012,WA,state_house,R,2403343,43,98,76
 2012,WA,state_house,O,128632,0,98,76
-2012,WA,state_senate,D,712691,11,26,17
+2012,WA,state_senate,D,712691,12,26,17
 2012,WA,state_senate,R,725617,14,26,17
 2012,WA,state_senate,O,23455,0,26,17
 2012,WA,treasurer,D,1695401,1,1,1

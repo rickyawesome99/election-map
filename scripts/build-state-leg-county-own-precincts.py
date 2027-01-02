@@ -368,8 +368,8 @@ def alaska(year, want, cert, race_total, counties):
                     fit.append((t, hits[0]))
             elif t["candidate_id"] and sums.get(t["candidate_id"]) == t["v"] and t["v"] > 0:
                 fit.append((t, t["candidate_id"]))
-            elif t["slot"] in ("D", "R") and t["v"] > 0 and sums.get("#" + t["slot"]) == t["v"]:
-                fit.append((t, "#" + t["slot"]))  # the side's lines with no person add up to exactly this candidate
+            elif (t["slot"] in ("D", "R") or not t["candidate_id"]) and t["v"] > 0 and sums.get("#" + t["slot"]) == t["v"]:
+                fit.append((t, "#" + t["slot"]))  # the side's lines with no person (or the write-ins) add up to exactly this candidate
         if not major or any(t not in [f[0] for f in fit] for t in major):
             why["a major candidate's precincts differ from the certified figure"] += 1
             continue
@@ -412,7 +412,7 @@ def alaska(year, want, cert, race_total, counties):
             continue
         boroughs = {g[0] for g in got}
         flag = "1" if estimated and len(boroughs) > 1 else ""
-        source = "medsl_precinct_2024" if year == 2024 else "mit_precinct_returns"
+        source = "medsl_precinct_2024" if year == 2024 else "ak_doe" if year == 2026 else "mit_precinct_returns"
         rows += [(rid, "general", b, name, slot, v, source, flag) for b, name, slot, v in got]
         taken += 1
     return rows, taken, why
@@ -424,7 +424,7 @@ def main():
     report, total = [], collections.Counter()
     if write:
         os.makedirs(OUT, exist_ok=True)
-    for year in range(2012, 2026):
+    for year in range(2012, 2027):
         races = [r for r in csv.DictReader(open(os.path.join(STD, "races", f"{year}.csv"), encoding="utf-8"))
                  if r["office"] in ("state_house", "state_senate") and r["type"] == "regular" and r["status"] != "no_count" and r["deciding_round"] == "general"]
         if not races:
@@ -440,6 +440,11 @@ def main():
         by_state = collections.defaultdict(list)
         for r in races:
             by_state[r["state"]].append(r["race_id"])
+        if year == 2026:
+            # 2026: Alaska alone (2026-12-31). Every other state's 2026 legislative county rows come from its own
+            # county canvass through the 2026 results build; Alaska counts by House district, so its boroughs are
+            # summed from the Division's 2026 precinct table as for 2016 to 2024.
+            by_state = {st: ids_ for st, ids_ in by_state.items() if st == "AK"}
         for st in sorted(by_state):
             why = collections.Counter()
             one_county = 0
@@ -538,6 +543,17 @@ def main():
                         first[t["race_id"]].append(t)
                 more1, n1, w1 = alaska(year, sorted(first), first, {r: str(sum(t["v"] for t in ts)) for r, ts in first.items()}, counties)
                 out += [(r[0], "rcv_first") + tuple(r[2:]) for r in more1]
+                if year == 2026:
+                    # The final round of a ranked-choice race inside one borough is its certified final round there,
+                    # exactly. (2022 and 2024 finals come from the cast vote record: build-state-leg-county-state-files.py.)
+                    one = collections.defaultdict(set)
+                    for r in more1:
+                        one[r[0]].add(r[2])
+                    held = {r[0] for r in out if r[1] == "general"}
+                    for rid, bs in sorted(one.items()):
+                        if len(bs) == 1 and rid not in held:
+                            out += [(rid, "general", next(iter(bs)), t["name_as_filed"], t["slot"], t["v"], "ak_doe", "") for t in cert[rid] if t["v"] > 0]
+                            total["Alaska one-borough finals"] += 1
                 total["Alaska first rounds"] += n1
                 print(f"AK {year} first rounds: {len(first)} races, {n1} taken; {dict(w1)}")
             total["taken"] += n

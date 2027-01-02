@@ -159,12 +159,17 @@ def virginia(year: int) -> None:
     d = d[office != ""].copy()
     office = office[d.index]
     name = d["CandidateName"] if "CandidateName" in d.columns else (d["FirstName"] + " " + d["MiddleName"] + " " + d["LastName"] + " " + d["Suffix"]).str.replace(r"\s+", " ", regex=True)
-    wi = name.str.upper().str.strip().eq("WRITE IN VOTES") if year == 2026 else d["WriteInVote"].isin(["1", "True", "true"])
+    # The export's layout, not its year, says where a write-in count is: since 2023 (a CandidateName column) a
+    # "WRITE IN VOTES" line carries its count in WriteInVote and 0 or blank in TOTAL_VOTES; before (FirstName, LastName)
+    # a write-in line carries its count in TOTAL_VOTES and WriteInVote is a 0/1 flag (found 2026-12-31: 2023 and 2025
+    # had been read as the flag, so every write-in count was 0).
+    counts = "CandidateName" in d.columns
+    wi = name.str.upper().str.strip().eq("WRITE IN VOTES") if counts else d["WriteInVote"].isin(["1", "True", "true"])
     write("VA", year, pd.DataFrame({
         "county": "51" + d["LocalityCode"].str.zfill(3), "jurisdiction": d["LocalityName"].str.upper(), "precinct": d["PrecinctName"].str.strip(), "office": office,
         "district": [(x.strip().lstrip("0") if o == "USH" else x.strip()) if o not in ("GOV", "USS") else "" for x, o in zip(d["DistrictName"], office)], "candidate": name.str.upper().str.strip(),
         # 2026: a "WRITE IN VOTES" line leaves TOTAL_VOTES blank and carries its count in WriteInVote.
-        "party": d["Party"].str.upper().str.strip(), "writein": wi, "mode": "TOTAL", "votes": d["WriteInVote"].where(wi, d["TOTAL_VOTES"]) if year == 2026 else d["TOTAL_VOTES"],
+        "party": d["Party"].str.upper().str.strip(), "writein": wi, "mode": "TOTAL", "votes": d["WriteInVote"].where(wi, d["TOTAL_VOTES"]) if counts else d["TOTAL_VOTES"],
     }))
 
 

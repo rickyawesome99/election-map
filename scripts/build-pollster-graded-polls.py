@@ -19,7 +19,7 @@ rows count for accuracy but not for partisan bias. `days` = election day − fie
 
 Usage: python3 scripts/build-pollster-graded-polls.py [dir-with-538-csvs]
 """
-import csv, os, sys, urllib.request, datetime, collections, re, unicodedata
+import csv, json, os, sys, urllib.request, datetime, collections, re, unicodedata
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DE = os.path.join(REPO, "data-entry")
 OUT = os.path.join(DE, "pollster_graded_polls.csv")
@@ -98,7 +98,9 @@ for r in rows("governor_past_results.csv"):
 for r in rows("house_past_results.csv"):
     if r["dem_candidate"] and r["rep_candidate"]:
         results[("H", int(r["year"]), r["district_name"], "")] = (surname(r["dem_candidate"]), surname(r["rep_candidate"]), num(r["rep_pct"]) - num(r["dem_pct"]))
-house_pv = {int(r["year"]): float(r["house_pv_margin"]) for r in rows("national_environment_history.csv")}
+# the national House vote margin (R - D over every vote cast) from the standard's aggregates
+house_pv = {int(k[:4]): round(100 * (v["repVotes"] - v["demVotes"]) / v["totalVotes"], 2)
+            for k, v in json.load(open(os.path.join(REPO, "data", "standard", "aggregates", "national.json"))).items() if k.endswith("|house") and v.get("totalVotes")}
 
 def date(d): m, dd, y = d.split("/"); return datetime.date(2000 + int(y), int(m), int(dd))
 POP_RANK = {"lv": 0, "rv": 1, "v": 2, "a": 3}

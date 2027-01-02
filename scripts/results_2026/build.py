@@ -215,6 +215,19 @@ class Race:
                     self.state[c] += v
 
 
+def alaska_boroughs(precinct):
+    """{(fips, pid, pname, candidate): votes} of an Alaska race (no county) -> {(borough fips, candidate): votes}, each
+    candidate's borough rows adding up to the candidate's precinct sum (the placing of
+    scripts/build-first-round-results.py: ak_rows, then settle)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("first_round_results", Path(__file__).resolve().parents[1] / "build-first-round-results.py")
+    F = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(F)
+    placed = F.ak_rows((pname, cand, v) for (_, _, pname, cand), v in precinct.items())
+    cands, table = F.settle(placed)
+    return defaultdict(int, {(f, c): n for f, vs in table.items() for c, n in zip(cands, vs) if n})
+
+
 def assemble(rows):
     races = {}
     for r in rows:
@@ -556,9 +569,20 @@ def main():
                 continue
             c = civic.get(k)
             race = rename(race, match_names(race, c), c)
-            if st == "AK" and not race.county and c is not None and c.county:
-                # Alaska counts by House district and prints nothing by borough: the feed's borough rows stay,
-                # as they were before the state's statements were read, for the candidates of the race.
+            if st == "AK" and k[0] in ("senate", "governor", "house") and not race.county and race.precinct:
+                # Alaska counts by House district and prints nothing by borough. The state's own precinct lines are
+                # placed in boroughs (2026-12-31), as for 2022 and 2024 (scripts/build-first-round-results.py): a
+                # precinct by its code, a district's absentee, early and questioned ballots divided among the
+                # district's boroughs in proportion to each candidate's precinct votes there. The rows give back the
+                # precincts' sums exactly: the first choices, write-ins included. (Before, the feed's borough rows,
+                # which stopped short of the certified count.) The legislature's boroughs are built apart, in the standard's
+                # legislative county files (scripts/build-state-leg-county-own-precincts.py and the cast vote record).
+                race.county = alaska_boroughs(race.precinct)
+                if c is not None:
+                    race.county_name = dict(c.county_name)
+                race.county_source = "Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+            elif st == "AK" and not race.county and c is not None and c.county:
+                # no precinct lines: the feed's borough rows stay, for the candidates of the race
                 for (f, cc), v in c.county.items():
                     if cc in race.state:
                         race.county[(f, cc)] = v

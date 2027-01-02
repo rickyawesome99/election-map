@@ -440,8 +440,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AL-treasurer,general,scott-hammond-al,Scott Hammond,Scott Hammond,L,,D,175034,,,state_election_office
 2022-AL-treasurer,general,young-boozer,Young Boozer,Young Boozer,R,,R,946936,,1,state_election_office
 2022-AL-treasurer,general,,Other candidates,,O,,O,8855,,,state_election_office
-2022-AR-attorney_general,general,jesse-gibson,Jesse Gibson,Jesse Gibson,D,,D,290183,,,wikipedia
-2022-AR-attorney_general,general,tim-griffin,Tim Griffin,Tim Griffin,R,,R,605785,,1,wikipedia
+2022-AR-attorney_general,general,jesse-gibson,Jesse Gibson,Jesse Gibson,D,,D,290560,,,state_election_office
+2022-AR-attorney_general,general,tim-griffin,Tim Griffin,Tim Griffin,R,,R,606733,,1,state_election_office
 2022-AR-auditor,general,diamond-arnold-johnson,Diamond Arnold-Johnson,Diamond Arnold-Johnson,D,,D,258479,,,state_election_office
 2022-AR-auditor,general,dennis-milligan,Dennis Milligan,Dennis Milligan,R,,R,596114,,1,state_election_office
 2022-AR-auditor,general,,Other candidates,,O,,O,37879,,,state_election_office
@@ -459,13 +459,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AR-house-4,general,john-white,John White,John White,D,,D,56745,,,site_files_2026-12
 2022-AR-house-4,general,bruce-westerman,Bruce Westerman,Bruce Westerman,R,,R,153850,1,1,site_files_2026-12
 2022-AR-house-4,general,,Other candidates,,O,,O,6101,,,site_files_2026-12
-2022-AR-land_commissioner,general,goldi-gaines,Goldi Gaines,Goldi Gaines,D,,D,277750,,,wikipedia
-2022-AR-land_commissioner,general,tommy-land,Tommy Land,Tommy Land,R,,R,611723,,1,wikipedia
-2022-AR-lieutenant_governor,general,kelly-krout,Kelly Krout,Kelly Krout,D,,D,288631,,,wikipedia
-2022-AR-lieutenant_governor,general,leslie-rutledge,Leslie Rutledge,Leslie Rutledge,R,,R,577316,,1,wikipedia
-2022-AR-lieutenant_governor,general,,Other candidates,,O,,O,33163,,,wikipedia
-2022-AR-secretary_of_state,general,anna-beth-gorman,Anna Beth Gorman,Anna Beth Gorman,D,,D,294970,,,wikipedia
-2022-AR-secretary_of_state,general,john-thurston,John Thurston,John Thurston,R,,R,600194,,1,wikipedia
+2022-AR-land_commissioner,general,goldi-gaines,Goldi Gaines,Goldi Gaines,D,,D,278106,,,state_election_office
+2022-AR-land_commissioner,general,tommy-land,Tommy Land,Tommy Land,R,,R,612695,,1,state_election_office
+2022-AR-lieutenant_governor,general,kelly-krout,Kelly Krout,Kelly Krout,D,,D,288995,,,state_election_office
+2022-AR-lieutenant_governor,general,leslie-rutledge,Leslie Rutledge,Leslie Rutledge,R,,R,578239,,1,state_election_office
+2022-AR-lieutenant_governor,general,,Other candidates,,O,,O,33215,,,state_election_office
+2022-AR-secretary_of_state,general,anna-beth-gorman,Anna Beth Gorman,Anna Beth Gorman,D,,D,295350,,,state_election_office
+2022-AR-secretary_of_state,general,john-thurston,John Thurston,John Thurston,R,,R,601150,,1,state_election_office
 2022-AR-senate,general,natalie-james,Natalie James,Natalie James,D,,D,280187,,,site_files_2026-12
 2022-AR-senate,general,john-boozman,John Boozman,John Boozman,R,,R,592437,1,1,site_files_2026-12
 2022-AR-senate,general,,Other candidates,,O,,O,28682,,,site_files_2026-12
@@ -685,8 +685,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AR-state_senate-8,general,david-dinwiddie,David Dinwiddie,David Dinwiddie,O,,O,5275,,,klarner_slers
 2022-AR-state_senate-9,general,reginald-murdock,Reginald Murdock,Reginald Murdock,D,,D,10119,,1,klarner_slers
 2022-AR-state_senate-9,general,terry-fuller,Terry Fuller,Terry Fuller,R,,R,8793,,,klarner_slers
-2022-AR-treasurer,general,pam-whitaker,Pam Whitaker,Pam Whitaker,D,,D,301600,,,wikipedia
-2022-AR-treasurer,general,mark-lowery,Mark Lowery,Mark Lowery,R,,R,592634,,1,wikipedia
+2022-AR-treasurer,general,pam-whitaker,Pam Whitaker,Pam Whitaker,D,,D,301985,,,state_election_office
+2022-AR-treasurer,general,mark-lowery,Mark Lowery,Mark Lowery,R,,R,593581,,1,state_election_office
 2022-AZ-attorney_general,general,kris-mayes,Kris Mayes,Kris Mayes,D,,D,1254612,,1,openelections
 2022-AZ-attorney_general,general,abraham-hamadeh,Abraham Hamadeh,Abraham Hamadeh,R,,R,1254102,,,openelections
 2022-AZ-attorney_general,general,,Other candidates,,O,,O,257,,,openelections
@@ -705,7 +705,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AZ-house-4,general,,Other candidates,,O,,O,36,,,site_files_2026-12
 2022-AZ-house-5,general,javier-ramos,Javier Ramos,Javier Ramos,D,,D,120243,,,site_files_2026-12
 2022-AZ-house-5,general,andy-biggs,Andy Biggs,Andy Biggs,R,,R,182464,1,1,site_files_2026-12
-2022-AZ-house-5,general,,Other candidates,,O,,O,18883,,,site_files_2026-12
+2022-AZ-house-5,general,clint-william-smith,Clint William Smith,Clint William Smith,I,,O,18851,,,medsl
+2022-AZ-house-5,general,,Other candidates,,O,,O,32,,,site_files_2026-12
 2022-AZ-house-6,general,kirsten-engel,Kirsten Engel,Kirsten Engel,D,,D,171969,,,site_files_2026-12
 2022-AZ-house-6,general,juan-ciscomani,Juan Ciscomani,Juan Ciscomani,R,,R,177201,,1,site_files_2026-12
 2022-AZ-house-6,general,,Other candidates,,O,,O,113,,,site_files_2026-12
@@ -881,10 +882,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AZ-superintendent,general,,Other candidates,,O,,O,2900,,,wikipedia
 2022-AZ-treasurer,general,martin-quezada,Martín Quezada,Martín Quezada,D,,D,1106447,,,openelections
 2022-AZ-treasurer,general,kimberly-yee,Kimberly Yee,Kimberly Yee,R,,R,1390211,,1,openelections
-2022-CA-attorney_general,general,rob-bonta,Rob Bonta,Rob Bonta,D,,D,6339089,,1,medsl
-2022-CA-attorney_general,general,nathan-hochman,Nathan Hochman,Nathan Hochman,R,,R,4389850,,,medsl
-2022-CA-comptroller,general,malia-cohen,Malia Cohen,Malia Cohen,D,,D,5936520,,1,medsl
-2022-CA-comptroller,general,lanhee-chen,Lanhee Chen,Lanhee Chen,R,,R,4788755,,,medsl
+2022-CA-attorney_general,general,rob-bonta,Rob Bonta,Rob Bonta,D,,D,6339441,,1,state_election_office
+2022-CA-attorney_general,general,nathan-hochman,Nathan Hochman,Nathan Hochman,R,,R,4390428,,,state_election_office
+2022-CA-comptroller,general,malia-cohen,Malia Cohen,Malia Cohen,D,,D,5936856,,1,state_election_office
+2022-CA-comptroller,general,lanhee-chen,Lanhee Chen,Lanhee Chen,R,,R,4789345,,,state_election_office
 2022-CA-governor,general,gavin-newsom,Gavin Newsom,Gavin Newsom,D,,D,6470104,1,1,site_files_2026-12
 2022-CA-governor,general,brian-dahle,Brian Dahle,Brian Dahle,R,,R,4462914,,,site_files_2026-12
 2022-CA-house-1,general,max-steiner,Max Steiner,Max Steiner,D,,D,93386,,,site_files_2026-12
@@ -999,12 +1000,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-house-8,general,rudy-recile,Rudy Recile,Rudy Recile,R,,R,46634,,,site_files_2026-12
 2022-CA-house-9,general,josh-harder,Josh Harder,Josh Harder,D,,D,95598,1,1,site_files_2026-12
 2022-CA-house-9,general,tom-patti,Tom Patti,Tom Patti,R,,R,78802,,,site_files_2026-12
-2022-CA-insurance_commissioner,general,ricardo-lara,Ricardo Lara,Ricardo Lara,D,,D,6355542,,1,medsl
-2022-CA-insurance_commissioner,general,robert-howell,Robert Howell,Robert Howell,R,,R,4248838,,,medsl
-2022-CA-lieutenant_governor,general,eleni-kounalakis,Eleni Kounalakis,Eleni Kounalakis,D,,D,6417750,,1,medsl
-2022-CA-lieutenant_governor,general,angela-underwood-jacobs,Angela Underwood Jacobs,Angela Underwood Jacobs,R,,R,4332035,,,medsl
-2022-CA-secretary_of_state,general,shirley-weber,Shirley Weber,Shirley Weber,D,,D,6462164,,1,wikipedia
-2022-CA-secretary_of_state,general,rob-bernosky,Rob Bernosky,Rob Bernosky,R,,R,4298530,,,wikipedia
+2022-CA-insurance_commissioner,general,ricardo-lara,Ricardo Lara,Ricardo Lara,D,,D,6355915,,1,state_election_office
+2022-CA-insurance_commissioner,general,robert-howell,Robert Howell,Robert Howell,R,,R,4249391,,,state_election_office
+2022-CA-lieutenant_governor,general,eleni-kounalakis,Eleni Kounalakis,Eleni Kounalakis,D,,D,6418119,,1,state_election_office
+2022-CA-lieutenant_governor,general,angela-underwood-jacobs,Angela Underwood Jacobs,Angela Underwood Jacobs,R,,R,4332602,,,state_election_office
+2022-CA-secretary_of_state,general,shirley-weber,Shirley Weber,Shirley Weber,D,,D,6462164,,1,state_election_office
+2022-CA-secretary_of_state,general,rob-bernosky,Rob Bernosky,Rob Bernosky,R,,R,4298530,,,state_election_office
 2022-CA-senate,general,alex-padilla,Alex Padilla,Alex Padilla,D,,D,6621616,appointed,1,site_files_2026-12
 2022-CA-senate,general,mark-meuser,Mark Meuser,Mark Meuser,R,,R,4222025,,,site_files_2026-12
 2022-CA-senate-special,general,alex-padilla,Alex Padilla,Alex Padilla,D,,D,6559308,,1,wikipedia
@@ -1217,8 +1218,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-state_senate-6,general,paula-villescaz,Paula Villescaz,Paula Villescaz,D,,D,160846,,,klarner_slers
 2022-CA-state_senate-8,general,angelique-ashby,Angelique Ashby,Angelique Ashby,D,,D,118135,,1,klarner_slers
 2022-CA-state_senate-8,general,dave-jones,Dave Jones,Dave Jones,D,,D,111035,,,klarner_slers
-2022-CA-treasurer,general,fiona-ma,Fiona Ma,Fiona Ma,D,,D,6287076,,1,wikipedia
-2022-CA-treasurer,general,jack-guerrero,Jack Guerrero,Jack Guerrero,R,,R,4405781,,,wikipedia
+2022-CA-treasurer,general,fiona-ma,Fiona Ma,Fiona Ma,D,,D,6287076,,1,state_election_office
+2022-CA-treasurer,general,jack-guerrero,Jack Guerrero,Jack Guerrero,R,,R,4405781,,,state_election_office
 2022-CO-attorney_general,general,phil-weiser,Phil Weiser,Phil Weiser,D,,D,1349133,,1,medsl
 2022-CO-attorney_general,general,john-kellner,John Kellner,John Kellner,R,,R,1060866,,,medsl
 2022-CO-attorney_general,general,,Other candidates,,O,,O,56329,,,medsl
@@ -1420,11 +1421,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CO-treasurer,general,dave-young,Dave Young,Dave Young,D,,D,1312705,,1,medsl
 2022-CO-treasurer,general,lang-sias,Lang Sias,Lang Sias,R,,R,1052337,,,medsl
 2022-CO-treasurer,general,,Other candidates,,O,,O,80770,,,medsl
-2022-CT-attorney_general,general,william-tong,William Tong,William Tong,D,,D,713878,,1,medsl
-2022-CT-attorney_general,general,jessica-kordas,Jessica Kordas,Jessica Kordas,R,,R,518128,,,medsl
-2022-CT-attorney_general,general,,Other candidates,,O,,O,18880,,,medsl
-2022-CT-comptroller,general,sean-scanlon,Sean Scanlon,Sean Scanlon,D,,D,681820,,1,medsl
-2022-CT-comptroller,general,mary-fay,Mary Fay,Mary Fay,R,,R,554678,,,medsl
+2022-CT-attorney_general,general,william-tong,William Tong,William Tong,D,,D,713894,,1,state_election_office
+2022-CT-attorney_general,general,jessica-kordas,Jessica Kordas,Jessica Kordas,R,,R,518128,,,state_election_office
+2022-CT-attorney_general,general,,Other candidates,,O,,O,18891,,,state_election_office
+2022-CT-comptroller,general,sean-scanlon,Sean Scanlon,Sean Scanlon,D,,D,681856,,1,state_election_office
+2022-CT-comptroller,general,mary-fay,Mary Fay,Mary Fay,R,,R,554678,,,state_election_office
 2022-CT-governor,general,ned-lamont,Ned Lamont,Ned Lamont,D,,D,710186,1,1,site_files_2026-12
 2022-CT-governor,general,bob-stefanowski,Bob Stefanowski,Bob Stefanowski,R,,R,546209,,,site_files_2026-12
 2022-CT-governor,general,,Other candidates,,O,,O,12498,,,site_files_2026-12
@@ -1441,9 +1442,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CT-house-4,general,jayme-stevenson,Jayme Stevenson,Jayme Stevenson,R,,R,95822,,,wikipedia
 2022-CT-house-5,general,jahana-hayes,Jahana Hayes,Jahana Hayes,D,,D,127838,1,1,wikipedia
 2022-CT-house-5,general,george-logan,George Logan,George Logan,R,,R,125834,,,wikipedia
-2022-CT-secretary_of_state,general,stephanie-thomas,Stephanie Thomas,Stephanie Thomas,D,,D,687714,,1,medsl
-2022-CT-secretary_of_state,general,dominic-rapini,Dominic Rapini,Dominic Rapini,R,,R,532218,,,medsl
-2022-CT-secretary_of_state,general,,Other candidates,,O,,O,25488,,,medsl
+2022-CT-secretary_of_state,general,stephanie-thomas,Stephanie Thomas,Stephanie Thomas,D,,D,687714,,1,state_election_office
+2022-CT-secretary_of_state,general,dominic-rapini,Dominic Rapini,Dominic Rapini,R,,R,532218,,,state_election_office
+2022-CT-secretary_of_state,general,,Other candidates,,O,,O,25488,,,state_election_office
 2022-CT-senate,general,richard-blumenthal,Richard Blumenthal,Richard Blumenthal,D,,D,723864,1,1,site_files_2026-12
 2022-CT-senate,general,leora-levy,Leora Levy,Leora Levy,R,,R,535943,,,site_files_2026-12
 2022-CT-senate,general,,Other candidates,,O,,O,80,,,site_files_2026-12
@@ -1788,9 +1789,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CT-state_senate-8,general,paul-honig,Paul Honig,Paul Honig,D,,D,22830,,,klarner_slers
 2022-CT-state_senate-9,general,matt-lesser,Matt Lesser,Matt Lesser,D,,D,20571,1,1,klarner_slers
 2022-CT-state_senate-9,general,lisa-marotta,Lisa Marotta,Lisa J. Marotta,R,,R,16440,,,klarner_slers
-2022-CT-treasurer,general,erick-russell,Erick Russell,Erick Russell,D,,D,652031,,1,medsl
-2022-CT-treasurer,general,harry-arora,Harry Arora,Harry Arora,R,,R,559123,,,medsl
-2022-CT-treasurer,general,,Other candidates,,O,,O,33218,,,medsl
+2022-CT-treasurer,general,erick-russell,Erick Russell,Erick Russell,D,,D,652031,,1,state_election_office
+2022-CT-treasurer,general,harry-arora,Harry Arora,Harry Arora,R,,R,559123,,,state_election_office
+2022-CT-treasurer,general,,Other candidates,,O,,O,33273,,,state_election_office
 2022-DE-attorney_general,general,kathy-jennings,Kathy Jennings,Kathy Jennings,D,,D,171837,,1,medsl
 2022-DE-attorney_general,general,julianne-murray,Julianne Murray,Julianne Murray,R,,R,147369,,,medsl
 2022-DE-auditor,general,lydia-york,Lydia York,Lydia York,D,,D,171764,,1,medsl
@@ -3323,7 +3324,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-IL-house-6,general,keith-pekau,Keith Pekau,Keith Pekau,R,,R,126351,,,site_files_2026-12
 2022-IL-house-6,general,,Other candidates,,O,,O,12,,,site_files_2026-12
 2022-IL-house-7,general,danny-davis,Danny Davis,Danny Davis,D,,D,167650,1,1,site_files_2026-12
-2022-IL-house-7,general,,Other candidates,,O,,O,96,,,site_files_2026-12
+2022-IL-house-7,general,chad-koppie,Chad Koppie,Chad Koppie,I,,O,83,,,medsl
+2022-IL-house-7,general,,Other candidates,,O,,O,13,,,site_files_2026-12
 2022-IL-house-8,general,raja-krishnamoorthi,Raja Krishnamoorthi,Raja Krishnamoorthi,D,,D,117880,1,1,site_files_2026-12
 2022-IL-house-8,general,chris-dargis,Chris Dargis,Chris Dargis,R,,R,89335,,,site_files_2026-12
 2022-IL-house-9,general,janice-schakowsky,Janice Schakowsky,Janice Schakowsky,D,,D,179615,1,1,site_files_2026-12
@@ -3856,8 +3858,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-IN-state_senate-6,general,rick-niemeyer,Rick Niemeyer,Rick Niemeyer,R,,R,32366,1,1,klarner_slers
 2022-IN-treasurer,general,jessica-mcclellan,Jessica McClellan,Jessica McClellan,D,,D,720701,,,in_sos
 2022-IN-treasurer,general,daniel-elliott-in,Daniel Elliott,Daniel Elliott,R,,R,1120934,,1,in_sos
-2022-KS-attorney_general,general,chris-mann,Chris Mann,Chris Mann,D,,D,490921,,,medsl
-2022-KS-attorney_general,general,kris-kobach,Kris Kobach,Kris Kobach,R,,R,506812,,1,medsl
+2022-KS-attorney_general,general,chris-mann,Chris Mann,Chris Mann,D,,D,490925,,,medsl
+2022-KS-attorney_general,general,kris-kobach,Kris Kobach,Kris Kobach,R,,R,506817,,1,medsl
 2022-KS-governor,general,laura-kelly,Laura Kelly,Laura Kelly,D,,D,499849,1,1,site_files_2026-12
 2022-KS-governor,general,derek-schmidt,Derek Schmidt,Derek Schmidt,R,,R,477591,,,site_files_2026-12
 2022-KS-governor,general,,Other candidates,,O,,O,31581,,,site_files_2026-12
@@ -3872,8 +3874,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-KS-house-4,general,ron-estes,Ron Estes,Ron Estes,R,,R,144889,1,1,site_files_2026-12
 2022-KS-insurance_commissioner,general,kiel-corkran,Kiel Corkran,Kiel Corkran,D,,D,362882,,,openelections
 2022-KS-insurance_commissioner,general,vicki-schmidt,Vicki Schmidt,Vicki Schmidt,R,,R,618108,,1,openelections
-2022-KS-secretary_of_state,general,jeanna-repass,Jeanna Repass,Jeanna Repass,D,,D,386657,,,medsl
-2022-KS-secretary_of_state,general,scott-schwab,Scott Schwab,Scott Schwab,R,,R,580903,,1,medsl
+2022-KS-secretary_of_state,general,jeanna-repass,Jeanna Repass,Jeanna Repass,D,,D,386661,,,medsl
+2022-KS-secretary_of_state,general,scott-schwab,Scott Schwab,Scott Schwab,R,,R,580908,,1,medsl
 2022-KS-secretary_of_state,general,,Other candidates,,O,,O,27844,,,medsl
 2022-KS-senate,general,mark-holland,Mark Holland,Mark Holland,D,,D,372214,,,site_files_2026-12
 2022-KS-senate,general,jerry-moran,Jerry Moran,Jerry Moran,R,,R,602976,1,1,site_files_2026-12
@@ -5702,7 +5704,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MN-house-6,general,,Other candidates,,O,,O,770,,,site_files_2026-12
 2022-MN-house-7,general,jill-abahsain,Jill Abahsain,Jill Abahsain,D,,D,84455,,,site_files_2026-12
 2022-MN-house-7,general,michelle-fischbach,Michelle Fischbach,Michelle Fischbach,R,,R,204766,1,1,site_files_2026-12
-2022-MN-house-7,general,,Other candidates,,O,,O,16645,,,site_files_2026-12
+2022-MN-house-7,general,bull-johnson,Bull Johnson,"Travis ""Bull"" Johnson",O,,O,16421,,,medsl
+2022-MN-house-7,general,,Other candidates,,O,,O,224,,,site_files_2026-12
 2022-MN-house-8,general,jen-schultz,Jen Schultz,Jen Schultz,D,,D,141009,,,site_files_2026-12
 2022-MN-house-8,general,pete-stauber,Pete Stauber,Pete Stauber,R,,R,188755,1,1,site_files_2026-12
 2022-MN-house-8,general,,Other candidates,,O,,O,316,,,site_files_2026-12
@@ -7114,7 +7117,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NE-attorney_general,general,mike-hilgers,Mike Hilgers,Mike Hilgers,R,,R,434671,,1,medsl
 2022-NE-auditor,general,leroy-lopez,Leroy Lopez,L. Leroy Lopez,I,Legal Marijuana Now,D,120987,,,medsl
 2022-NE-auditor,general,mike-foley-ne,Mike Foley,Mike Foley,R,,R,429169,,1,medsl
-2022-NE-auditor,general,,Other candidates,,O,,O,76223,,,medsl
+2022-NE-auditor,general,gene-siadek,Gene Siadek,Gene Siadek,L,Libertarian,O,76223,,,ne_sos
 2022-NE-governor,general,carol-blood,Carol Blood,Carol Blood,D,,D,242006,,,site_files_2026-12
 2022-NE-governor,general,jim-pillen,Jim Pillen,Jim Pillen,R,,R,398334,,1,site_files_2026-12
 2022-NE-governor,general,,Other candidates,,O,,O,26465,,,site_files_2026-12
@@ -7126,7 +7129,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NE-house-2,general,don-bacon,Don Bacon,Don Bacon,R,,R,112663,1,1,site_files_2026-12
 2022-NE-house-3,general,david-else,David Else,David Else,D,,D,34836,,,site_files_2026-12
 2022-NE-house-3,general,adrian-smith,Adrian Smith,Adrian Smith,R,,R,172700,1,1,site_files_2026-12
-2022-NE-house-3,general,,Other candidates,,O,,O,13016,,,site_files_2026-12
+2022-NE-house-3,general,mark-elworth,Mark Elworth,Mark Elworth Jr,O,,O,13016,,,medsl
 2022-NE-secretary_of_state,general,bob-evnen,Bob Evnen,Bob Evnen,R,,R,500342,,1,medsl
 2022-NE-state_senate-10,general,wendy-deboer,Wendy DeBoer,Wendy Deboer,D,,D,7120,1,1,wikipedia
 2022-NE-state_senate-10,general,lou-ann-goding,Lou Ann Goding,Lou Ann Goding,O,,R,6197,,,wikipedia
@@ -7586,7 +7589,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NH-state_house-HI24,general,richard-hagala,Richard Hagala,Richard Hagala,R,,R,824,,,nh_sos
 2022-NH-state_house-HI24,general,,Write-in,Write-in,O,,O,1,,,nh_sos
 2022-NH-state_house-HI25,general,amanda-bouldin,Amanda Bouldin,Amanda Bouldin,D,,D,899,,1,nh_sos
-2022-NH-state_house-HI25,general,staub,Staub,Staub,D,,D,853,,1,nh_sos
+2022-NH-state_house-HI25,general,kathy-staub,Kathy Staub,Staub,D,,D,853,,1,nh_sos
 2022-NH-state_house-HI25,general,brian-paquette,Brian Paquette,Brian E. Paquette,R,,R,676,,,nh_sos
 2022-NH-state_house-HI25,general,scott-mattiello,Scott Mattiello,Scott Mattiello,R,,R,581,,,nh_sos
 2022-NH-state_house-HI25,general,,Write-in,Write-in,O,,O,1,,,nh_sos
@@ -7887,10 +7890,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NH-state_house-RO16,general,doug-thomas,Doug Thomas,Doug Thomas,R,,R,5593,,1,nh_sos
 2022-NH-state_house-RO16,general,ron-dunn,Ron Dunn,Ron Dunn,R,,R,5544,,1,nh_sos
 2022-NH-state_house-RO16,general,john-macdonald-nh,John MacDonald,John T. Macdonald,R,,R,5436,,1,nh_sos
-2022-NH-state_house-RO16,general,combes,Combes,Combes,D,,D,5106,,,nh_sos
-2022-NH-state_house-RO16,general,fenn,Fenn,Fenn,D,,D,4997,,,nh_sos
-2022-NH-state_house-RO16,general,green,Green,Green,D,,D,4775,,,nh_sos
-2022-NH-state_house-RO16,general,hites,Hites,Hites,D,,D,4718,,,nh_sos
+2022-NH-state_house-RO16,general,ted-combes,Ted Combes,Combes,D,,D,5106,,,nh_sos
+2022-NH-state_house-RO16,general,anne-fenn,Anne Fenn,Fenn,D,,D,4997,,,nh_sos
+2022-NH-state_house-RO16,general,jim-green-nh,Jim Green,Green,D,,D,4775,,,nh_sos
+2022-NH-state_house-RO16,general,michela-hites,Michela Hites,Hites,D,,D,4718,,,nh_sos
 2022-NH-state_house-RO16,general,siekmann,Siekmann,Siekmann,D,,D,4704,,,nh_sos
 2022-NH-state_house-RO16,general,warner,Warner,Warner,D,,D,4677,,,nh_sos
 2022-NH-state_house-RO16,general,killey,Killey,Killey,D,,D,4543,,,nh_sos
@@ -9036,7 +9039,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-OH-house-8,general,vanessa-enoch,Vanessa Enoch,Vanessa Enoch,D,,D,98629,,,site_files_2026-12
 2022-OH-house-8,general,warren-davidson,Warren Davidson,Warren Davidson,R,,R,180287,1,1,site_files_2026-12
 2022-OH-house-9,general,marcy-kaptur,Marcy Kaptur,Marcy Kaptur,D,,D,150655,1,1,site_files_2026-12
-2022-OH-house-9,general,majewski,Majewski,Majewski,R,,R,115362,,,site_files_2026-12
+2022-OH-house-9,general,j-r-majewski,J.R. Majewski,Majewski,R,,R,115362,,,site_files_2026-12
 2022-OH-secretary_of_state,general,chelsea-clark,Chelsea Clark,Chelsea Clark,D,,D,1635824,,,medsl
 2022-OH-secretary_of_state,general,frank-larose,Frank LaRose,Frank LaRose,R,,R,2444382,,1,medsl
 2022-OH-secretary_of_state,general,,Other candidates,,O,,O,42753,,,medsl
@@ -9453,7 +9456,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-OK-treasurer,general,,Other candidates,,O,,O,51858,,,medsl
 2022-OR-governor,general,tina-kotek,Tina Kotek,Tina Kotek,D,,D,917074,,1,site_files_2026-12
 2022-OR-governor,general,christine-drazan,Christine Drazan,Christine Drazan,R,,R,850347,,,site_files_2026-12
-2022-OR-governor,general,,Other candidates,,O,,O,185525,,,site_files_2026-12
+2022-OR-governor,general,betsy-johnson,Betsy Johnson,Betsy Johnson,I,,O,168431,,,medsl
+2022-OR-governor,general,,Other candidates,,O,,O,17094,,,site_files_2026-12
 2022-OR-house-1,general,suzanne-bonamici,Suzanne Bonamici,Suzanne Bonamici,D,,D,210682,1,1,site_files_2026-12
 2022-OR-house-1,general,christopher-mann,Christopher Mann,Christopher Mann,R,,R,99042,,,site_files_2026-12
 2022-OR-house-2,general,joe-yetter,Joe Yetter,Joe Yetter,D,,D,99882,,,site_files_2026-12
@@ -10060,7 +10064,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-RI-house-2,general,,Other candidates,,O,,O,5688,,,site_files_2026-12
 2022-RI-lieutenant_governor,general,sabina-matos,Sabina Matos,Sabina Matos,D,,D,180909,,1,medsl
 2022-RI-lieutenant_governor,general,aaron-guckian,Aaron Guckian,Aaron Guckian,R,,R,152458,,,medsl
-2022-RI-lieutenant_governor,general,,Other candidates,,O,,O,20115,,,medsl
+2022-RI-lieutenant_governor,general,ross-mccurdy,Ross McCurdy,Ross K McCurdy,I,,O,19507,,,medsl
+2022-RI-lieutenant_governor,general,,Other candidates,,O,,O,608,,,medsl
 2022-RI-secretary_of_state,general,gregg-amore,Gregg Amore,Gregg Amore,D,,D,208981,,1,medsl
 2022-RI-secretary_of_state,general,pat-cortellessa,Pat Cortellessa,Pat Cortellessa,R,,R,141457,,,medsl
 2022-RI-secretary_of_state,general,,Other candidates,,O,,O,527,,,medsl
@@ -10869,9 +10874,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TN-state_senate-9,general,sara-thompson,Sara Thompson,Sara Thompson,D,,D,8061,,,klarner_slers
 2022-TX-agriculture_commissioner,general,susan-hays,Susan Hays,Susan Hays,D,,D,3474698,,,state_election_office
 2022-TX-agriculture_commissioner,general,sid-miller,Sid Miller,Sid Miller,R,,R,4480286,,1,state_election_office
-2022-TX-attorney_general,general,rochelle-garza,Rochelle Garza,Rochelle Garza,D,,D,3498276,,,medsl
-2022-TX-attorney_general,general,ken-paxton,Ken Paxton,Ken Paxton,R,,R,4278859,,1,medsl
-2022-TX-attorney_general,general,,Other candidates,,O,,O,233768,,,medsl
+2022-TX-attorney_general,general,rochelle-garza,Rochelle Garza,Rochelle Garza,D,,D,3498276,,,state_election_office
+2022-TX-attorney_general,general,ken-paxton,Ken Paxton,Ken Paxton,R,,R,4278859,,1,state_election_office
+2022-TX-attorney_general,general,,Other candidates,,O,,O,233768,,,state_election_office
 2022-TX-comptroller,general,janet-dudding,Janet Dudding,Janet Dudding,D,,D,3265946,,,state_election_office
 2022-TX-comptroller,general,glenn-hegar,Glenn Hegar,Glenn Hegar,R,,R,4496383,,1,state_election_office
 2022-TX-comptroller,general,,Other candidates,,O,,O,212246,,,state_election_office
@@ -10914,7 +10919,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-house-22,general,,Other candidates,,O,,O,5548,,,site_files_2026-12
 2022-TX-house-23,general,john-lira,John Lira,John Lira,D,,D,80947,,,site_files_2026-12
 2022-TX-house-23,general,tony-gonzales,Tony Gonzales,Tony Gonzales,R,,R,116649,1,1,site_files_2026-12
-2022-TX-house-23,general,,Other candidates,,O,,O,11180,,,site_files_2026-12
+2022-TX-house-23,general,frank-lopez,Frank Lopez,Frank Lopez Jr.,I,,O,11180,,,medsl
 2022-TX-house-24,general,jan-mcdowell,Jan McDowell,Jan McDowell,D,,D,119878,,,site_files_2026-12
 2022-TX-house-24,general,beth-van-duyne,Beth Van Duyne,Beth Van Duyne,R,,R,177947,1,1,site_files_2026-12
 2022-TX-house-25,general,roger-williams,Roger Williams,Roger Williams,R,,R,185270,1,1,site_files_2026-12
@@ -10972,9 +10977,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-land_commissioner,general,jay-kleberg,Jay Kleberg,Jay Kleberg,D,,D,3351249,,,state_election_office
 2022-TX-land_commissioner,general,dawn-buckingham,Dawn Buckingham,Dawn Buckingham,R,,R,4463556,,1,state_election_office
 2022-TX-land_commissioner,general,,Other candidates,,O,,O,136584,,,state_election_office
-2022-TX-lieutenant_governor,general,mike-collier,Mike Collier,Mike Collier,D,,D,3493602,,,medsl
-2022-TX-lieutenant_governor,general,dan-patrick,Dan Patrick,Dan Patrick,R,,R,4317770,,1,medsl
-2022-TX-lieutenant_governor,general,,Other candidates,,O,,O,222257,,,medsl
+2022-TX-lieutenant_governor,general,mike-collier,Mike Collier,Mike Collier,D,,D,3493602,,,state_election_office
+2022-TX-lieutenant_governor,general,dan-patrick,Dan Patrick,Dan Patrick,R,,R,4317770,,1,state_election_office
+2022-TX-lieutenant_governor,general,,Other candidates,,O,,O,222257,,,state_election_office
 2022-TX-railroad_commission-Seat_1,general,luke-warford,Luke Warford,Luke Warford,D,,D,3223244,,,state_election_office
 2022-TX-railroad_commission-Seat_1,general,wayne-christian,Wayne Christian,Wayne Christian,R,,R,4401273,,1,state_election_office
 2022-TX-railroad_commission-Seat_1,general,,Other candidates,,O,,O,325125,,,state_election_office
@@ -11301,7 +11306,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-UT-house-3,general,,Other candidates,,O,,O,17196,,,site_files_2026-12
 2022-UT-house-4,general,darlene-mcdonald,Darlene McDonald,Darlene McDonald,D,,D,82181,,,site_files_2026-12
 2022-UT-house-4,general,burgess-owens,Burgess Owens,Burgess Owens,R,,R,155110,1,1,site_files_2026-12
-2022-UT-house-4,general,,Other candidates,,O,,O,16768,,,site_files_2026-12
+2022-UT-house-4,general,january-walker,January Walker,January Walker,O,,O,16768,,,medsl
 2022-UT-senate,general,evan-mcmullin,Evan McMullin,Evan McMullin,I,,D,459958,,,wikipedia
 2022-UT-senate,general,mike-lee,Mike Lee,Mike Lee,R,,R,571974,1,1,site_files_2026-12
 2022-UT-senate,general,,Other candidates,,O,,O,44136,,,site_files_2026-12
@@ -11450,7 +11455,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-UT-state_senate-19,general,tyler-peterson,Tyler Peterson,Tyler L. Peterson,O,,O,3301,,,klarner_slers
 2022-UT-state_senate-20,general,ron-winterton,Ron Winterton,Ronald M. Winterton,R,,R,27781,1,1,klarner_slers
 2022-UT-state_senate-20,general,jill-fellow,Jill Fellow,Jill M. Fellow,D,,D,12664,,,klarner_slers
-2022-UT-state_senate-21,general,,Republican candidates,,R,,R,35671,,,klarner_slers
+2022-UT-state_senate-21,general,mike-kennedy,Mike Kennedy,Mike Kennedy,R,,R,35671,,1,klarner_slers
 2022-UT-state_senate-23,general,keith-grover,Keith Grover,Keith Grover,R,,R,24931,1,1,klarner_slers
 2022-UT-state_senate-28,general,evan-vickers,Evan Vickers,Evan J. Vickers,R,,R,30147,1,1,klarner_slers
 2022-UT-state_senate-28,general,barry-evan-short,Barry Evan Short,Barry Evan Short,O,,O,3766,,,klarner_slers
@@ -11461,9 +11466,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-UT-state_senate-7,general,stuart-adams,Stuart Adams,Stuart Adams,R,,R,27309,1,1,klarner_slers
 2022-UT-state_senate-7,general,kimberly-wagner,Kimberly Wagner,Kimberly Wagner,O,,O,10651,,,klarner_slers
 2022-UT-state_senate-9,general,jen-plumb,Jen Plumb,Jen Plumb,D,,D,32817,,1,klarner_slers
-2022-UT-treasurer-special,general,joe-buchman,Joe Buchman,Joseph Buchman,L,,D,97170,,,medsl
-2022-UT-treasurer-special,general,marlo-oaks,Marlo Oaks,Marlo Oaks,R,,R,726375,,1,medsl
-2022-UT-treasurer-special,general,,Other candidates,,O,,O,159142,,,medsl
+2022-UT-treasurer-special,general,joe-buchman,Joe Buchman,Joseph Buchman,L,,D,97171,,,state_election_office
+2022-UT-treasurer-special,general,marlo-oaks,Marlo Oaks,Marlo Oaks,R,,R,726482,,1,state_election_office
+2022-UT-treasurer-special,general,,Other candidates,,O,,O,156560,,,state_election_office
 2022-VA-house-1,general,herb-jones,Herb Jones,"Herb Jones, Jr.",D,,D,147229,,,site_files_2026-12
 2022-VA-house-1,general,robert-wittman,Robert Wittman,Robert Wittman,R,,R,191828,1,1,site_files_2026-12
 2022-VA-house-1,general,,Other candidates,,O,,O,3685,,,site_files_2026-12
@@ -11500,24 +11505,24 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-VA-state_house-89-special,general,jackie-glass,Jackie Glass,Jackie Glass,D,,D,4436,,1,ballotpedia
 2022-VA-state_house-89-special,general,giovanni-dolmo,Giovanni Dolmo,Giovanni Dolmo,R,,R,1356,,,ballotpedia
 2022-VA-state_house-89-special,general,,Other candidates,,O,,O,13,,,ballotpedia
-2022-VT-attorney_general,general,charity-clark,Charity Clark,Charity Clark,D,,D,179098,,1,medsl
-2022-VT-attorney_general,general,mike-tagliavia,Mike Tagliavia,Mike Tagliavia,R,,R,95661,,,medsl
-2022-VT-attorney_general,general,,Other candidates,,O,,O,458,,,medsl
-2022-VT-auditor,general,doug-hoffer,Doug Hoffer,Doug Hoffer,D,D/P,D,178714,,1,medsl
-2022-VT-auditor,general,rick-morton,Rick Morton,Rick Morton,R,,R,94616,,,medsl
-2022-VT-auditor,general,,Other candidates,,O,,O,288,,,medsl
+2022-VT-attorney_general,general,charity-clark,Charity Clark,Charity Clark,D,,D,179098,,1,state_election_office
+2022-VT-attorney_general,general,mike-tagliavia,Mike Tagliavia,Mike Tagliavia,R,,R,95661,,,state_election_office
+2022-VT-attorney_general,general,,Other candidates,,O,,O,467,,,state_election_office
+2022-VT-auditor,general,doug-hoffer,Doug Hoffer,Doug Hoffer,D,D/P,D,178714,,1,state_election_office
+2022-VT-auditor,general,rick-morton,Rick Morton,Rick Morton,R,,R,94613,,,state_election_office
+2022-VT-auditor,general,,Other candidates,,O,,O,300,,,state_election_office
 2022-VT-governor,general,brenda-siegel,Brenda Siegel,Brenda Siegel,D,,D,68248,,,site_files_2026-12
 2022-VT-governor,general,phil-scott,Phil Scott,Phil Scott,R,,R,202147,1,1,site_files_2026-12
 2022-VT-governor,general,,Other candidates,,O,,O,14406,,,site_files_2026-12
 2022-VT-house-1,general,becca-balint,Becca Balint,Becca Balint,D,,D,176494,,1,site_files_2026-12
 2022-VT-house-1,general,liam-madden,Liam Madden,Liam Madden,R,,R,78397,,,site_files_2026-12
 2022-VT-house-1,general,,Other candidates,,O,,O,27135,,,site_files_2026-12
-2022-VT-lieutenant_governor,general,david-zuckerman,David Zuckerman,David Zuckerman,D,P/D,D,150102,,1,medsl
-2022-VT-lieutenant_governor,general,joe-benning,Joe Benning,Joe Benning,R,,R,118724,,,medsl
-2022-VT-lieutenant_governor,general,,Other candidates,,O,,O,9860,,,medsl
-2022-VT-secretary_of_state,general,sarah-copeland-hanzas,Sarah Copeland Hanzas,Sarah Copeland Hanzas,D,,D,179087,,1,medsl
-2022-VT-secretary_of_state,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,95667,,,medsl
-2022-VT-secretary_of_state,general,,Other candidates,,O,,O,603,,,medsl
+2022-VT-lieutenant_governor,general,david-zuckerman,David Zuckerman,David Zuckerman,D,P/D,D,150102,,1,state_election_office
+2022-VT-lieutenant_governor,general,joe-benning,Joe Benning,Joe Benning,R,,R,118724,,,state_election_office
+2022-VT-lieutenant_governor,general,,Other candidates,,O,,O,9897,,,state_election_office
+2022-VT-secretary_of_state,general,sarah-copeland-hanzas,Sarah Copeland Hanzas,Sarah Copeland Hanzas,D,,D,179087,,1,state_election_office
+2022-VT-secretary_of_state,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,95666,,,state_election_office
+2022-VT-secretary_of_state,general,,Other candidates,,O,,O,626,,,state_election_office
 2022-VT-senate,general,peter-welch,Peter Welch,Peter Welch,D,,D,196575,,1,site_files_2026-12
 2022-VT-senate,general,gerald-malloy,Gerald Malloy,Gerald Malloy,R,,R,80468,,,site_files_2026-12
 2022-VT-senate,general,,Other candidates,,O,,O,10057,,,site_files_2026-12
@@ -11811,9 +11816,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-VT-state_senate-Windsor,general,alice-flanders,Alice Flanders,Alice Flanders,R,,R,7737,,,klarner_slers
 2022-VT-state_senate-Windsor,general,dana-colson,Dana Colson,Dana Colson Jr.,R,,R,7586,,,klarner_slers
 2022-VT-state_senate-Windsor,general,bill-huff,Bill Huff,Bill T. Huff,R,,R,7174,,,klarner_slers
-2022-VT-treasurer,general,mike-pieciak,Mike Pieciak,Mike Pieciak,D,,D,182572,,1,medsl
-2022-VT-treasurer,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,95440,,,medsl
-2022-VT-treasurer,general,,Other candidates,,O,,O,330,,,medsl
+2022-VT-treasurer,general,mike-pieciak,Mike Pieciak,Mike Pieciak,D,,D,182571,,1,state_election_office
+2022-VT-treasurer,general,brooke-paige,Brooke Paige,H. Brooke Paige,R,,R,95440,,,state_election_office
+2022-VT-treasurer,general,,Other candidates,,O,,O,347,,,state_election_office
 2022-WA-house-1,general,suzan-delbene,Suzan DelBene,Suzan DelBene,D,,D,181992,1,1,site_files_2026-12
 2022-WA-house-1,general,vincent-cavaleri,Vincent Cavaleri,Vincent Cavaleri,R,,R,104329,,,site_files_2026-12
 2022-WA-house-1,general,,Other candidates,,O,,O,363,,,site_files_2026-12
@@ -12092,7 +12097,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-WI-house-5,general,mike-van-someren,Mike Van Someren,Mike Van Someren,D,,D,134581,,,site_files_2026-12
 2022-WI-house-5,general,scott-fitzgerald,Scott Fitzgerald,Scott Fitzgerald,R,,R,243741,1,1,site_files_2026-12
 2022-WI-house-6,general,glenn-grothman,Glenn Grothman,Glenn Grothman,R,,R,239231,1,1,site_files_2026-12
-2022-WI-house-6,general,,Other candidates,,O,,O,340,,,site_files_2026-12
+2022-WI-house-6,general,tom-powell,Tom Powell,Tom Powell,I,,O,340,,,medsl
 2022-WI-house-7,general,richard-ausman,Richard Ausman,Richard Dick Ausman,D,,D,128877,,,site_files_2026-12
 2022-WI-house-7,general,tom-tiffany,Tom Tiffany,Tom Tiffany,R,,R,209224,1,1,site_files_2026-12
 2022-WI-house-8,general,paul-boucher,Paul Boucher,Paul Boucher,I,,D,48896,,,wikipedia

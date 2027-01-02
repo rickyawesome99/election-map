@@ -689,7 +689,7 @@ def nevada(year, county_id):
     return out
 
 
-ALASKA = {2012: "2012-read.csv", 2022: "2022-rcv-final.csv", 2024: "2024-rcv-final.csv"}
+ALASKA = {2012: "2012-read.csv", 2022: "2022-rcv-final.csv", 2024: "2024-rcv-final.csv", 2026: "2026-rcv-final.csv"}
 # Races whose FIRST round is taken from the cast vote record too (raw/AK/{year}-rcv-first.csv), scaled to the
 # certified first round: the precinct file holds the count from before the recount, one or two votes a candidate off
 # the certified round, so the exact rule cannot take it (2026-12-31).
@@ -755,7 +755,7 @@ def alaska(year, county_id):
     question ballots are divided among the district's boroughs in proportion to the candidate's precinct votes
     there; a race whose districts span more than one borough is marked estimated.
 
-    2022 and 2024: raw/{year}-rcv-final.csv, the ranked-choice races' final round by borough from the Division's
+    2022, 2024 and 2026: raw/{year}-rcv-final.csv, the ranked-choice races' final round by borough from the Division's
     cast vote record (scripts/build-alaska-leg-rcv-boroughs.py). The CVR lacks the hand-counted ballots (and the
     2024 export precedes certification), so each finalist's borough ballots are scaled to the certified final
     round (largest remainder) and a race in more than one borough is marked estimated. A race is read only where
@@ -1602,7 +1602,8 @@ def main():
                         used.add(hits[0])
                 # a race with no Democratic or Republican line (independents only) is taken when every line with
                 # votes fits a column
-                major = [t for t in cert[(rid, rnd)] if t["slot"] in ("D", "R")] or [t for t in cert[(rid, rnd)] if t["v"] > 0]
+                # (a line held at 0, as a candidate eliminated before an Alaska final round, is not asked to fit: 2026-12-31)
+                major = [t for t in cert[(rid, rnd)] if t["slot"] in ("D", "R") and t["v"] > 0] or [t for t in cert[(rid, rnd)] if t["v"] > 0]
                 if not major or any(t not in [f[0] for f in fit] for t in major):
                     # One county, as in the precinct builder: the race lies in one county of the file and the file's
                     # candidates there are within 0.5% of the held Democratic and Republican lines together (a count

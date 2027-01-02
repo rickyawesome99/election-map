@@ -1651,7 +1651,20 @@
     "demVotes": 23221,
     "repVotes": 17328,
     "othVotes": 0,
-    "totalVotes": 40549
+    "totalVotes": 40549,
+    "candidates": [
+     {
+      "name": "Kathleen Riebe",
+      "party": "D",
+      "votes": 23221,
+      "winner": true
+     },
+     {
+      "name": "Brian Zehnder",
+      "party": "R",
+      "votes": 17328
+     }
+    ]
    },
    "9": {
     "demVotes": 0,

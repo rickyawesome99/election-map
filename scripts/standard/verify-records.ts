@@ -185,6 +185,30 @@ section("Presidential results by state", (differ) => {
 
 // Districts changed in data-entry/state-leg-results/ since the copy was frozen: no longer the copy's.
 const LEG_CHANGED: Record<string, string> = {
+  "CO 2012 senate 22": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Andy Kerr 38,845 and Ken Summers 35,008, the Secretary of State's official precinct results",
+  "CO 2012 senate 32": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Irene Aguilar 47,995 and Roger D. Logan 20,505, the Secretary of State's official precinct results",
+  "IA 2012 senate 49": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Rita Hart 17,305 and Andrew Naeve 14,398, the Secretary of State's official precinct results",
+  "MT 2012 senate 17": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Greg Jergeson 3,823 and Don Richman 3,391, the precinct returns",
+  "NV 2012 senate 13": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Debbie Smith 25,975 and Kathy Martin 14,151, the precinct returns (the figures on file are 13 to 29 votes above the precinct sum; left as they are)",
+  "NV 2012 senate 9": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Justin Jones 21,849 and Mari St. Martin 21,548, the precinct returns (the figures on file are 13 to 29 votes above the precinct sum; left as they are)",
+  "OR 2012 senate 17": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Elizabeth Steiner Hayward 37,545 and John Verbeek 18,879, the Secretary of State's precinct results",
+  "UT 2012 senate 28": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Evan Vickers 28,073 and Geoffrey Chesnut 5,894, the county canvass precinct results",
+  "WA 2012 senate 46": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: David Frockt 56,124, unopposed, the Secretary of State's precinct results",
+  "HI 2014 senate 5": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Gil Coloma Keith-Agaran 9,770 and Joe Kamaka 4,149, the Office of Elections' precinct results",
+  "OK 2014 senate 5": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Joseph Silk 8,505 and Curtis McDaniel 7,159, the State Election Board's precinct results",
+  "TN 2014 senate 30": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Sara Kyle 18,377 and George Flinn 7,044, the Division of Elections' precinct results (David W. Vinciarelli, independent, 858, is not in the total on file)",
+  "WA 2014 senate 28": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Steve Oban 20,945 and Tami Green 17,503, the Secretary of State's precinct results",
+  "OR 2016 senate 3": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Alan DeBoer 32,980 and Tonia Moro 32,585, the Secretary of State's precinct results",
+  "WA 2016 senate 36": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Reuven Carlyle 72,385, unopposed, the Secretary of State's precinct results",
+  "HI 2018 senate 19": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Kurt Fevella 6,204 and Matthew Lopresti 6,087, the Office of Elections' precinct results",
+  "OR 2018 senate 1": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Dallas Heard 37,901 and Shannon Souza 21,012, the Secretary of State's precinct results",
+  "OR 2018 senate 30": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Cliff Bentz 39,536 and Solea Kabakov 15,525, the Secretary of State's precinct results",
+  "UT 2018 senate 8": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Kathleen Riebe 23,221 and Brian Zehnder 17,328, the county canvass precinct results",
+  "WA 2018 senate 39": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Keith Wagoner 34,971 and Claus Joens 24,374, the Secretary of State's precinct results",
+  "IL 2020 senate 6": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Sara Feigenholtz 106,220, unopposed, the precinct returns (unopposed)",
+  "UT 2022 senate 21": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Mike Kennedy 35,671, unopposed, the county canvass precinct results",
+  "NM 2024 house 57": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Catherine Cullen 8,374 and Michelle Sandoval 8,244, the Secretary of State's results, the State Canvassing Board's certification of 16 December 2024 after the recount (Ballotpedia, Source NM)",
+  "NM 2024 house 70": "2027-01-01 (build 196): the unnamed Democratic and Republican lines named, figures unchanged: Anita Gonzales 8,342, unopposed, the Secretary of State's results, the State Canvassing Board's certification of 16 December 2024 after the recount (Ballotpedia, Source NM)",
   "NY 2024 house 26": "2026-12-31 (build 185): Robert J. Speranza's Conservative (11,944) and Common Sense (794) lines joined, 12,738, the fusion rule (a candidate's party lines count together); figures unchanged",
   "HI 2016 senate 1": "2026-12-31 (build 176): candidates named, figures unchanged: Kaialii (Kai) Kahele 14,488 and Kimberly Arianoff (Libertarian) 1,816, the Office of Elections' 2016 results (the election for the unexpired term)",
   "AK 2020 senate M": "2026-12-31 (build 176): candidates named, figures unchanged: Josh Revak 10,410 and Andy Holleman 7,607, the Division of Elections' official precinct results",
@@ -811,6 +835,7 @@ const LEG_CHANGED: Record<string, string> = {
   "AK 2024 house 40": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
   "AK 2024 senate D": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
   "AK 2024 senate F": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "IA 2024 house 63": "2027-01-01 (build 205, the minor-candidate rule): Kayla Koether, the write-in runner-up (984 of the race's 1,272 write-ins, 6.6%), named on her own line from the county canvass",
   "AK 2024 senate L": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
 };
 // Vermont House 2012 to 2020 (2026-12-26): the copy holds 12 groups of districts each year ("Rutland-5"); the standard holds the districts the state drew
@@ -886,6 +911,28 @@ const SPECIALS_ADDED: Record<string, string> = {
   "SLH-ND-9-2024-11-05": "2026-12-27: North Dakota Secretary of State, one contest for two seats (was SLH-ND-9A and SLH-ND-9B)",
 };
 const SPECIALS_CHANGED: Record<string, string> = {
+  "SLS-TX-4-2026-05-02": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Texas Secretary of State results by county); figures unchanged",
+  "SLH-PA-193-2026-03-17": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Pennsylvania Department of State official returns by county); figures unchanged",
+  "SLH-OK-35-2026-02-10": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Oklahoma State Election Board results by county); figures unchanged",
+  "SLH-MN-47A-2026-01-27": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Minnesota Secretary of State results by reporting district); figures unchanged",
+  "SLS-MI-35-2026-05-05": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Michigan Secretary of State official results by county); figures unchanged",
+  "SLS-MA-First Middlesex-2026-03-03": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Massachusetts electionstats; every town in Middlesex County); figures unchanged",
+  "SLH-AL-38-2026-02-03": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Alabama Secretary of State results by county); figures unchanged",
+  "H-CA-14-2026-08-18": "2026-12-31 (user's downloads, after build 190): the 16 June first round entered from the California Secretary of State's Statement of Results (eleven candidates; the note had listed eight)",
+  "H-CA-01-2026-06-02": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (California Secretary of State Statement of Results); figures unchanged",
+  "SLH-AR-44-2026-08-04": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Arkansas Secretary of State results by county); figures unchanged",
+  "SLH-GA-94-2026-04-07": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Georgia Secretary of State official results); figures unchanged",
+  "SLS-GA-53-2026-04-07": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Georgia Secretary of State official results); figures unchanged",
+  "SLS-GA-18-2026-02-17": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Georgia Secretary of State official results); figures unchanged",
+  "SLS-LA-3-2026-03-14": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Louisiana Secretary of State results by parish); figures unchanged",
+  "SLH-LA-100-2026-03-14": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Louisiana Secretary of State results by parish); figures unchanged",
+  "SLH-VA-77-2026-01-06": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Virginia Department of Elections results by locality); figures unchanged",
+  "SLS-VA-15-2026-01-06": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Virginia Department of Elections results by locality); figures unchanged",
+  "SLH-VA-11-2026-01-13": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Virginia Department of Elections results by locality); figures unchanged",
+  "SLH-VA-23-2026-01-13": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Virginia Department of Elections results by locality); figures unchanged",
+  "SLS-VA-39-2026-02-10": "2026-12-31 (user's downloads, after build 190): source relabelled to the state election office (Virginia Department of Elections results by locality); figures unchanged",
+  "H-OK-01-2026-11-03": "2026-12-31 (build 190): source relabelled to the state election office (Oklahoma State Election Board; the special is the regular race's vote); figures unchanged",
+  "SLS-NE-41-2026-11-03": "2026-12-31 (build 190): to the Nebraska Secretary of State's figures (Johnson 7,578 -> 7,600, Heneger 4,396 -> 4,407; Ballotpedia's were not the state's)",
   "H-PA-07-2018-11-06": "2026-12-31 (build 185): source relabelled to the state election office (Pennsylvania Department of State official returns); figures unchanged",
   "H-NY-27-2020-06-23": "2026-12-31 (build 185): source relabelled to the state election office (New York State Board of Elections certified results); figures unchanged",
   "H-NM-01-2021-06-01": "2026-12-31 (build 185): source relabelled to the state election office (New Mexico Secretary of State certified results); figures unchanged",
@@ -1096,7 +1143,7 @@ districtFile("president on older lines from precincts", "data-entry/pres_on_old_
 
 // President by legislative district: each state's document rebuilt against the files (data-entry/state-leg-pres*/), without "meta".
 import { readdirSync } from "node:fs";
-import { legPres2012ByEraDocs, legPres2024Docs, legPresByEraDocs, legPresOwnDocs, legPresRedrawExtraDocs } from "@/lib/standard/districtFiles";
+import { legPres2012ByEraDocs, legPres2012PublishedDocs, legPres2024Docs, legPresByEraDocs, legPresOwnDocs, legPresRedrawExtraDocs } from "@/lib/standard/districtFiles";
 function legDocs(name: string, folder: string, have: Record<string, unknown>) {
   section(`Legislative district file: ${name}`, (differ) => {
     const files = readdirSync(join(process.cwd(), "data-entry", folder)).filter((f) => /^[A-Z]{2}\.json$/.test(f)).sort();
@@ -1119,6 +1166,7 @@ legDocs("president 2016-2024 on every map", "state-leg-pres-by-era", legPresByEr
 legDocs("cells the by-era files lack", "state-leg-pres-redraw-extra", legPresRedrawExtraDocs());
 legDocs("president 2012 and 2016 from that year's own precincts", "state-leg-pres-own-precincts", legPresOwnDocs());
 legDocs("president 2012 on the 2012-2015 lines", "state-leg-pres-2012-by-era", legPres2012ByEraDocs());
+legDocs("president 2012 by legislative district as published", "state-leg-pres-2012-published", legPres2012PublishedDocs());
 
 // The by-district tables the pages import (lib/*.ts), against the generated data/ modules they replace.
 // While those modules exist they are compared value for value, and a fingerprint of each is kept
@@ -1176,12 +1224,14 @@ for (const [label, , name, have] of districtModules) {
     // the store holds for the table's year is meant to differ from the fingerprint of the overlay; no other chamber may.
     const ownYears = name === "stateLegPresByEra" ? ["2016", "2020"] : name === "stateLegPres2012ByEra" ? ["2012"] : []; // 2020 added 2026-12-26
     const ownYear = ownYears.length ? "y" : "";
-    const ownHolds = (st: string, chamber: string) => Object.values((legPresOwnDocs()[st]?.[chamber as "house" | "senate"] ?? {}) as Record<string, Record<string, Record<string, unknown>>>).some((era) => Object.values(era).some((d) => ownYears.some((y) => d[y])));
+    // the 2012 table also takes the count Daily Kos Elections published (store leg_pres2012_published, ranked above the overlay since 2027-01-01)
+    const holds = (doc: Record<string, unknown>, st: string, chamber: string) => Object.values(((doc as Record<string, Record<string, unknown>>)[st]?.[chamber] ?? {}) as Record<string, Record<string, Record<string, unknown>>>).some((era) => Object.values(era).some((d) => ownYears.some((y) => d[y])));
+    const ownHolds = (st: string, chamber: string) => holds(legPresOwnDocs(), st, chamber) || (name === "stateLegPres2012ByEra" && holds(legPres2012PublishedDocs(), st, chamber));
     if (was) for (const k of new Set([...Object.keys(was), ...Object.keys(now)])) {
       n++;
       const a = was[k] as Record<string, string> | undefined, b = now[k] as Record<string, string> | undefined;
-      if (ownYear && a && b && typeof a === "object" && typeof b === "object") {
-        const changed = [...new Set([...Object.keys(a), ...Object.keys(b)])].filter((c) => a[c] !== b[c]);
+      if (ownYear && b && typeof b === "object" && (a === undefined || typeof a === "object")) {
+        const changed = [...new Set([...Object.keys(a ?? {}), ...Object.keys(b)])].filter((c) => a?.[c] !== b[c]);
         if (changed.length && changed.every((c) => ownHolds(k, c))) { ownTaken += changed.length; continue; }
       }
       differ(`fingerprint ${k}`, was[k], now[k]);

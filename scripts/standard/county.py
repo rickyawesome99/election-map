@@ -597,11 +597,12 @@ def third_candidates(root, R, rows, names_resolve):
     the "other" figure on file, the rows are left alone and the figure is carried."""
     index = {}
     for i, r in enumerate(rows):
-        if r[4] == OTHER:
+        # a race with two rounds in the county rows: the round whose "other" figure is larger (the first count)
+        if r[4] == OTHER and ((r[0], r[2]) not in index or r[7] > rows[index[(r[0], r[2])]][7]):
             index[(r[0], r[2])] = i
     added, carried, problems, filed = [], [], [], []
     for pos, c in enumerate(csv.DictReader(open(os.path.join(root, "data-entry", "county_third_candidates.csv"), encoding="utf-8"))):
-        rid = _race_for(R, c["year"], c["state"], c["office"], special=c["special"] == "1", district=int(c["district"]) if c["district"] else None)
+        rid = _race_for(R, c["year"], c["state"], c["office"], special=c["special"] == "1", district=(int(c["district"]) if c["district"].isdigit() else c["district"]) if c["district"] else None)
         filed.append(["third_candidates", c["year"], c["state"], c["fips"], c["candidate"], rid or "", "", pos])
         i = index.get((rid, c["fips"]))
         if rid is None or i is None:

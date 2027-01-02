@@ -6,11 +6,13 @@ with the rest of raw/) and writes data-entry/statewide/raw/state_files/{ST}_{dat
 (office, county, candidate, party, votes), which scripts/statewide/sources.py state_file() reads ahead of
 every other source. County is a name, or a five-digit FIPS where the file gives one.
 
-  TX 2022-11-08  Texas Legislative Council election data (VTD returns; one CSV per office): Comptroller,
-                 Land Commissioner, Agriculture Commissioner, Railroad Commissioner
-  AL 2022-11-08  Secretary of State precinct workbooks, one per county, every contest
+  TX 2016-2024   Texas Legislative Council election data (VTD returns; one CSV per office; the election ids
+                 are those of data.capitol.texas.gov's {year}_general datasets): 2018 and 2022 Lieutenant Governor,
+                 Attorney General, Comptroller, Land Commissioner, Agriculture Commissioner, Railroad Commissioner;
+                 2016 and 2024 Railroad Commissioner
+  AL 2018, 2022  Secretary of State official precinct workbooks, one per county, every contest
   ID 2022-11-08  Secretary of State canvass workbook "Statewide - County", every statewide office
-  AR 2022-11-08  Secretary of State results data file: Auditor of State (precincts summed)
+  AR 2022-11-08  Secretary of State results data file (official): the six statewide offices (precincts summed)
   GA 2025-11-04  Secretary of State export: Public Service Commission Districts 2 and 3
   MA 2026-11-03  Secretary of the Commonwealth election statistics: Auditor, Attorney General, Secretary of the
                  Commonwealth, Treasurer; towns summed to counties
@@ -66,24 +68,38 @@ def write(state: str, date: str, rows: dict):
 
 
 def texas():
-    rows = defaultdict(int)
-    for code, office in ((40, "Comptroller of Public Accounts"), (42, "Commissioner of the General Land Office"), (43, "Commissioner of Agriculture"), (44, "Railroad Commissioner")):
-        text = get(f"https://ted.capitol.texas.gov/api/Offices/497/{code}/vtd", f"TX_2022_{code}.csv").decode("utf-8-sig")
-        for r in csv.DictReader(io.StringIO(text)):
-            fips = "48" + r["CNTYVTD"][:3]
-            for col, v in r.items():
-                m = re.match(r"^(.+)([A-Z])_22G_", col)   # HegarR_22G_Comptroller: surname, party letter
-                if m and v:
-                    rows[(office, fips, m.group(1), m.group(2))] += int(float(v))
-    write("TX", "2022-11-08", rows)
+    offices = {38: "Lieutenant Governor", 39: "Attorney General", 40: "Comptroller of Public Accounts",
+               42: "Commissioner of the General Land Office", 43: "Commissioner of Agriculture", 44: "Railroad Commissioner"}
+    elections = (("2016-11-08", 444, (44,)), ("2018-11-06", 456, (38, 39, 40, 42, 43, 44)),
+                 ("2022-11-08", 497, (38, 39, 40, 42, 43, 44)), ("2024-11-05", 510, (44,)))
+    # 2020 (id 377) is left out: its railroad commissioner file gives Castaneda 4,791,167, six under the state's
+    # canvass (4,791,173, which the race already holds), so the council's figure is not the certified one there.
+    for date, eid, codes in elections:
+        yy = date[2:4]
+        rows = defaultdict(int)
+        for code in codes:
+            text = get(f"https://ted.capitol.texas.gov/api/Offices/{eid}/{code}/vtd", f"TX_20{yy}_{code}.csv").decode("utf-8-sig")
+            for r in csv.DictReader(io.StringIO(text)):
+                fips = "48" + r["CNTYVTD"][:3]
+                for col, v in r.items():
+                    m = re.match(rf"^(.+)([A-Z])_{yy}G_", col)   # HegarR_22G_Comptroller: surname, party letter
+                    if m and v:
+                        rows[(offices[code], fips, m.group(1), m.group(2))] += int(float(v))
+        write("TX", date, rows)
 
 
 def alabama():
+    for date, url, cache in (("2018-11-06", "https://www.sos.alabama.gov/sites/default/files/election-data/2018-11/2018-Official-General-Precinct-Results.zip", "AL_2018_precinct.zip"),
+                             ("2022-11-08", "https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/2022%20General%20Precinct%20Level%20Results.zip", "AL_2022_precinct.zip")):
+        alabama_year(date, url, cache)
+
+
+def alabama_year(date, url, cache):
     import xlrd
-    z = zipfile.ZipFile(io.BytesIO(get("https://www.sos.alabama.gov/sites/default/files/election-data/2022-11/2022%20General%20Precinct%20Level%20Results.zip", "AL_2022_precinct.zip")))
+    z = zipfile.ZipFile(io.BytesIO(get(url, cache)))
     rows = defaultdict(int)
     for name in z.namelist():
-        m = re.search(r"2022-General-(.+)\.xls$", name)
+        m = re.search(rf"{date[:4]}-General-(.+)\.xls$", name)
         if not m:
             continue
         county = m.group(1).replace("_", " ").replace("StClair", "St. Clair").replace("DeKalb", "DeKalb")
@@ -97,7 +113,7 @@ def alabama():
             if SKIP.match(cand) or SKIP.match(office):
                 continue
             rows[(office.title(), county, cand, party)] += sum(x for x in v[3:] if isinstance(x, (int, float)))
-    write("AL", "2022-11-08", rows)
+    write("AL", date, rows)
 
 
 def idaho():
@@ -139,14 +155,16 @@ def idaho():
 def arkansas():
     d = json.loads(get("https://results.tally-enr.com/results/arkansas/1844/FullDataFile.json", "AR_2022_full.json"))
     rows = defaultdict(int)
+    offices = ("Lieutenant Governor", "Attorney General", "Secretary of State", "State Treasurer", "Auditor of State", "Commissioner of State Lands")
+    # the ballot prints an incumbent's title before or after the name ("Secretary of State John Thurston")
+    title = re.compile(r"^(?:Lieutenant Governor|Attorney General|Secretary of State|Treasurer of State|State Representative)\s+|\s+Commissioner of State Lands$")
     for c in d["ContestData"]:
-        if c["ContestName"] != "Auditor of State":
+        if c["ContestName"] not in offices:
             continue
         for unit in c["Counties"]:      # one entry per precinct, despite the name
             for p in unit.get("Precincts") or [unit]:
                 for cand in p["Candidates"]:
-                    name = re.sub(r"^Treasurer of State\s+", "", cand["Name"])
-                    rows[("Auditor of State", unit["CountyName"].title(), name, cand.get("PartyName", ""))] += cand["TotalVotes"]
+                    rows[(c["ContestName"], unit["CountyName"].title(), title.sub("", cand["Name"]), cand.get("PartyName", ""))] += cand["TotalVotes"]
     write("AR", "2022-11-08", rows)
 
 

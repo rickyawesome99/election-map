@@ -918,7 +918,20 @@
     "demVotes": 21849,
     "repVotes": 21548,
     "othVotes": 0,
-    "totalVotes": 43397
+    "totalVotes": 43397,
+    "candidates": [
+     {
+      "name": "Justin Jones",
+      "party": "D",
+      "votes": 21849,
+      "winner": true
+     },
+     {
+      "name": "Mari St. Martin",
+      "party": "R",
+      "votes": 21548
+     }
+    ]
    },
    "11": {
     "demVotes": 22188,
@@ -943,7 +956,20 @@
     "demVotes": 25975,
     "repVotes": 14151,
     "othVotes": 0,
-    "totalVotes": 40126
+    "totalVotes": 40126,
+    "candidates": [
+     {
+      "name": "Debbie Smith",
+      "party": "D",
+      "votes": 25975,
+      "winner": true
+     },
+     {
+      "name": "Kathy Martin",
+      "party": "R",
+      "votes": 14151
+     }
+    ]
    },
    "15": {
     "demVotes": 29086,

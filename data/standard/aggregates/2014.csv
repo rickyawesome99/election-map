@@ -221,8 +221,8 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,FL,governor,D,2801198,0,1,1
 2014,FL,governor,R,2865343,1,1,1
 2014,FL,governor,O,285030,0,1,1
-2014,FL,house,D,2130627,10,27,22
-2014,FL,house,R,2713454,17,27,22
+2014,FL,house,D,2130626,10,27,22
+2014,FL,house,R,2713451,17,27,22
 2014,FL,house,O,154478,0,27,22
 2014,FL,state_house,D,1276388,38,120,50
 2014,FL,state_house,R,1943999,81,120,50
@@ -281,7 +281,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,HI,state_house,D,171706,43,51,37
 2014,HI,state_house,R,98682,8,51,37
 2014,HI,state_house,O,9138,0,51,37
-2014,HI,state_senate,D,96613,12,13,7
+2014,HI,state_senate,D,96613,13,13,7
 2014,HI,state_senate,R,31311,0,13,7
 2014,HI,state_senate,O,11004,0,13,7
 2014,IA,agriculture_commissioner,D,369760,0,1,1
@@ -756,7 +756,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,OK,governor,R,460298,1,1,1
 2014,OK,governor,O,26316,0,1,1
 2014,OK,house,D,174022,0,5,4
-2014,OK,house,R,457614,5,5,4
+2014,OK,house,R,457613,5,5,4
 2014,OK,house,O,21778,0,5,4
 2014,OK,insurance_commissioner,D,0,0,1,0
 2014,OK,insurance_commissioner,R,0,1,1,0
@@ -777,7 +777,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,OK,state_house,R,172285,72,101,35
 2014,OK,state_house,O,3575,0,101,35
 2014,OK,state_senate,D,83675,4,25,12
-2014,OK,state_senate,R,112550,20,25,12
+2014,OK,state_senate,R,112550,21,25,12
 2014,OK,state_senate,O,1925,0,25,12
 2014,OK,superintendent,D,361878,0,1,1
 2014,OK,superintendent,R,457053,1,1,1
@@ -812,7 +812,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,PA,state_senate,D,735709,7,25,16
 2014,PA,state_senate,R,882672,18,25,16
 2014,PA,state_senate,O,0,0,25,16
-2014,RI,attorney_general,D,177977,1,1,1
+2014,RI,attorney_general,D,177981,1,1,1
 2014,RI,attorney_general,R,134444,0,1,1
 2014,RI,attorney_general,O,580,0,1,1
 2014,RI,governor,D,131899,1,1,1
@@ -821,10 +821,10 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,RI,house,D,192776,2,2,2
 2014,RI,house,R,122721,0,2,2
 2014,RI,house,O,760,0,2,2
-2014,RI,lieutenant_governor,D,169074,1,1,1
+2014,RI,lieutenant_governor,D,169078,1,1,1
 2014,RI,lieutenant_governor,R,105305,0,1,1
 2014,RI,lieutenant_governor,O,37078,0,1,1
-2014,RI,secretary_of_state,D,186894,1,1,1
+2014,RI,secretary_of_state,D,186899,1,1,1
 2014,RI,secretary_of_state,R,121466,0,1,1
 2014,RI,secretary_of_state,O,770,0,1,1
 2014,RI,senate,D,223675,1,1,1
@@ -836,7 +836,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,RI,state_senate,D,199612,32,38,9
 2014,RI,state_senate,R,53297,5,38,9
 2014,RI,state_senate,O,26030,1,38,9
-2014,RI,treasurer,D,175897,1,1,1
+2014,RI,treasurer,D,175902,1,1,1
 2014,RI,treasurer,R,0,0,1,1
 2014,RI,treasurer,O,132011,0,1,1
 2014,SC,agriculture_commissioner,D,0,0,1,1
@@ -917,7 +917,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,TN,state_house,D,328603,26,99,37
 2014,TN,state_house,R,875260,73,99,37
 2014,TN,state_house,O,15979,0,99,37
-2014,TN,state_senate,D,170534,4,18,8
+2014,TN,state_senate,D,170534,5,18,8
 2014,TN,state_senate,R,463829,13,18,8
 2014,TN,state_senate,O,12265,0,18,8
 2014,TX,agriculture_commissioner,D,1697227,0,1,1
@@ -956,7 +956,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,US,agriculture_commissioner,D,5974893,0,7,7
 2014,US,agriculture_commissioner,R,9812101,7,7,7
 2014,US,agriculture_commissioner,O,453238,0,7,7
-2014,US,attorney_general,D,26283889,12,31,30
+2014,US,attorney_general,D,26283893,12,31,30
 2014,US,attorney_general,R,27501748,19,31,30
 2014,US,attorney_general,O,1297758,0,31,30
 2014,US,auditor,D,5673483,4,15,12
@@ -971,8 +971,8 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,US,governor,D,29721343,11,36,36
 2014,US,governor,R,32352417,24,36,36
 2014,US,governor,O,2199646,1,36,36
-2014,US,house,D,35626322,188,435,403
-2014,US,house,R,40029879,247,435,403
+2014,US,house,D,35626321,188,435,403
+2014,US,house,R,40029875,247,435,403
 2014,US,house,O,2234048,0,435,403
 2014,US,insurance_commissioner,D,5409910,1,4,3
 2014,US,insurance_commissioner,R,4877181,3,4,3
@@ -983,7 +983,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,US,land_commissioner,D,2197213,0,4,4
 2014,US,land_commissioner,R,3724242,4,4,4
 2014,US,land_commissioner,O,291230,0,4,4
-2014,US,lieutenant_governor,D,8557868,2,10,10
+2014,US,lieutenant_governor,D,8557872,2,10,10
 2014,US,lieutenant_governor,R,9868587,8,10,10
 2014,US,lieutenant_governor,O,280632,0,10,10
 2014,US,public_service_commission,D,1288512,0,8,5
@@ -992,7 +992,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,US,railroad_commission,D,1682796,0,1,1
 2014,US,railroad_commission,R,2691417,1,1,1
 2014,US,railroad_commission,O,239194,0,1,1
-2014,US,secretary_of_state,D,18980533,8,26,26
+2014,US,secretary_of_state,D,18980538,8,26,26
 2014,US,secretary_of_state,R,19550038,18,26,26
 2014,US,secretary_of_state,O,1216915,0,26,26
 2014,US,senate,D,20250832,12,36,35
@@ -1004,8 +1004,8 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,US,state_mine_inspector,D,0,0,1,0
 2014,US,state_mine_inspector,R,1050509,1,1,0
 2014,US,state_mine_inspector,O,0,0,1,0
-2014,US,state_senate,D,18441705,451,1083,643
-2014,US,state_senate,R,21556159,643,1083,643
+2014,US,state_senate,D,18441705,453,1083,643
+2014,US,state_senate,R,21556159,645,1083,643
 2014,US,state_senate,O,739021,2,1083,643
 2014,US,superintendent,D,2969052,0,6,6
 2014,US,superintendent,R,3603705,6,6,6
@@ -1013,7 +1013,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,US,tax_commissioner,D,87516,0,1,1
 2014,US,tax_commissioner,R,135329,1,1,1
 2014,US,tax_commissioner,O,15582,0,1,1
-2014,US,treasurer,D,13682801,8,24,19
+2014,US,treasurer,D,13682806,8,24,19
 2014,US,treasurer,R,16282021,16,24,19
 2014,US,treasurer,O,922050,0,24,19
 2014,UT,attorney_general,D,151967,0,1,1
@@ -1071,7 +1071,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,WA,state_house,R,1791268,47,98,82
 2014,WA,state_house,O,155274,0,98,82
 2014,WA,state_senate,D,544306,13,25,19
-2014,WA,state_senate,R,450064,11,25,19
+2014,WA,state_senate,R,450064,12,25,19
 2014,WA,state_senate,O,0,0,25,19
 2014,WI,attorney_general,D,1066866,0,1,1
 2014,WI,attorney_general,R,1211388,1,1,1

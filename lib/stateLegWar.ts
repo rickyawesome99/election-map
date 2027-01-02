@@ -7,7 +7,6 @@ import { stateLegDistricts, UNICAMERAL_STATES, type Chamber } from "@/data/state
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
 import { stateLegPres2012ByEra } from "@/lib/stateLegPres2012ByEra";
-import { stateLegBallot2012, type LegBallot2012 } from "@/data/stateLegBallot2012";
 import { statesData } from "@/data/statesData";
 import { allocateByRecord, calculateStateModel, computeWarTable, crossRecordStart, getTplFit, raceTypeWeightsFor, recencyDecayFor, warCandidateKey, WAR_CROSS_K, type EffectRace } from "@/lib/tplCompute";
 import { personKey, STATE_LEG_FORECAST_CONSTANTS as LC } from "@/lib/stateLegForecast";
@@ -59,7 +58,8 @@ import { shortDistrictName } from "@/lib/stateLegAtlas";
  *     presidential result for the seat on that map, where the site has one;
  *   · an office whose precinct total is under OFFICE_MIN_SHARE of the largest statewide office's
  *     is incomplete there and left out.
- * A native seat takes the first check only (the second reads the 2024-lines precincts); when it fails, the
+ * A native seat takes the first check, and its own race's D and R must be within CHECK_NATIVE_SHARE of the
+ * certified D and R (the second check reads the 2024-lines precincts); when it fails, the
  * 2024-lines sums are tried under both. A seat that fails keeps the modelled baseline alone.
  *
  * THE CHAMBER'S OTHER RACES. A seat's ballot holds one race for its chamber, so the chamber's own
@@ -91,6 +91,8 @@ export const LEG_WAR = {
   OTHERS_K: 3,
   CHECK_SEAT_PTS: 3,
   CHECK_PRES_PTS: 2,
+  /** A native seat's own race summed from precincts: its D and R within this share of the certified D and R (2027-01-01). */
+  CHECK_NATIVE_SHARE: 0.01,
   /** Share of a native seat's vote that may come from units shared with another seat before it is blended. */
   NATIVE_SPLIT_FREE: 0.1,
   OFFICE_MIN_SHARE: 0.8,
@@ -314,18 +316,17 @@ function sitePres(abbr: string, chamber: Chamber, key: string, year: number): { 
   return null;
 }
 
-const pres2012Index = new Map<string, { published: Record<string, LegBallot2012>; overlay: Record<string, [number, number]> }>();
-/** The 2012 presidential margin on the lines the seat's 2012–2015 elections were run on: the published result by
- *  legislative district (data/stateLegBallot2012.ts), else the overlay (lib/stateLegPres2012ByEra.ts). */
+const pres2012Index = new Map<string, Record<string, [number, number]>>();
+/** The 2012 presidential margin on the lines the seat's 2012–2015 elections were run on (lib/stateLegPres2012ByEra.ts:
+ *  the standard's stores in rank, own precincts, then the published count by district, then the overlay). */
 function sitePres2012(abbr: string, chamber: Chamber, key: string, year: number): number | null {
-  const ck = `${abbr}|${chamber}|${year}`;
-  if (!pres2012Index.has(ck)) pres2012Index.set(ck, {
-    published: indexByNormalizedKey(stateLegBallot2012[abbr]?.[chamber]?.[String(year)] ?? {}),
-    overlay: indexByNormalizedKey(stateLegPres2012ByEra[abbr]?.[chamber]?.[eraOf(abbr, chamber, year)] ?? {}),
-  });
-  const index = pres2012Index.get(ck)!;
-  const published = lookupByDistrictCode(index.published, abbr, chamber, key) as LegBallot2012 | undefined;
-  return published?.P2012?.[0] ?? (lookupByDistrictCode(index.overlay, abbr, chamber, key) as [number, number] | undefined)?.[0] ?? null;
+  // a year with no regular election of the chamber (an odd-year special) is not in the map index: the lines of the
+  // year before it, else of the next one, as the published store files it (scripts/project2012/build-state-leg-ballot-2012-2015.py)
+  const index = stateLegHistoricalMaps[abbr]?.[chamber] ?? {};
+  const near = [...Array.from({ length: year - 2010 }, (_, i) => year - i), ...Array.from({ length: 2019 - year }, (_, i) => year + 1 + i)].find((y) => String(y) in index);
+  const era = near === undefined ? eraOf(abbr, chamber, year) : String(index[String(near)]), ck = `${abbr}|${chamber}|${era}`;
+  if (!pres2012Index.has(ck)) pres2012Index.set(ck, indexByNormalizedKey(stateLegPres2012ByEra[abbr]?.[chamber]?.[era] ?? {}));
+  return lookupByDistrictCode(pres2012Index.get(ck)!, abbr, chamber, key)?.[0] ?? null;
 }
 
 type Pending = {
@@ -408,6 +409,7 @@ function buildPending(): Pending[] {
             let generic: number | null = null, weight = 0, offices: string[] = [], note = "";
             if (!b?.L) note = "no precinct figure for the seat";
             else if (Math.abs(b.L[0] - actual) > LEG_WAR.CHECK_SEAT_PTS) note = "precinct sum of the seat's own race is off the certified result";
+            else if (b.src === "native" && b.L.length >= 4 && Math.abs(b.L[2]! - race.dem) + Math.abs(b.L[3]! - race.rep) > LEG_WAR.CHECK_NATIVE_SHARE * (race.dem + race.rep)) note = "precinct sum of the seat's own race is more than 1% off the certified D and R";
             else if (b.src !== "native" && check && (!b.pres?.[String(check.year)] || Math.abs(b.pres[String(check.year)][0] - check.margin) > LEG_WAR.CHECK_PRES_PTS)) note = "presidential vote on the seat's precincts is off the site's figure for the seat";
             else {
               const top = Math.max(b.P?.[1] ?? 0, b.S?.[1] ?? 0, b.G?.[1] ?? 0);

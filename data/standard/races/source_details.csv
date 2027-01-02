@@ -178,10 +178,10 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2014-OK-public_service_commission-Seat_3,no vote was held or no count is on file,,,no_county,,"No general-election contest: only two Republicans filed (Hiett 128,173, Cliff Branan 117,169 in the Republican primary of 2014-06-24, as Wikipedia labels it), so the seat was not on the November ballot. Open seat: appointed incumbent Patrice Douglas ran for Congress instead."
 2014-OK-superintendent,"OpenElections OK 2014-11-04, office 'Superintendent of Public Instruction' (20141104__ok__general__precinct.csv)",,,ok,,Open in the general: incumbent Janet Barresi (R) lost the Republican primary.
 2014-OK-treasurer,no vote was held or no count is on file,,,no_county,,"Uncontested: no other candidate filed, so the office was not on the ballot and no votes were printed."
-2014-RI-attorney_general,"OpenElections RI 2014-11-04, office 'Attorney General' (20141104__ri__general__precinct.csv)",,,ok,,"Confirmed against the official RI Board of Elections results page (ri.gov/election/results/2014/general_election/) and Wikipedia. Total includes 580 write-ins (Ballotpedia shows 589 write-ins / total 313,014; official page says 580)."
-2014-RI-lieutenant_governor,"OpenElections RI 2014-11-04, office 'Lieutenant Governor' (20141104__ri__general__precinct.csv)",,,ok,,Confirmed against the official RI Board of Elections results page (ri.gov/election/results/2014/general_election/) and Wikipedia. Open seat. Total includes 906 write-ins.
-2014-RI-secretary_of_state,"OpenElections RI 2014-11-04, office 'Secretary of State' (20141104__ri__general__precinct.csv)",,,ok,,Confirmed against the official RI Board of Elections results page (ri.gov/election/results/2014/general_election/) and Wikipedia. Open seat. Total includes 770 write-ins.
-2014-RI-treasurer,"OpenElections RI 2014-11-04, office 'Treasurer' (20141104__ri__general__precinct.csv)",,,ok,,"Confirmed against the official RI Board of Elections results page (ri.gov/election/results/2014/general_election/) and Wikipedia. Open seat. No Republican on the ballot: the opponent was independent Ernest Almonte. Total includes 588 write-ins (treasurer rows taken from Wikipedia/Ballotpedia, which agree)."
+2014-RI-attorney_general,"State election board returns RI 2014-11-04, office 'Attorney General' (RI_2014-11-04.csv)",,,ok,,"Confirmed against the official RI Board of Elections results page (ri.gov/election/results/2014/general_election/) and Wikipedia. Total includes 580 write-ins (Ballotpedia shows 589 write-ins / total 313,014; official page says 580)."
+2014-RI-lieutenant_governor,"State election board returns RI 2014-11-04, office 'Lieutenant Governor' (RI_2014-11-04.csv)",,,ok,,Confirmed against the official RI Board of Elections results page (ri.gov/election/results/2014/general_election/) and Wikipedia. Open seat. Total includes 906 write-ins.
+2014-RI-secretary_of_state,"State election board returns RI 2014-11-04, office 'Secretary of State' (RI_2014-11-04.csv)",,,ok,,Confirmed against the official RI Board of Elections results page (ri.gov/election/results/2014/general_election/) and Wikipedia. Open seat. Total includes 770 write-ins.
+2014-RI-treasurer,"State election board returns RI 2014-11-04, office 'General Treasurer' (RI_2014-11-04.csv)",,,ok,,"Confirmed against the official RI Board of Elections results page (ri.gov/election/results/2014/general_election/) and Wikipedia. Open seat. No Republican on the ballot: the opponent was independent Ernest Almonte. Total includes 588 write-ins (treasurer rows taken from Wikipedia/Ballotpedia, which agree)."
 2014-SC-agriculture_commissioner,"OpenElections SC 2014-11-04, office 'Commissioner of Agriculture' (46 county files)",,,ok,,"No Democrat on the ballot. Weathers was first appointed in 2004 but had since been elected in 2006 and 2010, so not flagged appointed. Total includes 2,922 votes for candidates/write-ins under 1% not listed."
 2014-SC-attorney_general,"OpenElections SC 2014-11-04, office 'Attorney General' (46 county files)",,,ok,,Total includes 879 votes for candidates/write-ins under 1% not listed.
 2014-SC-comptroller,"OpenElections SC 2014-11-04, office 'Comptroller General' (46 county files)",,,ok,,Total includes 693 votes for candidates/write-ins under 1% not listed.
@@ -247,15 +247,15 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2016-MT-auditor,"MEDSL 2016 precinct file, office 'STATE AUDITOR'",,,ok,,
 2016-MT-secretary_of_state,"MEDSL 2016 precinct file, office 'SECRETARY OF STATE'",,,ok,,
 2016-MT-superintendent,"MEDSL 2016 precinct file, office 'STATE SUPERINTENDENT OF PUBLIC INSTRUCTION'",,,ok,,
-2016-NC-agriculture_commissioner,"MEDSL 2016 precinct file, office 'COMMISSIONER OF AGRICULTURE'",,,ok,,
-2016-NC-attorney_general,"MEDSL 2016 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2016-NC-auditor,"MEDSL 2016 precinct file, office 'AUDITOR'",,,ok,,
-2016-NC-insurance_commissioner,"MEDSL 2016 precinct file, office 'COMMISSIONER OF INSURANCE'",,,ok,,Defeated the incumbent.
-2016-NC-labor_commissioner,"MEDSL 2016 precinct file, office 'COMMISSIONER OF LABOR'",,,ok,,
-2016-NC-lieutenant_governor,"MEDSL 2016 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2016-NC-secretary_of_state,"MEDSL 2016 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2016-NC-superintendent,"MEDSL 2016 precinct file, office 'SUPERINTENDENT OF PUBLIC INSTRUCTION'",,,ok,,Defeated the incumbent.
-2016-NC-treasurer,"MEDSL 2016 precinct file, office 'TREASURER'",,,ok,,
+2016-NC-agriculture_commissioner,"State election office returns (NC_2016-11-08.csv), office 'Commissioner Of Agriculture'",,,ok,,
+2016-NC-attorney_general,"State election office returns (NC_2016-11-08.csv), office 'Attorney General'",,,ok,,
+2016-NC-auditor,"State election office returns (NC_2016-11-08.csv), office 'Auditor'",,,ok,,
+2016-NC-insurance_commissioner,"State election office returns (NC_2016-11-08.csv), office 'Commissioner Of Insurance'",,,ok,,Defeated the incumbent.
+2016-NC-labor_commissioner,"State election office returns (NC_2016-11-08.csv), office 'Commissioner Of Labor'",,,ok,,
+2016-NC-lieutenant_governor,"State election office returns (NC_2016-11-08.csv), office 'Lieutenant Governor'",,,ok,,
+2016-NC-secretary_of_state,"State election office returns (NC_2016-11-08.csv), office 'Secretary Of State'",,,ok,,
+2016-NC-superintendent,"State election office returns (NC_2016-11-08.csv), office 'Superintendent Of Public Instruction'",,,ok,,Defeated the incumbent.
+2016-NC-treasurer,"State election office returns (NC_2016-11-08.csv), office 'Treasurer'",,,ok,,
 2016-ND-auditor,"MEDSL 2016 precinct file, office 'STATE AUDITOR'",,,ok,,No Democratic-NPL candidate.
 2016-ND-insurance_commissioner,"MEDSL 2016 precinct file, office 'INSURANCE COMMISSIONER'",,,ok,,
 2016-ND-public_service_commission-Seat_1,"MEDSL 2016 precinct file, office 'PUBLIC SERVICE COMMISSIONER'",,,ok,,
@@ -268,39 +268,39 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2016-PA-attorney_general,"MEDSL 2016 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Open seat; Kathleen Kane had resigned in August 2016 and an appointee served out the term.
 2016-PA-auditor,"MEDSL 2016 precinct file, office 'AUDITOR GENERAL'",,,ok,,
 2016-PA-treasurer,"MEDSL 2016 precinct file, office 'STATE TREASURER'",,,ok,,
-2016-SD-public_service_commission-Seat_1,"MEDSL 2016 precinct file, office 'PUBLIC UTILITIES COMMISSIONER'",,,ok,,
-2016-TX-railroad_commission-Seat_1,"MEDSL 2016 precinct file, office 'RAILROAD COMMISSIONER'",,,ok,,"Libertarian Mark Miller took 5.3%, Green Martina Salinas 3.3%."
-2016-UT-attorney_general,"MEDSL 2016 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Libertarian Andrew McCullough took 6.7%.
-2016-UT-auditor,"MEDSL 2016 precinct file, office 'STATE AUDITOR'",,,ok,,
-2016-UT-treasurer,"MEDSL 2016 precinct file, office 'STATE TREASURER'",,,ok,,Damschen had been appointed in December 2015 after Richard Ellis resigned; this was the regular election.
-2016-VT-attorney_general,"MEDSL 2016 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Open seat.
-2016-VT-auditor,"MEDSL 2016 precinct file, office 'AUDITOR'",,,ok,,
-2016-VT-lieutenant_governor,"MEDSL 2016 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2016-VT-secretary_of_state,"MEDSL 2016 precinct file, office 'SECRETARY OF STATE'",,,ok,,No Republican opponent.
-2016-VT-treasurer,"MEDSL 2016 precinct file, office 'TREASURER'",,,ok,,No Republican candidate.
-2016-WA-attorney_general,"MEDSL 2016 precinct file, office 'ATTORNEY GENERAL'",,,ok,,No Republican filed.
-2016-WA-auditor,"MEDSL 2016 precinct file, office 'STATE AUDITOR'",,,ok,,
-2016-WA-insurance_commissioner,"MEDSL 2016 precinct file, office 'INSURANCE COMMISSIONER'",,,ok,,
-2016-WA-land_commissioner,"MEDSL 2016 precinct file, office 'COMMISSIONER OF PUBLIC LANDS'",,,ok,,
-2016-WA-lieutenant_governor,"VEST WA precinct file, columns G16LTG*",,,ok,,
-2016-WA-secretary_of_state,"MEDSL 2016 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2016-WA-treasurer,"MEDSL 2016 precinct file, office 'STATE TREASURER'",,,ok,,Two Republicans advanced from the top-two primary.
-2016-WV-agriculture_commissioner,"MEDSL 2016 precinct file, office 'COMMISSIONER OF AGRICULTURE'",,,ok,,
-2016-WV-attorney_general,"MEDSL 2016 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2016-WV-auditor,"MEDSL 2016 precinct file, office 'AUDITOR'",,,ok,,
-2016-WV-secretary_of_state,"MEDSL 2016 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2016-WV-treasurer,"MEDSL 2016 precinct file, office 'STATE TREASURER'",,,ok,,
+2016-SD-public_service_commission-Seat_1,"State election office returns (SD_2016-11-08.csv), office 'Public Utilities Commissioner'",,,ok,,
+2016-TX-railroad_commission-Seat_1,"State election office returns (TX_2016-11-08.csv), office 'Railroad Commissioner'",,,ok,,"Libertarian Mark Miller took 5.3%, Green Martina Salinas 3.3%."
+2016-UT-attorney_general,"State election office returns (UT_2016-11-08.csv), office 'Attorney General'",,,ok,,Libertarian Andrew McCullough took 6.7%.
+2016-UT-auditor,"State election office returns (UT_2016-11-08.csv), office 'State Auditor'",,,ok,,
+2016-UT-treasurer,"State election office returns (UT_2016-11-08.csv), office 'State Treasurer'",,,ok,,Damschen had been appointed in December 2015 after Richard Ellis resigned; this was the regular election.
+2016-VT-attorney_general,"State election office returns (VT_2016-11-08.csv), office 'Attorney General'",,,ok,,Open seat.
+2016-VT-auditor,"State election office returns (VT_2016-11-08.csv), office 'Auditor'",,,ok,,
+2016-VT-lieutenant_governor,"State election office returns (VT_2016-11-08.csv), office 'Lieutenant Governor'",,,ok,,
+2016-VT-secretary_of_state,"State election office returns (VT_2016-11-08.csv), office 'Secretary of State'",,,ok,,No Republican opponent.
+2016-VT-treasurer,"State election office returns (VT_2016-11-08.csv), office 'Treasurer'",,,ok,,No Republican candidate.
+2016-WA-attorney_general,"State election office returns (WA_2016-11-08.csv), office 'Attorney General'",,,ok,,No Republican filed.
+2016-WA-auditor,"State election office returns (WA_2016-11-08.csv), office 'State Auditor'",,,ok,,
+2016-WA-insurance_commissioner,"State election office returns (WA_2016-11-08.csv), office 'Insurance Commissioner'",,,ok,,
+2016-WA-land_commissioner,"State election office returns (WA_2016-11-08.csv), office 'Commissioner of Public Lands'",,,ok,,
+2016-WA-lieutenant_governor,"State election office returns (WA_2016-11-08.csv), office 'Lt. Governor'",,,ok,,
+2016-WA-secretary_of_state,"State election office returns (WA_2016-11-08.csv), office 'Secretary of State'",,,ok,,
+2016-WA-treasurer,"State election office returns (WA_2016-11-08.csv), office 'State Treasurer'",,,ok,,Two Republicans advanced from the top-two primary.
+2016-WV-agriculture_commissioner,"State election office returns (WV_2016-11-08.csv), office 'Commissioner of Agriculture'",,,ok,,
+2016-WV-attorney_general,"State election office returns (WV_2016-11-08.csv), office 'Attorney General'",,,ok,,
+2016-WV-auditor,"State election office returns (WV_2016-11-08.csv), office 'Auditor'",,,ok,,
+2016-WV-secretary_of_state,"State election office returns (WV_2016-11-08.csv), office 'Secretary of State'",,,ok,,
+2016-WV-treasurer,"State election office returns (WV_2016-11-08.csv), office 'State Treasurer'",,,ok,,
 2017-LA-treasurer-special,"Louisiana Secretary of State results workbook 2017-11-18, 'Treasurer'",,,ok,,"Special election for the rest of John Kennedy's term after he went to the US Senate. Decided in the November 18 runoff; primary October 14: Edwards 31.3%, Schroder 24.0%."
 2017-VA-attorney_general,"VEST VA precinct file, columns G17ATG*",,,ok,,
 2017-VA-lieutenant_governor,"VEST VA precinct file, columns G17LTG*",,,ok,,
-2018-AL-agriculture_commissioner,"MEDSL 2018 precinct file, office 'COMMISSIONER OF AGRICULTURE AND INDUSTRIES'",,,ok,,Unopposed on the ballot; the rest of the vote was write-ins.
-2018-AL-attorney_general,"MEDSL 2018 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Marshall had been appointed in 2017.
-2018-AL-auditor,"MEDSL 2018 precinct file, office 'STATE AUDITOR'",,,ok,,
-2018-AL-lieutenant_governor,"MEDSL 2018 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2018-AL-public_service_commission-Place_1,"MEDSL 2018 precinct file, office 'PUBLIC SERVICE COMMISSION'",,,ok,,
-2018-AL-public_service_commission-Place_2,"MEDSL 2018 precinct file, office 'PUBLIC SERVICE COMMISSION'",,,ok,,
-2018-AL-secretary_of_state,"MEDSL 2018 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2018-AL-treasurer,"MEDSL 2018 precinct file, office 'STATE TREASURER'",,,ok,,Unopposed on the ballot; the rest of the vote was write-ins.
+2018-AL-agriculture_commissioner,"State election office returns (AL_2018-11-06.csv), office 'Commissioner Of Agriculture And Industries'",,,ok,,Unopposed on the ballot; the rest of the vote was write-ins.
+2018-AL-attorney_general,"State election office returns (AL_2018-11-06.csv), office 'Attorney General'",,,ok,,Marshall had been appointed in 2017.
+2018-AL-auditor,"State election office returns (AL_2018-11-06.csv), office 'State Auditor'",,,ok,,
+2018-AL-lieutenant_governor,"State election office returns (AL_2018-11-06.csv), office 'Lieutenant Governor'",,,ok,,
+2018-AL-public_service_commission-Place_1,"State election office returns (AL_2018-11-06.csv), office 'Public Service Commission, Place 1'",,,ok,,
+2018-AL-public_service_commission-Place_2,"State election office returns (AL_2018-11-06.csv), office 'Public Service Commission, Place 2'",,,ok,,
+2018-AL-secretary_of_state,"State election office returns (AL_2018-11-06.csv), office 'Secretary Of State'",,,ok,,
+2018-AL-treasurer,"State election office returns (AL_2018-11-06.csv), office 'State Treasurer'",,,ok,,Unopposed on the ballot; the rest of the vote was write-ins.
 2018-AR-attorney_general,"MEDSL 2018 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
 2018-AR-auditor,"MEDSL 2018 precinct file, office 'AUDITOR OF STATE'",,,ok,,No Democratic nominee.
 2018-AR-land_commissioner,"MEDSL 2018 precinct file, office 'COMMISSIONER OF STATE LANDS'",,,ok,,
@@ -312,12 +312,12 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2018-AZ-state_mine_inspector,"MEDSL 2018 precinct file, office 'STATE MINE INSPECTOR'",,,ok,,
 2018-AZ-superintendent,"MEDSL 2018 precinct file, office 'SUPERINTENDENT OF PUBLIC INSTRUCTION'",,,ok,,
 2018-AZ-treasurer,"MEDSL 2018 precinct file, office 'STATE TREASURER'",,,ok,,
-2018-CA-attorney_general,"MEDSL 2018 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Becerra had been appointed in 2017.
-2018-CA-comptroller,"MEDSL 2018 precinct file, office 'STATE CONTROLLER'",,,ok,,
-2018-CA-insurance_commissioner,"MEDSL 2018 precinct file, office 'INSURANCE COMMISSIONER'",,,ok,,Poizner ran with no party preference.
-2018-CA-lieutenant_governor,"MEDSL 2018 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,Two Democrats advanced from the top-two primary.
-2018-CA-secretary_of_state,"MEDSL 2018 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2018-CA-treasurer,"MEDSL 2018 precinct file, office 'STATE TREASURER'",,,ok,,
+2018-CA-attorney_general,"State election office returns (CA_2018-11-06.csv), office 'Attorney General'",,,ok,,Becerra had been appointed in 2017.
+2018-CA-comptroller,"State election office returns (CA_2018-11-06.csv), office 'Controller'",,,ok,,
+2018-CA-insurance_commissioner,"State election office returns (CA_2018-11-06.csv), office 'Insurance Commissioner'",,,ok,,Poizner ran with no party preference.
+2018-CA-lieutenant_governor,"State election office returns (CA_2018-11-06.csv), office 'Lieutenant Governor'",,,ok,,Two Democrats advanced from the top-two primary.
+2018-CA-secretary_of_state,"State election office returns (CA_2018-11-06.csv), office 'Secretary of State'",,,ok,,
+2018-CA-treasurer,"State election office returns (CA_2018-11-06.csv), office 'Treasurer'",,,ok,,
 2018-CO-attorney_general,"MEDSL 2018 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
 2018-CO-secretary_of_state,"MEDSL 2018 precinct file, office 'SECRETARY OF STATE'",,,ok,,Defeated the incumbent
 2018-CO-treasurer,"MEDSL 2018 precinct file, office 'TREASURER'",,,ok,,
@@ -346,12 +346,12 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2018-IA-auditor,"MEDSL 2018 precinct file, office 'AUDITOR OF STATE'",,,ok,,Sand unseated incumbent Mosiman.
 2018-IA-secretary_of_state,"MEDSL 2018 precinct file, office 'SECRETARY OF STATE'",,,ok,,
 2018-IA-treasurer,"MEDSL 2018 precinct file, office 'TREASURER OF STATE'",,,ok,,
-2018-ID-attorney_general,"MEDSL 2018 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2018-ID-comptroller,"MEDSL 2018 precinct file, office 'STATE CONTROLLER'",,,ok,,Unopposed.
-2018-ID-lieutenant_governor,"MEDSL 2018 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2018-ID-secretary_of_state,"MEDSL 2018 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2018-ID-superintendent,"MEDSL 2018 precinct file, office 'SUPERINTENDENT OF PUBLIC INSTRUCTION'",,,ok,,
-2018-ID-treasurer,"MEDSL 2018 precinct file, office 'STATE TREASURER'",,,ok,,Unopposed in the general election.
+2018-ID-attorney_general,"State election office returns (ID_2018-11-06.csv), office 'Attorney General'",,,ok,,
+2018-ID-comptroller,"State election office returns (ID_2018-11-06.csv), office 'State Controller'",,,ok,,Unopposed.
+2018-ID-lieutenant_governor,"State election office returns (ID_2018-11-06.csv), office 'Lieutenant Governor'",,,ok,,
+2018-ID-secretary_of_state,"State election office returns (ID_2018-11-06.csv), office 'Secretary of State'",,,ok,,
+2018-ID-superintendent,"State election office returns (ID_2018-11-06.csv), office 'Superintendent of Public Instruction'",,,ok,,
+2018-ID-treasurer,"State election office returns (ID_2018-11-06.csv), office 'State Treasurer'",,,ok,,Unopposed in the general election.
 2018-IL-attorney_general,"MEDSL 2018 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
 2018-IL-comptroller,"MEDSL 2018 precinct file, office 'COMPTROLLER'",,,ok,,
 2018-IL-secretary_of_state,"MEDSL 2018 precinct file, office 'SECRETARY OF STATE'",,,ok,,
@@ -427,17 +427,17 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2018-SD-public_service_commission-Seat_2,"MEDSL 2018 precinct file, office 'PUBLIC UTILITIES COMMISSIONER'",,,ok,,
 2018-SD-secretary_of_state,"MEDSL 2018 precinct file, office 'SECRETARY OF STATE'",,,ok,,
 2018-SD-treasurer,"MEDSL 2018 precinct file, office 'STATE TREASURER'",,,ok,,
-2018-TX-agriculture_commissioner,"MEDSL 2018 precinct file, office 'AGRICULTURE COMMISSIONER'",,,ok,,
-2018-TX-attorney_general,"MEDSL 2018 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2018-TX-comptroller,"MEDSL 2018 precinct file, office 'COMPTROLLER'",,,ok,,
-2018-TX-land_commissioner,"MEDSL 2018 precinct file, office 'PUBLIC LANDS COMMISSIONER'",,,ok,,
-2018-TX-lieutenant_governor,"MEDSL 2018 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2018-TX-railroad_commission-Seat_2,"MEDSL 2018 precinct file, office 'RAILROAD COMMISSIONER'",,,ok,,
-2018-VT-attorney_general,"MEDSL 2018 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Percentages recomputed on votes for candidates; Wikipedia's table (67.2% / 25.2%) counts blank ballots in the total.
-2018-VT-auditor,"MEDSL 2018 precinct file, office 'AUDITOR OF ACCOUNTS'",,,ok,,Percentages recomputed on votes for candidates; Wikipedia's table (57.6% / 31.6%) counts blank ballots in the total.
-2018-VT-lieutenant_governor,"MEDSL 2018 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,Percentages recomputed on votes for candidates; Wikipedia's table (57.1% / 39.1%) counts blank ballots in the total.
-2018-VT-secretary_of_state,"MEDSL 2018 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2018-VT-treasurer,"MEDSL 2018 precinct file, office 'STATE TREASURER'",,,ok,,
+2018-TX-agriculture_commissioner,"State election office returns (TX_2018-11-06.csv), office 'Commissioner of Agriculture'",,,ok,,
+2018-TX-attorney_general,"State election office returns (TX_2018-11-06.csv), office 'Attorney General'",,,ok,,
+2018-TX-comptroller,"State election office returns (TX_2018-11-06.csv), office 'Comptroller of Public Accounts'",,,ok,,
+2018-TX-land_commissioner,"State election office returns (TX_2018-11-06.csv), office 'Commissioner of the General Land Office'",,,ok,,
+2018-TX-lieutenant_governor,"State election office returns (TX_2018-11-06.csv), office 'Lieutenant Governor'",,,ok,,
+2018-TX-railroad_commission-Seat_2,"State election office returns (TX_2018-11-06.csv), office 'Railroad Commissioner'",,,ok,,
+2018-VT-attorney_general,"State election office returns (VT_2018-11-06.csv), office 'Attorney General'",,,ok,,Percentages recomputed on votes for candidates; Wikipedia's table (67.2% / 25.2%) counts blank ballots in the total.
+2018-VT-auditor,"State election office returns (VT_2018-11-06.csv), office 'Auditor'",,,ok,,Percentages recomputed on votes for candidates; Wikipedia's table (57.6% / 31.6%) counts blank ballots in the total.
+2018-VT-lieutenant_governor,"State election office returns (VT_2018-11-06.csv), office 'Lieutenant Governor'",,,ok,,Percentages recomputed on votes for candidates; Wikipedia's table (57.1% / 39.1%) counts blank ballots in the total.
+2018-VT-secretary_of_state,"State election office returns (VT_2018-11-06.csv), office 'Secretary of State'",,,ok,,
+2018-VT-treasurer,"State election office returns (VT_2018-11-06.csv), office 'Treasurer'",,,ok,,
 2018-WI-attorney_general,"MEDSL 2018 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
 2018-WI-secretary_of_state,"MEDSL 2018 precinct file, office 'SECRETARY OF STATE'",,,ok,,
 2018-WI-treasurer,"MEDSL 2018 precinct file, office 'STATE TREASURER'",,,ok,,
@@ -477,15 +477,15 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2020-MT-auditor,"MEDSL 2020 precinct file, office 'STATE AUDITOR'",,,ok,,
 2020-MT-secretary_of_state,"MEDSL 2020 precinct file, office 'SECRETARY OF STATE'",,,ok,,
 2020-MT-superintendent,"MEDSL 2020 precinct file, office 'SUPERINTENDENT OF PUBLIC INSTRUCTION'",,,ok,,
-2020-NC-agriculture_commissioner,"MEDSL 2020 precinct file, office 'COMMISSIONER OF AGRICULTURE'",,,ok,,
-2020-NC-attorney_general,"MEDSL 2020 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2020-NC-auditor,"MEDSL 2020 precinct file, office 'AUDITOR'",,,ok,,
-2020-NC-insurance_commissioner,"MEDSL 2020 precinct file, office 'COMMISSIONER OF INSURANCE'",,,ok,,
-2020-NC-labor_commissioner,"MEDSL 2020 precinct file, office 'COMMISSIONER OF LABOR'",,,ok,,
-2020-NC-lieutenant_governor,"MEDSL 2020 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2020-NC-secretary_of_state,"MEDSL 2020 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2020-NC-superintendent,"MEDSL 2020 precinct file, office 'SUPERINTENDENT OF PUBLIC INSTRUCTION'",,,ok,,
-2020-NC-treasurer,"MEDSL 2020 precinct file, office 'TREASURER'",,,ok,,
+2020-NC-agriculture_commissioner,"State election office returns (NC_2020-11-03.csv), office 'Commissioner Of Agriculture'",,,ok,,
+2020-NC-attorney_general,"State election office returns (NC_2020-11-03.csv), office 'Attorney General'",,,ok,,
+2020-NC-auditor,"State election office returns (NC_2020-11-03.csv), office 'Auditor'",,,ok,,
+2020-NC-insurance_commissioner,"State election office returns (NC_2020-11-03.csv), office 'Commissioner Of Insurance'",,,ok,,
+2020-NC-labor_commissioner,"State election office returns (NC_2020-11-03.csv), office 'Commissioner Of Labor'",,,ok,,
+2020-NC-lieutenant_governor,"State election office returns (NC_2020-11-03.csv), office 'Lieutenant Governor'",,,ok,,
+2020-NC-secretary_of_state,"State election office returns (NC_2020-11-03.csv), office 'Secretary Of State'",,,ok,,
+2020-NC-superintendent,"State election office returns (NC_2020-11-03.csv), office 'Superintendent Of Public Instruction'",,,ok,,
+2020-NC-treasurer,"State election office returns (NC_2020-11-03.csv), office 'Treasurer'",,,ok,,
 2020-ND-auditor,"MEDSL 2020 precinct file, office 'STATE AUDITOR'",,,ok,,
 2020-ND-insurance_commissioner,"MEDSL 2020 precinct file, office 'INSURANCE COMMISSIONER'",,,ok,,Unopposed; the rest were write-ins.
 2020-ND-public_service_commission-Seat_3,"MEDSL 2020 precinct file, office 'PUBLIC SERVICE COMMISSIONER'",,,ok,,
@@ -499,21 +499,21 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2020-PA-treasurer,"MEDSL 2020 precinct file, office 'STATE TREASURER'",,,ok,,
 2020-SD-public_service_commission-Seat_3,"MEDSL 2020 precinct file, office 'PUBLIC UTILITIES COMMISSIONER'",,,ok,,Libertarian Devin Saxon took 5.2%.
 2020-TX-railroad_commission-Seat_3,"MEDSL 2020 precinct file, office 'RAILROAD COMMISSIONER'",,,ok,,
-2020-UT-attorney_general,"MEDSL 2020 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2020-UT-auditor,"MEDSL 2020 precinct file, office 'STATE AUDITOR'",,,ok,,No Democratic candidate; Constitution nominee Jeffrey Ostler took 12.2%.
-2020-UT-treasurer,"MEDSL 2020 precinct file, office 'STATE TREASURER'",,,ok,,No Democratic candidate. Damschen resigned in 2021 and Marlo Oaks was appointed.
-2020-VT-attorney_general,"MEDSL 2020 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Percentages on votes for candidates; Wikipedia's 63.1% / 25.6% counts blank ballots. Donovan resigned in June 2022; Susanne Young was appointed to finish the term.
-2020-VT-auditor,"MEDSL 2020 precinct file, office 'AUDITOR OF ACCOUNTS'",,,ok,,No Republican candidate.
-2020-VT-lieutenant_governor,"MEDSL 2020 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2020-VT-secretary_of_state,"MEDSL 2020 precinct file, office 'SECRETARY OF STATE'",,,ok,,Independent Pamala Smith took 6.1%.
-2020-VT-treasurer,"MEDSL 2020 precinct file, office 'STATE TREASURER'",,,ok,,Percentages on votes for candidates (Vermont election archive); Wikipedia's 53.2% / 30.8% counts blank ballots.
-2020-WA-attorney_general,"MEDSL 2020 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2020-WA-auditor,"MEDSL 2020 precinct file, office 'STATE AUDITOR'",,,ok,,
-2020-WA-insurance_commissioner,"VEST WA precinct file, columns G20INS*",,,ok,,
-2020-WA-land_commissioner,"MEDSL 2020 precinct file, office 'COMMISSIONER OF PUBLIC LANDS'",,,ok,,
-2020-WA-lieutenant_governor,"VEST WA precinct file, columns G20LTG*",,,ok,,Two Democrats advanced from the top-two primary; most of the remaining vote was write-ins (a write-in campaign for Republican Joshua Freed).
-2020-WA-secretary_of_state,"MEDSL 2020 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2020-WA-treasurer,"MEDSL 2020 precinct file, office 'STATE TREASURER'",,,ok,,
+2020-UT-attorney_general,"State election office returns (UT_2020-11-03.csv), office 'Attorney General'",,,ok,,
+2020-UT-auditor,"State election office returns (UT_2020-11-03.csv), office 'State Auditor'",,,ok,,No Democratic candidate; Constitution nominee Jeffrey Ostler took 12.2%.
+2020-UT-treasurer,"State election office returns (UT_2020-11-03.csv), office 'State Treasurer'",,,ok,,No Democratic candidate. Damschen resigned in 2021 and Marlo Oaks was appointed.
+2020-VT-attorney_general,"State election office returns (VT_2020-11-03.csv), office 'Attorney General'",,,ok,,Percentages on votes for candidates; Wikipedia's 63.1% / 25.6% counts blank ballots. Donovan resigned in June 2022; Susanne Young was appointed to finish the term.
+2020-VT-auditor,"State election office returns (VT_2020-11-03.csv), office 'Auditor'",,,ok,,No Republican candidate.
+2020-VT-lieutenant_governor,"State election office returns (VT_2020-11-03.csv), office 'Lieutenant Governor'",,,ok,,
+2020-VT-secretary_of_state,"State election office returns (VT_2020-11-03.csv), office 'Secretary of State'",,,ok,,Independent Pamala Smith took 6.1%.
+2020-VT-treasurer,"State election office returns (VT_2020-11-03.csv), office 'Treasurer'",,,ok,,Percentages on votes for candidates (Vermont election archive); Wikipedia's 53.2% / 30.8% counts blank ballots.
+2020-WA-attorney_general,"State election office returns (WA_2020-11-03.csv), office 'Attorney General'",,,ok,,
+2020-WA-auditor,"State election office returns (WA_2020-11-03.csv), office 'State Auditor'",,,ok,,
+2020-WA-insurance_commissioner,"State election office returns (WA_2020-11-03.csv), office 'Insurance Commissioner'",,,ok,,
+2020-WA-land_commissioner,"State election office returns (WA_2020-11-03.csv), office 'Commissioner of Public Lands'",,,ok,,
+2020-WA-lieutenant_governor,"State election office returns (WA_2020-11-03.csv), office 'Lt. Governor'",,,ok,,Two Democrats advanced from the top-two primary; most of the remaining vote was write-ins (a write-in campaign for Republican Joshua Freed).
+2020-WA-secretary_of_state,"State election office returns (WA_2020-11-03.csv), office 'Secretary of State'",,,ok,,
+2020-WA-treasurer,"State election office returns (WA_2020-11-03.csv), office 'State Treasurer'",,,ok,,
 2020-WV-agriculture_commissioner,"MEDSL 2020 precinct file, office 'COMMISSIONER OF AGRICULTURE'",,,ok,,
 2020-WV-attorney_general,"MEDSL 2020 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
 2020-WV-auditor,"MEDSL 2020 precinct file, office 'AUDITOR'",,,ok,,
@@ -529,31 +529,31 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2022-AL-public_service_commission-Place_2,"State election office returns (AL_2022-11-08.csv), office 'Public Service Commission, Place 2'",,,ok,,No Democratic nominee.
 2022-AL-secretary_of_state,"State election office returns (AL_2022-11-08.csv), office 'Secretary Of State'",,,ok,,
 2022-AL-treasurer,"State election office returns (AL_2022-11-08.csv), office 'State Treasurer'",,,ok,,Boozer had been appointed in 2021 after McMillan resigned; no Democratic nominee.
-2022-AR-attorney_general,"Wikipedia, 2022 Arkansas Attorney General election",,,ok,,
+2022-AR-attorney_general,"State election office returns (AR_2022-11-08.csv), office 'Attorney General'",,,ok,,
 2022-AR-auditor,"State election office returns (AR_2022-11-08.csv), office 'Auditor of State'",,,ok,,
-2022-AR-land_commissioner,"Wikipedia, 2022 Arkansas Commissioner of State Lands election",,,ok,,
-2022-AR-lieutenant_governor,"Wikipedia, 2022 Arkansas lieutenant gubernatorial election",,,ok,,
-2022-AR-secretary_of_state,"Wikipedia, 2022 Arkansas Secretary of State election",,,ok,,"Thurston resigned after winning the 2024 Treasurer special election; Cole Jester was appointed and, as an appointee, could not run for the office in 2026."
-2022-AR-treasurer,"Wikipedia, 2022 Arkansas State Treasurer election",,,ok,,Lowery died in July 2023; Larry Walther was appointed until the special election.
+2022-AR-land_commissioner,"State election office returns (AR_2022-11-08.csv), office 'Commissioner of State Lands'",,,ok,,
+2022-AR-lieutenant_governor,"State election office returns (AR_2022-11-08.csv), office 'Lieutenant Governor'",,,ok,,
+2022-AR-secretary_of_state,"State election office returns (AR_2022-11-08.csv), office 'Secretary of State'",,,ok,,"Thurston resigned after winning the 2024 Treasurer special election; Cole Jester was appointed and, as an appointee, could not run for the office in 2026."
+2022-AR-treasurer,"State election office returns (AR_2022-11-08.csv), office 'State Treasurer'",,,ok,,Lowery died in July 2023; Larry Walther was appointed until the special election.
 2022-AZ-attorney_general,"OpenElections AZ 2022-11-08, office 'Attorney General' (1 file(s))",,,ok,,Decided by 280 votes after a recount (50.01% to 49.99%).
 2022-AZ-secretary_of_state,"OpenElections AZ 2022-11-08, office 'Secretary of State' (1 file(s))",,,ok,,
 2022-AZ-state_mine_inspector,"OpenElections AZ 2022-11-08, office 'State Mine Inspector' (1 file(s))",,,ok,,No Democrat on the ballot; a Democratic write-in had 1.3%. Marsh had been appointed in 2021 after Hart resigned.
 2022-AZ-superintendent,"Wikipedia, 2022 Arizona Superintendent of Public Instruction election",,,ok,,Result confirmed by recount.
 2022-AZ-treasurer,"OpenElections AZ 2022-11-08, office 'State Treasurer' (1 file(s))",,,ok,,
-2022-CA-attorney_general,"MEDSL 2022 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Bonta had been appointed in 2021.
-2022-CA-comptroller,"MEDSL 2022 precinct file, office 'STATE CONTROLLER'",,,ok,,
-2022-CA-insurance_commissioner,"MEDSL 2022 precinct file, office 'INSURANCE COMMISSIONER'",,,ok,,
-2022-CA-lieutenant_governor,"MEDSL 2022 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2022-CA-secretary_of_state,"Wikipedia, 2022 California Secretary of State election",,,ok,,Weber had been appointed in 2021.
-2022-CA-treasurer,"Wikipedia, 2022 California State Treasurer election",,,ok,,
+2022-CA-attorney_general,"State election office returns (CA_2022-11-08.csv), office 'Attorney General'",,,ok,,Bonta had been appointed in 2021.
+2022-CA-comptroller,"State election office returns (CA_2022-11-08.csv), office 'Controller'",,,ok,,
+2022-CA-insurance_commissioner,"State election office returns (CA_2022-11-08.csv), office 'Insurance Commissioner'",,,ok,,
+2022-CA-lieutenant_governor,"State election office returns (CA_2022-11-08.csv), office 'Lieutenant Governor'",,,ok,,
+2022-CA-secretary_of_state,"State election office returns (CA_2022-11-08.csv), office 'Secretary of State'",,,ok,,Weber had been appointed in 2021.
+2022-CA-treasurer,"State election office returns (CA_2022-11-08.csv), office 'Treasurer'",,,ok,,
 2022-CO-attorney_general,"MEDSL 2022 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
 2022-CO-board_of_education,"MEDSL 2022 precinct file, office 'STATE BOARD OF EDUCATION MEMBER (AT LARGE)'",,,ok,,First election for the new at-large seat
 2022-CO-secretary_of_state,"MEDSL 2022 precinct file, office 'SECRETARY OF STATE'",,,ok,,
 2022-CO-treasurer,"MEDSL 2022 precinct file, office 'STATE TREASURER'",,,ok,,
-2022-CT-attorney_general,"MEDSL 2022 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Percentages are each candidate's total across all party lines (Connecticut allows cross-endorsement).
-2022-CT-comptroller,"MEDSL 2022 precinct file, office 'COMPTROLLER'",,,ok,,Percentages are each candidate's total across all party lines (Connecticut allows cross-endorsement). Open seat: Lembo resigned at the end of 2021 and appointee Natalie Braswell did not run.
-2022-CT-secretary_of_state,"MEDSL 2022 precinct file, office 'SECRETARY OF THE STATE'",,,ok,,Percentages are each candidate's total across all party lines (Connecticut allows cross-endorsement). Open seat: Merrill resigned in June 2022 and appointee Mark Kohler did not run.
-2022-CT-treasurer,"MEDSL 2022 precinct file, office 'TREASURER'",,,ok,,Percentages are each candidate's total across all party lines (Connecticut allows cross-endorsement).
+2022-CT-attorney_general,"State election office returns (CT_2022-11-08.csv), office 'Attorney General'",,,ok,,Percentages are each candidate's total across all party lines (Connecticut allows cross-endorsement).
+2022-CT-comptroller,"State election office returns (CT_2022-11-08.csv), office 'Comptroller'",,,ok,,Percentages are each candidate's total across all party lines (Connecticut allows cross-endorsement). Open seat: Lembo resigned at the end of 2021 and appointee Natalie Braswell did not run.
+2022-CT-secretary_of_state,"State election office returns (CT_2022-11-08.csv), office 'Secretary of the State'",,,ok,,Percentages are each candidate's total across all party lines (Connecticut allows cross-endorsement). Open seat: Merrill resigned in June 2022 and appointee Mark Kohler did not run.
+2022-CT-treasurer,"State election office returns (CT_2022-11-08.csv), office 'Treasurer'",,,ok,,Percentages are each candidate's total across all party lines (Connecticut allows cross-endorsement).
 2022-DE-attorney_general,"MEDSL 2022 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
 2022-DE-auditor,"MEDSL 2022 precinct file, office 'AUDITOR OF ACCOUNTS'",,,ok,,York beat incumbent McGuiness in the Democratic primary; McGuiness resigned in October 2022 after a criminal conviction and Dennis Greenhouse was appointed to finish the term (no special election).
 2022-DE-treasurer,"MEDSL 2022 precinct file, office 'STATE TREASURER'",,,ok,,
@@ -652,17 +652,17 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2022-SD-secretary_of_state,"MEDSL 2022 precinct file, office 'SECRETARY OF STATE'",,,ok,,Johnson defeated incumbent Barnett at the Republican convention.
 2022-SD-treasurer,"MEDSL 2022 precinct file, office 'STATE TREASURER'",,,ok,,
 2022-TX-agriculture_commissioner,"State election office returns (TX_2022-11-08.csv), office 'Commissioner of Agriculture'",,,ok,,
-2022-TX-attorney_general,"MEDSL 2022 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
+2022-TX-attorney_general,"State election office returns (TX_2022-11-08.csv), office 'Attorney General'",,,ok,,
 2022-TX-comptroller,"State election office returns (TX_2022-11-08.csv), office 'Comptroller of Public Accounts'",,,ok,,"Hegar resigned July 1, 2025; Kelly Hancock served as acting comptroller, then Don Huffines was appointed in 2026 after winning the Republican primary."
 2022-TX-land_commissioner,"State election office returns (TX_2022-11-08.csv), office 'Commissioner of the General Land Office'",,,ok,,
-2022-TX-lieutenant_governor,"MEDSL 2022 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
+2022-TX-lieutenant_governor,"State election office returns (TX_2022-11-08.csv), office 'Lieutenant Governor'",,,ok,,
 2022-TX-railroad_commission-Seat_1,"State election office returns (TX_2022-11-08.csv), office 'Railroad Commissioner'",,,ok,,
-2022-UT-treasurer-special,"MEDSL 2022 precinct file, office 'STATE TREASURER'",,,ok,,Special election for the last two years of the term. No Democratic candidate; United Utah nominee Thomas Horne took 9.6%.
-2022-VT-attorney_general,"MEDSL 2022 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Open seat.
-2022-VT-auditor,"MEDSL 2022 precinct file, office 'AUDITOR OF ACCOUNTS'",,,ok,,"Official canvass: Hoffer 178,714, Morton 94,613. The '2022 Vermont elections' Wikipedia infobox for this race repeats the Attorney General's figures and is wrong."
-2022-VT-lieutenant_governor,"MEDSL 2022 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2022-VT-secretary_of_state,"MEDSL 2022 precinct file, office 'SECRETARY OF STATE'",,,ok,,Open seat.
-2022-VT-treasurer,"MEDSL 2022 precinct file, office 'STATE TREASURER'",,,ok,,Open seat.
+2022-UT-treasurer-special,"State election office returns (UT_2022-11-08.csv), office 'State Treasurer'",,,ok,,Special election for the last two years of the term. No Democratic candidate; United Utah nominee Thomas Horne took 9.6%.
+2022-VT-attorney_general,"State election office returns (VT_2022-11-08.csv), office 'Attorney General'",,,ok,,Open seat.
+2022-VT-auditor,"State election office returns (VT_2022-11-08.csv), office 'Auditor'",,,ok,,"Official canvass: Hoffer 178,714, Morton 94,613. The '2022 Vermont elections' Wikipedia infobox for this race repeats the Attorney General's figures and is wrong."
+2022-VT-lieutenant_governor,"State election office returns (VT_2022-11-08.csv), office 'Lieutenant Governor'",,,ok,,
+2022-VT-secretary_of_state,"State election office returns (VT_2022-11-08.csv), office 'Secretary of State'",,,ok,,Open seat.
+2022-VT-treasurer,"State election office returns (VT_2022-11-08.csv), office 'Treasurer'",,,ok,,Open seat.
 2022-WA-secretary_of_state-special,"Wikipedia, 2022 Washington Secretary of State special election",,,ok,,Special election for the last two years of the term after Kim Wyman resigned in November 2021 to take a federal post; Hobbs had been appointed. Anderson ran with no party preference. About 4% were write-ins.
 2022-WI-attorney_general,"MEDSL 2022 precinct file, office 'STATE ATTORNEY GENERAL'",,,ok,,
 2022-WI-secretary_of_state,"MEDSL 2022 precinct file, office 'SECRETARY OF STATE'",,,ok,,La Follette resigned in March 2023; the Governor appointed Sarah Godlewski for the rest of the term (no special election).
@@ -690,7 +690,7 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2023-MS-secretary_of_state,"OpenElections MS 2023-11-07, office 'Secretary of State' (1 file(s))",,,ok,,"Pinkins replaced the Democratic primary winner, Shuwaski Young, who withdrew."
 2023-MS-treasurer,"OpenElections MS 2023-11-07, office 'State Treasurer' (1 file(s))",,,ok,,
 2024-AL-public_service_commission-President,"Wikipedia, 2024 Alabama Public Service Commission election",,,ok,,Unopposed on the ballot; the rest of the vote was write-ins. Cavanaugh resigned in 2025; Cynthia Almond was appointed president.
-2024-AR-treasurer-special,"MEDSL 2024 precinct file, office 'STATE TREASURER'",,,ok,,Special election for the last two years of Lowery's term.
+2024-AR-treasurer-special,"State election office returns (AR_2024-11-05.csv), office 'State Treasurer'",,,ok,,Special election for the last two years of Lowery's term.
 2024-CO-university_regent,"MEDSL 2024 precinct file, office 'REGENT OF THE UNIVERSITY OF COLORADO'",,,ok,,
 2024-DE-insurance_commissioner,"MEDSL 2024 precinct file, office 'INSURANCE COMMISSIONER'",,,ok,,"Percentages from WBOC's results table (289,298 to 204,356). Wikipedia's 2024 Delaware elections page shows the 2020 figures for this race by mistake."
 2024-DE-lieutenant_governor,"MEDSL 2024 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
@@ -704,15 +704,15 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2024-MT-clerk_of_the_supreme_court,"MEDSL 2024 precinct file, office 'CLERK OF THE SUPREME COURT'",,,ok,,
 2024-MT-secretary_of_state,"MEDSL 2024 precinct file, office 'SECRETARY OF STATE'",,,ok,,
 2024-MT-superintendent,"Wikipedia, 2024 Montana Superintendent of Public Instruction election",,,ok,,
-2024-NC-agriculture_commissioner,"MEDSL 2024 precinct file, office 'COMMISSIONER OF AGRICULTURE'",,,ok,,
-2024-NC-attorney_general,"MEDSL 2024 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2024-NC-auditor,"MEDSL 2024 precinct file, office 'AUDITOR'",,,ok,,Defeated an appointed incumbent (Holmes was appointed in December 2023 after Beth Wood resigned; no special election was held).
-2024-NC-insurance_commissioner,"MEDSL 2024 precinct file, office 'COMMISSIONER OF INSURANCE'",,,ok,,
-2024-NC-labor_commissioner,"MEDSL 2024 precinct file, office 'COMMISSIONER OF LABOR'",,,ok,,
-2024-NC-lieutenant_governor,"MEDSL 2024 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2024-NC-secretary_of_state,"MEDSL 2024 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2024-NC-superintendent,"MEDSL 2024 precinct file, office 'SUPERINTENDENT OF PUBLIC INSTRUCTION'",,,ok,,Morrow had defeated incumbent Truitt in the Republican primary.
-2024-NC-treasurer,"MEDSL 2024 precinct file, office 'TREASURER'",,,ok,,
+2024-NC-agriculture_commissioner,"State election office returns (NC_2024-11-05.csv), office 'Commissioner Of Agriculture'",,,ok,,
+2024-NC-attorney_general,"State election office returns (NC_2024-11-05.csv), office 'Attorney General'",,,ok,,
+2024-NC-auditor,"State election office returns (NC_2024-11-05.csv), office 'Auditor'",,,ok,,Defeated an appointed incumbent (Holmes was appointed in December 2023 after Beth Wood resigned; no special election was held).
+2024-NC-insurance_commissioner,"State election office returns (NC_2024-11-05.csv), office 'Commissioner Of Insurance'",,,ok,,
+2024-NC-labor_commissioner,"State election office returns (NC_2024-11-05.csv), office 'Commissioner Of Labor'",,,ok,,
+2024-NC-lieutenant_governor,"State election office returns (NC_2024-11-05.csv), office 'Lieutenant Governor'",,,ok,,
+2024-NC-secretary_of_state,"State election office returns (NC_2024-11-05.csv), office 'Secretary Of State'",,,ok,,
+2024-NC-superintendent,"State election office returns (NC_2024-11-05.csv), office 'Superintendent Of Public Instruction'",,,ok,,Morrow had defeated incumbent Truitt in the Republican primary.
+2024-NC-treasurer,"State election office returns (NC_2024-11-05.csv), office 'Treasurer'",,,ok,,
 2024-ND-auditor,"OpenElections ND 2024-11-05, office 'State Auditor' (1 file(s))",,,ok,,
 2024-ND-insurance_commissioner,"MEDSL 2024 precinct file, office 'INSURANCE COMMISSIONER'",,,ok,,Unopposed; the rest were write-ins (figure from Ballotpedia).
 2024-ND-public_service_commission-Seat_2,"MEDSL 2024 precinct file, office 'PUBLIC SERVICE COMMISSIONER'",,,ok,,
@@ -725,22 +725,22 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2024-PA-auditor,"MEDSL 2024 precinct file, office 'AUDITOR GENERAL'",,,ok,,
 2024-PA-treasurer,"MEDSL 2024 precinct file, office 'STATE TREASURER'",,,ok,,
 2024-SD-public_service_commission-Seat_2,"MEDSL 2024 precinct file, office 'PUBLIC UTILITIES COMMISSIONER'",,,ok,,Libertarian Gideon Oakes took 5.3%.
-2024-TX-railroad_commission-Seat_2,"MEDSL 2024 precinct file, office 'RAILROAD COMMISSIONER'",,,ok,,
-2024-UT-attorney_general,"MEDSL 2024 precinct file, office 'ATTORNEY GENERAL'",,,ok,,Open seat. United Utah nominee Michelle Quist took 7.2%.
-2024-UT-auditor,"MEDSL 2024 precinct file, office 'STATE AUDITOR'",,,ok,,Open seat.
-2024-UT-treasurer,"MEDSL 2024 precinct file, office 'STATE TREASURER'",,,ok,,
-2024-VT-attorney_general,"MEDSL 2024 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2024-VT-auditor,"MEDSL 2024 precinct file, office 'AUDITOR'",,,ok,,
-2024-VT-lieutenant_governor,"MEDSL 2024 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,"No majority, so the General Assembly decided: it elected Rodgers 158-18 in January 2025. Incumbent defeated."
-2024-VT-secretary_of_state,"MEDSL 2024 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2024-VT-treasurer,"MEDSL 2024 precinct file, office 'TREASURER'",,,ok,,
-2024-WA-attorney_general,"MEDSL 2024 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
-2024-WA-auditor,"MEDSL 2024 precinct file, office 'STATE AUDITOR'",,,ok,,
-2024-WA-insurance_commissioner,"MEDSL 2024 precinct file, office 'INSURANCE COMMISSIONER'",,,ok,,
-2024-WA-land_commissioner,"MEDSL 2024 precinct file, office 'COMMISSIONER OF PUBLIC LANDS'",,,ok,,
-2024-WA-lieutenant_governor,"MEDSL 2024 precinct file, office 'LIEUTENANT GOVERNOR'",,,ok,,
-2024-WA-secretary_of_state,"MEDSL 2024 precinct file, office 'SECRETARY OF STATE'",,,ok,,
-2024-WA-treasurer,"MEDSL 2024 precinct file, office 'STATE TREASURER'",,,ok,,
+2024-TX-railroad_commission-Seat_2,"State election office returns (TX_2024-11-05.csv), office 'Railroad Commissioner'",,,ok,,
+2024-UT-attorney_general,"State election office returns (UT_2024-11-05.csv), office 'Attorney General'",,,ok,,Open seat. United Utah nominee Michelle Quist took 7.2%.
+2024-UT-auditor,"State election office returns (UT_2024-11-05.csv), office 'State Auditor'",,,ok,,Open seat.
+2024-UT-treasurer,"State election office returns (UT_2024-11-05.csv), office 'State Treasurer'",,,ok,,
+2024-VT-attorney_general,"State election office returns (VT_2024-11-05.csv), office 'Attorney General'",,,ok,,
+2024-VT-auditor,"State election office returns (VT_2024-11-05.csv), office 'Auditor'",,,ok,,
+2024-VT-lieutenant_governor,"State election office returns (VT_2024-11-05.csv), office 'Lieutenant Governor'",,,ok,,"No majority, so the General Assembly decided: it elected Rodgers 158-18 in January 2025. Incumbent defeated."
+2024-VT-secretary_of_state,"State election office returns (VT_2024-11-05.csv), office 'Secretary of State'",,,ok,,
+2024-VT-treasurer,"State election office returns (VT_2024-11-05.csv), office 'Treasurer'",,,ok,,
+2024-WA-attorney_general,"State election office returns (WA_2024-11-05.csv), office 'Attorney General'",,,ok,,
+2024-WA-auditor,"State election office returns (WA_2024-11-05.csv), office 'State Auditor'",,,ok,,
+2024-WA-insurance_commissioner,"State election office returns (WA_2024-11-05.csv), office 'Insurance Commissioner'",,,ok,,
+2024-WA-land_commissioner,"State election office returns (WA_2024-11-05.csv), office 'Commissioner of Public Lands'",,,ok,,
+2024-WA-lieutenant_governor,"State election office returns (WA_2024-11-05.csv), office 'Lt. Governor'",,,ok,,
+2024-WA-secretary_of_state,"State election office returns (WA_2024-11-05.csv), office 'Secretary of State'",,,ok,,
+2024-WA-treasurer,"State election office returns (WA_2024-11-05.csv), office 'State Treasurer'",,,ok,,
 2024-WV-agriculture_commissioner,"MEDSL 2024 precinct file, office 'COMMISSIONER OF AGRICULTURE'",,,ok,,
 2024-WV-attorney_general,"MEDSL 2024 precinct file, office 'ATTORNEY GENERAL'",,,ok,,
 2024-WV-auditor,"MEDSL 2024 precinct file, office 'AUDITOR'",,,ok,,
@@ -751,7 +751,7 @@ race_id,source_as_written,url,retrieved,status_in_file,flags,note
 2025-VA-attorney_general,"Wikipedia, 2025 Virginia Attorney General election",,,ok,,
 2025-VA-lieutenant_governor,"Wikipedia, 2025 Virginia lieutenant gubernatorial election",,,ok,,
 2026-AK-governor,Alaska Division of Elections,https://www.elections.alaska.gov/election-results/,2026-12-26T00:00:00Z,direct,,
-2026-AK-house-1,Alaska Division of Elections,https://www.elections.alaska.gov/election-results/,2026-12-26T00:00:00Z,direct,county_sum_off(+4.7%) differs_from_civicapi,
+2026-AK-house-1,Alaska Division of Elections,https://www.elections.alaska.gov/election-results/,2026-12-26T00:00:00Z,direct,county_sum_off(+5.0%) differs_from_civicapi,
 2026-AK-senate,Alaska Division of Elections,https://www.elections.alaska.gov/election-results/,2026-12-26T00:00:00Z,direct,,
 2026-AK-state_house-1,Alaska Division of Elections,https://www.elections.alaska.gov/election-results/,2026-12-26T00:00:00Z,direct,no_counties,
 2026-AK-state_house-10,Alaska Division of Elections,https://www.elections.alaska.gov/election-results/,2026-12-26T00:00:00Z,direct,no_counties,

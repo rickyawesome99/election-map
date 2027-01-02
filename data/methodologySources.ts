@@ -290,7 +290,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       },
       {
         name: "Daily Kos Elections — statewide results by legislative district", publisher: "The Downballot", url: "https://www.the-downballot.com/p/data", kind: "project",
-        uses: [{ data: "President, U.S. Senate, governor and U.S. House by state legislative district, 2012–2015, on the lines then in use. Legislative WAR reads the 2012 presidential vote only: its modelled baseline for 2012–2015 and the check on the 2012 and 2013 precinct sums", where: "data-entry/state-leg-ballot-2012-2015-source/ (the workbook's tabs as downloaded) · scripts/project2012/build-state-leg-ballot-2012-2015.py → data/stateLegBallot2012.ts" }],
+        uses: [{ data: "President, U.S. Senate, governor and U.S. House by state legislative district, 2012–2015, on the lines then in use. Legislative WAR reads the 2012 presidential vote only: its modelled baseline for 2012–2015 and the check on the 2012 and 2013 precinct sums", where: "data-entry/state-leg-ballot-2012-2015-source/ (the workbook's tabs as downloaded) · scripts/project2012/build-state-leg-ballot-2012-2015.py → the standard's store leg_pres2012_published (data-entry/state-leg-pres-2012-published/), ranked below the sums of 2012's own precincts and above the area overlay, read through lib/stateLegPres2012ByEra.ts" }],
         note: "A contest is used only if its districts add up to the certified statewide result within 3% for both parties. Not in the workbook: Alabama, Maryland and Mississippi 2012 president, and the 2012-election lines of Kentucky, Maine, Montana, Pennsylvania and the Texas House. Against the Dave's Redistricting overlay the median difference is 0.29 points.",
       },
       {

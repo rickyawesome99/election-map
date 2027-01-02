@@ -1,6 +1,6 @@
 # Statewide races by congressional district: coverage
 
-668 tracked races, 5943 district rows. counties + precinct votes: 317, counties + top of ticket: 222, statewide: 117, official: 7, none: 5.
+668 tracked races, 5943 district rows. counties + precinct votes: 324, counties + top of ticket: 215, statewide: 117, official: 7, none: 5.
 
 - `official`: a by-district count published by the state (Texas Legislative Council, 2022 and 2024).
 - `statewide`: a one-district state; the district is the state.
@@ -21,17 +21,12 @@
 
 ## counties + top of ticket
 
-- al-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- al-auditor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - al-commissioner-of-agriculture-and-industries-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- al-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - al-public-service-commission-place-1-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - al-public-service-commission-place-2-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - al-public-service-commission-president-2016: census blocks, 116th Congress; divided counties by 2016 USS+PRES
 - al-public-service-commission-president-2020: census blocks, 116th Congress; divided counties by 2020 USS+PRES
 - al-public-service-commission-president-2024: census blocks, 119th Congress; divided counties by 2024 PRES
-- al-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- al-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ar-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ar-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - ar-auditor-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
@@ -89,8 +84,6 @@
 - ia-treasurer-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV
 - ia-treasurer-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ia-treasurer-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
-- id-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- id-controller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - id-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - id-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - id-superintendent-of-public-instruction-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
@@ -247,20 +240,25 @@
 ## counties + precinct votes
 
 - al-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-attorney-general-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-auditor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-auditor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-auditor-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-commissioner-of-agriculture-and-industries-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
 - al-commissioner-of-agriculture-and-industries-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-lieutenant-governor-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-public-service-commission-place-1-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
 - al-public-service-commission-place-1-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-public-service-commission-place-2-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
 - al-public-service-commission-place-2-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-secretary-of-state-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
-- al-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 0% of divided-county votes
+- al-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - al-treasurer-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - ar-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
 - ar-auditor-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
@@ -337,8 +335,10 @@
 - ga-state-school-superintendent-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - ga-state-school-superintendent-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 85% of divided-county votes
 - id-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- id-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - id-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
 - id-controller-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- id-controller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - id-controller-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
 - id-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
 - id-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes

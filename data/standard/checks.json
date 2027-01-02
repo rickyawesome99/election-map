@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T17:00:03",
+ "built": "2027-01-02T02:10:56",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -520,7 +520,7 @@
    "examples": []
   },
   {
-   "check": "every by-district file is rebuilt from the rows, value for value (108,974 file rows)",
+   "check": "every by-district file is rebuilt from the rows, value for value (115,384 file rows)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -572,20 +572,20 @@
    "check": "legislative districts where the overlay is half a point or more from the precinct join (the overlay's error, measured)",
    "level": "list",
    "ok": false,
-   "count": 752,
+   "count": 2317,
    "examples": [
-    "2012-AZ-president AZ-state_house-10 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 0.7 points",
-    "2012-AZ-president AZ-state_house-11 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 1.8 points",
-    "2012-AZ-president AZ-state_house-13 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 2.2 points",
-    "2012-AZ-president AZ-state_house-14 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 4.0 points",
-    "2012-AZ-president AZ-state_house-2 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 1.6 points",
-    "2012-AZ-president AZ-state_house-24 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 0.5 points",
-    "2012-AZ-president AZ-state_house-3 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 5.2 points",
-    "2012-AZ-president AZ-state_house-4 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 4.8 points",
-    "2012-AZ-president AZ-state_house-7 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 1.6 points",
-    "2012-AZ-president AZ-state_house-9 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 0.9 points",
-    "2012-CO-president CO-state_house-17 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 0.6 points",
-    "2012-CO-president CO-state_house-18 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 1.1 points"
+    "2012-AR-president AR-state_house-1 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 2.2 points",
+    "2012-AR-president AR-state_house-10 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 1.0 points",
+    "2012-AR-president AR-state_house-13 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 0.6 points",
+    "2012-AR-president AR-state_house-14 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 3.3 points",
+    "2012-AR-president AR-state_house-17 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 1.6 points",
+    "2012-AR-president AR-state_house-19 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 0.6 points",
+    "2012-AR-president AR-state_house-2 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 1.0 points",
+    "2012-AR-president AR-state_house-20 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 1.4 points",
+    "2012-AR-president AR-state_house-21 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 0.8 points",
+    "2012-AR-president AR-state_house-22 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 0.8 points",
+    "2012-AR-president AR-state_house-24 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 0.5 points",
+    "2012-AR-president AR-state_house-25 map 2012: leg_pres2012_published_2020 against leg_pres2012_era_2020, 1.5 points"
    ]
   },
   {
@@ -722,7 +722,7 @@
    "check": "candidates whose as-reported precinct lines add up to over 105% of their race total",
    "level": "list",
    "ok": false,
-   "count": 2145,
+   "count": 2185,
    "examples": [
     "2012-AZ-house-1 ann-kirkpatrick (heda): 141,553 in precinct lines, 122,774 in the race",
     "2012-AZ-house-1 jonathan-paton (heda): 121,455 in precinct lines, 113,594 in the race",
@@ -736,6 +736,26 @@
     "2012-IN-house-8 dave-crooks (table): 130,266 in precinct lines, 122,325 in the race",
     "2012-IN-house-8 larry-bucshon (table): 161,132 in precinct lines, 151,533 in the race",
     "2012-IN-state_senate-40 reid-dallas (table): 30,656 in precinct lines, 20,275 in the race"
+   ]
+  },
+  {
+   "check": "races whose counted as-reported precinct lines are more than 1% from the certified D and R (a table missing counties, mostly)",
+   "level": "list",
+   "ok": false,
+   "count": 909,
+   "examples": [
+    "2012-AL-house-4: D 64,438 / R 175,469, certified 69,706 / 199,071",
+    "2012-AR-house-4: D 79,707 / R 135,673, certified 95,013 / 154,149",
+    "2012-AR-president: D 380,023 / R 625,734, certified 394,409 / 647,744",
+    "2012-AR-state_senate-27: D 6,905 / R 4,789, certified 15,805 / 15,506",
+    "2012-CA-state_house-3: D 65,978 / R 81,280, certified 69,265 / 86,692",
+    "2012-IL-house-13: D 136,573 / R 139,267, certified 136,032 / 137,034",
+    "2012-IL-house-14: D 125,096 / R 173,597, certified 124,351 / 177,603",
+    "2012-IL-house-15: D 88,938 / R 197,634, certified 94,162 / 205,775",
+    "2012-IL-house-6: D 135,562 / R 199,727, certified 132,991 / 193,138",
+    "2012-IL-house-8: D 123,587 / R 104,136, certified 123,206 / 101,860",
+    "2012-IN-house-3: D 96,015 / R 191,937, certified 92,363 / 187,872",
+    "2012-IN-house-4: D 96,676 / R 176,830, certified 93,015 / 168,688"
    ]
   },
   {

@@ -1044,7 +1044,7 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2018,OR,2,SLDU,party,1320,1,1,1,122,,
 2018,OR,3,SLDL,party,1320,1,1,1,613,,
 2018,PA,-1,,,9165,1,1,1,0,"[""medsl-2018"", ""vest-2018""]",{}
-2018,PA,0,USS,slot,9165,0,1,0,0,,
+2018,PA,0,USS,slot,9165,0,1,0,0,,"{""scaled"": 7}"
 2018,PA,1,GOV,slot,9165,0,1,0,0,,"{""scaled"": 6}"
 2018,PA,2,USH,slot,9165,1,1,1,60,,
 2018,PA,3,SLDU,party,9165,1,1,1,56,,

@@ -2105,7 +2105,15 @@
     "repVotes": 0,
     "othVotes": 0,
     "totalVotes": 56124,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "David Frockt",
+      "party": "D",
+      "votes": 56124,
+      "winner": true
+     }
+    ]
    },
    "49": {
     "demVotes": 30390,

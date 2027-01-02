@@ -1,124 +1,145 @@
 office,state,seat,special,race_id,county_fips,county_name,candidate,party_simple,votes,pct,county_total,source
-senate,AK,,0,AK,02013,Aleutians East,Dan Sullivan,R,227,51.71,439,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02013,Aleutians East,Mary Peltola,D,163,37.13,439,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02013,Aleutians East,Daniel J. Jr. Sullivan,I,28,6.38,439,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02013,Aleutians East,Gerald L. Heikes,R,21,4.78,439,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02016,Aleutians West,Mary Peltola,D,517,57.06,906,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02016,Aleutians West,Dan Sullivan,R,319,35.21,906,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02016,Aleutians West,Gerald L. Heikes,R,43,4.75,906,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02016,Aleutians West,Daniel J. Jr. Sullivan,I,27,2.98,906,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02020,Anchorage,Mary Peltola,D,64920,56.34,115235,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02020,Anchorage,Dan Sullivan,R,46957,40.75,115235,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02020,Anchorage,Gerald L. Heikes,R,1694,1.47,115235,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02020,Anchorage,Daniel J. Jr. Sullivan,I,1664,1.44,115235,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02050,Bethel,Mary Peltola,D,3134,76.98,4071,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02050,Bethel,Dan Sullivan,R,689,16.92,4071,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02050,Bethel,Gerald L. Heikes,R,164,4.03,4071,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02050,Bethel,Daniel J. Jr. Sullivan,I,84,2.06,4071,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02060,Bristol Bay,Mary Peltola,D,232,55.37,419,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02060,Bristol Bay,Dan Sullivan,R,167,39.86,419,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02060,Bristol Bay,Gerald L. Heikes,R,16,3.82,419,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02060,Bristol Bay,Daniel J. Jr. Sullivan,I,4,0.95,419,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02063,Chugach Census Area,Dan Sullivan,R,1002,48.29,2075,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02063,Chugach Census Area,Mary Peltola,D,975,46.99,2075,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02063,Chugach Census Area,Gerald L. Heikes,R,51,2.46,2075,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02063,Chugach Census Area,Daniel J. Jr. Sullivan,I,47,2.27,2075,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02066,Copper River Census Area,Dan Sullivan,R,982,56.34,1743,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02066,Copper River Census Area,Mary Peltola,D,679,38.96,1743,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02066,Copper River Census Area,Gerald L. Heikes,R,51,2.93,1743,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02066,Copper River Census Area,Daniel J. Jr. Sullivan,I,31,1.78,1743,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02068,Denali,Dan Sullivan,R,624,56.52,1104,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02068,Denali,Mary Peltola,D,436,39.49,1104,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02068,Denali,Gerald L. Heikes,R,27,2.45,1104,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02068,Denali,Daniel J. Jr. Sullivan,I,17,1.54,1104,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02070,Dillingham,Mary Peltola,D,1019,65.91,1546,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02070,Dillingham,Dan Sullivan,R,410,26.52,1546,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02070,Dillingham,Gerald L. Heikes,R,87,5.63,1546,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02070,Dillingham,Daniel J. Jr. Sullivan,I,30,1.94,1546,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02090,Fairbanks North Star,Mary Peltola,D,16889,48.57,34769,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02090,Fairbanks North Star,Dan Sullivan,R,16393,47.15,34769,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02090,Fairbanks North Star,Gerald L. Heikes,R,838,2.41,34769,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02090,Fairbanks North Star,Daniel J. Jr. Sullivan,I,649,1.87,34769,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02100,Haines,Mary Peltola,D,983,61.51,1598,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02100,Haines,Dan Sullivan,R,557,34.86,1598,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02100,Haines,Daniel J. Jr. Sullivan,I,36,2.25,1598,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02100,Haines,Gerald L. Heikes,R,22,1.38,1598,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02105,Hoonah-Angoon,Mary Peltola,D,877,65.64,1336,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02105,Hoonah-Angoon,Dan Sullivan,R,388,29.04,1336,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02105,Hoonah-Angoon,Daniel J. Jr. Sullivan,I,36,2.69,1336,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02105,Hoonah-Angoon,Gerald L. Heikes,R,35,2.62,1336,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02110,Juneau,Mary Peltola,D,10168,69.47,14636,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02110,Juneau,Dan Sullivan,R,3984,27.22,14636,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02110,Juneau,Daniel J. Jr. Sullivan,I,271,1.85,14636,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02110,Juneau,Gerald L. Heikes,R,213,1.46,14636,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02122,Kenai Peninsula,Dan Sullivan,R,16515,58.5,28233,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02122,Kenai Peninsula,Mary Peltola,D,10706,37.92,28233,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02122,Kenai Peninsula,Gerald L. Heikes,R,576,2.04,28233,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02122,Kenai Peninsula,Daniel J. Jr. Sullivan,I,436,1.54,28233,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02130,Ketchikan Gateway,Dan Sullivan,R,2698,50.11,5384,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02130,Ketchikan Gateway,Mary Peltola,D,2429,45.12,5384,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02130,Ketchikan Gateway,Gerald L. Heikes,R,158,2.93,5384,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02130,Ketchikan Gateway,Daniel J. Jr. Sullivan,I,99,1.84,5384,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02150,Kodiak Island,Mary Peltola,D,2437,51.25,4755,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02150,Kodiak Island,Dan Sullivan,R,2098,44.12,4755,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02150,Kodiak Island,Gerald L. Heikes,R,126,2.65,4755,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02150,Kodiak Island,Daniel J. Jr. Sullivan,I,94,1.98,4755,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02158,Kusilvak,Mary Peltola,D,1371,77.63,1766,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02158,Kusilvak,Dan Sullivan,R,254,14.38,1766,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02158,Kusilvak,Gerald L. Heikes,R,96,5.44,1766,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02158,Kusilvak,Daniel J. Jr. Sullivan,I,45,2.55,1766,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02164,Lake and Peninsula,Mary Peltola,D,232,62.37,372,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02164,Lake and Peninsula,Dan Sullivan,R,110,29.57,372,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02164,Lake and Peninsula,Gerald L. Heikes,R,23,6.18,372,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02164,Lake and Peninsula,Daniel J. Jr. Sullivan,I,7,1.88,372,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02170,Matanuska-Susitna,Dan Sullivan,R,29838,64.84,46018,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02170,Matanuska-Susitna,Mary Peltola,D,14308,31.09,46018,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02170,Matanuska-Susitna,Gerald L. Heikes,R,1157,2.51,46018,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02170,Matanuska-Susitna,Daniel J. Jr. Sullivan,I,715,1.55,46018,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02180,Nome,Mary Peltola,D,1989,70.56,2819,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02180,Nome,Dan Sullivan,R,623,22.1,2819,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02180,Nome,Gerald L. Heikes,R,135,4.79,2819,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02180,Nome,Daniel J. Jr. Sullivan,I,72,2.55,2819,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02185,North Slope,Mary Peltola,D,938,57.69,1626,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02185,North Slope,Dan Sullivan,R,559,34.38,1626,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02185,North Slope,Gerald L. Heikes,R,96,5.9,1626,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02185,North Slope,Daniel J. Jr. Sullivan,I,33,2.03,1626,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02188,Northwest Arctic,Mary Peltola,D,914,65.15,1403,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02188,Northwest Arctic,Dan Sullivan,R,378,26.94,1403,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02188,Northwest Arctic,Gerald L. Heikes,R,90,6.41,1403,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02188,Northwest Arctic,Daniel J. Jr. Sullivan,I,21,1.5,1403,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02195,Petersburg,Mary Peltola,D,706,52.3,1350,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02195,Petersburg,Dan Sullivan,R,557,41.26,1350,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02195,Petersburg,Daniel J. Jr. Sullivan,I,56,4.15,1350,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02195,Petersburg,Gerald L. Heikes,R,31,2.3,1350,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02198,Prince of Wales-Hyder,Mary Peltola,D,1634,57.92,2821,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02198,Prince of Wales-Hyder,Dan Sullivan,R,1051,37.26,2821,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02198,Prince of Wales-Hyder,Gerald L. Heikes,R,80,2.84,2821,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02198,Prince of Wales-Hyder,Daniel J. Jr. Sullivan,I,56,1.99,2821,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02220,Sitka,Mary Peltola,D,2105,60.61,3473,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02220,Sitka,Dan Sullivan,R,1215,34.98,3473,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02220,Sitka,Daniel J. Jr. Sullivan,I,80,2.3,3473,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02220,Sitka,Gerald L. Heikes,R,73,2.1,3473,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02230,Skagway,Mary Peltola,D,599,71.74,835,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02230,Skagway,Dan Sullivan,R,199,23.83,835,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02230,Skagway,Daniel J. Jr. Sullivan,I,22,2.63,835,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02230,Skagway,Gerald L. Heikes,R,15,1.8,835,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02240,Southeast Fairbanks,Dan Sullivan,R,1849,62.72,2948,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02240,Southeast Fairbanks,Mary Peltola,D,974,33.04,2948,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02240,Southeast Fairbanks,Gerald L. Heikes,R,84,2.85,2948,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02240,Southeast Fairbanks,Daniel J. Jr. Sullivan,I,41,1.39,2948,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02275,Wrangell,Dan Sullivan,R,495,54.58,907,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02275,Wrangell,Mary Peltola,D,369,40.68,907,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02275,Wrangell,Gerald L. Heikes,R,24,2.65,907,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02275,Wrangell,Daniel J. Jr. Sullivan,I,19,2.09,907,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02282,Yakutat,Mary Peltola,D,250,63.94,391,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02282,Yakutat,Dan Sullivan,R,126,32.23,391,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02282,Yakutat,Gerald L. Heikes,R,11,2.81,391,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02282,Yakutat,Daniel J. Jr. Sullivan,I,4,1.02,391,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02290,Yukon-Koyukuk,Mary Peltola,D,1385,61.94,2236,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02290,Yukon-Koyukuk,Dan Sullivan,R,745,33.32,2236,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02290,Yukon-Koyukuk,Gerald L. Heikes,R,66,2.95,2236,civicAPI (borough rows: the Division of Elections counts by House district)
-senate,AK,,0,AK,02290,Yukon-Koyukuk,Daniel J. Jr. Sullivan,I,40,1.79,2236,civicAPI (borough rows: the Division of Elections counts by House district)
+senate,AK,,0,AK,02013,Aleutians East,Dan Sullivan,R,267,60.68,440,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02013,Aleutians East,Mary Peltola,D,116,26.36,440,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02013,Aleutians East,Daniel J. Jr. Sullivan,I,34,7.73,440,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02013,Aleutians East,Gerald L. Heikes,R,21,4.77,440,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02013,Aleutians East,Write-in,W,2,0.45,440,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02016,Aleutians West,Mary Peltola,D,506,55.67,909,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02016,Aleutians West,Dan Sullivan,R,332,36.52,909,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02016,Aleutians West,Gerald L. Heikes,R,41,4.51,909,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02016,Aleutians West,Daniel J. Jr. Sullivan,I,28,3.08,909,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02016,Aleutians West,Write-in,W,2,0.22,909,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02020,Anchorage,Mary Peltola,D,65034,56.22,115669,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02020,Anchorage,Dan Sullivan,R,46959,40.6,115669,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02020,Anchorage,Gerald L. Heikes,R,1694,1.46,115669,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02020,Anchorage,Daniel J. Jr. Sullivan,I,1663,1.44,115669,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02020,Anchorage,Write-in,W,319,0.28,115669,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02050,Bethel,Mary Peltola,D,3220,76.92,4186,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02050,Bethel,Dan Sullivan,R,685,16.36,4186,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02050,Bethel,Gerald L. Heikes,R,173,4.13,4186,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02050,Bethel,Daniel J. Jr. Sullivan,I,91,2.17,4186,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02050,Bethel,Write-in,W,17,0.41,4186,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02060,Bristol Bay,Mary Peltola,D,224,53.21,421,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02060,Bristol Bay,Dan Sullivan,R,182,43.23,421,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02060,Bristol Bay,Gerald L. Heikes,R,14,3.33,421,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02060,Bristol Bay,Daniel J. Jr. Sullivan,I,1,0.24,421,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02068,Denali,Dan Sullivan,R,566,49.52,1143,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02068,Denali,Mary Peltola,D,528,46.19,1143,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02068,Denali,Gerald L. Heikes,R,27,2.36,1143,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02068,Denali,Daniel J. Jr. Sullivan,I,18,1.57,1143,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02068,Denali,Write-in,W,4,0.35,1143,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02070,Dillingham,Mary Peltola,D,1068,68.73,1554,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02070,Dillingham,Dan Sullivan,R,368,23.68,1554,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02070,Dillingham,Gerald L. Heikes,R,88,5.66,1554,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02070,Dillingham,Daniel J. Jr. Sullivan,I,26,1.67,1554,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02070,Dillingham,Write-in,W,4,0.26,1554,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02090,Fairbanks North Star,Mary Peltola,D,17047,48.7,35004,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02090,Fairbanks North Star,Dan Sullivan,R,16312,46.6,35004,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02090,Fairbanks North Star,Gerald L. Heikes,R,835,2.39,35004,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02090,Fairbanks North Star,Daniel J. Jr. Sullivan,I,649,1.85,35004,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02090,Fairbanks North Star,Write-in,W,161,0.46,35004,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02100,Haines,Mary Peltola,D,1021,60.13,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02100,Haines,Dan Sullivan,R,604,35.57,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02100,Haines,Daniel J. Jr. Sullivan,I,41,2.41,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02100,Haines,Gerald L. Heikes,R,21,1.24,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02100,Haines,Write-in,W,11,0.65,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02105,Hoonah-Angoon,Mary Peltola,D,879,69.65,1262,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02105,Hoonah-Angoon,Dan Sullivan,R,307,24.33,1262,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02105,Hoonah-Angoon,Gerald L. Heikes,R,37,2.93,1262,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02105,Hoonah-Angoon,Daniel J. Jr. Sullivan,I,33,2.61,1262,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02105,Hoonah-Angoon,Write-in,W,6,0.48,1262,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02110,Juneau,Mary Peltola,D,10071,68.86,14625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02110,Juneau,Dan Sullivan,R,4042,27.64,14625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02110,Juneau,Daniel J. Jr. Sullivan,I,267,1.83,14625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02110,Juneau,Gerald L. Heikes,R,214,1.46,14625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02110,Juneau,Write-in,W,31,0.21,14625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02122,Kenai Peninsula,Dan Sullivan,R,16502,58.25,28331,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02122,Kenai Peninsula,Mary Peltola,D,10745,37.93,28331,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02122,Kenai Peninsula,Gerald L. Heikes,R,574,2.03,28331,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02122,Kenai Peninsula,Daniel J. Jr. Sullivan,I,438,1.55,28331,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02122,Kenai Peninsula,Write-in,W,72,0.25,28331,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02130,Ketchikan Gateway,Dan Sullivan,R,2725,50.54,5392,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02130,Ketchikan Gateway,Mary Peltola,D,2397,44.45,5392,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02130,Ketchikan Gateway,Gerald L. Heikes,R,159,2.95,5392,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02130,Ketchikan Gateway,Daniel J. Jr. Sullivan,I,97,1.8,5392,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02130,Ketchikan Gateway,Write-in,W,14,0.26,5392,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02150,Kodiak Island,Mary Peltola,D,2380,49.97,4763,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02150,Kodiak Island,Dan Sullivan,R,2138,44.89,4763,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02150,Kodiak Island,Gerald L. Heikes,R,130,2.73,4763,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02150,Kodiak Island,Daniel J. Jr. Sullivan,I,93,1.95,4763,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02150,Kodiak Island,Write-in,W,22,0.46,4763,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02158,Kusilvak,Mary Peltola,D,1335,79.7,1675,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02158,Kusilvak,Dan Sullivan,R,208,12.42,1675,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02158,Kusilvak,Gerald L. Heikes,R,91,5.43,1675,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02158,Kusilvak,Daniel J. Jr. Sullivan,I,37,2.21,1675,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02158,Kusilvak,Write-in,W,4,0.24,1675,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02164,Lake and Peninsula,Mary Peltola,D,237,63.37,374,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02164,Lake and Peninsula,Dan Sullivan,R,106,28.34,374,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02164,Lake and Peninsula,Gerald L. Heikes,R,24,6.42,374,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02164,Lake and Peninsula,Daniel J. Jr. Sullivan,I,6,1.6,374,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02164,Lake and Peninsula,Write-in,W,1,0.27,374,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02170,Matanuska-Susitna,Dan Sullivan,R,29988,65.01,46128,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02170,Matanuska-Susitna,Mary Peltola,D,14129,30.63,46128,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02170,Matanuska-Susitna,Gerald L. Heikes,R,1152,2.5,46128,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02170,Matanuska-Susitna,Daniel J. Jr. Sullivan,I,709,1.54,46128,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02170,Matanuska-Susitna,Write-in,W,150,0.33,46128,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02180,Nome,Mary Peltola,D,1972,69.41,2841,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02180,Nome,Dan Sullivan,R,653,22.98,2841,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02180,Nome,Gerald L. Heikes,R,134,4.72,2841,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02180,Nome,Daniel J. Jr. Sullivan,I,73,2.57,2841,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02180,Nome,Write-in,W,9,0.32,2841,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02185,North Slope,Mary Peltola,D,927,56.59,1638,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02185,North Slope,Dan Sullivan,R,574,35.04,1638,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02185,North Slope,Gerald L. Heikes,R,96,5.86,1638,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02185,North Slope,Daniel J. Jr. Sullivan,I,34,2.08,1638,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02185,North Slope,Write-in,W,7,0.43,1638,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02188,Northwest Arctic,Mary Peltola,D,930,66.05,1408,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02188,Northwest Arctic,Dan Sullivan,R,363,25.78,1408,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02188,Northwest Arctic,Gerald L. Heikes,R,90,6.39,1408,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02188,Northwest Arctic,Daniel J. Jr. Sullivan,I,20,1.42,1408,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02188,Northwest Arctic,Write-in,W,5,0.36,1408,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02195,Petersburg,Mary Peltola,D,614,46.23,1328,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02195,Petersburg,Dan Sullivan,R,610,45.93,1328,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02195,Petersburg,Daniel J. Jr. Sullivan,I,72,5.42,1328,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02195,Petersburg,Gerald L. Heikes,R,29,2.18,1328,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02195,Petersburg,Write-in,W,3,0.23,1328,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02198,Prince of Wales-Hyder,Mary Peltola,D,1664,58.65,2837,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02198,Prince of Wales-Hyder,Dan Sullivan,R,1034,36.45,2837,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02198,Prince of Wales-Hyder,Gerald L. Heikes,R,86,3.03,2837,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02198,Prince of Wales-Hyder,Daniel J. Jr. Sullivan,I,50,1.76,2837,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02198,Prince of Wales-Hyder,Write-in,W,3,0.11,2837,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02220,Sitka,Mary Peltola,D,2175,62.11,3502,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02220,Sitka,Dan Sullivan,R,1182,33.75,3502,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02220,Sitka,Daniel J. Jr. Sullivan,I,75,2.14,3502,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02220,Sitka,Gerald L. Heikes,R,66,1.88,3502,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02220,Sitka,Write-in,W,4,0.11,3502,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02230,Skagway,Mary Peltola,D,718,80.22,895,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02230,Skagway,Dan Sullivan,R,135,15.08,895,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02230,Skagway,Daniel J. Jr. Sullivan,I,26,2.91,895,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02230,Skagway,Gerald L. Heikes,R,16,1.79,895,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02240,Southeast Fairbanks,Dan Sullivan,R,2017,71.93,2804,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02240,Southeast Fairbanks,Mary Peltola,D,656,23.4,2804,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02240,Southeast Fairbanks,Gerald L. Heikes,R,85,3.03,2804,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02240,Southeast Fairbanks,Daniel J. Jr. Sullivan,I,40,1.43,2804,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02240,Southeast Fairbanks,Write-in,W,6,0.21,2804,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02261,Valdez-Cordova,Dan Sullivan,R,1927,48.93,3938,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02261,Valdez-Cordova,Mary Peltola,D,1799,45.68,3938,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02261,Valdez-Cordova,Gerald L. Heikes,R,107,2.72,3938,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02261,Valdez-Cordova,Daniel J. Jr. Sullivan,I,85,2.16,3938,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02261,Valdez-Cordova,Write-in,W,20,0.51,3938,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02275,Wrangell,Dan Sullivan,R,518,57.49,901,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02275,Wrangell,Mary Peltola,D,338,37.51,901,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02275,Wrangell,Gerald L. Heikes,R,24,2.66,901,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02275,Wrangell,Daniel J. Jr. Sullivan,I,19,2.11,901,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02275,Wrangell,Write-in,W,2,0.22,901,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02282,Yakutat,Mary Peltola,D,272,68.51,397,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02282,Yakutat,Dan Sullivan,R,114,28.72,397,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02282,Yakutat,Gerald L. Heikes,R,11,2.77,397,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02290,Yukon-Koyukuk,Mary Peltola,D,1581,68.68,2302,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02290,Yukon-Koyukuk,Dan Sullivan,R,604,26.24,2302,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02290,Yukon-Koyukuk,Gerald L. Heikes,R,68,2.95,2302,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02290,Yukon-Koyukuk,Daniel J. Jr. Sullivan,I,42,1.82,2302,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+senate,AK,,0,AK,02290,Yukon-Koyukuk,Write-in,W,7,0.3,2302,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
 senate,AL,,0,AL,01001,Autauga,Barry Moore,R,12727,62.95,20217,Alabama Secretary of State
 senate,AL,,0,AL,01001,Autauga,Everett Wess,D,7466,36.93,20217,Alabama Secretary of State
 senate,AL,,0,AL,01001,Autauga,Write-In,W,24,0.12,20217,Alabama Secretary of State
@@ -10391,126 +10412,146 @@ senate,WY,,0,WY-2,56043,Washakie,Write-Ins,W,8,0.29,2771,Wyoming Secretary of St
 senate,WY,,0,WY-2,56045,Weston,Harriet Hageman,R,2077,83.55,2486,Wyoming Secretary of State
 senate,WY,,0,WY-2,56045,Weston,James W. Byrd,D,395,15.89,2486,Wyoming Secretary of State
 senate,WY,,0,WY-2,56045,Weston,Write-Ins,W,14,0.56,2486,Wyoming Secretary of State
-governor,AK,,0,AK,02013,Aleutians East,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,226,52.31,432,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02013,Aleutians East,Bernadette M. Wilson,R,107,24.77,432,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02013,Aleutians East,Dave Bronson,R,70,16.2,432,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02013,Aleutians East,Treg Taylor,R,29,6.71,432,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02016,Aleutians West,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,507,57.61,880,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02016,Aleutians West,Bernadette M. Wilson,R,173,19.66,880,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02016,Aleutians West,Dave Bronson,R,142,16.14,880,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02016,Aleutians West,Treg Taylor,R,58,6.59,880,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02020,Anchorage,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,65670,57.48,114241,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02020,Anchorage,Bernadette M. Wilson,R,25205,22.06,114241,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02020,Anchorage,Dave Bronson,R,16020,14.02,114241,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02020,Anchorage,Treg Taylor,R,7346,6.43,114241,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02050,Bethel,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,2458,62.8,3914,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02050,Bethel,Bernadette M. Wilson,R,669,17.09,3914,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02050,Bethel,Dave Bronson,R,480,12.26,3914,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02050,Bethel,Treg Taylor,R,307,7.84,3914,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02060,Bristol Bay,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,220,54.19,406,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02060,Bristol Bay,Bernadette M. Wilson,R,97,23.89,406,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02060,Bristol Bay,Dave Bronson,R,69,17.0,406,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02060,Bristol Bay,Treg Taylor,R,20,4.93,406,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02063,Chugach Census Area,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1032,50.42,2047,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02063,Chugach Census Area,Bernadette M. Wilson,R,635,31.02,2047,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02063,Chugach Census Area,Dave Bronson,R,266,12.99,2047,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02063,Chugach Census Area,Treg Taylor,R,114,5.57,2047,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02066,Copper River Census Area,Bernadette M. Wilson,R,708,40.78,1736,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02066,Copper River Census Area,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,692,39.86,1736,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02066,Copper River Census Area,Dave Bronson,R,217,12.5,1736,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02066,Copper River Census Area,Treg Taylor,R,119,6.85,1736,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02068,Denali,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,442,41.31,1070,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02068,Denali,Bernadette M. Wilson,R,419,39.16,1070,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02068,Denali,Dave Bronson,R,112,10.47,1070,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02068,Denali,Treg Taylor,R,97,9.07,1070,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02070,Dillingham,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,880,59.34,1483,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02070,Dillingham,Dave Bronson,R,261,17.6,1483,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02070,Dillingham,Bernadette M. Wilson,R,251,16.93,1483,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02070,Dillingham,Treg Taylor,R,91,6.14,1483,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02090,Fairbanks North Star,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,17381,50.43,34466,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02090,Fairbanks North Star,Bernadette M. Wilson,R,8668,25.15,34466,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02090,Fairbanks North Star,Dave Bronson,R,5968,17.32,34466,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02090,Fairbanks North Star,Treg Taylor,R,2449,7.11,34466,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02100,Haines,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1039,65.63,1583,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02100,Haines,Bernadette M. Wilson,R,324,20.47,1583,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02100,Haines,Treg Taylor,R,115,7.26,1583,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02100,Haines,Dave Bronson,R,105,6.63,1583,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02105,Hoonah-Angoon,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,906,70.07,1293,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02105,Hoonah-Angoon,Bernadette M. Wilson,R,204,15.78,1293,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02105,Hoonah-Angoon,Treg Taylor,R,96,7.42,1293,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02105,Hoonah-Angoon,Dave Bronson,R,87,6.73,1293,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02110,Juneau,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,10566,73.0,14473,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02110,Juneau,Bernadette M. Wilson,R,2253,15.57,14473,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02110,Juneau,Treg Taylor,R,843,5.82,14473,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02110,Juneau,Dave Bronson,R,811,5.6,14473,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02122,Kenai Peninsula,Bernadette M. Wilson,R,11181,40.11,27875,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02122,Kenai Peninsula,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,10903,39.11,27875,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02122,Kenai Peninsula,Dave Bronson,R,3648,13.09,27875,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02122,Kenai Peninsula,Treg Taylor,R,2143,7.69,27875,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02130,Ketchikan Gateway,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,2630,49.49,5314,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02130,Ketchikan Gateway,Bernadette M. Wilson,R,1374,25.86,5314,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02130,Ketchikan Gateway,Dave Bronson,R,913,17.18,5314,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02130,Ketchikan Gateway,Treg Taylor,R,397,7.47,5314,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02150,Kodiak Island,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,2537,54.21,4680,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02150,Kodiak Island,Bernadette M. Wilson,R,1025,21.9,4680,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02150,Kodiak Island,Dave Bronson,R,784,16.75,4680,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02150,Kodiak Island,Treg Taylor,R,334,7.14,4680,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02158,Kusilvak,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1054,61.93,1702,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02158,Kusilvak,Bernadette M. Wilson,R,278,16.33,1702,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02158,Kusilvak,Dave Bronson,R,189,11.1,1702,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02158,Kusilvak,Treg Taylor,R,181,10.63,1702,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02164,Lake and Peninsula,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,191,52.47,364,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02164,Lake and Peninsula,Bernadette M. Wilson,R,81,22.25,364,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02164,Lake and Peninsula,Dave Bronson,R,62,17.03,364,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02164,Lake and Peninsula,Treg Taylor,R,30,8.24,364,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02170,Matanuska-Susitna,Bernadette M. Wilson,R,20802,45.58,45643,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02170,Matanuska-Susitna,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,14555,31.89,45643,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02170,Matanuska-Susitna,Dave Bronson,R,6248,13.69,45643,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02170,Matanuska-Susitna,Treg Taylor,R,4038,8.85,45643,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02180,Nome,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1635,60.18,2717,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02180,Nome,Bernadette M. Wilson,R,483,17.78,2717,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02180,Nome,Dave Bronson,R,318,11.7,2717,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02180,Nome,Treg Taylor,R,281,10.34,2717,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02185,North Slope,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,836,52.48,1593,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02185,North Slope,Bernadette M. Wilson,R,394,24.73,1593,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02185,North Slope,Dave Bronson,R,225,14.12,1593,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02185,North Slope,Treg Taylor,R,138,8.66,1593,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02188,Northwest Arctic,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,791,57.4,1378,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02188,Northwest Arctic,Bernadette M. Wilson,R,265,19.23,1378,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02188,Northwest Arctic,Dave Bronson,R,202,14.66,1378,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02188,Northwest Arctic,Treg Taylor,R,120,8.71,1378,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02195,Petersburg,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,806,60.78,1326,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02195,Petersburg,Bernadette M. Wilson,R,358,27.0,1326,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02195,Petersburg,Dave Bronson,R,92,6.94,1326,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02195,Petersburg,Treg Taylor,R,70,5.28,1326,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02198,Prince of Wales-Hyder,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1729,61.82,2797,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02198,Prince of Wales-Hyder,Bernadette M. Wilson,R,597,21.34,2797,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02198,Prince of Wales-Hyder,Dave Bronson,R,273,9.76,2797,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02198,Prince of Wales-Hyder,Treg Taylor,R,198,7.08,2797,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02220,Sitka,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,2330,67.26,3464,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02220,Sitka,Bernadette M. Wilson,R,680,19.63,3464,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02220,Sitka,Dave Bronson,R,230,6.64,3464,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02220,Sitka,Treg Taylor,R,224,6.47,3464,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02230,Skagway,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,621,74.73,831,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02230,Skagway,Bernadette M. Wilson,R,116,13.96,831,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02230,Skagway,Dave Bronson,R,47,5.66,831,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02230,Skagway,Treg Taylor,R,47,5.66,831,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02240,Southeast Fairbanks,Bernadette M. Wilson,R,1208,41.55,2907,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02240,Southeast Fairbanks,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,946,32.54,2907,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02240,Southeast Fairbanks,Dave Bronson,R,511,17.58,2907,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02240,Southeast Fairbanks,Treg Taylor,R,242,8.32,2907,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02275,Wrangell,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,404,44.89,900,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02275,Wrangell,Bernadette M. Wilson,R,262,29.11,900,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02275,Wrangell,Dave Bronson,R,167,18.56,900,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02275,Wrangell,Treg Taylor,R,67,7.44,900,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02282,Yakutat,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,267,68.29,391,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02282,Yakutat,Bernadette M. Wilson,R,64,16.37,391,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02282,Yakutat,Dave Bronson,R,33,8.44,391,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02282,Yakutat,Treg Taylor,R,27,6.91,391,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02290,Yukon-Koyukuk,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1292,59.51,2171,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02290,Yukon-Koyukuk,Bernadette M. Wilson,R,482,22.2,2171,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02290,Yukon-Koyukuk,Dave Bronson,R,235,10.82,2171,civicAPI (borough rows: the Division of Elections counts by House district)
-governor,AK,,0,AK,02290,Yukon-Koyukuk,Treg Taylor,R,162,7.46,2171,civicAPI (borough rows: the Division of Elections counts by House district)
+governor,AK,,0,AK,02013,Aleutians East,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,216,50.12,431,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02013,Aleutians East,Bernadette M. Wilson,R,117,27.15,431,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02013,Aleutians East,Dave Bronson,R,68,15.78,431,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02013,Aleutians East,Treg Taylor,R,29,6.73,431,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02013,Aleutians East,Write-in,W,1,0.23,431,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02016,Aleutians West,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,510,57.89,881,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02016,Aleutians West,Bernadette M. Wilson,R,173,19.64,881,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02016,Aleutians West,Dave Bronson,R,138,15.66,881,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02016,Aleutians West,Treg Taylor,R,59,6.7,881,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02016,Aleutians West,Write-in,W,1,0.11,881,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02020,Anchorage,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,65677,57.32,114573,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02020,Anchorage,Bernadette M. Wilson,R,25205,22.0,114573,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02020,Anchorage,Dave Bronson,R,16016,13.98,114573,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02020,Anchorage,Treg Taylor,R,7347,6.41,114573,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02020,Anchorage,Write-in,W,328,0.29,114573,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02050,Bethel,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,2505,62.42,4013,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02050,Bethel,Bernadette M. Wilson,R,685,17.07,4013,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02050,Bethel,Dave Bronson,R,492,12.26,4013,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02050,Bethel,Treg Taylor,R,317,7.9,4013,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02050,Bethel,Write-in,W,14,0.35,4013,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02060,Bristol Bay,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,214,52.71,406,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02060,Bristol Bay,Bernadette M. Wilson,R,104,25.62,406,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02060,Bristol Bay,Dave Bronson,R,69,17.0,406,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02060,Bristol Bay,Treg Taylor,R,18,4.43,406,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02060,Bristol Bay,Write-in,W,1,0.25,406,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02068,Denali,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,540,48.91,1104,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02068,Denali,Bernadette M. Wilson,R,366,33.15,1104,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02068,Denali,Treg Taylor,R,99,8.97,1104,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02068,Denali,Dave Bronson,R,96,8.7,1104,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02068,Denali,Write-in,W,3,0.27,1104,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02070,Dillingham,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,900,60.4,1490,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02070,Dillingham,Dave Bronson,R,264,17.72,1490,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02070,Dillingham,Bernadette M. Wilson,R,232,15.57,1490,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02070,Dillingham,Treg Taylor,R,89,5.97,1490,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02070,Dillingham,Write-in,W,5,0.34,1490,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02090,Fairbanks North Star,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,17524,50.61,34625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02090,Fairbanks North Star,Bernadette M. Wilson,R,8593,24.82,34625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02090,Fairbanks North Star,Dave Bronson,R,5960,17.21,34625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02090,Fairbanks North Star,Treg Taylor,R,2434,7.03,34625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02090,Fairbanks North Star,Write-in,W,114,0.33,34625,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02100,Haines,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1094,64.85,1687,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02100,Haines,Bernadette M. Wilson,R,367,21.75,1687,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02100,Haines,Treg Taylor,R,114,6.76,1687,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02100,Haines,Dave Bronson,R,110,6.52,1687,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02100,Haines,Write-in,W,2,0.12,1687,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02105,Hoonah-Angoon,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,872,71.13,1226,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02105,Hoonah-Angoon,Bernadette M. Wilson,R,147,11.99,1226,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02105,Hoonah-Angoon,Treg Taylor,R,92,7.5,1226,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02105,Hoonah-Angoon,Dave Bronson,R,82,6.69,1226,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02105,Hoonah-Angoon,Write-in,W,33,2.69,1226,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02110,Juneau,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,10479,72.25,14503,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02110,Juneau,Bernadette M. Wilson,R,2269,15.65,14503,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02110,Juneau,Treg Taylor,R,865,5.96,14503,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02110,Juneau,Dave Bronson,R,818,5.64,14503,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02110,Juneau,Write-in,W,72,0.5,14503,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02122,Kenai Peninsula,Bernadette M. Wilson,R,11176,40.0,27943,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02122,Kenai Peninsula,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,10925,39.1,27943,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02122,Kenai Peninsula,Dave Bronson,R,3648,13.06,27943,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02122,Kenai Peninsula,Treg Taylor,R,2131,7.63,27943,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02122,Kenai Peninsula,Write-in,W,63,0.23,27943,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02130,Ketchikan Gateway,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,2605,48.97,5320,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02130,Ketchikan Gateway,Bernadette M. Wilson,R,1381,25.96,5320,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02130,Ketchikan Gateway,Dave Bronson,R,920,17.29,5320,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02130,Ketchikan Gateway,Treg Taylor,R,401,7.54,5320,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02130,Ketchikan Gateway,Write-in,W,13,0.24,5320,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02150,Kodiak Island,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,2478,52.98,4677,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02150,Kodiak Island,Bernadette M. Wilson,R,1041,22.26,4677,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02150,Kodiak Island,Dave Bronson,R,794,16.98,4677,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02150,Kodiak Island,Treg Taylor,R,351,7.5,4677,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02150,Kodiak Island,Write-in,W,13,0.28,4677,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02158,Kusilvak,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1012,62.39,1622,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02158,Kusilvak,Bernadette M. Wilson,R,255,15.72,1622,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02158,Kusilvak,Dave Bronson,R,179,11.04,1622,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02158,Kusilvak,Treg Taylor,R,171,10.54,1622,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02158,Kusilvak,Write-in,W,5,0.31,1622,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02164,Lake and Peninsula,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,183,50.27,364,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02164,Lake and Peninsula,Bernadette M. Wilson,R,85,23.35,364,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02164,Lake and Peninsula,Dave Bronson,R,62,17.03,364,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02164,Lake and Peninsula,Treg Taylor,R,33,9.07,364,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02164,Lake and Peninsula,Write-in,W,1,0.27,364,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02170,Matanuska-Susitna,Bernadette M. Wilson,R,20902,45.76,45682,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02170,Matanuska-Susitna,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,14324,31.36,45682,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02170,Matanuska-Susitna,Dave Bronson,R,6283,13.75,45682,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02170,Matanuska-Susitna,Treg Taylor,R,4064,8.9,45682,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02170,Matanuska-Susitna,Write-in,W,109,0.24,45682,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02180,Nome,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1627,59.68,2726,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02180,Nome,Bernadette M. Wilson,R,489,17.94,2726,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02180,Nome,Dave Bronson,R,319,11.7,2726,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02180,Nome,Treg Taylor,R,282,10.34,2726,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02180,Nome,Write-in,W,9,0.33,2726,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02185,North Slope,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,827,51.75,1598,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02185,North Slope,Bernadette M. Wilson,R,402,25.16,1598,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02185,North Slope,Dave Bronson,R,224,14.02,1598,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02185,North Slope,Treg Taylor,R,138,8.64,1598,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02185,North Slope,Write-in,W,7,0.44,1598,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02188,Northwest Arctic,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,800,57.85,1383,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02188,Northwest Arctic,Bernadette M. Wilson,R,257,18.58,1383,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02188,Northwest Arctic,Dave Bronson,R,203,14.68,1383,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02188,Northwest Arctic,Treg Taylor,R,120,8.68,1383,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02188,Northwest Arctic,Write-in,W,3,0.22,1383,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02195,Petersburg,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,751,56.68,1325,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02195,Petersburg,Bernadette M. Wilson,R,427,32.23,1325,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02195,Petersburg,Dave Bronson,R,88,6.64,1325,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02195,Petersburg,Treg Taylor,R,59,4.45,1325,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02198,Prince of Wales-Hyder,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1715,61.47,2790,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02198,Prince of Wales-Hyder,Bernadette M. Wilson,R,593,21.25,2790,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02198,Prince of Wales-Hyder,Dave Bronson,R,277,9.93,2790,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02198,Prince of Wales-Hyder,Treg Taylor,R,205,7.35,2790,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02220,Sitka,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,2411,69.12,3488,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02220,Sitka,Bernadette M. Wilson,R,639,18.32,3488,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02220,Sitka,Treg Taylor,R,221,6.34,3488,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02220,Sitka,Dave Bronson,R,211,6.05,3488,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02220,Sitka,Write-in,W,6,0.17,3488,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02230,Skagway,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,717,81.85,876,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02230,Skagway,Bernadette M. Wilson,R,84,9.59,876,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02230,Skagway,Dave Bronson,R,42,4.79,876,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02230,Skagway,Treg Taylor,R,33,3.77,876,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02240,Southeast Fairbanks,Bernadette M. Wilson,R,1319,47.62,2770,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02240,Southeast Fairbanks,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,640,23.1,2770,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02240,Southeast Fairbanks,Dave Bronson,R,549,19.82,2770,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02240,Southeast Fairbanks,Treg Taylor,R,251,9.06,2770,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02240,Southeast Fairbanks,Write-in,W,11,0.4,2770,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02261,Valdez-Cordova,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1887,48.45,3895,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02261,Valdez-Cordova,Bernadette M. Wilson,R,1342,34.45,3895,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02261,Valdez-Cordova,Dave Bronson,R,455,11.68,3895,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02261,Valdez-Cordova,Treg Taylor,R,202,5.19,3895,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02261,Valdez-Cordova,Write-in,W,9,0.23,3895,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02275,Wrangell,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,375,42.04,892,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02275,Wrangell,Bernadette M. Wilson,R,276,30.94,892,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02275,Wrangell,Dave Bronson,R,174,19.51,892,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02275,Wrangell,Treg Taylor,R,67,7.51,892,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02282,Yakutat,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,280,71.43,392,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02282,Yakutat,Bernadette M. Wilson,R,49,12.5,392,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02282,Yakutat,Dave Bronson,R,36,9.18,392,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02282,Yakutat,Treg Taylor,R,27,6.89,392,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02290,Yukon-Koyukuk,"Jonathan S. ""JKT"" Kreiss-Tomkins",D,1458,65.59,2223,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02290,Yukon-Koyukuk,Bernadette M. Wilson,R,388,17.45,2223,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02290,Yukon-Koyukuk,Dave Bronson,R,208,9.36,2223,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02290,Yukon-Koyukuk,Treg Taylor,R,164,7.38,2223,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+governor,AK,,0,AK,02290,Yukon-Koyukuk,Write-in,W,5,0.22,2223,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
 governor,AL,,0,AL,01001,Autauga,Tommy Tuberville,R,12202,60.26,20250,Alabama Secretary of State
 governor,AL,,0,AL,01001,Autauga,Doug Jones,D,7973,39.37,20250,Alabama Secretary of State
 governor,AL,,0,AL,01001,Autauga,Write-In,W,75,0.37,20250,Alabama Secretary of State
@@ -20911,126 +20952,145 @@ governor,WY,,0,WY,56045,Weston,Eric Barlow,R,1903,75.91,2507,Wyoming Secretary o
 governor,WY,,0,WY,56045,Weston,Rebecca Bextel,O,439,17.51,2507,Wyoming Secretary of State
 governor,WY,,0,WY,56045,Weston,Kenneth Casner,D,148,5.9,2507,Wyoming Secretary of State
 governor,WY,,0,WY,56045,Weston,Write-Ins,W,17,0.68,2507,Wyoming Secretary of State
-house,AK,1,0,0201,02013,Aleutians East,Nick Begich III,R,233,53.32,437,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02013,Aleutians East,Bill Hill,I,157,35.93,437,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02013,Aleutians East,Eric Hafner,D,38,8.7,437,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02013,Aleutians East,"James C. ""Jim"" McDermott",L,9,2.06,437,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02016,Aleutians West,Nick Begich III,R,371,41.31,898,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02016,Aleutians West,Bill Hill,I,368,40.98,898,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02016,Aleutians West,Eric Hafner,D,136,15.14,898,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02016,Aleutians West,"James C. ""Jim"" McDermott",L,23,2.56,898,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02020,Anchorage,Bill Hill,I,53472,46.55,114869,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02020,Anchorage,Nick Begich III,R,48153,41.92,114869,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02020,Anchorage,Eric Hafner,D,10581,9.21,114869,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02020,Anchorage,"James C. ""Jim"" McDermott",L,2663,2.32,114869,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02050,Bethel,Bill Hill,I,2143,54.09,3962,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02050,Bethel,Nick Begich III,R,1166,29.43,3962,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02050,Bethel,Eric Hafner,D,511,12.9,3962,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02050,Bethel,"James C. ""Jim"" McDermott",L,142,3.58,3962,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02060,Bristol Bay,Bill Hill,I,252,59.29,425,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02060,Bristol Bay,Nick Begich III,R,152,35.76,425,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02060,Bristol Bay,Eric Hafner,D,15,3.53,425,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02060,Bristol Bay,"James C. ""Jim"" McDermott",L,6,1.41,425,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02063,Chugach Census Area,Nick Begich III,R,1061,51.18,2073,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02063,Chugach Census Area,Bill Hill,I,796,38.4,2073,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02063,Chugach Census Area,Eric Hafner,D,169,8.15,2073,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02063,Chugach Census Area,"James C. ""Jim"" McDermott",L,47,2.27,2073,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02066,Copper River Census Area,Nick Begich III,R,1004,57.44,1748,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02066,Copper River Census Area,Bill Hill,I,583,33.35,1748,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02066,Copper River Census Area,Eric Hafner,D,104,5.95,1748,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02066,Copper River Census Area,"James C. ""Jim"" McDermott",L,57,3.26,1748,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02068,Denali,Nick Begich III,R,624,57.04,1094,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02068,Denali,Bill Hill,I,378,34.55,1094,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02068,Denali,Eric Hafner,D,65,5.94,1094,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02068,Denali,"James C. ""Jim"" McDermott",L,27,2.47,1094,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02070,Dillingham,Bill Hill,I,905,59.11,1531,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02070,Dillingham,Nick Begich III,R,493,32.2,1531,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02070,Dillingham,Eric Hafner,D,97,6.34,1531,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02070,Dillingham,"James C. ""Jim"" McDermott",L,36,2.35,1531,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02090,Fairbanks North Star,Nick Begich III,R,16613,47.72,34814,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02090,Fairbanks North Star,Bill Hill,I,14450,41.51,34814,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02090,Fairbanks North Star,Eric Hafner,D,2560,7.35,34814,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02090,Fairbanks North Star,"James C. ""Jim"" McDermott",L,1191,3.42,34814,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02100,Haines,Bill Hill,I,878,55.12,1593,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02100,Haines,Nick Begich III,R,574,36.03,1593,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02100,Haines,Eric Hafner,D,102,6.4,1593,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02100,Haines,"James C. ""Jim"" McDermott",L,39,2.45,1593,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02105,Hoonah-Angoon,Bill Hill,I,733,55.53,1320,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02105,Hoonah-Angoon,Nick Begich III,R,424,32.12,1320,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02105,Hoonah-Angoon,Eric Hafner,D,124,9.39,1320,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02105,Hoonah-Angoon,"James C. ""Jim"" McDermott",L,39,2.95,1320,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02110,Juneau,Bill Hill,I,8855,60.82,14560,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02110,Juneau,Nick Begich III,R,4159,28.56,14560,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02110,Juneau,Eric Hafner,D,1192,8.19,14560,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02110,Juneau,"James C. ""Jim"" McDermott",L,354,2.43,14560,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02122,Kenai Peninsula,Nick Begich III,R,16691,59.3,28148,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02122,Kenai Peninsula,Bill Hill,I,9331,33.15,28148,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02122,Kenai Peninsula,Eric Hafner,D,1430,5.08,28148,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02122,Kenai Peninsula,"James C. ""Jim"" McDermott",L,696,2.47,28148,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02130,Ketchikan Gateway,Nick Begich III,R,2911,54.16,5375,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02130,Ketchikan Gateway,Bill Hill,I,1889,35.14,5375,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02130,Ketchikan Gateway,Eric Hafner,D,447,8.32,5375,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02130,Ketchikan Gateway,"James C. ""Jim"" McDermott",L,128,2.38,5375,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02150,Kodiak Island,Nick Begich III,R,2226,46.72,4765,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02150,Kodiak Island,Bill Hill,I,2037,42.75,4765,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02150,Kodiak Island,Eric Hafner,D,397,8.33,4765,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02150,Kodiak Island,"James C. ""Jim"" McDermott",L,105,2.2,4765,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02158,Kusilvak,Bill Hill,I,915,53.11,1723,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02158,Kusilvak,Nick Begich III,R,567,32.91,1723,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02158,Kusilvak,Eric Hafner,D,197,11.43,1723,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02158,Kusilvak,"James C. ""Jim"" McDermott",L,44,2.55,1723,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02164,Lake and Peninsula,Bill Hill,I,247,65.87,375,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02164,Lake and Peninsula,Nick Begich III,R,108,28.8,375,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02164,Lake and Peninsula,Eric Hafner,D,13,3.47,375,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02164,Lake and Peninsula,"James C. ""Jim"" McDermott",L,7,1.87,375,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02170,Matanuska-Susitna,Nick Begich III,R,30361,66.05,45967,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02170,Matanuska-Susitna,Bill Hill,I,11727,25.51,45967,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02170,Matanuska-Susitna,Eric Hafner,D,2607,5.67,45967,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02170,Matanuska-Susitna,"James C. ""Jim"" McDermott",L,1272,2.77,45967,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02180,Nome,Bill Hill,I,1428,51.53,2771,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02180,Nome,Nick Begich III,R,935,33.74,2771,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02180,Nome,Eric Hafner,D,317,11.44,2771,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02180,Nome,"James C. ""Jim"" McDermott",L,91,3.28,2771,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02185,North Slope,Bill Hill,I,791,48.95,1616,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02185,North Slope,Nick Begich III,R,584,36.14,1616,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02185,North Slope,Eric Hafner,D,156,9.65,1616,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02185,North Slope,"James C. ""Jim"" McDermott",L,85,5.26,1616,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02188,Northwest Arctic,Bill Hill,I,753,54.29,1387,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02188,Northwest Arctic,Nick Begich III,R,428,30.86,1387,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02188,Northwest Arctic,Eric Hafner,D,132,9.52,1387,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02188,Northwest Arctic,"James C. ""Jim"" McDermott",L,74,5.34,1387,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02195,Petersburg,Bill Hill,I,626,46.4,1349,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02195,Petersburg,Nick Begich III,R,590,43.74,1349,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02195,Petersburg,Eric Hafner,D,94,6.97,1349,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02195,Petersburg,"James C. ""Jim"" McDermott",L,39,2.89,1349,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02198,Prince of Wales-Hyder,Bill Hill,I,1291,46.31,2788,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02198,Prince of Wales-Hyder,Nick Begich III,R,1136,40.75,2788,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02198,Prince of Wales-Hyder,Eric Hafner,D,295,10.58,2788,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02198,Prince of Wales-Hyder,"James C. ""Jim"" McDermott",L,66,2.37,2788,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02220,Sitka,Bill Hill,I,1827,53.1,3441,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02220,Sitka,Nick Begich III,R,1272,36.97,3441,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02220,Sitka,Eric Hafner,D,281,8.17,3441,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02220,Sitka,"James C. ""Jim"" McDermott",L,61,1.77,3441,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02230,Skagway,Bill Hill,I,504,59.43,848,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02230,Skagway,Nick Begich III,R,212,25.0,848,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02230,Skagway,Eric Hafner,D,106,12.5,848,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02230,Skagway,"James C. ""Jim"" McDermott",L,26,3.07,848,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02240,Southeast Fairbanks,Nick Begich III,R,1857,63.23,2937,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02240,Southeast Fairbanks,Bill Hill,I,822,27.99,2937,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02240,Southeast Fairbanks,Eric Hafner,D,150,5.11,2937,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02240,Southeast Fairbanks,"James C. ""Jim"" McDermott",L,108,3.68,2937,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02275,Wrangell,Nick Begich III,R,542,59.5,911,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02275,Wrangell,Bill Hill,I,270,29.64,911,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02275,Wrangell,Eric Hafner,D,75,8.23,911,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02275,Wrangell,"James C. ""Jim"" McDermott",L,24,2.63,911,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02282,Yakutat,Bill Hill,I,214,55.01,389,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02282,Yakutat,Nick Begich III,R,131,33.68,389,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02282,Yakutat,Eric Hafner,D,34,8.74,389,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02282,Yakutat,"James C. ""Jim"" McDermott",L,10,2.57,389,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02290,Yukon-Koyukuk,Bill Hill,I,1154,52.43,2201,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02290,Yukon-Koyukuk,Nick Begich III,R,806,36.62,2201,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02290,Yukon-Koyukuk,Eric Hafner,D,171,7.77,2201,civicAPI (borough rows: the Division of Elections counts by House district)
-house,AK,1,0,0201,02290,Yukon-Koyukuk,"James C. ""Jim"" McDermott",L,70,3.18,2201,civicAPI (borough rows: the Division of Elections counts by House district)
+house,AK,1,0,0201,02013,Aleutians East,Nick Begich III,R,264,60.83,434,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02013,Aleutians East,Bill Hill,I,122,28.11,434,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02013,Aleutians East,Eric Hafner,D,38,8.76,434,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02013,Aleutians East,"James C. ""Jim"" McDermott",L,8,1.84,434,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02013,Aleutians East,Write-in,W,2,0.46,434,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02016,Aleutians West,Nick Begich III,R,389,43.42,896,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02016,Aleutians West,Bill Hill,I,318,35.49,896,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02016,Aleutians West,Eric Hafner,D,165,18.42,896,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02016,Aleutians West,"James C. ""Jim"" McDermott",L,23,2.57,896,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02016,Aleutians West,Write-in,W,1,0.11,896,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02020,Anchorage,Bill Hill,I,53534,46.48,115169,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02020,Anchorage,Nick Begich III,R,48154,41.81,115169,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02020,Anchorage,Eric Hafner,D,10638,9.24,115169,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02020,Anchorage,"James C. ""Jim"" McDermott",L,2664,2.31,115169,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02020,Anchorage,Write-in,W,179,0.16,115169,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02050,Bethel,Bill Hill,I,2186,53.72,4069,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02050,Bethel,Nick Begich III,R,1200,29.49,4069,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02050,Bethel,Eric Hafner,D,530,13.03,4069,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02050,Bethel,"James C. ""Jim"" McDermott",L,145,3.56,4069,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02050,Bethel,Write-in,W,8,0.2,4069,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02060,Bristol Bay,Bill Hill,I,266,62.3,427,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02060,Bristol Bay,Nick Begich III,R,151,35.36,427,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02060,Bristol Bay,Eric Hafner,D,6,1.41,427,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02060,Bristol Bay,"James C. ""Jim"" McDermott",L,4,0.94,427,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02068,Denali,Nick Begich III,R,562,49.78,1129,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02068,Denali,Bill Hill,I,474,41.98,1129,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02068,Denali,Eric Hafner,D,65,5.76,1129,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02068,Denali,"James C. ""Jim"" McDermott",L,26,2.3,1129,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02068,Denali,Write-in,W,2,0.18,1129,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02070,Dillingham,Bill Hill,I,955,62.05,1539,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02070,Dillingham,Nick Begich III,R,464,30.15,1539,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02070,Dillingham,Eric Hafner,D,82,5.33,1539,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02070,Dillingham,"James C. ""Jim"" McDermott",L,37,2.4,1539,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02070,Dillingham,Write-in,W,1,0.06,1539,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02090,Fairbanks North Star,Nick Begich III,R,16525,47.29,34945,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02090,Fairbanks North Star,Bill Hill,I,14598,41.77,34945,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02090,Fairbanks North Star,Eric Hafner,D,2575,7.37,34945,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02090,Fairbanks North Star,"James C. ""Jim"" McDermott",L,1189,3.4,34945,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02090,Fairbanks North Star,Write-in,W,58,0.17,34945,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02100,Haines,Bill Hill,I,947,55.77,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02100,Haines,Nick Begich III,R,625,36.81,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02100,Haines,Eric Hafner,D,82,4.83,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02100,Haines,"James C. ""Jim"" McDermott",L,41,2.41,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02100,Haines,Write-in,W,3,0.18,1698,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02105,Hoonah-Angoon,Bill Hill,I,717,58.01,1236,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02105,Hoonah-Angoon,Nick Begich III,R,348,28.16,1236,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02105,Hoonah-Angoon,Eric Hafner,D,127,10.28,1236,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02105,Hoonah-Angoon,"James C. ""Jim"" McDermott",L,39,3.16,1236,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02105,Hoonah-Angoon,Write-in,W,5,0.4,1236,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02110,Juneau,Bill Hill,I,8768,60.29,14544,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02110,Juneau,Nick Begich III,R,4216,28.99,14544,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02110,Juneau,Eric Hafner,D,1183,8.13,14544,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02110,Juneau,"James C. ""Jim"" McDermott",L,351,2.41,14544,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02110,Juneau,Write-in,W,26,0.18,14544,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02122,Kenai Peninsula,Nick Begich III,R,16674,59.1,28212,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02122,Kenai Peninsula,Bill Hill,I,9377,33.24,28212,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02122,Kenai Peninsula,Eric Hafner,D,1431,5.07,28212,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02122,Kenai Peninsula,"James C. ""Jim"" McDermott",L,695,2.46,28212,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02122,Kenai Peninsula,Write-in,W,35,0.12,28212,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02130,Ketchikan Gateway,Nick Begich III,R,2933,54.55,5377,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02130,Ketchikan Gateway,Bill Hill,I,1872,34.81,5377,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02130,Ketchikan Gateway,Eric Hafner,D,438,8.15,5377,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02130,Ketchikan Gateway,"James C. ""Jim"" McDermott",L,128,2.38,5377,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02130,Ketchikan Gateway,Write-in,W,6,0.11,5377,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02150,Kodiak Island,Nick Begich III,R,2266,47.64,4757,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02150,Kodiak Island,Bill Hill,I,1980,41.62,4757,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02150,Kodiak Island,Eric Hafner,D,395,8.3,4757,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02150,Kodiak Island,"James C. ""Jim"" McDermott",L,110,2.31,4757,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02150,Kodiak Island,Write-in,W,6,0.13,4757,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02158,Kusilvak,Bill Hill,I,880,53.66,1640,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02158,Kusilvak,Nick Begich III,R,526,32.07,1640,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02158,Kusilvak,Eric Hafner,D,190,11.59,1640,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02158,Kusilvak,"James C. ""Jim"" McDermott",L,40,2.44,1640,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02158,Kusilvak,Write-in,W,4,0.24,1640,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02164,Lake and Peninsula,Bill Hill,I,272,71.96,378,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02164,Lake and Peninsula,Nick Begich III,R,95,25.13,378,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02164,Lake and Peninsula,"James C. ""Jim"" McDermott",L,7,1.85,378,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02164,Lake and Peninsula,Eric Hafner,D,4,1.06,378,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02170,Matanuska-Susitna,Nick Begich III,R,30508,66.34,45989,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02170,Matanuska-Susitna,Bill Hill,I,11548,25.11,45989,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02170,Matanuska-Susitna,Eric Hafner,D,2601,5.66,45989,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02170,Matanuska-Susitna,"James C. ""Jim"" McDermott",L,1272,2.77,45989,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02170,Matanuska-Susitna,Write-in,W,60,0.13,45989,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02180,Nome,Bill Hill,I,1423,50.99,2791,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02180,Nome,Nick Begich III,R,939,33.64,2791,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02180,Nome,Eric Hafner,D,321,11.5,2791,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02180,Nome,"James C. ""Jim"" McDermott",L,93,3.33,2791,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02180,Nome,Write-in,W,15,0.54,2791,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02185,North Slope,Bill Hill,I,783,48.24,1623,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02185,North Slope,Nick Begich III,R,593,36.54,1623,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02185,North Slope,Eric Hafner,D,157,9.67,1623,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02185,North Slope,"James C. ""Jim"" McDermott",L,85,5.24,1623,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02185,North Slope,Write-in,W,5,0.31,1623,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02188,Northwest Arctic,Bill Hill,I,763,54.73,1394,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02188,Northwest Arctic,Nick Begich III,R,419,30.06,1394,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02188,Northwest Arctic,Eric Hafner,D,133,9.54,1394,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02188,Northwest Arctic,"James C. ""Jim"" McDermott",L,75,5.38,1394,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02188,Northwest Arctic,Write-in,W,4,0.29,1394,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02195,Petersburg,Nick Begich III,R,643,48.42,1328,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02195,Petersburg,Bill Hill,I,573,43.15,1328,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02195,Petersburg,Eric Hafner,D,69,5.2,1328,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02195,Petersburg,"James C. ""Jim"" McDermott",L,43,3.24,1328,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02198,Prince of Wales-Hyder,Bill Hill,I,1258,45.01,2795,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02198,Prince of Wales-Hyder,Nick Begich III,R,1131,40.47,2795,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02198,Prince of Wales-Hyder,Eric Hafner,D,338,12.09,2795,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02198,Prince of Wales-Hyder,"James C. ""Jim"" McDermott",L,67,2.4,2795,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02198,Prince of Wales-Hyder,Write-in,W,1,0.04,2795,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02220,Sitka,Bill Hill,I,1937,55.66,3480,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02220,Sitka,Nick Begich III,R,1225,35.2,3480,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02220,Sitka,Eric Hafner,D,262,7.53,3480,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02220,Sitka,"James C. ""Jim"" McDermott",L,51,1.47,3480,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02220,Sitka,Write-in,W,5,0.14,3480,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02230,Skagway,Bill Hill,I,559,62.39,896,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02230,Skagway,Eric Hafner,D,159,17.75,896,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02230,Skagway,Nick Begich III,R,147,16.41,896,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02230,Skagway,"James C. ""Jim"" McDermott",L,31,3.46,896,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02240,Southeast Fairbanks,Nick Begich III,R,2007,71.88,2792,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02240,Southeast Fairbanks,Bill Hill,I,547,19.59,2792,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02240,Southeast Fairbanks,Eric Hafner,D,125,4.48,2792,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02240,Southeast Fairbanks,"James C. ""Jim"" McDermott",L,110,3.94,2792,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02240,Southeast Fairbanks,Write-in,W,3,0.11,2792,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02261,Valdez-Cordova,Nick Begich III,R,2025,51.62,3923,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02261,Valdez-Cordova,Bill Hill,I,1469,37.45,3923,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02261,Valdez-Cordova,Eric Hafner,D,316,8.06,3923,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02261,Valdez-Cordova,"James C. ""Jim"" McDermott",L,106,2.7,3923,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02261,Valdez-Cordova,Write-in,W,7,0.18,3923,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02275,Wrangell,Nick Begich III,R,568,63.04,901,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02275,Wrangell,Bill Hill,I,234,25.97,901,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02275,Wrangell,Eric Hafner,D,73,8.1,901,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02275,Wrangell,"James C. ""Jim"" McDermott",L,26,2.89,901,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02282,Yakutat,Bill Hill,I,234,59.24,395,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02282,Yakutat,Nick Begich III,R,116,29.37,395,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02282,Yakutat,Eric Hafner,D,35,8.86,395,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02282,Yakutat,"James C. ""Jim"" McDermott",L,10,2.53,395,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02290,Yukon-Koyukuk,Bill Hill,I,1305,57.72,2261,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02290,Yukon-Koyukuk,Nick Begich III,R,689,30.47,2261,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02290,Yukon-Koyukuk,Eric Hafner,D,196,8.67,2261,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02290,Yukon-Koyukuk,"James C. ""Jim"" McDermott",L,68,3.01,2261,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
+house,AK,1,0,0201,02290,Yukon-Koyukuk,Write-in,W,3,0.13,2261,"Alaska Division of Elections precinct results, placed in boroughs (district-level ballots divided)"
 house,AL,1,0,0101,01003,Baldwin,Jerry Carl,R,61887,72.02,85930,Alabama Secretary of State
 house,AL,1,0,0101,01003,Baldwin,Clyde Jones,D,23962,27.89,85930,Alabama Secretary of State
 house,AL,1,0,0101,01003,Baldwin,Write-In,W,81,0.09,85930,Alabama Secretary of State

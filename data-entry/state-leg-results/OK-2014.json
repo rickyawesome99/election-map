@@ -1854,7 +1854,20 @@
     "demVotes": 7159,
     "repVotes": 8505,
     "othVotes": 0,
-    "totalVotes": 15664
+    "totalVotes": 15664,
+    "candidates": [
+     {
+      "name": "Joseph Silk",
+      "party": "R",
+      "votes": 8505,
+      "winner": true
+     },
+     {
+      "name": "Curtis McDaniel",
+      "party": "D",
+      "votes": 7159
+     }
+    ]
    },
    "6": {
     "demVotes": 7904,

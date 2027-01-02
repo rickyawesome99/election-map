@@ -4,8 +4,10 @@
  *
  *   1. Edit data-entry/national_environment_history.csv
  *      (year, gb_mid_sept, gb_final, approval_net_mid_sept, approval_net_final,
- *       president_party, house_pv_margin, house_pv_imputed, notes — generic-ballot and vote margins are
+ *       president_party, house_pv_imputed, notes — generic-ballot and vote margins are
  *       R-positive; approval is approve − disapprove)
+ *      The actual national House vote margin (housePv) is not typed: it is the standard's
+ *      (data/standard/aggregates/national.json, "{year}|house": R − D over every vote cast, two decimals).
  *   2. Run:  node data-entry/build-national-environment.js
  *   3. data/nationalEnvironmentHistory.ts is regenerated
  *
@@ -39,6 +41,11 @@ const rows = lines.slice(1).filter((l) => l.trim()).map((line) => {
   return r;
 });
 
+const NATIONAL = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/standard/aggregates/national.json"), "utf8"));
+const housePvOf = (year) => {
+  const h = NATIONAL[`${year}|house`];
+  return h && h.totalVotes ? Math.round(10000 * (h.repVotes - h.demVotes) / h.totalVotes) / 100 : null;
+};
 const num = (x) => { const n = parseFloat(x); return Number.isFinite(n) ? n : null; };
 const entries = rows.map((r) => ({
   year: parseInt(r.year, 10),
@@ -47,7 +54,7 @@ const entries = rows.map((r) => ({
   approvalMidSept: num(r.approval_net_mid_sept),
   approvalFinal: num(r.approval_net_final),
   presidentParty: r.president_party,
-  housePv: num(r.house_pv_margin),
+  housePv: housePvOf(parseInt(r.year, 10)),
   housePvImputed: num(r.house_pv_imputed),
   notes: r.notes,
 })).filter((e) => Number.isFinite(e.year)).sort((a, b) => a.year - b.year);
@@ -66,7 +73,7 @@ export type NationalEnvironmentYear = {
   approvalMidSept: number | null;
   approvalFinal: number | null;
   presidentParty: "D" | "R";
-  housePv: number | null;        // actual national House popular-vote margin (official, % of total vote)
+  housePv: number | null;        // actual national House popular-vote margin (the standard's aggregates/national.json, % of total vote)
   housePvImputed: number | null; // the same with every uncontested / same-party seat filled with the vote a D-vs-R race there would have produced (lib/genericBallotPopularVote.ts, % of total vote) — the basis the generic ballot measures
   notes: string;
 };

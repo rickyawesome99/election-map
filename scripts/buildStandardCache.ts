@@ -48,6 +48,7 @@ async function main() {
   D.legPresRedrawExtraDocs();
   D.legPresOwnDocs();
   D.legPres2012ByEraDocs();
+  D.legPres2012PublishedDocs();
   for (const s of ["house_pieces", "house_pieces_2012_2014", "house_pieces_2026"] as const) F.housePieceFileRows(s);
   F.statewideCountyFileRows();
   F.thirdCandidateFileRows();

@@ -7572,7 +7572,7 @@ race_id,round,county_fips,candidate,votes,estimated,source
 2020-GA-state_senate-39-special,primary,13121,Zan Fort,9636,,
 2020-GA-state_senate-39-special,runoff,13121,Sonya Halpern,4435,,
 2020-GA-state_senate-39-special,runoff,13121,Linda Pritchett,1055,,
-2020-IL-state_senate-6,general,17031,,106220,,
+2020-IL-state_senate-6,general,17031,Sara Feigenholtz,106220,,
 2020-KY-state_house-67-special,general,21037,Rachel Roberts,2955,,
 2020-KY-state_house-67-special,general,21037,Mary Jo Wedding,1649,,
 2020-MA-state_house-32nd_Middlesex-special,general,25017,Kate Lipper-Garabedian,10832,,
@@ -12055,3 +12055,151 @@ race_id,round,county_fips,candidate,votes,estimated,source
 2024-AK-state_house-28,rcv_first,02170,Steve Menard,2780,,
 2024-AK-state_house-28,rcv_first,02170,Elexie Moore,2911,,
 2024-AK-state_house-28,rcv_first,02170,Write-in,115,,
+2026-MS-state_house-77-special,general,28121,"Christopher ""Chris"" Dunn",710,,
+2026-MS-state_house-77-special,general,28121,Dianne McNair Gaddis,322,,
+2026-MS-state_house-77-special,general,28121,Melissa C Sullivan,736,,
+2026-MS-state_house-77-special,general,28121,Craig T. Williams,527,,
+2026-MS-state_house-77-special,general,28127,"Christopher ""Chris"" Dunn",2048,,
+2026-MS-state_house-77-special,general,28127,Dianne McNair Gaddis,1176,,
+2026-MS-state_house-77-special,general,28127,Melissa C Sullivan,2628,,
+2026-MS-state_house-77-special,general,28127,Craig T. Williams,225,,
+2026-MS-state_house-70-special,runoff,28049,Marcus Cheatham,1156,,
+2026-MS-state_house-70-special,runoff,28049,James Lott III,1088,,
+2026-GA-state_house-151,first_round,13249,Mike Cheokas,1290,,
+2026-GA-state_house-151,first_round,13249,Ethan Wolfe,312,,
+2026-GA-state_house-151,first_round,13249,Travis Lockhart,148,,
+2026-GA-state_house-151,first_round,13307,Mike Cheokas,586,,
+2026-GA-state_house-151,first_round,13307,Ethan Wolfe,391,,
+2026-GA-state_house-151,first_round,13307,Travis Lockhart,73,,
+2026-GA-state_house-151,first_round,13053,Mike Cheokas,516,,
+2026-GA-state_house-151,first_round,13053,Ethan Wolfe,461,,
+2026-GA-state_house-151,first_round,13053,Travis Lockhart,101,,
+2026-GA-state_house-151,first_round,13273,Mike Cheokas,1542,,
+2026-GA-state_house-151,first_round,13273,Ethan Wolfe,1688,,
+2026-GA-state_house-151,first_round,13273,Travis Lockhart,185,,
+2026-GA-state_house-151,first_round,13197,Mike Cheokas,1638,,
+2026-GA-state_house-151,first_round,13197,Ethan Wolfe,916,,
+2026-GA-state_house-151,first_round,13197,Travis Lockhart,203,,
+2026-GA-state_house-151,first_round,13259,Mike Cheokas,527,,
+2026-GA-state_house-151,first_round,13259,Ethan Wolfe,743,,
+2026-GA-state_house-151,first_round,13259,Travis Lockhart,134,,
+2026-GA-state_house-151,first_round,13095,Mike Cheokas,1079,,
+2026-GA-state_house-151,first_round,13095,Ethan Wolfe,1662,,
+2026-GA-state_house-151,first_round,13095,Travis Lockhart,148,,
+2026-GA-state_house-151,first_round,13261,Mike Cheokas,2225,,
+2026-GA-state_house-151,first_round,13261,Ethan Wolfe,1849,,
+2026-GA-state_house-151,first_round,13261,Travis Lockhart,1220,,
+2026-GA-state_house-94-special,runoff,13089,Kelly Kautz,181,,state_election_office
+2026-GA-state_house-94-special,runoff,13089,Venola Mason,867,,state_election_office
+2026-GA-state_house-94-special,runoff,13135,Kelly Kautz,340,,state_election_office
+2026-GA-state_house-94-special,runoff,13135,Venola Mason,265,,state_election_office
+2026-GA-state_senate-53-special,runoff,13047,Lanny Thomas,8336,,state_election_office
+2026-GA-state_senate-53-special,runoff,13047,Jack Zibluk,4221,,state_election_office
+2026-GA-state_senate-53-special,runoff,13055,Lanny Thomas,2686,,state_election_office
+2026-GA-state_senate-53-special,runoff,13055,Jack Zibluk,925,,state_election_office
+2026-GA-state_senate-53-special,runoff,13083,Lanny Thomas,2047,,state_election_office
+2026-GA-state_senate-53-special,runoff,13083,Jack Zibluk,848,,state_election_office
+2026-GA-state_senate-53-special,runoff,13115,Lanny Thomas,1429,,state_election_office
+2026-GA-state_senate-53-special,runoff,13115,Jack Zibluk,828,,state_election_office
+2026-GA-state_senate-53-special,runoff,13295,Lanny Thomas,7635,,state_election_office
+2026-GA-state_senate-53-special,runoff,13295,Jack Zibluk,3280,,state_election_office
+2026-LA-state_senate-3-special,general,22071,Kenn Barnes,2770,,state_election_office
+2026-LA-state_senate-3-special,general,22071,Sidney Barthelemy II,4473,,state_election_office
+2026-LA-state_senate-3-special,general,22087,Kenn Barnes,301,,state_election_office
+2026-LA-state_senate-3-special,general,22087,Sidney Barthelemy II,935,,state_election_office
+2026-LA-state_house-100-special,general,22071,Dana Henry,2068,,state_election_office
+2026-LA-state_house-100-special,general,22071,Kenya Rounds,1798,,state_election_office
+2026-AK-house-1,rcv_final,02013,Bill Hill,103,1,state_election_office
+2026-AK-house-1,rcv_final,02013,Nick Begich III,202,1,state_election_office
+2026-AK-house-1,rcv_final,02016,Bill Hill,273,1,state_election_office
+2026-AK-house-1,rcv_final,02016,Nick Begich III,317,1,state_election_office
+2026-AK-house-1,rcv_final,02020,Bill Hill,60848,1,state_election_office
+2026-AK-house-1,rcv_final,02020,Nick Begich III,51420,1,state_election_office
+2026-AK-house-1,rcv_final,02050,Bill Hill,2453,1,state_election_office
+2026-AK-house-1,rcv_final,02050,Nick Begich III,1353,1,state_election_office
+2026-AK-house-1,rcv_final,02060,Bill Hill,174,1,state_election_office
+2026-AK-house-1,rcv_final,02060,Nick Begich III,111,1,state_election_office
+2026-AK-house-1,rcv_final,02068,Bill Hill,270,1,state_election_office
+2026-AK-house-1,rcv_final,02068,Nick Begich III,358,1,state_election_office
+2026-AK-house-1,rcv_final,02070,Bill Hill,715,1,state_election_office
+2026-AK-house-1,rcv_final,02070,Nick Begich III,397,1,state_election_office
+2026-AK-house-1,rcv_final,02090,Bill Hill,16379,1,state_election_office
+2026-AK-house-1,rcv_final,02090,Nick Begich III,17517,1,state_election_office
+2026-AK-house-1,rcv_final,02100,Bill Hill,1038,1,state_election_office
+2026-AK-house-1,rcv_final,02100,Nick Begich III,647,1,state_election_office
+2026-AK-house-1,rcv_final,02105,Bill Hill,719,1,state_election_office
+2026-AK-house-1,rcv_final,02105,Nick Begich III,418,1,state_election_office
+2026-AK-house-1,rcv_final,02110,Bill Hill,9521,1,state_election_office
+2026-AK-house-1,rcv_final,02110,Nick Begich III,4452,1,state_election_office
+2026-AK-house-1,rcv_final,02122,Bill Hill,10714,1,state_election_office
+2026-AK-house-1,rcv_final,02122,Nick Begich III,17413,1,state_election_office
+2026-AK-house-1,rcv_final,02130,Bill Hill,2214,1,state_election_office
+2026-AK-house-1,rcv_final,02130,Nick Begich III,3031,1,state_election_office
+2026-AK-house-1,rcv_final,02150,Bill Hill,2308,1,state_election_office
+2026-AK-house-1,rcv_final,02150,Nick Begich III,2352,1,state_election_office
+2026-AK-house-1,rcv_final,02158,Bill Hill,806,1,state_election_office
+2026-AK-house-1,rcv_final,02158,Nick Begich III,542,1,state_election_office
+2026-AK-house-1,rcv_final,02164,Bill Hill,217,1,state_election_office
+2026-AK-house-1,rcv_final,02164,Nick Begich III,90,1,state_election_office
+2026-AK-house-1,rcv_final,02170,Bill Hill,13119,1,state_election_office
+2026-AK-house-1,rcv_final,02170,Nick Begich III,29446,1,state_election_office
+2026-AK-house-1,rcv_final,02180,Bill Hill,1295,1,state_election_office
+2026-AK-house-1,rcv_final,02180,Nick Begich III,905,1,state_election_office
+2026-AK-house-1,rcv_final,02185,Bill Hill,888,1,state_election_office
+2026-AK-house-1,rcv_final,02185,Nick Begich III,662,1,state_election_office
+2026-AK-house-1,rcv_final,02188,Bill Hill,819,1,state_election_office
+2026-AK-house-1,rcv_final,02188,Nick Begich III,498,1,state_election_office
+2026-AK-house-1,rcv_final,02195,Bill Hill,702,1,state_election_office
+2026-AK-house-1,rcv_final,02195,Nick Begich III,625,1,state_election_office
+2026-AK-house-1,rcv_final,02198,Bill Hill,1454,1,state_election_office
+2026-AK-house-1,rcv_final,02198,Nick Begich III,1199,1,state_election_office
+2026-AK-house-1,rcv_final,02220,Bill Hill,2058,1,state_election_office
+2026-AK-house-1,rcv_final,02220,Nick Begich III,1378,1,state_election_office
+2026-AK-house-1,rcv_final,02230,Bill Hill,547,1,state_election_office
+2026-AK-house-1,rcv_final,02230,Nick Begich III,221,1,state_election_office
+2026-AK-house-1,rcv_final,02240,Bill Hill,478,1,state_election_office
+2026-AK-house-1,rcv_final,02240,Nick Begich III,1548,1,state_election_office
+2026-AK-house-1,rcv_final,02261,Bill Hill,1442,1,state_election_office
+2026-AK-house-1,rcv_final,02261,Nick Begich III,2030,1,state_election_office
+2026-AK-house-1,rcv_final,02275,Bill Hill,324,1,state_election_office
+2026-AK-house-1,rcv_final,02275,Nick Begich III,558,1,state_election_office
+2026-AK-house-1,rcv_final,02282,Bill Hill,248,1,state_election_office
+2026-AK-house-1,rcv_final,02282,Nick Begich III,147,1,state_election_office
+2026-AK-house-1,rcv_final,02290,Bill Hill,918,1,state_election_office
+2026-AK-house-1,rcv_final,02290,Nick Begich III,575,1,state_election_office
+2026-GA-state_senate-18-special,runoff,13021,LeMario Brown,3007,,state_election_office
+2026-GA-state_senate-18-special,runoff,13021,Steven McNeel,4607,,state_election_office
+2026-GA-state_senate-18-special,runoff,13079,LeMario Brown,511,,state_election_office
+2026-GA-state_senate-18-special,runoff,13079,Steven McNeel,1241,,state_election_office
+2026-GA-state_senate-18-special,runoff,13153,LeMario Brown,2196,,state_election_office
+2026-GA-state_senate-18-special,runoff,13153,Steven McNeel,2010,,state_election_office
+2026-GA-state_senate-18-special,runoff,13207,LeMario Brown,1714,,state_election_office
+2026-GA-state_senate-18-special,runoff,13207,Steven McNeel,3775,,state_election_office
+2026-GA-state_senate-18-special,runoff,13225,LeMario Brown,1933,,state_election_office
+2026-GA-state_senate-18-special,runoff,13225,Steven McNeel,1569,,state_election_office
+2026-GA-state_senate-18-special,runoff,13293,LeMario Brown,886,,state_election_office
+2026-GA-state_senate-18-special,runoff,13293,Steven McNeel,1796,,state_election_office
+2026-CA-house-14-special,general,06001,Aisha Wahab,52961,,
+2026-CA-house-14-special,general,06001,Melissa Hernandez,20731,,
+2026-CA-house-14-special,general,06001,Rakhi Israni Singh,15910,,
+2026-CA-house-14-special,general,06001,Wendy Huang,11407,,
+2026-CA-house-14-special,general,06001,Dena Maldonado,11188,,
+2026-CA-house-14-special,general,06001,Tom Wong,5075,,
+2026-CA-house-14-special,general,06001,Sheriene Ridenour,2489,,
+2026-CA-house-14-special,general,06001,Jack Wu,2101,,
+2026-CA-house-14-special,general,06001,Victor Zevallos,831,,
+2026-CA-house-14-special,general,06001,Alisha Cordes,713,,
+2026-CA-house-14-special,general,06001,Jot Thiara,271,,
+2026-MA-state_senate-First_Middlesex-special,general,25017,Vanna Howard,4306,,state_election_office
+2026-MA-state_senate-First_Middlesex-special,general,25017,Sam Meas,1699,,state_election_office
+2026-MA-state_senate-First_Middlesex-special,general,25017,Joseph Espinola III,1379,,state_election_office
+2026-MA-state_senate-First_Middlesex-special,general,25017,,16,,state_election_office
+2014-IA-state_senate-17,general,19153,Jim Bollard,978,,
+2014-IA-state_senate-7,general,19193,Maria Rundquist,832,,
+2016-KS-state_house-80,general,20035,Kasha Kelley,487,,medsl
+2016-KS-state_house-80,general,20191,Kasha Kelley,48,1,
+2024-IA-state_house-63,general,19191,Kayla Koether,984,,medsl
+2014-IA-state_house-80,general,19007,Jared Godby,652,1,medsl
+2014-IA-state_house-80,general,19123,Jared Godby,48,1,medsl
+2014-IA-state_house-80,general,19135,Jared Godby,280,1,medsl
+2014-IA-state_house-80,general,19179,Jared Godby,40,1,medsl

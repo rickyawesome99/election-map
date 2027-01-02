@@ -174,7 +174,7 @@ year,state,races,taken,not_taken
 2018,NY,213,176,a major candidate's precincts differ from the certified figure: 34; a major candidate is not in the table: 3
 2018,OH,116,116,
 2018,OK,92,92,
-2018,OR,77,71,a major candidate's precincts differ from the certified figure: 5; a party's precincts differ from the certified figure: 1
+2018,OR,77,71,a major candidate's precincts differ from the certified figure: 6
 2018,PA,228,227,a major candidate's precincts differ from the certified figure: 1
 2018,RI,113,113,
 2018,SC,124,122,race not in the precinct table: 1; a major candidate's precincts differ from the certified figure: 1
@@ -183,7 +183,7 @@ year,state,races,taken,not_taken
 2018,TX,164,138,a major candidate's precincts differ from the certified figure: 26
 2018,UT,90,86,a major candidate's precincts differ from the certified figure: 4
 2018,VT,117,117,
-2018,WA,123,78,a major candidate's precincts differ from the certified figure: 44; a party's precincts differ from the certified figure: 1
+2018,WA,123,78,a major candidate's precincts differ from the certified figure: 45
 2018,WI,116,116,
 2018,WV,84,84,
 2018,WY,75,75,
@@ -333,3 +333,4 @@ year,state,races,taken,not_taken
 2024,WY,77,77,
 2025,NJ,40,15,a major candidate is not in the table: 25
 2025,VA,100,100,
+2026,AK,50,37,a major candidate's precincts differ from the certified figure: 13

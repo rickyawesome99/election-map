@@ -1586,7 +1586,20 @@
     "demVotes": 38845,
     "repVotes": 35008,
     "othVotes": 0,
-    "totalVotes": 73853
+    "totalVotes": 73853,
+    "candidates": [
+     {
+      "name": "Andy Kerr",
+      "party": "D",
+      "votes": 38845,
+      "winner": true
+     },
+     {
+      "name": "Ken Summers",
+      "party": "R",
+      "votes": 35008
+     }
+    ]
    },
    "23": {
     "demVotes": 34252,
@@ -1729,7 +1742,20 @@
     "demVotes": 47995,
     "repVotes": 20505,
     "othVotes": 0,
-    "totalVotes": 68500
+    "totalVotes": 68500,
+    "candidates": [
+     {
+      "name": "Irene Aguilar",
+      "party": "D",
+      "votes": 47995,
+      "winner": true
+     },
+     {
+      "name": "Roger D. Logan",
+      "party": "R",
+      "votes": 20505
+     }
+    ]
    },
    "33": {
     "demVotes": 51357,

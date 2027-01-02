@@ -1,6 +1,6 @@
 race_id,year,date,state,office,district,post,seats,type,deciding_round,total_votes,status,certified,note
 2026-AK-governor,2026,2026-11-03,AK,governor,,,1,regular,rcv_first,284905,contested,1,
-2026-AK-house-1,2026,2026-11-03,AK,house,1,,1,regular,rcv_final,273456,contested,1,flags in the 2026 results file: county_sum_off(+4.7%) differs_from_civicapi
+2026-AK-house-1,2026,2026-11-03,AK,house,1,,1,regular,rcv_final,273456,contested,1,flags in the 2026 results file: county_sum_off(+5.0%) differs_from_civicapi
 2026-AK-senate,2026,2026-11-03,AK,senate,,,1,regular,rcv_first,288365,contested,1,
 2026-AK-state_house-1,2026,2026-11-03,AK,state_house,1,,1,regular,general,6828,contested,1,flags in the 2026 results file: no_counties; winner: the leader of the official count (the file names no winner)
 2026-AK-state_house-10,2026,2026-11-03,AK,state_house,10,,1,regular,general,5957,uncontested,1,flags in the 2026 results file: no_counties; winner: the leader of the official count (the file names no winner)
@@ -52,9 +52,9 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AK-state_senate-O,2026,2026-11-03,AK,state_senate,O,,1,regular,general,12867,contested,1,flags in the 2026 results file: no_counties; winner: the leader of the official count (the file names no winner)
 2026-AK-state_senate-Q,2026,2026-11-03,AK,state_senate,Q,,1,regular,general,14351,contested,1,flags in the 2026 results file: no_counties; winner: the leader of the official count (the file names no winner)
 2026-AK-state_senate-S,2026,2026-11-03,AK,state_senate,S,,1,regular,general,5985,contested,1,flags in the 2026 results file: no_counties; winner: the leader of the official count (the file names no winner)
-2026-AL-agriculture_commissioner,2026,2026-11-03,AL,agriculture_commissioner,,,1,regular,general,1668100,contested,,
-2026-AL-attorney_general,2026,2026-11-03,AL,attorney_general,,,1,regular,general,1676156,contested,,
-2026-AL-auditor,2026,2026-11-03,AL,auditor,,,1,regular,general,1665270,contested,,
+2026-AL-agriculture_commissioner,2026,2026-11-03,AL,agriculture_commissioner,,,1,regular,general,1668100,contested,1,
+2026-AL-attorney_general,2026,2026-11-03,AL,attorney_general,,,1,regular,general,1676156,contested,1,
+2026-AL-auditor,2026,2026-11-03,AL,auditor,,,1,regular,general,1665270,contested,1,
 2026-AL-governor,2026,2026-11-03,AL,governor,,,1,regular,general,1685702,contested,1,
 2026-AL-house-1,2026,2026-11-03,AL,house,1,,1,regular,general,233581,contested,1,
 2026-AL-house-2,2026,2026-11-03,AL,house,2,,1,regular,general,232370,contested,1,
@@ -63,10 +63,10 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AL-house-5,2026,2026-11-03,AL,house,5,,1,regular,general,267991,contested,1,
 2026-AL-house-6,2026,2026-11-03,AL,house,6,,1,regular,general,261568,contested,1,
 2026-AL-house-7,2026,2026-11-03,AL,house,7,,1,regular,general,249076,contested,1,flags in the 2026 results file: differs_from_civicapi
-2026-AL-lieutenant_governor,2026,2026-11-03,AL,lieutenant_governor,,,1,regular,general,1679249,contested,,
-2026-AL-public_service_commission-Place_1,2026,2026-11-03,AL,public_service_commission,,Place 1,1,regular,general,1661943,contested,,
-2026-AL-public_service_commission-Place_2,2026,2026-11-03,AL,public_service_commission,,Place 2,1,regular,general,1663458,contested,,
-2026-AL-secretary_of_state,2026,2026-11-03,AL,secretary_of_state,,,1,regular,general,1668171,contested,,
+2026-AL-lieutenant_governor,2026,2026-11-03,AL,lieutenant_governor,,,1,regular,general,1679249,contested,1,
+2026-AL-public_service_commission-Place_1,2026,2026-11-03,AL,public_service_commission,,Place 1,1,regular,general,1661943,contested,1,
+2026-AL-public_service_commission-Place_2,2026,2026-11-03,AL,public_service_commission,,Place 2,1,regular,general,1663458,contested,1,
+2026-AL-secretary_of_state,2026,2026-11-03,AL,secretary_of_state,,,1,regular,general,1668171,contested,1,
 2026-AL-senate,2026,2026-11-03,AL,senate,,,1,regular,general,1679267,contested,1,
 2026-AL-state_house-1,2026,2026-11-03,AL,state_house,1,,1,regular,general,10866,uncontested,1,
 2026-AL-state_house-10,2026,2026-11-03,AL,state_house,10,,1,regular,general,20555,contested,1,flags in the 2026 results file: feed_counties_all_zero
@@ -107,7 +107,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AL-state_house-36,2026,2026-11-03,AL,state_house,36,,1,regular,general,12204,uncontested,1,
 2026-AL-state_house-37,2026,2026-11-03,AL,state_house,37,,1,regular,general,18086,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-AL-state_house-38,2026,2026-11-03,AL,state_house,38,,1,regular,general,14781,contested,1,flags in the 2026 results file: feed_counties_all_zero
-2026-AL-state_house-38-special,2026,2026-02-03,AL,state_house,38,,1,special,general,2198,contested,,
+2026-AL-state_house-38-special,2026,2026-02-03,AL,state_house,38,,1,special,general,2198,contested,1,
 2026-AL-state_house-39,2026,2026-11-03,AL,state_house,39,,1,regular,general,11517,uncontested,1,
 2026-AL-state_house-4,2026,2026-11-03,AL,state_house,4,,1,regular,general,18678,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-AL-state_house-40,2026,2026-11-03,AL,state_house,40,,1,regular,general,13493,contested,1,flags in the 2026 results file: feed_counties_all_zero
@@ -211,17 +211,17 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AL-state_senate-7,2026,2026-11-03,AL,state_senate,7,,1,regular,general,60179,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-AL-state_senate-8,2026,2026-11-03,AL,state_senate,8,,1,regular,general,48828,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-AL-state_senate-9,2026,2026-11-03,AL,state_senate,9,,1,regular,general,34563,uncontested,1,
-2026-AL-treasurer,2026,2026-11-03,AL,treasurer,,,1,regular,general,1669006,contested,,
-2026-AR-attorney_general,2026,2026-11-03,AR,attorney_general,,,1,regular,general,684321,uncontested,,
-2026-AR-auditor,2026,2026-11-03,AR,auditor,,,1,regular,general,673238,uncontested,,
+2026-AL-treasurer,2026,2026-11-03,AL,treasurer,,,1,regular,general,1669006,contested,1,
+2026-AR-attorney_general,2026,2026-11-03,AR,attorney_general,,,1,regular,general,684321,uncontested,1,
+2026-AR-auditor,2026,2026-11-03,AR,auditor,,,1,regular,general,673238,uncontested,1,
 2026-AR-governor,2026,2026-11-03,AR,governor,,,1,regular,general,888078,contested,1,
 2026-AR-house-1,2026,2026-11-03,AR,house,1,,1,regular,general,194546,contested,1,
 2026-AR-house-2,2026,2026-11-03,AR,house,2,,1,regular,general,251216,contested,1,
 2026-AR-house-3,2026,2026-11-03,AR,house,3,,1,regular,general,232515,contested,1,
 2026-AR-house-4,2026,2026-11-03,AR,house,4,,1,regular,general,200889,contested,1,
-2026-AR-land_commissioner,2026,2026-11-03,AR,land_commissioner,,,1,regular,general,824685,contested,,
-2026-AR-lieutenant_governor,2026,2026-11-03,AR,lieutenant_governor,,,1,regular,general,841233,contested,,
-2026-AR-secretary_of_state,2026,2026-11-03,AR,secretary_of_state,,,1,regular,general,880417,contested,,
+2026-AR-land_commissioner,2026,2026-11-03,AR,land_commissioner,,,1,regular,general,824685,contested,1,
+2026-AR-lieutenant_governor,2026,2026-11-03,AR,lieutenant_governor,,,1,regular,general,841233,contested,1,
+2026-AR-secretary_of_state,2026,2026-11-03,AR,secretary_of_state,,,1,regular,general,880417,contested,1,
 2026-AR-senate,2026,2026-11-03,AR,senate,,,1,regular,general,888142,contested,1,
 2026-AR-state_house-1,2026,2026-11-03,AR,state_house,1,,1,regular,general,6369,uncontested,1,
 2026-AR-state_house-10,2026,2026-11-03,AR,state_house,10,,1,regular,general,11676,contested,1,
@@ -263,7 +263,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AR-state_house-42,2026,2026-11-03,AR,state_house,42,,1,regular,general,9753,uncontested,1,
 2026-AR-state_house-43,2026,2026-11-03,AR,state_house,43,,1,regular,general,8165,uncontested,1,
 2026-AR-state_house-44,2026,2026-11-03,AR,state_house,44,,1,regular,general,7589,uncontested,1,
-2026-AR-state_house-44-special,2026,2026-08-04,AR,state_house,44,,1,special,general,41,uncontested,,
+2026-AR-state_house-44-special,2026,2026-08-04,AR,state_house,44,,1,special,general,41,uncontested,1,
 2026-AR-state_house-45,2026,2026-11-03,AR,state_house,45,,1,regular,general,8245,contested,1,
 2026-AR-state_house-46,2026,2026-11-03,AR,state_house,46,,1,regular,general,7550,uncontested,1,
 2026-AR-state_house-47,2026,2026-11-03,AR,state_house,47,,1,regular,general,8461,uncontested,1,
@@ -346,8 +346,8 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AR-state_senate-35,2026,2026-11-03,AR,state_senate,35,,1,regular,general,20875,uncontested,1,
 2026-AR-state_senate-7,2026,2026-11-03,AR,state_senate,7,,1,regular,general,22086,uncontested,1,
 2026-AR-state_senate-9,2026,2026-11-03,AR,state_senate,9,,1,regular,general,18929,contested,1,
-2026-AR-treasurer,2026,2026-11-03,AR,treasurer,,,1,regular,general,681382,uncontested,,
-2026-AZ-attorney_general,2026,2026-11-03,AZ,attorney_general,,,1,regular,general,2548602,contested,,
+2026-AR-treasurer,2026,2026-11-03,AR,treasurer,,,1,regular,general,681382,uncontested,1,
+2026-AZ-attorney_general,2026,2026-11-03,AZ,attorney_general,,,1,regular,general,2548602,contested,1,
 2026-AZ-governor,2026,2026-11-03,AZ,governor,,,1,regular,general,2579147,contested,1,winner: the leader of the official count (the file names no winner)
 2026-AZ-house-1,2026,2026-11-03,AZ,house,1,,1,regular,general,354903,contested,1,
 2026-AZ-house-2,2026,2026-11-03,AZ,house,2,,1,regular,general,329857,contested,1,
@@ -358,7 +358,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AZ-house-7,2026,2026-11-03,AZ,house,7,,1,regular,general,206263,contested,1,
 2026-AZ-house-8,2026,2026-11-03,AZ,house,8,,1,regular,general,287827,contested,1,
 2026-AZ-house-9,2026,2026-11-03,AZ,house,9,,1,regular,general,289987,contested,1,
-2026-AZ-secretary_of_state,2026,2026-11-03,AZ,secretary_of_state,,,1,regular,general,2555203,contested,,
+2026-AZ-secretary_of_state,2026,2026-11-03,AZ,secretary_of_state,,,1,regular,general,2555203,contested,1,
 2026-AZ-state_house-1,2026,2026-11-03,AZ,state_house,1,,2,regular,general,178842,contested,1,
 2026-AZ-state_house-10,2026,2026-11-03,AZ,state_house,10,,2,regular,general,164827,contested,1,
 2026-AZ-state_house-11,2026,2026-11-03,AZ,state_house,11,,2,regular,general,102534,contested,1,
@@ -389,7 +389,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AZ-state_house-7,2026,2026-11-03,AZ,state_house,7,,2,regular,general,162476,contested,1,
 2026-AZ-state_house-8,2026,2026-11-03,AZ,state_house,8,,2,regular,general,103153,contested,1,
 2026-AZ-state_house-9,2026,2026-11-03,AZ,state_house,9,,2,regular,general,92966,contested,1,
-2026-AZ-state_mine_inspector,2026,2026-11-03,AZ,state_mine_inspector,,,1,regular,general,2493627,contested,,
+2026-AZ-state_mine_inspector,2026,2026-11-03,AZ,state_mine_inspector,,,1,regular,general,2493627,contested,1,
 2026-AZ-state_senate-1,2026,2026-11-03,AZ,state_senate,1,,1,regular,general,119168,contested,1,
 2026-AZ-state_senate-10,2026,2026-11-03,AZ,state_senate,10,,1,regular,general,88264,contested,1,
 2026-AZ-state_senate-11,2026,2026-11-03,AZ,state_senate,11,,1,regular,general,56760,contested,1,
@@ -420,13 +420,13 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AZ-state_senate-7,2026,2026-11-03,AZ,state_senate,7,,1,regular,general,99498,contested,1,
 2026-AZ-state_senate-8,2026,2026-11-03,AZ,state_senate,8,,1,regular,general,65861,contested,1,
 2026-AZ-state_senate-9,2026,2026-11-03,AZ,state_senate,9,,1,regular,general,61102,contested,1,
-2026-AZ-superintendent,2026,2026-11-03,AZ,superintendent,,,1,regular,general,2529438,contested,,
-2026-AZ-treasurer,2026,2026-11-03,AZ,treasurer,,,1,regular,general,2525179,contested,,
-2026-CA-attorney_general,2026,2026-11-03,CA,attorney_general,,,1,regular,general,13102979,contested,,
-2026-CA-comptroller,2026,2026-11-03,CA,comptroller,,,1,regular,general,13048364,contested,,
+2026-AZ-superintendent,2026,2026-11-03,AZ,superintendent,,,1,regular,general,2529438,contested,1,
+2026-AZ-treasurer,2026,2026-11-03,AZ,treasurer,,,1,regular,general,2525179,contested,1,
+2026-CA-attorney_general,2026,2026-11-03,CA,attorney_general,,,1,regular,general,13102979,contested,1,
+2026-CA-comptroller,2026,2026-11-03,CA,comptroller,,,1,regular,general,13048364,contested,1,
 2026-CA-governor,2026,2026-11-03,CA,governor,,,1,regular,general,13321286,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-CA-house-1,2026,2026-11-03,CA,house,1,,1,regular,general,290361,contested,1,
-2026-CA-house-1-special,2026,2026-06-02,CA,house,1,,1,special,general,198942,contested,,
+2026-CA-house-1-special,2026,2026-06-02,CA,house,1,,1,special,general,198942,contested,1,
 2026-CA-house-10,2026,2026-11-03,CA,house,10,,1,regular,general,315010,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-CA-house-11,2026,2026-11-03,CA,house,11,,1,regular,general,302193,contested,1,
 2026-CA-house-12,2026,2026-11-03,CA,house,12,,1,regular,general,257852,contested,1,
@@ -479,9 +479,9 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-CA-house-7,2026,2026-11-03,CA,house,7,,1,regular,general,256155,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-CA-house-8,2026,2026-11-03,CA,house,8,,1,regular,general,261655,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-CA-house-9,2026,2026-11-03,CA,house,9,,1,regular,general,216089,contested,1,
-2026-CA-insurance_commissioner,2026,2026-11-03,CA,insurance_commissioner,,,1,regular,general,11412697,contested,,
-2026-CA-lieutenant_governor,2026,2026-11-03,CA,lieutenant_governor,,,1,regular,general,13133710,contested,,
-2026-CA-secretary_of_state,2026,2026-11-03,CA,secretary_of_state,,,1,regular,general,13116467,contested,,
+2026-CA-insurance_commissioner,2026,2026-11-03,CA,insurance_commissioner,,,1,regular,general,11412697,contested,1,
+2026-CA-lieutenant_governor,2026,2026-11-03,CA,lieutenant_governor,,,1,regular,general,13133710,contested,1,
+2026-CA-secretary_of_state,2026,2026-11-03,CA,secretary_of_state,,,1,regular,general,13116467,contested,1,
 2026-CA-state_house-1,2026,2026-11-03,CA,state_house,1,,1,regular,general,212897,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-CA-state_house-10,2026,2026-11-03,CA,state_house,10,,1,regular,general,160497,contested,1,
 2026-CA-state_house-11,2026,2026-11-03,CA,state_house,11,,1,regular,general,171934,contested,1,flags in the 2026 results file: precincts_incomplete
@@ -582,8 +582,8 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-CA-state_senate-40,2026,2026-11-03,CA,state_senate,40,,1,regular,general,383878,contested,1,
 2026-CA-state_senate-6,2026,2026-11-03,CA,state_senate,6,,1,regular,general,405231,contested,1,flags in the 2026 results file: precincts_incomplete; winner: the leader of the official count (the file names no winner)
 2026-CA-state_senate-8,2026,2026-11-03,CA,state_senate,8,,1,regular,general,304519,contested,1,
-2026-CA-treasurer,2026,2026-11-03,CA,treasurer,,,1,regular,general,13040735,contested,,
-2026-CO-attorney_general,2026,2026-11-03,CO,attorney_general,,,1,regular,general,2645522,contested,,
+2026-CA-treasurer,2026,2026-11-03,CA,treasurer,,,1,regular,general,13040735,contested,1,
+2026-CO-attorney_general,2026,2026-11-03,CO,attorney_general,,,1,regular,general,2645522,contested,1,
 2026-CO-governor,2026,2026-11-03,CO,governor,,,1,regular,general,2681427,contested,1,
 2026-CO-house-1,2026,2026-11-03,CO,house,1,,1,regular,general,305128,contested,1,
 2026-CO-house-2,2026,2026-11-03,CO,house,2,,1,regular,general,372997,contested,1,
@@ -593,7 +593,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-CO-house-6,2026,2026-11-03,CO,house,6,,1,regular,general,296725,contested,1,
 2026-CO-house-7,2026,2026-11-03,CO,house,7,,1,regular,general,378915,contested,1,
 2026-CO-house-8,2026,2026-11-03,CO,house,8,,1,regular,general,289932,contested,1,
-2026-CO-secretary_of_state,2026,2026-11-03,CO,secretary_of_state,,,1,regular,general,2657904,contested,,
+2026-CO-secretary_of_state,2026,2026-11-03,CO,secretary_of_state,,,1,regular,general,2657904,contested,1,
 2026-CO-senate,2026,2026-11-03,CO,senate,,,1,regular,general,2693728,contested,1,
 2026-CO-state_house-1,2026,2026-11-03,CO,state_house,1,,1,regular,general,29836,contested,1,
 2026-CO-state_house-10,2026,2026-11-03,CO,state_house,10,,1,regular,general,28937,uncontested,1,
@@ -681,16 +681,16 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-CO-state_senate-7,2026,2026-11-03,CO,state_senate,7,,1,regular,general,54384,uncontested,1,
 2026-CO-state_senate-8,2026,2026-11-03,CO,state_senate,8,,1,regular,general,75629,contested,1,
 2026-CO-state_senate-9,2026,2026-11-03,CO,state_senate,9,,1,regular,general,89889,contested,1,
-2026-CO-treasurer,2026,2026-11-03,CO,treasurer,,,1,regular,general,2639410,contested,,
-2026-CT-attorney_general,2026,2026-11-03,CT,attorney_general,,,1,regular,general,1276269,contested,,
-2026-CT-comptroller,2026,2026-11-03,CT,comptroller,,,1,regular,general,1271266,contested,,
+2026-CO-treasurer,2026,2026-11-03,CO,treasurer,,,1,regular,general,2639410,contested,1,
+2026-CT-attorney_general,2026,2026-11-03,CT,attorney_general,,,1,regular,general,1276269,contested,1,
+2026-CT-comptroller,2026,2026-11-03,CT,comptroller,,,1,regular,general,1271266,contested,1,
 2026-CT-governor,2026,2026-11-03,CT,governor,,,1,regular,general,1296548,contested,1,
 2026-CT-house-1,2026,2026-11-03,CT,house,1,,1,regular,general,253389,contested,1,
 2026-CT-house-2,2026,2026-11-03,CT,house,2,,1,regular,general,290067,contested,1,
 2026-CT-house-3,2026,2026-11-03,CT,house,3,,1,regular,general,247131,contested,1,
 2026-CT-house-4,2026,2026-11-03,CT,house,4,,1,regular,general,240057,contested,1,
 2026-CT-house-5,2026,2026-11-03,CT,house,5,,1,regular,general,253102,contested,1,
-2026-CT-secretary_of_state,2026,2026-11-03,CT,secretary_of_state,,,1,regular,general,1273597,contested,,
+2026-CT-secretary_of_state,2026,2026-11-03,CT,secretary_of_state,,,1,regular,general,1273597,contested,1,
 2026-CT-state_house-1,2026,2026-11-03,CT,state_house,1,,1,regular,general,3628,uncontested,1,
 2026-CT-state_house-10,2026,2026-11-03,CT,state_house,10,,1,regular,general,6038,contested,1,
 2026-CT-state_house-100,2026,2026-11-03,CT,state_house,100,,1,regular,general,8049,contested,1,
@@ -880,67 +880,67 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-CT-state_senate-7,2026,2026-11-03,CT,state_senate,7,,1,regular,general,39909,contested,1,
 2026-CT-state_senate-8,2026,2026-11-03,CT,state_senate,8,,1,regular,general,44855,contested,1,
 2026-CT-state_senate-9,2026,2026-11-03,CT,state_senate,9,,1,regular,general,37542,contested,1,
-2026-CT-treasurer,2026,2026-11-03,CT,treasurer,,,1,regular,general,1272642,contested,,
-2026-DE-attorney_general,2026,2026-11-03,DE,attorney_general,,,1,regular,general,378142,contested,,
-2026-DE-auditor,2026,2026-11-03,DE,auditor,,,1,regular,general,376993,contested,,
-2026-DE-house-1,2026,2026-11-03,DE,house,1,,1,regular,general,378703,contested,,
-2026-DE-senate,2026,2026-11-03,DE,senate,,,1,regular,general,378424,contested,,
-2026-DE-state_house-1,2026,2026-11-03,DE,state_house,1,,1,regular,general,7834,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-10,2026,2026-11-03,DE,state_house,10,,1,regular,general,9878,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-11,2026,2026-11-03,DE,state_house,11,,1,regular,general,8910,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-12,2026,2026-11-03,DE,state_house,12,,1,regular,general,12867,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-13,2026,2026-11-03,DE,state_house,13,,1,regular,general,5227,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-14,2026,2026-11-03,DE,state_house,14,,1,regular,general,14847,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-15,2026,2026-11-03,DE,state_house,15,,1,regular,general,7013,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-16,2026,2026-11-03,DE,state_house,16,,1,regular,general,7100,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-17,2026,2026-11-03,DE,state_house,17,,1,regular,general,5965,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-18,2026,2026-11-03,DE,state_house,18,,1,regular,general,5889,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-19,2026,2026-11-03,DE,state_house,19,,1,regular,general,7941,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-2,2026,2026-11-03,DE,state_house,2,,1,regular,general,4910,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-20,2026,2026-11-03,DE,state_house,20,,1,regular,general,14978,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-21,2026,2026-11-03,DE,state_house,21,,1,regular,general,6694,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-22,2026,2026-11-03,DE,state_house,22,,1,regular,general,11899,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-23,2026,2026-11-03,DE,state_house,23,,1,regular,general,6275,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-24,2026,2026-11-03,DE,state_house,24,,1,regular,general,6691,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-25,2026,2026-11-03,DE,state_house,25,,1,regular,general,5282,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-26,2026,2026-11-03,DE,state_house,26,,1,regular,general,5417,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-27,2026,2026-11-03,DE,state_house,27,,1,regular,general,10342,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-28,2026,2026-11-03,DE,state_house,28,,1,regular,general,5690,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-29,2026,2026-11-03,DE,state_house,29,,1,regular,general,8197,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-3,2026,2026-11-03,DE,state_house,3,,1,regular,general,5312,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-30,2026,2026-11-03,DE,state_house,30,,1,regular,general,6280,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-31,2026,2026-11-03,DE,state_house,31,,1,regular,general,6701,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-32,2026,2026-11-03,DE,state_house,32,,1,regular,general,4210,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-33,2026,2026-11-03,DE,state_house,33,,1,regular,general,9066,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-34,2026,2026-11-03,DE,state_house,34,,1,regular,general,9666,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-35,2026,2026-11-03,DE,state_house,35,,1,regular,general,5450,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-36,2026,2026-11-03,DE,state_house,36,,1,regular,general,9693,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-37,2026,2026-11-03,DE,state_house,37,,1,regular,general,5425,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-38,2026,2026-11-03,DE,state_house,38,,1,regular,general,17877,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-39,2026,2026-11-03,DE,state_house,39,,1,regular,general,4400,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-4,2026,2026-11-03,DE,state_house,4,,1,regular,general,15705,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-40,2026,2026-11-03,DE,state_house,40,,1,regular,general,5350,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-41,2026,2026-11-03,DE,state_house,41,,1,regular,general,11620,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-5,2026,2026-11-03,DE,state_house,5,,1,regular,general,6292,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-6,2026,2026-11-03,DE,state_house,6,,1,regular,general,10212,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-7,2026,2026-11-03,DE,state_house,7,,1,regular,general,7637,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-8,2026,2026-11-03,DE,state_house,8,,1,regular,general,10230,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_house-9,2026,2026-11-03,DE,state_house,9,,1,regular,general,13207,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-1,2026,2026-11-03,DE,state_senate,1,,1,regular,general,19094,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-12,2026,2026-11-03,DE,state_senate,12,,1,regular,general,20024,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-13,2026,2026-11-03,DE,state_senate,13,,1,regular,general,12325,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-14,2026,2026-11-03,DE,state_senate,14,,1,regular,general,19705,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-15,2026,2026-11-03,DE,state_senate,15,,1,regular,general,18114,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-19,2026,2026-11-03,DE,state_senate,19,,1,regular,general,13943,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-20,2026,2026-11-03,DE,state_senate,20,,1,regular,general,29557,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-5,2026,2026-11-03,DE,state_senate,5,,1,regular,general,17895,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-7,2026,2026-11-03,DE,state_senate,7,,1,regular,general,15076,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-8,2026,2026-11-03,DE,state_senate,8,,1,regular,general,14378,contested,,winner: the leader of the official count (the file names no winner)
-2026-DE-state_senate-9,2026,2026-11-03,DE,state_senate,9,,1,regular,general,10073,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-DE-treasurer,2026,2026-11-03,DE,treasurer,,,1,regular,general,377591,contested,,
-2026-FL-agriculture_commissioner,2026,2026-11-03,FL,agriculture_commissioner,,,1,regular,general,8155614,contested,,
-2026-FL-attorney_general,2026,2026-11-03,FL,attorney_general,,,1,regular,general,8212119,contested,,
-2026-FL-chief_financial_officer,2026,2026-11-03,FL,chief_financial_officer,,,1,regular,general,8159094,contested,,
+2026-CT-treasurer,2026,2026-11-03,CT,treasurer,,,1,regular,general,1272642,contested,1,
+2026-DE-attorney_general,2026,2026-11-03,DE,attorney_general,,,1,regular,general,378142,contested,1,
+2026-DE-auditor,2026,2026-11-03,DE,auditor,,,1,regular,general,376993,contested,1,
+2026-DE-house-1,2026,2026-11-03,DE,house,1,,1,regular,general,378703,contested,1,
+2026-DE-senate,2026,2026-11-03,DE,senate,,,1,regular,general,378424,contested,1,
+2026-DE-state_house-1,2026,2026-11-03,DE,state_house,1,,1,regular,general,7834,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-10,2026,2026-11-03,DE,state_house,10,,1,regular,general,9878,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-11,2026,2026-11-03,DE,state_house,11,,1,regular,general,8910,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-12,2026,2026-11-03,DE,state_house,12,,1,regular,general,12867,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-13,2026,2026-11-03,DE,state_house,13,,1,regular,general,5227,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-14,2026,2026-11-03,DE,state_house,14,,1,regular,general,14847,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-15,2026,2026-11-03,DE,state_house,15,,1,regular,general,7013,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-16,2026,2026-11-03,DE,state_house,16,,1,regular,general,7100,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-17,2026,2026-11-03,DE,state_house,17,,1,regular,general,5965,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-18,2026,2026-11-03,DE,state_house,18,,1,regular,general,5889,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-19,2026,2026-11-03,DE,state_house,19,,1,regular,general,7941,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-2,2026,2026-11-03,DE,state_house,2,,1,regular,general,4910,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-20,2026,2026-11-03,DE,state_house,20,,1,regular,general,14978,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-21,2026,2026-11-03,DE,state_house,21,,1,regular,general,6694,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-22,2026,2026-11-03,DE,state_house,22,,1,regular,general,11899,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-23,2026,2026-11-03,DE,state_house,23,,1,regular,general,6275,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-24,2026,2026-11-03,DE,state_house,24,,1,regular,general,6691,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-25,2026,2026-11-03,DE,state_house,25,,1,regular,general,5282,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-26,2026,2026-11-03,DE,state_house,26,,1,regular,general,5417,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-27,2026,2026-11-03,DE,state_house,27,,1,regular,general,10342,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-28,2026,2026-11-03,DE,state_house,28,,1,regular,general,5690,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-29,2026,2026-11-03,DE,state_house,29,,1,regular,general,8197,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-3,2026,2026-11-03,DE,state_house,3,,1,regular,general,5312,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-30,2026,2026-11-03,DE,state_house,30,,1,regular,general,6280,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-31,2026,2026-11-03,DE,state_house,31,,1,regular,general,6701,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-32,2026,2026-11-03,DE,state_house,32,,1,regular,general,4210,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-33,2026,2026-11-03,DE,state_house,33,,1,regular,general,9066,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-34,2026,2026-11-03,DE,state_house,34,,1,regular,general,9666,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-35,2026,2026-11-03,DE,state_house,35,,1,regular,general,5450,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-36,2026,2026-11-03,DE,state_house,36,,1,regular,general,9693,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-37,2026,2026-11-03,DE,state_house,37,,1,regular,general,5425,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-38,2026,2026-11-03,DE,state_house,38,,1,regular,general,17877,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-39,2026,2026-11-03,DE,state_house,39,,1,regular,general,4400,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-4,2026,2026-11-03,DE,state_house,4,,1,regular,general,15705,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-40,2026,2026-11-03,DE,state_house,40,,1,regular,general,5350,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-41,2026,2026-11-03,DE,state_house,41,,1,regular,general,11620,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-5,2026,2026-11-03,DE,state_house,5,,1,regular,general,6292,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-6,2026,2026-11-03,DE,state_house,6,,1,regular,general,10212,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-7,2026,2026-11-03,DE,state_house,7,,1,regular,general,7637,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-8,2026,2026-11-03,DE,state_house,8,,1,regular,general,10230,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_house-9,2026,2026-11-03,DE,state_house,9,,1,regular,general,13207,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-1,2026,2026-11-03,DE,state_senate,1,,1,regular,general,19094,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-12,2026,2026-11-03,DE,state_senate,12,,1,regular,general,20024,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-13,2026,2026-11-03,DE,state_senate,13,,1,regular,general,12325,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-14,2026,2026-11-03,DE,state_senate,14,,1,regular,general,19705,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-15,2026,2026-11-03,DE,state_senate,15,,1,regular,general,18114,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-19,2026,2026-11-03,DE,state_senate,19,,1,regular,general,13943,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-20,2026,2026-11-03,DE,state_senate,20,,1,regular,general,29557,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-5,2026,2026-11-03,DE,state_senate,5,,1,regular,general,17895,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-7,2026,2026-11-03,DE,state_senate,7,,1,regular,general,15076,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-8,2026,2026-11-03,DE,state_senate,8,,1,regular,general,14378,contested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-state_senate-9,2026,2026-11-03,DE,state_senate,9,,1,regular,general,10073,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-DE-treasurer,2026,2026-11-03,DE,treasurer,,,1,regular,general,377591,contested,1,
+2026-FL-agriculture_commissioner,2026,2026-11-03,FL,agriculture_commissioner,,,1,regular,general,8155614,contested,1,
+2026-FL-attorney_general,2026,2026-11-03,FL,attorney_general,,,1,regular,general,8212119,contested,1,
+2026-FL-chief_financial_officer,2026,2026-11-03,FL,chief_financial_officer,,,1,regular,general,8159094,contested,1,
 2026-FL-governor,2026,2026-11-03,FL,governor,,,1,regular,general,8271627,contested,1,
 2026-FL-house-1,2026,2026-11-03,FL,house,1,,1,regular,general,291123,contested,1,
 2026-FL-house-10,2026,2026-11-03,FL,house,10,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
@@ -1116,8 +1116,8 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-FL-state_senate-40,2026,2026-11-03,FL,state_senate,40,,1,regular,general,172692,contested,1,
 2026-FL-state_senate-6,2026,2026-11-03,FL,state_senate,6,,1,regular,general,210608,contested,1,
 2026-FL-state_senate-8,2026,2026-11-03,FL,state_senate,8,,1,regular,general,225438,contested,1,
-2026-GA-agriculture_commissioner,2026,2026-11-03,GA,agriculture_commissioner,,,1,regular,general,4167751,contested,,
-2026-GA-attorney_general,2026,2026-11-03,GA,attorney_general,,,1,regular,general,4180479,contested,,
+2026-GA-agriculture_commissioner,2026,2026-11-03,GA,agriculture_commissioner,,,1,regular,general,4167751,contested,1,
+2026-GA-attorney_general,2026,2026-11-03,GA,attorney_general,,,1,regular,general,4180479,contested,1,
 2026-GA-governor,2026,2026-11-03,GA,governor,,,1,regular,general,4184844,contested,1,
 2026-GA-house-1,2026,2026-11-03,GA,house,1,,1,regular,general,272877,contested,1,
 2026-GA-house-10,2026,2026-11-03,GA,house,10,,1,regular,general,325970,contested,1,
@@ -1135,12 +1135,12 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-GA-house-7,2026,2026-11-03,GA,house,7,,1,regular,general,341082,contested,1,
 2026-GA-house-8,2026,2026-11-03,GA,house,8,,1,regular,general,265179,contested,1,
 2026-GA-house-9,2026,2026-11-03,GA,house,9,,1,regular,general,308639,contested,1,
-2026-GA-insurance_commissioner,2026,2026-11-03,GA,insurance_commissioner,,,1,regular,general,4163156,contested,,
-2026-GA-labor_commissioner,2026,2026-11-03,GA,labor_commissioner,,,1,regular,general,4157662,contested,,
-2026-GA-lieutenant_governor,2026,2026-11-03,GA,lieutenant_governor,,,1,regular,general,4167957,contested,,
-2026-GA-public_service_commission-District_3,2026,2026-11-03,GA,public_service_commission,,District 3,1,regular,general,4150471,contested,,
-2026-GA-public_service_commission-District_5,2026,2026-11-03,GA,public_service_commission,,District 5,1,regular,general,4156536,contested,,
-2026-GA-secretary_of_state,2026,2026-11-03,GA,secretary_of_state,,,1,regular,general,4172940,contested,,
+2026-GA-insurance_commissioner,2026,2026-11-03,GA,insurance_commissioner,,,1,regular,general,4163156,contested,1,
+2026-GA-labor_commissioner,2026,2026-11-03,GA,labor_commissioner,,,1,regular,general,4157662,contested,1,
+2026-GA-lieutenant_governor,2026,2026-11-03,GA,lieutenant_governor,,,1,regular,general,4167957,contested,1,
+2026-GA-public_service_commission-District_3,2026,2026-11-03,GA,public_service_commission,,District 3,1,regular,general,4150471,contested,1,
+2026-GA-public_service_commission-District_5,2026,2026-11-03,GA,public_service_commission,,District 5,1,regular,general,4156536,contested,1,
+2026-GA-secretary_of_state,2026,2026-11-03,GA,secretary_of_state,,,1,regular,general,4172940,contested,1,
 2026-GA-senate,2026,2026-11-03,GA,senate,,,1,regular,general,4182732,contested,1,
 2026-GA-state_house-1,2026,2026-11-03,GA,state_house,1,,1,regular,general,18148,contested,1,
 2026-GA-state_house-10,2026,2026-11-03,GA,state_house,10,,1,regular,general,23925,contested,1,
@@ -1319,7 +1319,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-GA-state_house-92,2026,2026-11-03,GA,state_house,92,,1,regular,general,22549,uncontested,1,
 2026-GA-state_house-93,2026,2026-11-03,GA,state_house,93,,1,regular,general,20584,uncontested,1,
 2026-GA-state_house-94,2026,2026-11-03,GA,state_house,94,,1,regular,general,23274,uncontested,1,
-2026-GA-state_house-94-special,2026,2026-04-07,GA,state_house,94,,1,special,runoff,1653,contested,,
+2026-GA-state_house-94-special,2026,2026-04-07,GA,state_house,94,,1,special,runoff,1653,contested,1,
 2026-GA-state_house-95,2026,2026-11-03,GA,state_house,95,,1,regular,general,23827,contested,1,
 2026-GA-state_house-96,2026,2026-11-03,GA,state_house,96,,1,regular,general,12167,uncontested,1,
 2026-GA-state_house-97,2026,2026-11-03,GA,state_house,97,,1,regular,general,20340,contested,1,
@@ -1335,7 +1335,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-GA-state_senate-16,2026,2026-11-03,GA,state_senate,16,,1,regular,general,87934,contested,1,
 2026-GA-state_senate-17,2026,2026-11-03,GA,state_senate,17,,1,regular,general,73397,uncontested,1,
 2026-GA-state_senate-18,2026,2026-11-03,GA,state_senate,18,,1,regular,general,58730,uncontested,1,
-2026-GA-state_senate-18-special,2026,2026-02-17,GA,state_senate,18,,1,special,runoff,25245,contested,,
+2026-GA-state_senate-18-special,2026,2026-02-17,GA,state_senate,18,,1,special,runoff,25245,contested,1,
 2026-GA-state_senate-19,2026,2026-11-03,GA,state_senate,19,,1,regular,general,56005,contested,1,
 2026-GA-state_senate-2,2026,2026-11-03,GA,state_senate,2,,1,regular,general,54214,uncontested,1,
 2026-GA-state_senate-20,2026,2026-11-03,GA,state_senate,20,,1,regular,general,58829,uncontested,1,
@@ -1375,7 +1375,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-GA-state_senate-51,2026,2026-11-03,GA,state_senate,51,,1,regular,general,88763,contested,1,
 2026-GA-state_senate-52,2026,2026-11-03,GA,state_senate,52,,1,regular,general,55687,uncontested,1,
 2026-GA-state_senate-53,2026,2026-11-03,GA,state_senate,53,,1,regular,general,61749,contested,1,
-2026-GA-state_senate-53-special,2026,2026-04-07,GA,state_senate,53,,1,special,runoff,32235,contested,,
+2026-GA-state_senate-53-special,2026,2026-04-07,GA,state_senate,53,,1,special,runoff,32235,contested,1,
 2026-GA-state_senate-54,2026,2026-11-03,GA,state_senate,54,,1,regular,general,45754,uncontested,1,
 2026-GA-state_senate-55,2026,2026-11-03,GA,state_senate,55,,1,regular,general,79419,contested,1,
 2026-GA-state_senate-56,2026,2026-11-03,GA,state_senate,56,,1,regular,general,97114,contested,1,
@@ -1384,7 +1384,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-GA-state_senate-7-special,2026,2026-06-16,GA,state_senate,7,,1,special,runoff,16641,contested,,
 2026-GA-state_senate-8,2026,2026-11-03,GA,state_senate,8,,1,regular,general,44698,uncontested,1,
 2026-GA-state_senate-9,2026,2026-11-03,GA,state_senate,9,,1,regular,general,74559,contested,1,
-2026-GA-superintendent,2026,2026-11-03,GA,superintendent,,,1,regular,general,4170005,contested,,
+2026-GA-superintendent,2026,2026-11-03,GA,superintendent,,,1,regular,general,4170005,contested,1,
 2026-HI-governor,2026,2026-11-03,HI,governor,,,1,regular,general,384703,contested,1,
 2026-HI-house-1,2026,2026-11-03,HI,house,1,,1,regular,general,176004,contested,1,
 2026-HI-house-2,2026,2026-11-03,HI,house,2,,1,regular,general,195372,contested,1,
@@ -1454,15 +1454,15 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-HI-state_senate-5,2026,2026-11-03,HI,state_senate,5,,1,regular,general,,no_count,,
 2026-HI-state_senate-8,2026,2026-11-03,HI,state_senate,8,,1,regular,general,,no_count,,
 2026-HI-state_senate-9,2026,2026-11-03,HI,state_senate,9,,1,regular,general,19664,contested,1,
-2026-IA-agriculture_commissioner,2026,2026-11-03,IA,agriculture_commissioner,,,1,regular,general,1335031,contested,,
-2026-IA-attorney_general,2026,2026-11-03,IA,attorney_general,,,1,regular,general,1342756,contested,,
-2026-IA-auditor,2026,2026-11-03,IA,auditor,,,1,regular,general,1330869,contested,,
+2026-IA-agriculture_commissioner,2026,2026-11-03,IA,agriculture_commissioner,,,1,regular,general,1335031,contested,1,
+2026-IA-attorney_general,2026,2026-11-03,IA,attorney_general,,,1,regular,general,1342756,contested,1,
+2026-IA-auditor,2026,2026-11-03,IA,auditor,,,1,regular,general,1330869,contested,1,
 2026-IA-governor,2026,2026-11-03,IA,governor,,,1,regular,general,1369351,contested,1,winner: the leader of the official count (the file names no winner)
 2026-IA-house-1,2026,2026-11-03,IA,house,1,,1,regular,general,347394,contested,1,
 2026-IA-house-2,2026,2026-11-03,IA,house,2,,1,regular,general,346560,contested,1,
 2026-IA-house-3,2026,2026-11-03,IA,house,3,,1,regular,general,353991,contested,1,
 2026-IA-house-4,2026,2026-11-03,IA,house,4,,1,regular,general,303490,contested,1,
-2026-IA-secretary_of_state,2026,2026-11-03,IA,secretary_of_state,,,1,regular,general,1341608,contested,,
+2026-IA-secretary_of_state,2026,2026-11-03,IA,secretary_of_state,,,1,regular,general,1341608,contested,1,
 2026-IA-senate,2026,2026-11-03,IA,senate,,,1,regular,general,1363371,contested,1,
 2026-IA-state_house-1,2026,2026-11-03,IA,state_house,1,,1,regular,general,7015,contested,1,
 2026-IA-state_house-10,2026,2026-11-03,IA,state_house,10,,1,regular,general,12692,uncontested,1,
@@ -1590,14 +1590,14 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-IA-state_senate-5,2026,2026-11-03,IA,state_senate,5,,1,regular,general,27199,contested,1,
 2026-IA-state_senate-7,2026,2026-11-03,IA,state_senate,7,,1,regular,general,19746,uncontested,1,
 2026-IA-state_senate-9,2026,2026-11-03,IA,state_senate,9,,1,regular,general,23940,contested,1,
-2026-IA-treasurer,2026,2026-11-03,IA,treasurer,,,1,regular,general,1324722,contested,,
-2026-ID-attorney_general,2026,2026-11-03,ID,attorney_general,,,1,regular,general,707722,contested,,
-2026-ID-comptroller,2026,2026-11-03,ID,comptroller,,,1,regular,general,699924,contested,,
+2026-IA-treasurer,2026,2026-11-03,IA,treasurer,,,1,regular,general,1324722,contested,1,
+2026-ID-attorney_general,2026,2026-11-03,ID,attorney_general,,,1,regular,general,707722,contested,1,
+2026-ID-comptroller,2026,2026-11-03,ID,comptroller,,,1,regular,general,699924,contested,1,
 2026-ID-governor,2026,2026-11-03,ID,governor,,,1,regular,general,717758,contested,1,
 2026-ID-house-1,2026,2026-11-03,ID,house,1,,1,regular,general,381356,contested,1,
 2026-ID-house-2,2026,2026-11-03,ID,house,2,,1,regular,general,330667,contested,1,
-2026-ID-lieutenant_governor,2026,2026-11-03,ID,lieutenant_governor,,,1,regular,general,704597,contested,,
-2026-ID-secretary_of_state,2026,2026-11-03,ID,secretary_of_state,,,1,regular,general,703509,contested,,
+2026-ID-lieutenant_governor,2026,2026-11-03,ID,lieutenant_governor,,,1,regular,general,704597,contested,1,
+2026-ID-secretary_of_state,2026,2026-11-03,ID,secretary_of_state,,,1,regular,general,703509,contested,1,
 2026-ID-senate,2026,2026-11-03,ID,senate,,,1,regular,general,713281,contested,1,
 2026-ID-state_house-1-postA,2026,2026-11-03,ID,state_house,1,A,1,regular,general,25753,contested,1,
 2026-ID-state_house-1-postB,2026,2026-11-03,ID,state_house,1,B,1,regular,general,25873,contested,1,
@@ -1704,10 +1704,10 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-ID-state_senate-7,2026,2026-11-03,ID,state_senate,7,,1,regular,general,20349,contested,1,
 2026-ID-state_senate-8,2026,2026-11-03,ID,state_senate,8,,1,regular,general,14948,uncontested,1,
 2026-ID-state_senate-9,2026,2026-11-03,ID,state_senate,9,,1,regular,general,19158,contested,1,
-2026-ID-superintendent,2026,2026-11-03,ID,superintendent,,,1,regular,general,700079,contested,,
-2026-ID-treasurer,2026,2026-11-03,ID,treasurer,,,1,regular,general,698415,contested,,
-2026-IL-attorney_general,2026,2026-11-03,IL,attorney_general,,,1,regular,general,4220692,contested,,
-2026-IL-comptroller,2026,2026-11-03,IL,comptroller,,,1,regular,general,4170341,contested,,
+2026-ID-superintendent,2026,2026-11-03,ID,superintendent,,,1,regular,general,700079,contested,1,
+2026-ID-treasurer,2026,2026-11-03,ID,treasurer,,,1,regular,general,698415,contested,1,
+2026-IL-attorney_general,2026,2026-11-03,IL,attorney_general,,,1,regular,general,4220692,contested,1,
+2026-IL-comptroller,2026,2026-11-03,IL,comptroller,,,1,regular,general,4170341,contested,1,
 2026-IL-governor,2026,2026-11-03,IL,governor,,,1,regular,general,4247575,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-IL-house-1,2026,2026-11-03,IL,house,1,,1,regular,general,243816,contested,1,
 2026-IL-house-10,2026,2026-11-03,IL,house,10,,1,regular,general,243492,contested,1,
@@ -1726,7 +1726,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-IL-house-7,2026,2026-11-03,IL,house,7,,1,regular,general,210344,contested,1,
 2026-IL-house-8,2026,2026-11-03,IL,house,8,,1,regular,general,217483,contested,1,
 2026-IL-house-9,2026,2026-11-03,IL,house,9,,1,regular,general,265706,contested,1,
-2026-IL-secretary_of_state,2026,2026-11-03,IL,secretary_of_state,,,1,regular,general,4218495,contested,,
+2026-IL-secretary_of_state,2026,2026-11-03,IL,secretary_of_state,,,1,regular,general,4218495,contested,1,
 2026-IL-senate,2026,2026-11-03,IL,senate,,,1,regular,general,4233584,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-IL-state_house-1,2026,2026-11-03,IL,state_house,1,,1,regular,general,17019,uncontested,1,
 2026-IL-state_house-10,2026,2026-11-03,IL,state_house,10,,1,regular,general,26902,uncontested,1,
@@ -1885,8 +1885,8 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-IL-state_senate-6,2026,2026-11-03,IL,state_senate,6,,1,regular,general,76167,uncontested,1,
 2026-IL-state_senate-8,2026,2026-11-03,IL,state_senate,8,,1,regular,general,60811,contested,1,
 2026-IL-state_senate-9,2026,2026-11-03,IL,state_senate,9,,1,regular,general,83119,contested,1,
-2026-IL-treasurer,2026,2026-11-03,IL,treasurer,,,1,regular,general,4185966,contested,,
-2026-IN-auditor,2026,2026-11-03,IN,auditor,,,1,regular,general,1925749,contested,,
+2026-IL-treasurer,2026,2026-11-03,IL,treasurer,,,1,regular,general,4185966,contested,1,
+2026-IN-auditor,2026,2026-11-03,IN,auditor,,,1,regular,general,1925749,contested,1,
 2026-IN-house-1,2026,2026-11-03,IN,house,1,,1,regular,general,225805,contested,1,
 2026-IN-house-2,2026,2026-11-03,IN,house,2,,1,regular,general,193204,contested,1,
 2026-IN-house-3,2026,2026-11-03,IN,house,3,,1,regular,general,200059,contested,1,
@@ -1896,7 +1896,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-IN-house-7,2026,2026-11-03,IN,house,7,,1,regular,general,207053,contested,1,
 2026-IN-house-8,2026,2026-11-03,IN,house,8,,1,regular,general,213093,contested,1,
 2026-IN-house-9,2026,2026-11-03,IN,house,9,,1,regular,general,226045,contested,1,
-2026-IN-secretary_of_state,2026,2026-11-03,IN,secretary_of_state,,,1,regular,general,1945768,contested,,
+2026-IN-secretary_of_state,2026,2026-11-03,IN,secretary_of_state,,,1,regular,general,1945768,contested,1,
 2026-IN-state_house-1,2026,2026-11-03,IN,state_house,1,,1,regular,general,11608,uncontested,1,
 2026-IN-state_house-10,2026,2026-11-03,IN,state_house,10,,1,regular,general,19661,contested,1,
 2026-IN-state_house-100,2026,2026-11-03,IN,state_house,100,,1,regular,general,15115,uncontested,1,
@@ -2022,15 +2022,15 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-IN-state_senate-48,2026,2026-11-03,IN,state_senate,48,,1,regular,general,43542,contested,1,
 2026-IN-state_senate-49,2026,2026-11-03,IN,state_senate,49,,1,regular,general,36155,contested,1,
 2026-IN-state_senate-6,2026,2026-11-03,IN,state_senate,6,,1,regular,general,45219,contested,1,
-2026-IN-treasurer,2026,2026-11-03,IN,treasurer,,,1,regular,general,1921356,contested,,
-2026-KS-attorney_general,2026,2026-11-03,KS,attorney_general,,,1,regular,general,1110649,contested,,
+2026-IN-treasurer,2026,2026-11-03,IN,treasurer,,,1,regular,general,1921356,contested,1,
+2026-KS-attorney_general,2026,2026-11-03,KS,attorney_general,,,1,regular,general,1110649,contested,1,
 2026-KS-governor,2026,2026-11-03,KS,governor,,,1,regular,general,1113593,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-KS-house-1,2026,2026-11-03,KS,house,1,,1,regular,general,257704,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-KS-house-2,2026,2026-11-03,KS,house,2,,1,regular,general,249085,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-KS-house-3,2026,2026-11-03,KS,house,3,,1,regular,general,343269,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-KS-house-4,2026,2026-11-03,KS,house,4,,1,regular,general,264990,contested,1,flags in the 2026 results file: differs_from_civicapi
-2026-KS-insurance_commissioner,2026,2026-11-03,KS,insurance_commissioner,,,1,regular,general,1101112,contested,,
-2026-KS-secretary_of_state,2026,2026-11-03,KS,secretary_of_state,,,1,regular,general,1104813,contested,,
+2026-KS-insurance_commissioner,2026,2026-11-03,KS,insurance_commissioner,,,1,regular,general,1101112,contested,1,
+2026-KS-secretary_of_state,2026,2026-11-03,KS,secretary_of_state,,,1,regular,general,1104813,contested,1,
 2026-KS-senate,2026,2026-11-03,KS,senate,,,1,regular,general,1118733,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-KS-state_house-1,2026,2026-11-03,KS,state_house,1,,1,regular,general,6279,uncontested,1,
 2026-KS-state_house-10,2026,2026-11-03,KS,state_house,10,,1,regular,general,7713,uncontested,1,
@@ -2159,7 +2159,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-KS-state_house-99,2026,2026-11-03,KS,state_house,99,,1,regular,general,11023,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-KS-state_senate-24-special,2026,2026-11-03,KS,state_senate,24,,1,special,general,21564,uncontested,1,
 2026-KS-state_senate-25-special,2026,2026-11-03,KS,state_senate,25,,1,special,general,18713,contested,1,flags in the 2026 results file: differs_from_civicapi
-2026-KS-treasurer,2026,2026-11-03,KS,treasurer,,,1,regular,general,1101702,contested,,
+2026-KS-treasurer,2026,2026-11-03,KS,treasurer,,,1,regular,general,1101702,contested,1,
 2026-KY-house-1,2026,2026-11-03,KY,house,1,,1,regular,general,229170,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-KY-house-2,2026,2026-11-03,KY,house,2,,1,regular,general,231058,contested,1,
 2026-KY-house-3,2026,2026-11-03,KY,house,3,,1,regular,general,248500,contested,1,
@@ -2286,23 +2286,23 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-KY-state_senate-4,2026,2026-11-03,KY,state_senate,4,,1,regular,general,26098,uncontested,1,
 2026-KY-state_senate-6,2026,2026-11-03,KY,state_senate,6,,1,regular,general,48317,contested,1,
 2026-KY-state_senate-8,2026,2026-11-03,KY,state_senate,8,,1,regular,general,38262,contested,1,
-2026-LA-house-1,2026,2026-11-03,LA,house,1,,1,regular,general,263391,contested,,
-2026-LA-house-2,2026,2026-11-03,LA,house,2,,1,regular,general,240616,contested,,
-2026-LA-house-3,2026,2026-11-03,LA,house,3,,1,regular,general,234995,contested,,
-2026-LA-house-4,2026,2026-11-03,LA,house,4,,1,regular,general,230359,contested,,
-2026-LA-house-5,2026,2026-12-12,LA,house,5,,1,regular,runoff,144217,contested,,flags in the 2026 results file: differs_from_civicapi
-2026-LA-house-6,2026,2026-12-12,LA,house,6,,1,regular,runoff,142223,contested,,flags in the 2026 results file: differs_from_civicapi
-2026-LA-senate,2026,2026-11-03,LA,senate,,,1,regular,general,1466982,contested,,
-2026-LA-state_house-100-special,2026,2026-03-14,LA,state_house,100,,1,special,general,3866,contested,,
+2026-LA-house-1,2026,2026-11-03,LA,house,1,,1,regular,general,263391,contested,1,
+2026-LA-house-2,2026,2026-11-03,LA,house,2,,1,regular,general,240616,contested,1,
+2026-LA-house-3,2026,2026-11-03,LA,house,3,,1,regular,general,234995,contested,1,
+2026-LA-house-4,2026,2026-11-03,LA,house,4,,1,regular,general,230359,contested,1,
+2026-LA-house-5,2026,2026-12-12,LA,house,5,,1,regular,runoff,144217,contested,1,flags in the 2026 results file: differs_from_civicapi
+2026-LA-house-6,2026,2026-12-12,LA,house,6,,1,regular,runoff,142223,contested,1,flags in the 2026 results file: differs_from_civicapi
+2026-LA-senate,2026,2026-11-03,LA,senate,,,1,regular,general,1466982,contested,1,
+2026-LA-state_house-100-special,2026,2026-03-14,LA,state_house,100,,1,special,general,3866,contested,1,
 2026-LA-state_house-37-special,2026,2026-03-14,LA,state_house,37,,1,special,general,,no_count,,
 2026-LA-state_house-39-special,2026,2026-06-27,LA,state_house,39,,1,special,general,,no_count,,
 2026-LA-state_house-60-special,2026,2026-03-14,LA,state_house,60,,1,special,general,,no_count,,
 2026-LA-state_house-69-special,2026,2026-04-18,LA,state_house,69,,1,special,general,,no_count,,
-2026-LA-state_house-92-special,2026,2026-11-03,LA,state_house,92,,1,special,general,11496,contested,,winner: the leader of the official count (the file names no winner)
+2026-LA-state_house-92-special,2026,2026-11-03,LA,state_house,92,,1,special,general,11496,contested,1,winner: the leader of the official count (the file names no winner)
 2026-LA-state_house-97-special,2026,2026-03-14,LA,state_house,97,,1,special,general,,no_count,,
-2026-LA-state_senate-3-special,2026,2026-03-14,LA,state_senate,3,,1,special,general,8479,contested,,
-2026-MA-attorney_general,2026,2026-11-03,MA,attorney_general,,,1,regular,general,2668921,contested,,
-2026-MA-auditor,2026,2026-11-03,MA,auditor,,,1,regular,general,2449917,contested,,
+2026-LA-state_senate-3-special,2026,2026-03-14,LA,state_senate,3,,1,special,general,8479,contested,1,
+2026-MA-attorney_general,2026,2026-11-03,MA,attorney_general,,,1,regular,general,2668921,contested,1,
+2026-MA-auditor,2026,2026-11-03,MA,auditor,,,1,regular,general,2449917,contested,1,
 2026-MA-governor,2026,2026-11-03,MA,governor,,,1,regular,general,2714111,contested,1,
 2026-MA-house-1,2026,2026-11-03,MA,house,1,,1,regular,general,277621,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-MA-house-2,2026,2026-11-03,MA,house,2,,1,regular,general,239754,uncontested,1,flags in the 2026 results file: differs_from_civicapi
@@ -2313,7 +2313,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MA-house-7,2026,2026-11-03,MA,house,7,,1,regular,general,191094,uncontested,1,flags in the 2026 results file: differs_from_civicapi
 2026-MA-house-8,2026,2026-11-03,MA,house,8,,1,regular,general,293454,contested,1,
 2026-MA-house-9,2026,2026-11-03,MA,house,9,,1,regular,general,358186,contested,1,
-2026-MA-secretary_of_state,2026,2026-11-03,MA,secretary_of_state,,,1,regular,general,2660847,contested,,
+2026-MA-secretary_of_state,2026,2026-11-03,MA,secretary_of_state,,,1,regular,general,2660847,contested,1,
 2026-MA-senate,2026,2026-11-03,MA,senate,,,1,regular,general,2698238,contested,1,
 2026-MA-state_house-10th_Bristol,2026,2026-11-03,MA,state_house,10th_Bristol,,1,regular,general,21341,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MA-state_house-10th_Essex,2026,2026-11-03,MA,state_house,10th_Essex,,1,regular,general,7604,uncontested,1,winner: the leader of the official count (the file names no winner)
@@ -2484,7 +2484,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MA-state_senate-First_Essex,2026,2026-11-03,MA,state_senate,First_Essex,,1,regular,general,27975,uncontested,1,winner: the leader of the official count (the file names no winner)
 2026-MA-state_senate-First_Essex_and_Middlesex,2026,2026-11-03,MA,state_senate,First_Essex_and_Middlesex,,1,regular,general,69611,uncontested,1,winner: the leader of the official count (the file names no winner)
 2026-MA-state_senate-First_Middlesex,2026,2026-11-03,MA,state_senate,First_Middlesex,,1,regular,general,49085,contested,1,winner: the leader of the official count (the file names no winner)
-2026-MA-state_senate-First_Middlesex-special,2026,2026-03-03,MA,state_senate,First_Middlesex,,1,special,general,7400,contested,,
+2026-MA-state_senate-First_Middlesex-special,2026,2026-03-03,MA,state_senate,First_Middlesex,,1,special,general,7400,contested,1,
 2026-MA-state_senate-First_Plymouth_and_Norfolk,2026,2026-11-03,MA,state_senate,First_Plymouth_and_Norfolk,,1,regular,general,62643,uncontested,1,winner: the leader of the official count (the file names no winner)
 2026-MA-state_senate-First_Suffolk,2026,2026-11-03,MA,state_senate,First_Suffolk,,1,regular,general,46999,uncontested,1,winner: the leader of the official count (the file names no winner)
 2026-MA-state_senate-First_Worcester,2026,2026-11-03,MA,state_senate,First_Worcester,,1,regular,general,38877,uncontested,1,winner: the leader of the official count (the file names no winner)
@@ -2517,9 +2517,9 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MA-state_senate-Worcester_and_Hampden,2026,2026-11-03,MA,state_senate,Worcester_and_Hampden,,1,regular,general,58795,uncontested,1,winner: the leader of the official count (the file names no winner)
 2026-MA-state_senate-Worcester_and_Hampshire,2026,2026-11-03,MA,state_senate,Worcester_and_Hampshire,,1,regular,general,72169,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MA-state_senate-Worcester_and_Middlesex,2026,2026-11-03,MA,state_senate,Worcester_and_Middlesex,,1,regular,general,60041,contested,1,winner: the leader of the official count (the file names no winner)
-2026-MA-treasurer,2026,2026-11-03,MA,treasurer,,,1,regular,general,2633738,contested,,
-2026-MD-attorney_general,2026,2026-11-03,MD,attorney_general,,,1,regular,general,2245516,contested,,
-2026-MD-comptroller,2026,2026-11-03,MD,comptroller,,,1,regular,general,2229263,contested,,
+2026-MA-treasurer,2026,2026-11-03,MA,treasurer,,,1,regular,general,2633738,contested,1,
+2026-MD-attorney_general,2026,2026-11-03,MD,attorney_general,,,1,regular,general,2245516,contested,1,
+2026-MD-comptroller,2026,2026-11-03,MD,comptroller,,,1,regular,general,2229263,contested,1,
 2026-MD-governor,2026,2026-11-03,MD,governor,,,1,regular,general,2260605,contested,1,
 2026-MD-house-1,2026,2026-11-03,MD,house,1,,1,regular,general,317083,contested,1,
 2026-MD-house-2,2026,2026-11-03,MD,house,2,,1,regular,general,291920,contested,1,
@@ -2839,7 +2839,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-ME-state_senate-7,2026,2026-11-03,ME,state_senate,7,,1,regular,general,22650,contested,1,flags in the 2026 results file: county_sum_off(-1.3%)
 2026-ME-state_senate-8,2026,2026-11-03,ME,state_senate,8,,1,regular,general,17694,contested,1,flags in the 2026 results file: county_sum_off(-0.7%) differs_from_civicapi
 2026-ME-state_senate-9,2026,2026-11-03,ME,state_senate,9,,1,regular,general,15883,contested,1,flags in the 2026 results file: county_sum_off(-0.7%)
-2026-MI-attorney_general,2026,2026-11-03,MI,attorney_general,,,1,regular,general,4705516,contested,,
+2026-MI-attorney_general,2026,2026-11-03,MI,attorney_general,,,1,regular,general,4705516,contested,1,
 2026-MI-governor,2026,2026-11-03,MI,governor,,,1,regular,general,4792122,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-MI-house-1,2026,2026-11-03,MI,house,1,,1,regular,general,404944,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-MI-house-10,2026,2026-11-03,MI,house,10,,1,regular,general,358835,contested,1,
@@ -2854,7 +2854,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MI-house-7,2026,2026-11-03,MI,house,7,,1,regular,general,397273,contested,1,
 2026-MI-house-8,2026,2026-11-03,MI,house,8,,1,regular,general,352927,contested,1,
 2026-MI-house-9,2026,2026-11-03,MI,house,9,,1,regular,general,395697,contested,1,flags in the 2026 results file: precincts_incomplete
-2026-MI-secretary_of_state,2026,2026-11-03,MI,secretary_of_state,,,1,regular,general,4743518,contested,,
+2026-MI-secretary_of_state,2026,2026-11-03,MI,secretary_of_state,,,1,regular,general,4743518,contested,1,
 2026-MI-senate,2026,2026-11-03,MI,senate,,,1,regular,general,4798403,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-MI-state_house-1,2026,2026-11-03,MI,state_house,1,,1,regular,general,20610,contested,1,
 2026-MI-state_house-10,2026,2026-11-03,MI,state_house,10,,1,regular,general,44649,contested,1,
@@ -2995,7 +2995,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MI-state_senate-33,2026,2026-11-03,MI,state_senate,33,,1,regular,general,122203,contested,1,
 2026-MI-state_senate-34,2026,2026-11-03,MI,state_senate,34,,1,regular,general,116812,contested,1,
 2026-MI-state_senate-35,2026,2026-11-03,MI,state_senate,35,,1,regular,general,122937,contested,1,
-2026-MI-state_senate-35-special,2026,2026-05-05,MI,state_senate,35,,1,special,general,62132,contested,,
+2026-MI-state_senate-35-special,2026,2026-05-05,MI,state_senate,35,,1,special,general,62132,contested,1,
 2026-MI-state_senate-36,2026,2026-11-03,MI,state_senate,36,,1,regular,general,135736,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-MI-state_senate-37,2026,2026-11-03,MI,state_senate,37,,1,regular,general,147579,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-MI-state_senate-38,2026,2026-11-03,MI,state_senate,38,,1,regular,general,124929,contested,1,flags in the 2026 results file: precincts_incomplete
@@ -3005,8 +3005,8 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MI-state_senate-7,2026,2026-11-03,MI,state_senate,7,,1,regular,general,124628,contested,1,
 2026-MI-state_senate-8,2026,2026-11-03,MI,state_senate,8,,1,regular,general,141758,contested,1,
 2026-MI-state_senate-9,2026,2026-11-03,MI,state_senate,9,,1,regular,general,123010,contested,1,
-2026-MN-attorney_general,2026,2026-11-03,MN,attorney_general,,,1,regular,general,2802462,contested,,
-2026-MN-auditor,2026,2026-11-03,MN,auditor,,,1,regular,general,2785715,contested,,
+2026-MN-attorney_general,2026,2026-11-03,MN,attorney_general,,,1,regular,general,2802462,contested,1,
+2026-MN-auditor,2026,2026-11-03,MN,auditor,,,1,regular,general,2785715,contested,1,
 2026-MN-governor,2026,2026-11-03,MN,governor,,,1,regular,general,2831267,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MN-house-1,2026,2026-11-03,MN,house,1,,1,regular,general,326382,contested,1,
 2026-MN-house-2,2026,2026-11-03,MN,house,2,,1,regular,general,375243,contested,1,
@@ -3016,7 +3016,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MN-house-6,2026,2026-11-03,MN,house,6,,1,regular,general,367358,contested,1,
 2026-MN-house-7,2026,2026-11-03,MN,house,7,,1,regular,general,330882,contested,1,
 2026-MN-house-8,2026,2026-11-03,MN,house,8,,1,regular,general,359463,contested,1,
-2026-MN-secretary_of_state,2026,2026-11-03,MN,secretary_of_state,,,1,regular,general,2796164,contested,,
+2026-MN-secretary_of_state,2026,2026-11-03,MN,secretary_of_state,,,1,regular,general,2796164,contested,1,
 2026-MN-senate,2026,2026-11-03,MN,senate,,,1,regular,general,2832868,contested,1,
 2026-MN-state_house-10A,2026,2026-11-03,MN,state_house,10A,,1,regular,general,21222,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MN-state_house-10B,2026,2026-11-03,MN,state_house,10B,,1,regular,general,21050,contested,1,winner: the leader of the official count (the file names no winner)
@@ -3099,7 +3099,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MN-state_house-46A,2026,2026-11-03,MN,state_house,46A,,1,regular,general,23142,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MN-state_house-46B,2026,2026-11-03,MN,state_house,46B,,1,regular,general,23184,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MN-state_house-47A,2026,2026-11-03,MN,state_house,47A,,1,regular,general,15865,uncontested,1,winner: the leader of the official count (the file names no winner)
-2026-MN-state_house-47A-special,2026,2026-01-27,MN,state_house,47A,,1,special,general,1961,contested,,
+2026-MN-state_house-47A-special,2026,2026-01-27,MN,state_house,47A,,1,special,general,1961,contested,1,
 2026-MN-state_house-47B,2026,2026-11-03,MN,state_house,47B,,1,regular,general,23330,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MN-state_house-48A,2026,2026-11-03,MN,state_house,48A,,1,regular,general,25974,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MN-state_house-48B,2026,2026-11-03,MN,state_house,48B,,1,regular,general,23053,contested,1,winner: the leader of the official count (the file names no winner)
@@ -3221,7 +3221,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MN-state_senate-7,2026,2026-11-03,MN,state_senate,7,,1,regular,general,40017,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MN-state_senate-8,2026,2026-11-03,MN,state_senate,8,,1,regular,general,41652,contested,1,winner: the leader of the official count (the file names no winner)
 2026-MN-state_senate-9,2026,2026-11-03,MN,state_senate,9,,1,regular,general,43227,contested,1,winner: the leader of the official count (the file names no winner)
-2026-MO-auditor,2026,2026-11-03,MO,auditor,,,1,regular,general,2089581,contested,,
+2026-MO-auditor,2026,2026-11-03,MO,auditor,,,1,regular,general,2089581,contested,1,
 2026-MO-house-1,2026,2026-11-03,MO,house,1,,1,regular,general,232999,contested,1,
 2026-MO-house-2,2026,2026-11-03,MO,house,2,,1,regular,general,331872,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-MO-house-3,2026,2026-11-03,MO,house,3,,1,regular,general,282798,contested,1,flags in the 2026 results file: precincts_incomplete
@@ -3731,12 +3731,12 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-NC-state_senate-7,2026,2026-11-03,NC,state_senate,7,,1,regular,general,92253,contested,1,
 2026-NC-state_senate-8,2026,2026-11-03,NC,state_senate,8,,1,regular,general,114245,contested,1,
 2026-NC-state_senate-9,2026,2026-11-03,NC,state_senate,9,,1,regular,general,48596,uncontested,1,
-2026-ND-agriculture_commissioner,2026,2026-11-03,ND,agriculture_commissioner,,,1,regular,general,233674,contested,,
-2026-ND-attorney_general,2026,2026-11-03,ND,attorney_general,,,1,regular,general,233054,contested,,
+2026-ND-agriculture_commissioner,2026,2026-11-03,ND,agriculture_commissioner,,,1,regular,general,233674,contested,1,
+2026-ND-attorney_general,2026,2026-11-03,ND,attorney_general,,,1,regular,general,233054,contested,1,
 2026-ND-house-1,2026,2026-11-03,ND,house,1,,1,regular,general,234970,contested,1,
-2026-ND-public_service_commission-Seat_1-special,2026,2026-11-03,ND,public_service_commission,,Seat 1,1,special,general,230568,contested,,
-2026-ND-public_service_commission-Seat_3,2026,2026-11-03,ND,public_service_commission,,Seat 3,1,regular,general,230596,contested,,
-2026-ND-secretary_of_state,2026,2026-11-03,ND,secretary_of_state,,,1,regular,general,232708,contested,,
+2026-ND-public_service_commission-Seat_1-special,2026,2026-11-03,ND,public_service_commission,,Seat 1,1,special,general,230568,contested,1,
+2026-ND-public_service_commission-Seat_3,2026,2026-11-03,ND,public_service_commission,,Seat 3,1,regular,general,230596,contested,1,
+2026-ND-secretary_of_state,2026,2026-11-03,ND,secretary_of_state,,,1,regular,general,232708,contested,1,
 2026-ND-state_house-1,2026,2026-11-03,ND,state_house,1,,2,regular,general,5237,contested,1,
 2026-ND-state_house-11,2026,2026-11-03,ND,state_house,11,,2,regular,general,7028,contested,1,
 2026-ND-state_house-13,2026,2026-11-03,ND,state_house,13,,2,regular,general,10444,contested,1,
@@ -3788,14 +3788,14 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-ND-state_senate-5,2026,2026-11-03,ND,state_senate,5,,1,regular,general,3430,uncontested,1,
 2026-ND-state_senate-7,2026,2026-11-03,ND,state_senate,7,,1,regular,general,6354,contested,1,
 2026-ND-state_senate-9,2026,2026-11-03,ND,state_senate,9,,1,regular,general,3341,uncontested,1,
-2026-ND-tax_commissioner,2026,2026-11-03,ND,tax_commissioner,,,1,regular,general,228719,contested,,
-2026-NE-attorney_general,2026,2026-11-03,NE,attorney_general,,,1,regular,general,747594,contested,,
-2026-NE-auditor,2026,2026-11-03,NE,auditor,,,1,regular,general,680798,contested,,
+2026-ND-tax_commissioner,2026,2026-11-03,ND,tax_commissioner,,,1,regular,general,228719,contested,1,
+2026-NE-attorney_general,2026,2026-11-03,NE,attorney_general,,,1,regular,general,747594,contested,1,
+2026-NE-auditor,2026,2026-11-03,NE,auditor,,,1,regular,general,680798,contested,1,
 2026-NE-governor,2026,2026-11-03,NE,governor,,,1,regular,general,768267,contested,1,
 2026-NE-house-1,2026,2026-11-03,NE,house,1,,1,regular,general,259637,contested,1,
 2026-NE-house-2,2026,2026-11-03,NE,house,2,,1,regular,general,259934,contested,1,
 2026-NE-house-3,2026,2026-11-03,NE,house,3,,1,regular,general,245833,contested,1,
-2026-NE-secretary_of_state,2026,2026-11-03,NE,secretary_of_state,,,1,regular,general,754966,contested,,
+2026-NE-secretary_of_state,2026,2026-11-03,NE,secretary_of_state,,,1,regular,general,754966,contested,1,
 2026-NE-senate,2026,2026-11-03,NE,senate,,,1,regular,general,767202,contested,1,
 2026-NE-state_senate-10,2026,2026-11-03,NE,state_senate,10,,1,regular,general,13897,contested,1,winner: the leader of the official count (the file names no winner)
 2026-NE-state_senate-12,2026,2026-11-03,NE,state_senate,12,,1,regular,general,12386,contested,1,winner: the leader of the official count (the file names no winner)
@@ -3816,14 +3816,14 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-NE-state_senate-4,2026,2026-11-03,NE,state_senate,4,,1,regular,general,18145,contested,1,winner: the leader of the official count (the file names no winner)
 2026-NE-state_senate-40,2026,2026-11-03,NE,state_senate,40,,1,regular,general,14123,uncontested,1,winner: the leader of the official count (the file names no winner)
 2026-NE-state_senate-41,2026,2026-11-03,NE,state_senate,41,,1,regular,general,12007,contested,1,winner: the leader of the official count (the file names no winner)
-2026-NE-state_senate-41-special,2026,2026-11-03,NE,state_senate,41,,1,special,general,11974,contested,,
+2026-NE-state_senate-41-special,2026,2026-11-03,NE,state_senate,41,,1,special,general,12007,contested,1,
 2026-NE-state_senate-42,2026,2026-11-03,NE,state_senate,42,,1,regular,general,13620,contested,1,winner: the leader of the official count (the file names no winner)
 2026-NE-state_senate-44,2026,2026-11-03,NE,state_senate,44,,1,regular,general,10243,uncontested,1,winner: the leader of the official count (the file names no winner)
 2026-NE-state_senate-46,2026,2026-11-03,NE,state_senate,46,,1,regular,general,5516,uncontested,1,winner: the leader of the official count (the file names no winner)
 2026-NE-state_senate-48,2026,2026-11-03,NE,state_senate,48,,1,regular,general,11661,contested,1,winner: the leader of the official count (the file names no winner)
 2026-NE-state_senate-6,2026,2026-11-03,NE,state_senate,6,,1,regular,general,14516,contested,1,winner: the leader of the official count (the file names no winner)
 2026-NE-state_senate-8,2026,2026-11-03,NE,state_senate,8,,1,regular,general,13319,contested,1,winner: the leader of the official count (the file names no winner)
-2026-NE-treasurer,2026,2026-11-03,NE,treasurer,,,1,regular,general,745678,contested,,
+2026-NE-treasurer,2026,2026-11-03,NE,treasurer,,,1,regular,general,745678,contested,1,
 2026-NH-governor,2026,2026-11-03,NH,governor,,,1,regular,general,632943,contested,1,
 2026-NH-house-1,2026,2026-11-03,NH,house,1,,1,regular,general,317414,contested,1,
 2026-NH-house-2,2026,2026-11-03,NH,house,2,,1,regular,general,316257,contested,1,flags in the 2026 results file: differs_from_civicapi
@@ -4070,14 +4070,14 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-NJ-house-8,2026,2026-11-03,NJ,house,8,,1,regular,general,126922,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-NJ-house-9,2026,2026-11-03,NJ,house,9,,1,regular,general,190055,contested,1,
 2026-NJ-senate,2026,2026-11-03,NJ,senate,,,1,regular,general,2990841,contested,1,
-2026-NM-attorney_general,2026,2026-11-03,NM,attorney_general,,,1,regular,general,720718,contested,,
-2026-NM-auditor,2026,2026-11-03,NM,auditor,,,1,regular,general,713106,contested,,
+2026-NM-attorney_general,2026,2026-11-03,NM,attorney_general,,,1,regular,general,720718,contested,1,
+2026-NM-auditor,2026,2026-11-03,NM,auditor,,,1,regular,general,713106,contested,1,
 2026-NM-governor,2026,2026-11-03,NM,governor,,,1,regular,general,726002,contested,1,
 2026-NM-house-1,2026,2026-11-03,NM,house,1,,1,regular,general,282668,contested,1,
 2026-NM-house-2,2026,2026-11-03,NM,house,2,,1,regular,general,210632,contested,1,
 2026-NM-house-3,2026,2026-11-03,NM,house,3,,1,regular,general,229481,contested,1,
-2026-NM-land_commissioner,2026,2026-11-03,NM,land_commissioner,,,1,regular,general,715279,contested,,
-2026-NM-secretary_of_state,2026,2026-11-03,NM,secretary_of_state,,,1,regular,general,716987,contested,,
+2026-NM-land_commissioner,2026,2026-11-03,NM,land_commissioner,,,1,regular,general,715279,contested,1,
+2026-NM-secretary_of_state,2026,2026-11-03,NM,secretary_of_state,,,1,regular,general,716987,contested,1,
 2026-NM-senate,2026,2026-11-03,NM,senate,,,1,regular,general,725576,contested,1,
 2026-NM-state_house-1,2026,2026-11-03,NM,state_house,1,,1,regular,general,8344,uncontested,1,
 2026-NM-state_house-10,2026,2026-11-03,NM,state_house,10,,1,regular,general,8638,contested,1,
@@ -4150,16 +4150,16 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-NM-state_house-8,2026,2026-11-03,NM,state_house,8,,1,regular,general,11542,contested,1,
 2026-NM-state_house-9,2026,2026-11-03,NM,state_house,9,,1,regular,general,5439,uncontested,1,
 2026-NM-state_senate-33-special,2026,2026-11-03,NM,state_senate,33,,1,special,general,16805,contested,1,
-2026-NM-treasurer,2026,2026-11-03,NM,treasurer,,,1,regular,general,714135,contested,,
-2026-NV-attorney_general,2026,2026-11-03,NV,attorney_general,,,1,regular,general,1086167,contested,,
-2026-NV-comptroller,2026,2026-11-03,NV,comptroller,,,1,regular,general,1081487,contested,,
+2026-NM-treasurer,2026,2026-11-03,NM,treasurer,,,1,regular,general,714135,contested,1,
+2026-NV-attorney_general,2026,2026-11-03,NV,attorney_general,,,1,regular,general,1086167,contested,1,
+2026-NV-comptroller,2026,2026-11-03,NV,comptroller,,,1,regular,general,1081487,contested,1,
 2026-NV-governor,2026,2026-11-03,NV,governor,,,1,regular,general,1099014,contested,1,flags in the 2026 results file: differs_from_civicapi precincts_incomplete
 2026-NV-house-1,2026,2026-11-03,NV,house,1,,1,regular,general,239488,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-NV-house-2,2026,2026-11-03,NV,house,2,,1,regular,general,324866,contested,1,flags in the 2026 results file: differs_from_civicapi precincts_incomplete
 2026-NV-house-3,2026,2026-11-03,NV,house,3,,1,regular,general,272539,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-NV-house-4,2026,2026-11-03,NV,house,4,,1,regular,general,253675,contested,1,flags in the 2026 results file: differs_from_civicapi precincts_incomplete
-2026-NV-lieutenant_governor,2026,2026-11-03,NV,lieutenant_governor,,,1,regular,general,1091145,contested,,
-2026-NV-secretary_of_state,2026,2026-11-03,NV,secretary_of_state,,,1,regular,general,1090024,contested,,
+2026-NV-lieutenant_governor,2026,2026-11-03,NV,lieutenant_governor,,,1,regular,general,1091145,contested,1,
+2026-NV-secretary_of_state,2026,2026-11-03,NV,secretary_of_state,,,1,regular,general,1090024,contested,1,
 2026-NV-state_house-1,2026,2026-11-03,NV,state_house,1,,1,regular,general,21267,uncontested,1,flags in the 2026 results file: differs_from_civicapi
 2026-NV-state_house-10,2026,2026-11-03,NV,state_house,10,,1,regular,general,13479,uncontested,1,flags in the 2026 results file: differs_from_civicapi
 2026-NV-state_house-11,2026,2026-11-03,NV,state_house,11,,1,regular,general,9419,uncontested,1,flags in the 2026 results file: differs_from_civicapi
@@ -4213,9 +4213,9 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-NV-state_senate-21,2026,2026-11-03,NV,state_senate,21,,1,regular,general,39357,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-NV-state_senate-8,2026,2026-11-03,NV,state_senate,8,,1,regular,general,53186,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-NV-state_senate-9,2026,2026-11-03,NV,state_senate,9,,1,regular,general,46967,contested,1,flags in the 2026 results file: differs_from_civicapi
-2026-NV-treasurer,2026,2026-11-03,NV,treasurer,,,1,regular,general,1084934,contested,,
-2026-NY-attorney_general,2026,2026-11-03,NY,attorney_general,,,1,regular,general,6230667,contested,,
-2026-NY-comptroller,2026,2026-11-03,NY,comptroller,,,1,regular,general,6193913,contested,,
+2026-NV-treasurer,2026,2026-11-03,NV,treasurer,,,1,regular,general,1084934,contested,1,
+2026-NY-attorney_general,2026,2026-11-03,NY,attorney_general,,,1,regular,general,6230667,contested,1,
+2026-NY-comptroller,2026,2026-11-03,NY,comptroller,,,1,regular,general,6193913,contested,1,
 2026-NY-governor,2026,2026-11-03,NY,governor,,,1,regular,general,6308619,contested,1,flags in the 2026 results file: differs_from_civicapi precincts_incomplete
 2026-NY-house-1,2026,2026-11-03,NY,house,1,,1,regular,general,308062,contested,1,flags in the 2026 results file: differs_from_civicapi precincts_incomplete
 2026-NY-house-10,2026,2026-11-03,NY,house,10,,1,regular,general,216807,contested,1,flags in the 2026 results file: differs_from_civicapi
@@ -4460,8 +4460,8 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-NY-state_senate-7,2026,2026-11-03,NY,state_senate,7,,1,regular,general,123313,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-NY-state_senate-8,2026,2026-11-03,NY,state_senate,8,,1,regular,general,133848,contested,1,flags in the 2026 results file: differs_from_civicapi precincts_incomplete
 2026-NY-state_senate-9,2026,2026-11-03,NY,state_senate,9,,1,regular,general,123479,contested,1,flags in the 2026 results file: differs_from_civicapi
-2026-OH-attorney_general,2026,2026-11-03,OH,attorney_general,,,1,regular,general,4625365,contested,,
-2026-OH-auditor,2026,2026-11-03,OH,auditor,,,1,regular,general,4631440,contested,,
+2026-OH-attorney_general,2026,2026-11-03,OH,attorney_general,,,1,regular,general,4625365,contested,1,
+2026-OH-auditor,2026,2026-11-03,OH,auditor,,,1,regular,general,4631440,contested,1,
 2026-OH-governor,2026,2026-11-03,OH,governor,,,1,regular,general,4681598,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-OH-house-1,2026,2026-11-03,OH,house,1,,1,regular,general,331386,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-OH-house-10,2026,2026-11-03,OH,house,10,,1,regular,general,309713,contested,1,flags in the 2026 results file: differs_from_civicapi
@@ -4478,7 +4478,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-OH-house-7,2026,2026-11-03,OH,house,7,,1,regular,general,333496,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-OH-house-8,2026,2026-11-03,OH,house,8,,1,regular,general,329414,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-OH-house-9,2026,2026-11-03,OH,house,9,,1,regular,general,306668,contested,1,flags in the 2026 results file: differs_from_civicapi
-2026-OH-secretary_of_state,2026,2026-11-03,OH,secretary_of_state,,,1,regular,general,4634170,contested,,
+2026-OH-secretary_of_state,2026,2026-11-03,OH,secretary_of_state,,,1,regular,general,4634170,contested,1,
 2026-OH-senate-special,2026,2026-11-03,OH,senate,,,1,special,general,4686101,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-OH-state_house-1,2026,2026-11-03,OH,state_house,1,,1,regular,general,40806,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-OH-state_house-10,2026,2026-11-03,OH,state_house,10,,1,regular,general,45083,contested,1,flags in the 2026 results file: differs_from_civicapi
@@ -4596,20 +4596,20 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-OH-state_senate-5,2026,2026-11-03,OH,state_senate,5,,1,regular,general,144000,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-OH-state_senate-7,2026,2026-11-03,OH,state_senate,7,,1,regular,general,169299,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-OH-state_senate-9,2026,2026-11-03,OH,state_senate,9,,1,regular,general,124486,contested,1,flags in the 2026 results file: differs_from_civicapi
-2026-OH-treasurer,2026,2026-11-03,OH,treasurer,,,1,regular,general,4598341,contested,,
-2026-OK-attorney_general,2026,2026-11-03,OK,attorney_general,,,1,regular,general,1116342,contested,,
+2026-OH-treasurer,2026,2026-11-03,OH,treasurer,,,1,regular,general,4598341,contested,1,
+2026-OK-attorney_general,2026,2026-11-03,OK,attorney_general,,,1,regular,general,1116342,contested,1,
 2026-OK-auditor,2026,2026-11-03,OK,auditor,,,1,regular,general,,no_count,,
 2026-OK-governor,2026,2026-11-03,OK,governor,,,1,regular,general,1120930,contested,1,
 2026-OK-house-1,2026,2026-11-03,OK,house,1,,1,regular,general,232104,contested,1,
-2026-OK-house-1-special,2026,2026-11-03,OK,house,1,,1,special,general,232104,contested,,
+2026-OK-house-1-special,2026,2026-11-03,OK,house,1,,1,special,general,232104,contested,1,
 2026-OK-house-2,2026,2026-11-03,OK,house,2,,1,regular,general,211983,contested,1,
 2026-OK-house-3,2026,2026-11-03,OK,house,3,,1,regular,general,191013,contested,1,
 2026-OK-house-4,2026,2026-11-03,OK,house,4,,1,regular,general,218128,contested,1,
 2026-OK-house-5,2026,2026-11-03,OK,house,5,,1,regular,general,264784,contested,1,
-2026-OK-insurance_commissioner,2026,2026-11-03,OK,insurance_commissioner,,,1,regular,general,1110455,contested,,
-2026-OK-labor_commissioner,2026,2026-11-03,OK,labor_commissioner,,,1,regular,general,1110867,contested,,
-2026-OK-lieutenant_governor,2026,2026-11-03,OK,lieutenant_governor,,,1,regular,general,1118976,contested,,
-2026-OK-public_service_commission-Seat_3,2026,2026-11-03,OK,public_service_commission,,Seat 3,1,regular,general,1108225,contested,,
+2026-OK-insurance_commissioner,2026,2026-11-03,OK,insurance_commissioner,,,1,regular,general,1110455,contested,1,
+2026-OK-labor_commissioner,2026,2026-11-03,OK,labor_commissioner,,,1,regular,general,1110867,contested,1,
+2026-OK-lieutenant_governor,2026,2026-11-03,OK,lieutenant_governor,,,1,regular,general,1118976,contested,1,
+2026-OK-public_service_commission-Seat_3,2026,2026-11-03,OK,public_service_commission,,Seat 3,1,regular,general,1108225,contested,1,
 2026-OK-senate,2026,2026-11-03,OK,senate,,,1,regular,general,1118730,contested,1,
 2026-OK-state_house-1,2026,2026-11-03,OK,state_house,1,,1,regular,general,,no_count,,
 2026-OK-state_house-10,2026,2026-11-03,OK,state_house,10,,1,regular,general,11351,contested,1,flags in the 2026 results file: feed_counties_all_zero
@@ -4642,7 +4642,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-OK-state_house-33,2026,2026-11-03,OK,state_house,33,,1,regular,general,12135,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-OK-state_house-34,2026,2026-11-03,OK,state_house,34,,1,regular,general,7506,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-OK-state_house-35,2026,2026-11-03,OK,state_house,35,,1,regular,general,,no_count,,
-2026-OK-state_house-35-special,2026,2026-02-10,OK,state_house,35,,1,special,general,4531,contested,,
+2026-OK-state_house-35-special,2026,2026-02-10,OK,state_house,35,,1,special,general,4531,contested,1,
 2026-OK-state_house-36,2026,2026-11-03,OK,state_house,36,,1,regular,general,13319,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-OK-state_house-37,2026,2026-11-03,OK,state_house,37,,1,regular,general,,no_count,,
 2026-OK-state_house-38,2026,2026-11-03,OK,state_house,38,,1,regular,general,12337,contested,1,flags in the 2026 results file: feed_counties_all_zero
@@ -4739,8 +4739,8 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-OK-state_senate-48,2026,2026-11-03,OK,state_senate,48,,1,regular,general,,no_count,,
 2026-OK-state_senate-6,2026,2026-11-03,OK,state_senate,6,,1,regular,general,20923,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-OK-state_senate-8,2026,2026-11-03,OK,state_senate,8,,1,regular,general,21947,contested,1,flags in the 2026 results file: feed_counties_all_zero
-2026-OK-superintendent,2026,2026-11-03,OK,superintendent,,,1,regular,general,1109588,contested,,
-2026-OK-treasurer,2026,2026-11-03,OK,treasurer,,,1,regular,general,1036007,contested,,
+2026-OK-superintendent,2026,2026-11-03,OK,superintendent,,,1,regular,general,1109588,contested,1,
+2026-OK-treasurer,2026,2026-11-03,OK,treasurer,,,1,regular,general,1036007,contested,1,
 2026-OR-governor,2026,2026-11-03,OR,governor,,,1,regular,general,1993101,contested,1,flags in the 2026 results file: differs_from_civicapi precincts_incomplete
 2026-OR-house-1,2026,2026-11-03,OR,house,1,,1,regular,general,328025,contested,1,flags in the 2026 results file: differs_from_civicapi precincts_incomplete
 2026-OR-house-2,2026,2026-11-03,OR,house,2,,1,regular,general,310807,contested,1,flags in the 2026 results file: precincts_incomplete
@@ -4948,7 +4948,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-PA-state_house-191,2026,2026-11-03,PA,state_house,191,,1,regular,general,17994,uncontested,1,
 2026-PA-state_house-192,2026,2026-11-03,PA,state_house,192,,1,regular,general,21108,contested,1,
 2026-PA-state_house-193,2026,2026-11-03,PA,state_house,193,,1,regular,general,24279,contested,1,
-2026-PA-state_house-193-special,2026,2026-03-17,PA,state_house,193,,1,special,general,8768,contested,,
+2026-PA-state_house-193-special,2026,2026-03-17,PA,state_house,193,,1,special,general,8768,contested,1,
 2026-PA-state_house-194,2026,2026-11-03,PA,state_house,194,,1,regular,general,25933,uncontested,1,
 2026-PA-state_house-195,2026,2026-11-03,PA,state_house,195,,1,regular,general,21114,uncontested,1,
 2026-PA-state_house-196,2026,2026-11-03,PA,state_house,196,,1,regular,general,26926,contested,1,
@@ -5076,12 +5076,12 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-PA-state_senate-50,2026,2026-11-03,PA,state_senate,50,,1,regular,general,92952,contested,1,
 2026-PA-state_senate-6,2026,2026-11-03,PA,state_senate,6,,1,regular,general,121516,contested,1,
 2026-PA-state_senate-8,2026,2026-11-03,PA,state_senate,8,,1,regular,general,75064,uncontested,1,
-2026-RI-attorney_general,2026,2026-11-03,RI,attorney_general,,,1,regular,general,352978,contested,,
+2026-RI-attorney_general,2026,2026-11-03,RI,attorney_general,,,1,regular,general,352978,contested,1,
 2026-RI-governor,2026,2026-11-03,RI,governor,,,1,regular,general,359709,contested,1,
 2026-RI-house-1,2026,2026-11-03,RI,house,1,,1,regular,general,163455,contested,1,
 2026-RI-house-2,2026,2026-11-03,RI,house,2,,1,regular,general,195447,contested,1,
-2026-RI-lieutenant_governor,2026,2026-11-03,RI,lieutenant_governor,,,1,regular,general,356579,contested,,
-2026-RI-secretary_of_state,2026,2026-11-03,RI,secretary_of_state,,,1,regular,general,287948,uncontested,,
+2026-RI-lieutenant_governor,2026,2026-11-03,RI,lieutenant_governor,,,1,regular,general,356579,contested,1,
+2026-RI-secretary_of_state,2026,2026-11-03,RI,secretary_of_state,,,1,regular,general,287948,uncontested,1,
 2026-RI-senate,2026,2026-11-03,RI,senate,,,1,regular,general,360424,contested,1,
 2026-RI-state_house-1,2026,2026-11-03,RI,state_house,1,,1,regular,general,2878,uncontested,1,
 2026-RI-state_house-10,2026,2026-11-03,RI,state_house,10,,1,regular,general,2106,uncontested,1,
@@ -5196,10 +5196,10 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-RI-state_senate-7,2026,2026-11-03,RI,state_senate,7,,1,regular,general,3990,uncontested,1,
 2026-RI-state_senate-8,2026,2026-11-03,RI,state_senate,8,,1,regular,general,5233,uncontested,1,
 2026-RI-state_senate-9,2026,2026-11-03,RI,state_senate,9,,1,regular,general,7056,uncontested,1,
-2026-RI-treasurer,2026,2026-11-03,RI,treasurer,,,1,regular,general,351160,contested,,
-2026-SC-agriculture_commissioner,2026,2026-11-03,SC,agriculture_commissioner,,,1,regular,general,2021785,contested,,
-2026-SC-attorney_general,2026,2026-11-03,SC,attorney_general,,,1,regular,general,2026004,contested,,
-2026-SC-comptroller,2026,2026-11-03,SC,comptroller,,,1,regular,general,2014944,contested,,
+2026-RI-treasurer,2026,2026-11-03,RI,treasurer,,,1,regular,general,351160,contested,1,
+2026-SC-agriculture_commissioner,2026,2026-11-03,SC,agriculture_commissioner,,,1,regular,general,2021785,contested,1,
+2026-SC-attorney_general,2026,2026-11-03,SC,attorney_general,,,1,regular,general,2026004,contested,1,
+2026-SC-comptroller,2026,2026-11-03,SC,comptroller,,,1,regular,general,2014944,contested,1,
 2026-SC-governor,2026,2026-11-03,SC,governor,,,1,regular,general,2038214,contested,1,
 2026-SC-house-1,2026,2026-11-03,SC,house,1,,1,regular,general,326423,contested,1,
 2026-SC-house-2,2026,2026-11-03,SC,house,2,,1,regular,general,296737,contested,1,
@@ -5208,7 +5208,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-SC-house-5,2026,2026-11-03,SC,house,5,,1,regular,general,286858,contested,1,
 2026-SC-house-6,2026,2026-11-03,SC,house,6,,1,regular,general,261334,contested,1,
 2026-SC-house-7,2026,2026-11-03,SC,house,7,,1,regular,general,304088,contested,1,
-2026-SC-secretary_of_state,2026,2026-11-03,SC,secretary_of_state,,,1,regular,general,2027390,contested,,
+2026-SC-secretary_of_state,2026,2026-11-03,SC,secretary_of_state,,,1,regular,general,2027390,contested,1,
 2026-SC-senate,2026,2026-11-03,SC,senate,,,1,regular,general,2041487,contested,1,
 2026-SC-state_house-1,2026,2026-11-03,SC,state_house,1,,1,regular,general,18251,contested,1,
 2026-SC-state_house-10,2026,2026-11-03,SC,state_house,10,,1,regular,general,14942,contested,1,
@@ -5336,15 +5336,15 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-SC-state_house-98-special,2026,2026-01-06,SC,state_house,98,,1,special,general,3440,contested,,
 2026-SC-state_house-99,2026,2026-11-03,SC,state_house,99,,1,regular,general,17297,contested,1,
 2026-SC-state_senate-15-special,2026,2026-11-03,SC,state_senate,15,,1,special,general,49404,contested,1,
-2026-SC-superintendent,2026,2026-11-03,SC,superintendent,,,1,regular,general,2026279,contested,,
-2026-SC-treasurer,2026,2026-11-03,SC,treasurer,,,1,regular,general,2023902,contested,,
-2026-SD-attorney_general,2026,2026-11-03,SD,attorney_general,,,1,regular,general,193279,uncontested,,
-2026-SD-auditor,2026,2026-11-03,SD,auditor,,,1,regular,general,292087,contested,,
+2026-SC-superintendent,2026,2026-11-03,SC,superintendent,,,1,regular,general,2026279,contested,1,
+2026-SC-treasurer,2026,2026-11-03,SC,treasurer,,,1,regular,general,2023902,contested,1,
+2026-SD-attorney_general,2026,2026-11-03,SD,attorney_general,,,1,regular,general,193279,uncontested,1,
+2026-SD-auditor,2026,2026-11-03,SD,auditor,,,1,regular,general,292087,contested,1,
 2026-SD-governor,2026,2026-11-03,SD,governor,,,1,regular,general,304496,contested,1,
 2026-SD-house-1,2026,2026-11-03,SD,house,1,,1,regular,general,305586,contested,1,
-2026-SD-land_commissioner,2026,2026-11-03,SD,land_commissioner,,,1,regular,general,290768,contested,,
-2026-SD-public_service_commission-Seat_3,2026,2026-11-03,SD,public_service_commission,,Seat 3,1,regular,general,289793,contested,,
-2026-SD-secretary_of_state,2026,2026-11-03,SD,secretary_of_state,,,1,regular,general,295188,contested,,
+2026-SD-land_commissioner,2026,2026-11-03,SD,land_commissioner,,,1,regular,general,290768,contested,1,
+2026-SD-public_service_commission-Seat_3,2026,2026-11-03,SD,public_service_commission,,Seat 3,1,regular,general,289793,contested,1,
+2026-SD-secretary_of_state,2026,2026-11-03,SD,secretary_of_state,,,1,regular,general,295188,contested,1,
 2026-SD-senate,2026,2026-11-03,SD,senate,,,1,regular,general,305103,contested,1,
 2026-SD-state_house-1,2026,2026-11-03,SD,state_house,1,,2,regular,general,13944,contested,1,
 2026-SD-state_house-10,2026,2026-11-03,SD,state_house,10,,2,regular,general,13339,contested,1,
@@ -5418,137 +5418,137 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-SD-state_senate-7,2026,2026-11-03,SD,state_senate,7,,1,regular,general,5313,uncontested,1,
 2026-SD-state_senate-8,2026,2026-11-03,SD,state_senate,8,,1,regular,general,10199,contested,1,
 2026-SD-state_senate-9,2026,2026-11-03,SD,state_senate,9,,1,regular,general,5306,uncontested,1,
-2026-SD-treasurer,2026,2026-11-03,SD,treasurer,,,1,regular,general,292119,contested,,
-2026-TN-governor,2026,2026-11-03,TN,governor,,,1,regular,general,2099975,contested,1,
-2026-TN-house-1,2026,2026-11-03,TN,house,1,,1,regular,general,209438,contested,,
-2026-TN-house-2,2026,2026-11-03,TN,house,2,,1,regular,general,251076,contested,,
-2026-TN-house-3,2026,2026-11-03,TN,house,3,,1,regular,general,236468,contested,,
-2026-TN-house-4,2026,2026-11-03,TN,house,4,,1,regular,general,195790,contested,,
-2026-TN-house-5,2026,2026-11-03,TN,house,5,,1,regular,general,213778,contested,,
-2026-TN-house-6,2026,2026-11-03,TN,house,6,,1,regular,general,238510,contested,,
-2026-TN-house-7,2026,2026-11-03,TN,house,7,,1,regular,general,241057,contested,,
-2026-TN-house-8,2026,2026-11-03,TN,house,8,,1,regular,general,220958,contested,,
-2026-TN-house-9,2026,2026-11-03,TN,house,9,,1,regular,general,225673,contested,,
-2026-TN-senate,2026,2026-11-03,TN,senate,,,1,regular,general,2068022,contested,,
-2026-TN-state_house-1,2026,2026-11-03,TN,state_house,1,,1,regular,general,13232,uncontested,,
-2026-TN-state_house-10,2026,2026-11-03,TN,state_house,10,,1,regular,general,13445,uncontested,,
-2026-TN-state_house-11,2026,2026-11-03,TN,state_house,11,,1,regular,general,19058,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-12,2026,2026-11-03,TN,state_house,12,,1,regular,general,12616,uncontested,,
-2026-TN-state_house-13,2026,2026-11-03,TN,state_house,13,,1,regular,general,19250,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-14,2026,2026-11-03,TN,state_house,14,,1,regular,general,30647,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-15,2026,2026-11-03,TN,state_house,15,,1,regular,general,10930,uncontested,,
-2026-TN-state_house-16,2026,2026-11-03,TN,state_house,16,,1,regular,general,21750,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-17,2026,2026-11-03,TN,state_house,17,,1,regular,general,13710,uncontested,,
-2026-TN-state_house-18,2026,2026-11-03,TN,state_house,18,,1,regular,general,25480,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-19,2026,2026-11-03,TN,state_house,19,,1,regular,general,21513,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-2,2026,2026-11-03,TN,state_house,2,,1,regular,general,14168,uncontested,,
-2026-TN-state_house-20,2026,2026-11-03,TN,state_house,20,,1,regular,general,21699,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-21,2026,2026-11-03,TN,state_house,21,,1,regular,general,20785,uncontested,,
-2026-TN-state_house-22,2026,2026-11-03,TN,state_house,22,,1,regular,general,16535,uncontested,,
-2026-TN-state_house-23,2026,2026-11-03,TN,state_house,23,,1,regular,general,17105,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-24,2026,2026-11-03,TN,state_house,24,,1,regular,general,16856,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-25,2026,2026-11-03,TN,state_house,25,,1,regular,general,26634,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-26,2026,2026-11-03,TN,state_house,26,,1,regular,general,18175,uncontested,,
-2026-TN-state_house-27,2026,2026-11-03,TN,state_house,27,,1,regular,general,28104,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-28,2026,2026-11-03,TN,state_house,28,,1,regular,general,17991,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-29,2026,2026-11-03,TN,state_house,29,,1,regular,general,25205,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-3,2026,2026-11-03,TN,state_house,3,,1,regular,general,19721,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-30,2026,2026-11-03,TN,state_house,30,,1,regular,general,22696,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-31,2026,2026-11-03,TN,state_house,31,,1,regular,general,19041,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-32,2026,2026-11-03,TN,state_house,32,,1,regular,general,22901,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-33,2026,2026-11-03,TN,state_house,33,,1,regular,general,20202,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-34,2026,2026-11-03,TN,state_house,34,,1,regular,general,20693,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-35,2026,2026-11-03,TN,state_house,35,,1,regular,general,19993,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-36,2026,2026-11-03,TN,state_house,36,,1,regular,general,13058,uncontested,,
-2026-TN-state_house-37,2026,2026-11-03,TN,state_house,37,,1,regular,general,18135,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-38,2026,2026-11-03,TN,state_house,38,,1,regular,general,15834,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-39,2026,2026-11-03,TN,state_house,39,,1,regular,general,14472,uncontested,,
-2026-TN-state_house-4,2026,2026-11-03,TN,state_house,4,,1,regular,general,14874,uncontested,,
-2026-TN-state_house-40,2026,2026-11-03,TN,state_house,40,,1,regular,general,18930,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-41,2026,2026-11-03,TN,state_house,41,,1,regular,general,18028,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-42,2026,2026-11-03,TN,state_house,42,,1,regular,general,20424,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-43,2026,2026-11-03,TN,state_house,43,,1,regular,general,17219,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-44,2026,2026-11-03,TN,state_house,44,,1,regular,general,22501,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-45,2026,2026-11-03,TN,state_house,45,,1,regular,general,21756,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-46,2026,2026-11-03,TN,state_house,46,,1,regular,general,26164,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-47,2026,2026-11-03,TN,state_house,47,,1,regular,general,18286,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-48,2026,2026-11-03,TN,state_house,48,,1,regular,general,21551,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-49,2026,2026-11-03,TN,state_house,49,,1,regular,general,18918,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-5,2026,2026-11-03,TN,state_house,5,,1,regular,general,19298,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-50,2026,2026-11-03,TN,state_house,50,,1,regular,general,15501,uncontested,,
-2026-TN-state_house-51,2026,2026-11-03,TN,state_house,51,,1,regular,general,22679,uncontested,,
-2026-TN-state_house-52,2026,2026-11-03,TN,state_house,52,,1,regular,general,14975,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-53,2026,2026-11-03,TN,state_house,53,,1,regular,general,13535,uncontested,,
-2026-TN-state_house-54,2026,2026-11-03,TN,state_house,54,,1,regular,general,19722,uncontested,,
-2026-TN-state_house-55,2026,2026-11-03,TN,state_house,55,,1,regular,general,12821,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-56,2026,2026-11-03,TN,state_house,56,,1,regular,general,20524,uncontested,,
-2026-TN-state_house-57,2026,2026-11-03,TN,state_house,57,,1,regular,general,28531,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-58,2026,2026-11-03,TN,state_house,58,,1,regular,general,15741,uncontested,,
-2026-TN-state_house-59,2026,2026-11-03,TN,state_house,59,,1,regular,general,31992,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-6,2026,2026-11-03,TN,state_house,6,,1,regular,general,22512,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-60,2026,2026-11-03,TN,state_house,60,,1,regular,general,23642,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-61,2026,2026-11-03,TN,state_house,61,,1,regular,general,29223,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-62,2026,2026-11-03,TN,state_house,62,,1,regular,general,18780,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-63,2026,2026-11-03,TN,state_house,63,,1,regular,general,30757,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-64,2026,2026-11-03,TN,state_house,64,,1,regular,general,24675,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-65,2026,2026-11-03,TN,state_house,65,,1,regular,general,29625,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-66,2026,2026-11-03,TN,state_house,66,,1,regular,general,22518,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-67,2026,2026-11-03,TN,state_house,67,,1,regular,general,15493,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-68,2026,2026-11-03,TN,state_house,68,,1,regular,general,24471,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-69,2026,2026-11-03,TN,state_house,69,,1,regular,general,18155,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-7,2026,2026-11-03,TN,state_house,7,,1,regular,general,18740,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-70,2026,2026-11-03,TN,state_house,70,,1,regular,general,18995,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-71,2026,2026-11-03,TN,state_house,71,,1,regular,general,20825,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-72,2026,2026-11-03,TN,state_house,72,,1,regular,general,14345,uncontested,,
-2026-TN-state_house-73,2026,2026-11-03,TN,state_house,73,,1,regular,general,13700,uncontested,,
-2026-TN-state_house-74,2026,2026-11-03,TN,state_house,74,,1,regular,general,14646,uncontested,,
-2026-TN-state_house-75,2026,2026-11-03,TN,state_house,75,,1,regular,general,14219,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-76,2026,2026-11-03,TN,state_house,76,,1,regular,general,13934,uncontested,,
-2026-TN-state_house-77,2026,2026-11-03,TN,state_house,77,,1,regular,general,14799,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-78,2026,2026-11-03,TN,state_house,78,,1,regular,general,20994,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-79,2026,2026-11-03,TN,state_house,79,,1,regular,general,15339,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-8,2026,2026-11-03,TN,state_house,8,,1,regular,general,22962,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-80,2026,2026-11-03,TN,state_house,80,,1,regular,general,14587,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-81,2026,2026-11-03,TN,state_house,81,,1,regular,general,12982,uncontested,,
-2026-TN-state_house-82,2026,2026-11-03,TN,state_house,82,,1,regular,general,12157,uncontested,,
-2026-TN-state_house-83,2026,2026-11-03,TN,state_house,83,,1,regular,general,26152,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-84,2026,2026-11-03,TN,state_house,84,,1,regular,general,10903,uncontested,,
-2026-TN-state_house-85,2026,2026-11-03,TN,state_house,85,,1,regular,general,20565,uncontested,,
-2026-TN-state_house-86,2026,2026-11-03,TN,state_house,86,,1,regular,general,13520,uncontested,,
-2026-TN-state_house-87,2026,2026-11-03,TN,state_house,87,,1,regular,general,12786,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-88,2026,2026-11-03,TN,state_house,88,,1,regular,general,13133,uncontested,,
-2026-TN-state_house-89,2026,2026-11-03,TN,state_house,89,,1,regular,general,24763,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-9,2026,2026-11-03,TN,state_house,9,,1,regular,general,14301,uncontested,,
-2026-TN-state_house-90,2026,2026-11-03,TN,state_house,90,,1,regular,general,12934,uncontested,,
-2026-TN-state_house-91,2026,2026-11-03,TN,state_house,91,,1,regular,general,14191,uncontested,,
-2026-TN-state_house-92,2026,2026-11-03,TN,state_house,92,,1,regular,general,21804,contested,,flags in the 2026 results file: differs_from_civicapi feed_counties_all_zero
-2026-TN-state_house-93,2026,2026-11-03,TN,state_house,93,,1,regular,general,2573,uncontested,,winner: the leader of the official count (the file names no winner)
-2026-TN-state_house-94,2026,2026-11-03,TN,state_house,94,,1,regular,general,23671,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-95,2026,2026-11-03,TN,state_house,95,,1,regular,general,18489,uncontested,,
-2026-TN-state_house-96,2026,2026-11-03,TN,state_house,96,,1,regular,general,14951,uncontested,,
-2026-TN-state_house-97,2026,2026-11-03,TN,state_house,97,,1,regular,general,24403,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_house-98,2026,2026-11-03,TN,state_house,98,,1,regular,general,13177,uncontested,,
-2026-TN-state_house-99,2026,2026-11-03,TN,state_house,99,,1,regular,general,23662,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_senate-1,2026,2026-11-03,TN,state_senate,1,,1,regular,general,40415,uncontested,,
-2026-TN-state_senate-11,2026,2026-11-03,TN,state_senate,11,,1,regular,general,78235,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_senate-13,2026,2026-11-03,TN,state_senate,13,,1,regular,general,64420,contested,,flags in the 2026 results file: differs_from_civicapi feed_counties_all_zero
-2026-TN-state_senate-15,2026,2026-11-03,TN,state_senate,15,,1,regular,general,47645,uncontested,,
-2026-TN-state_senate-17,2026,2026-11-03,TN,state_senate,17,,1,regular,general,73084,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_senate-19,2026,2026-11-03,TN,state_senate,19,,1,regular,general,46884,uncontested,,
-2026-TN-state_senate-21,2026,2026-11-03,TN,state_senate,21,,1,regular,general,46608,uncontested,,
-2026-TN-state_senate-23,2026,2026-11-03,TN,state_senate,23,,1,regular,general,62160,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_senate-25,2026,2026-11-03,TN,state_senate,25,,1,regular,general,35953,uncontested,,
-2026-TN-state_senate-27,2026,2026-11-03,TN,state_senate,27,,1,regular,general,91301,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_senate-29,2026,2026-11-03,TN,state_senate,29,,1,regular,general,41641,uncontested,,
-2026-TN-state_senate-3,2026,2026-11-03,TN,state_senate,3,,1,regular,general,39015,uncontested,,
-2026-TN-state_senate-31,2026,2026-11-03,TN,state_senate,31,,1,regular,general,73262,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_senate-33,2026,2026-11-03,TN,state_senate,33,,1,regular,general,39485,uncontested,,
-2026-TN-state_senate-5,2026,2026-11-03,TN,state_senate,5,,1,regular,general,67845,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_senate-7,2026,2026-11-03,TN,state_senate,7,,1,regular,general,63560,contested,,flags in the 2026 results file: feed_counties_all_zero
-2026-TN-state_senate-9,2026,2026-11-03,TN,state_senate,9,,1,regular,general,41160,uncontested,,
-2026-TX-agriculture_commissioner,2026,2026-11-03,TX,agriculture_commissioner,,,1,regular,general,9764882,contested,,
-2026-TX-attorney_general,2026,2026-11-03,TX,attorney_general,,,1,regular,general,9836729,contested,,
-2026-TX-comptroller,2026,2026-11-03,TX,comptroller,,,1,regular,general,9810219,contested,,
+2026-SD-treasurer,2026,2026-11-03,SD,treasurer,,,1,regular,general,292119,contested,1,
+2026-TN-governor,2026,2026-11-03,TN,governor,,,1,regular,general,2099975,contested,,"AP's count, not certified: Tennessee's General Assembly certifies the governor's race in January 2027"
+2026-TN-house-1,2026,2026-11-03,TN,house,1,,1,regular,general,209438,contested,1,
+2026-TN-house-2,2026,2026-11-03,TN,house,2,,1,regular,general,251076,contested,1,
+2026-TN-house-3,2026,2026-11-03,TN,house,3,,1,regular,general,236468,contested,1,
+2026-TN-house-4,2026,2026-11-03,TN,house,4,,1,regular,general,195790,contested,1,
+2026-TN-house-5,2026,2026-11-03,TN,house,5,,1,regular,general,213778,contested,1,
+2026-TN-house-6,2026,2026-11-03,TN,house,6,,1,regular,general,238510,contested,1,
+2026-TN-house-7,2026,2026-11-03,TN,house,7,,1,regular,general,241057,contested,1,
+2026-TN-house-8,2026,2026-11-03,TN,house,8,,1,regular,general,220958,contested,1,
+2026-TN-house-9,2026,2026-11-03,TN,house,9,,1,regular,general,225673,contested,1,
+2026-TN-senate,2026,2026-11-03,TN,senate,,,1,regular,general,2068022,contested,1,
+2026-TN-state_house-1,2026,2026-11-03,TN,state_house,1,,1,regular,general,13232,uncontested,1,
+2026-TN-state_house-10,2026,2026-11-03,TN,state_house,10,,1,regular,general,13445,uncontested,1,
+2026-TN-state_house-11,2026,2026-11-03,TN,state_house,11,,1,regular,general,19058,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-12,2026,2026-11-03,TN,state_house,12,,1,regular,general,12616,uncontested,1,
+2026-TN-state_house-13,2026,2026-11-03,TN,state_house,13,,1,regular,general,19250,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-14,2026,2026-11-03,TN,state_house,14,,1,regular,general,30647,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-15,2026,2026-11-03,TN,state_house,15,,1,regular,general,10930,uncontested,1,
+2026-TN-state_house-16,2026,2026-11-03,TN,state_house,16,,1,regular,general,21750,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-17,2026,2026-11-03,TN,state_house,17,,1,regular,general,13710,uncontested,1,
+2026-TN-state_house-18,2026,2026-11-03,TN,state_house,18,,1,regular,general,25480,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-19,2026,2026-11-03,TN,state_house,19,,1,regular,general,21513,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-2,2026,2026-11-03,TN,state_house,2,,1,regular,general,14168,uncontested,1,
+2026-TN-state_house-20,2026,2026-11-03,TN,state_house,20,,1,regular,general,21699,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-21,2026,2026-11-03,TN,state_house,21,,1,regular,general,20785,uncontested,1,
+2026-TN-state_house-22,2026,2026-11-03,TN,state_house,22,,1,regular,general,16535,uncontested,1,
+2026-TN-state_house-23,2026,2026-11-03,TN,state_house,23,,1,regular,general,17105,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-24,2026,2026-11-03,TN,state_house,24,,1,regular,general,16856,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-25,2026,2026-11-03,TN,state_house,25,,1,regular,general,26634,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-26,2026,2026-11-03,TN,state_house,26,,1,regular,general,18175,uncontested,1,
+2026-TN-state_house-27,2026,2026-11-03,TN,state_house,27,,1,regular,general,28104,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-28,2026,2026-11-03,TN,state_house,28,,1,regular,general,17991,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-29,2026,2026-11-03,TN,state_house,29,,1,regular,general,25205,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-3,2026,2026-11-03,TN,state_house,3,,1,regular,general,19721,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-30,2026,2026-11-03,TN,state_house,30,,1,regular,general,22696,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-31,2026,2026-11-03,TN,state_house,31,,1,regular,general,19041,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-32,2026,2026-11-03,TN,state_house,32,,1,regular,general,22901,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-33,2026,2026-11-03,TN,state_house,33,,1,regular,general,20202,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-34,2026,2026-11-03,TN,state_house,34,,1,regular,general,20693,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-35,2026,2026-11-03,TN,state_house,35,,1,regular,general,19993,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-36,2026,2026-11-03,TN,state_house,36,,1,regular,general,13058,uncontested,1,
+2026-TN-state_house-37,2026,2026-11-03,TN,state_house,37,,1,regular,general,18135,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-38,2026,2026-11-03,TN,state_house,38,,1,regular,general,15834,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-39,2026,2026-11-03,TN,state_house,39,,1,regular,general,14472,uncontested,1,
+2026-TN-state_house-4,2026,2026-11-03,TN,state_house,4,,1,regular,general,14874,uncontested,1,
+2026-TN-state_house-40,2026,2026-11-03,TN,state_house,40,,1,regular,general,18930,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-41,2026,2026-11-03,TN,state_house,41,,1,regular,general,18028,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-42,2026,2026-11-03,TN,state_house,42,,1,regular,general,20424,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-43,2026,2026-11-03,TN,state_house,43,,1,regular,general,17219,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-44,2026,2026-11-03,TN,state_house,44,,1,regular,general,22501,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-45,2026,2026-11-03,TN,state_house,45,,1,regular,general,21756,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-46,2026,2026-11-03,TN,state_house,46,,1,regular,general,26164,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-47,2026,2026-11-03,TN,state_house,47,,1,regular,general,18286,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-48,2026,2026-11-03,TN,state_house,48,,1,regular,general,21551,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-49,2026,2026-11-03,TN,state_house,49,,1,regular,general,18918,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-5,2026,2026-11-03,TN,state_house,5,,1,regular,general,19298,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-50,2026,2026-11-03,TN,state_house,50,,1,regular,general,15501,uncontested,1,
+2026-TN-state_house-51,2026,2026-11-03,TN,state_house,51,,1,regular,general,22679,uncontested,1,
+2026-TN-state_house-52,2026,2026-11-03,TN,state_house,52,,1,regular,general,14975,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-53,2026,2026-11-03,TN,state_house,53,,1,regular,general,13535,uncontested,1,
+2026-TN-state_house-54,2026,2026-11-03,TN,state_house,54,,1,regular,general,19722,uncontested,1,
+2026-TN-state_house-55,2026,2026-11-03,TN,state_house,55,,1,regular,general,12821,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-56,2026,2026-11-03,TN,state_house,56,,1,regular,general,20524,uncontested,1,
+2026-TN-state_house-57,2026,2026-11-03,TN,state_house,57,,1,regular,general,28531,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-58,2026,2026-11-03,TN,state_house,58,,1,regular,general,15741,uncontested,1,
+2026-TN-state_house-59,2026,2026-11-03,TN,state_house,59,,1,regular,general,31992,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-6,2026,2026-11-03,TN,state_house,6,,1,regular,general,22512,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-60,2026,2026-11-03,TN,state_house,60,,1,regular,general,23642,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-61,2026,2026-11-03,TN,state_house,61,,1,regular,general,29223,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-62,2026,2026-11-03,TN,state_house,62,,1,regular,general,18780,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-63,2026,2026-11-03,TN,state_house,63,,1,regular,general,30757,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-64,2026,2026-11-03,TN,state_house,64,,1,regular,general,24675,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-65,2026,2026-11-03,TN,state_house,65,,1,regular,general,29625,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-66,2026,2026-11-03,TN,state_house,66,,1,regular,general,22518,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-67,2026,2026-11-03,TN,state_house,67,,1,regular,general,15493,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-68,2026,2026-11-03,TN,state_house,68,,1,regular,general,24471,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-69,2026,2026-11-03,TN,state_house,69,,1,regular,general,18155,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-7,2026,2026-11-03,TN,state_house,7,,1,regular,general,18740,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-70,2026,2026-11-03,TN,state_house,70,,1,regular,general,18995,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-71,2026,2026-11-03,TN,state_house,71,,1,regular,general,20825,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-72,2026,2026-11-03,TN,state_house,72,,1,regular,general,14345,uncontested,1,
+2026-TN-state_house-73,2026,2026-11-03,TN,state_house,73,,1,regular,general,13700,uncontested,1,
+2026-TN-state_house-74,2026,2026-11-03,TN,state_house,74,,1,regular,general,14646,uncontested,1,
+2026-TN-state_house-75,2026,2026-11-03,TN,state_house,75,,1,regular,general,14219,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-76,2026,2026-11-03,TN,state_house,76,,1,regular,general,13934,uncontested,1,
+2026-TN-state_house-77,2026,2026-11-03,TN,state_house,77,,1,regular,general,14799,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-78,2026,2026-11-03,TN,state_house,78,,1,regular,general,20994,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-79,2026,2026-11-03,TN,state_house,79,,1,regular,general,15339,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-8,2026,2026-11-03,TN,state_house,8,,1,regular,general,22962,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-80,2026,2026-11-03,TN,state_house,80,,1,regular,general,14587,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-81,2026,2026-11-03,TN,state_house,81,,1,regular,general,12982,uncontested,1,
+2026-TN-state_house-82,2026,2026-11-03,TN,state_house,82,,1,regular,general,12157,uncontested,1,
+2026-TN-state_house-83,2026,2026-11-03,TN,state_house,83,,1,regular,general,26152,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-84,2026,2026-11-03,TN,state_house,84,,1,regular,general,10903,uncontested,1,
+2026-TN-state_house-85,2026,2026-11-03,TN,state_house,85,,1,regular,general,20565,uncontested,1,
+2026-TN-state_house-86,2026,2026-11-03,TN,state_house,86,,1,regular,general,13520,uncontested,1,
+2026-TN-state_house-87,2026,2026-11-03,TN,state_house,87,,1,regular,general,12786,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-88,2026,2026-11-03,TN,state_house,88,,1,regular,general,13133,uncontested,1,
+2026-TN-state_house-89,2026,2026-11-03,TN,state_house,89,,1,regular,general,24763,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-9,2026,2026-11-03,TN,state_house,9,,1,regular,general,14301,uncontested,1,
+2026-TN-state_house-90,2026,2026-11-03,TN,state_house,90,,1,regular,general,12934,uncontested,1,
+2026-TN-state_house-91,2026,2026-11-03,TN,state_house,91,,1,regular,general,14191,uncontested,1,
+2026-TN-state_house-92,2026,2026-11-03,TN,state_house,92,,1,regular,general,21804,contested,1,flags in the 2026 results file: differs_from_civicapi feed_counties_all_zero
+2026-TN-state_house-93,2026,2026-11-03,TN,state_house,93,,1,regular,general,2573,uncontested,1,winner: the leader of the official count (the file names no winner)
+2026-TN-state_house-94,2026,2026-11-03,TN,state_house,94,,1,regular,general,23671,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-95,2026,2026-11-03,TN,state_house,95,,1,regular,general,18489,uncontested,1,
+2026-TN-state_house-96,2026,2026-11-03,TN,state_house,96,,1,regular,general,14951,uncontested,1,
+2026-TN-state_house-97,2026,2026-11-03,TN,state_house,97,,1,regular,general,24403,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_house-98,2026,2026-11-03,TN,state_house,98,,1,regular,general,13177,uncontested,1,
+2026-TN-state_house-99,2026,2026-11-03,TN,state_house,99,,1,regular,general,23662,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_senate-1,2026,2026-11-03,TN,state_senate,1,,1,regular,general,40415,uncontested,1,
+2026-TN-state_senate-11,2026,2026-11-03,TN,state_senate,11,,1,regular,general,78235,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_senate-13,2026,2026-11-03,TN,state_senate,13,,1,regular,general,64420,contested,1,flags in the 2026 results file: differs_from_civicapi feed_counties_all_zero
+2026-TN-state_senate-15,2026,2026-11-03,TN,state_senate,15,,1,regular,general,47645,uncontested,1,
+2026-TN-state_senate-17,2026,2026-11-03,TN,state_senate,17,,1,regular,general,73084,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_senate-19,2026,2026-11-03,TN,state_senate,19,,1,regular,general,46884,uncontested,1,
+2026-TN-state_senate-21,2026,2026-11-03,TN,state_senate,21,,1,regular,general,46608,uncontested,1,
+2026-TN-state_senate-23,2026,2026-11-03,TN,state_senate,23,,1,regular,general,62160,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_senate-25,2026,2026-11-03,TN,state_senate,25,,1,regular,general,35953,uncontested,1,
+2026-TN-state_senate-27,2026,2026-11-03,TN,state_senate,27,,1,regular,general,91301,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_senate-29,2026,2026-11-03,TN,state_senate,29,,1,regular,general,41641,uncontested,1,
+2026-TN-state_senate-3,2026,2026-11-03,TN,state_senate,3,,1,regular,general,39015,uncontested,1,
+2026-TN-state_senate-31,2026,2026-11-03,TN,state_senate,31,,1,regular,general,73262,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_senate-33,2026,2026-11-03,TN,state_senate,33,,1,regular,general,39485,uncontested,1,
+2026-TN-state_senate-5,2026,2026-11-03,TN,state_senate,5,,1,regular,general,67845,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_senate-7,2026,2026-11-03,TN,state_senate,7,,1,regular,general,63560,contested,1,flags in the 2026 results file: feed_counties_all_zero
+2026-TN-state_senate-9,2026,2026-11-03,TN,state_senate,9,,1,regular,general,41160,uncontested,1,
+2026-TX-agriculture_commissioner,2026,2026-11-03,TX,agriculture_commissioner,,,1,regular,general,9764882,contested,1,
+2026-TX-attorney_general,2026,2026-11-03,TX,attorney_general,,,1,regular,general,9836729,contested,1,
+2026-TX-comptroller,2026,2026-11-03,TX,comptroller,,,1,regular,general,9810219,contested,1,
 2026-TX-governor,2026,2026-11-03,TX,governor,,,1,regular,general,9946696,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-TX-house-1,2026,2026-11-03,TX,house,1,,1,regular,general,264124,contested,1,
 2026-TX-house-10,2026,2026-11-03,TX,house,10,,1,regular,general,301233,contested,1,flags in the 2026 results file: precincts_incomplete
@@ -5588,9 +5588,9 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-TX-house-7,2026,2026-11-03,TX,house,7,,1,regular,general,227388,contested,1,
 2026-TX-house-8,2026,2026-11-03,TX,house,8,,1,regular,general,267258,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-TX-house-9,2026,2026-11-03,TX,house,9,,1,regular,general,170772,contested,1,flags in the 2026 results file: precincts_incomplete
-2026-TX-land_commissioner,2026,2026-11-03,TX,land_commissioner,,,1,regular,general,9782670,contested,,
-2026-TX-lieutenant_governor,2026,2026-11-03,TX,lieutenant_governor,,,1,regular,general,9866533,contested,,
-2026-TX-railroad_commission-Seat_3,2026,2026-11-03,TX,railroad_commission,,Seat 3,1,regular,general,9751749,contested,,
+2026-TX-land_commissioner,2026,2026-11-03,TX,land_commissioner,,,1,regular,general,9782670,contested,1,
+2026-TX-lieutenant_governor,2026,2026-11-03,TX,lieutenant_governor,,,1,regular,general,9866533,contested,1,
+2026-TX-railroad_commission-Seat_3,2026,2026-11-03,TX,railroad_commission,,Seat 3,1,regular,general,9751749,contested,1,
 2026-TX-senate,2026,2026-11-03,TX,senate,,,1,regular,general,9930553,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-TX-state_house-1,2026,2026-11-03,TX,state_house,1,,1,regular,general,62808,contested,1,
 2026-TX-state_house-10,2026,2026-11-03,TX,state_house,10,,1,regular,general,85733,contested,1,
@@ -5758,7 +5758,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-TX-state_senate-3,2026,2026-11-03,TX,state_senate,3,,1,regular,general,305682,contested,1,
 2026-TX-state_senate-31,2026,2026-11-03,TX,state_senate,31,,1,regular,general,224189,contested,1,
 2026-TX-state_senate-4,2026,2026-11-03,TX,state_senate,4,,1,regular,general,353220,contested,1,flags in the 2026 results file: precincts_incomplete
-2026-TX-state_senate-4-special,2026,2026-05-02,TX,state_senate,4,,1,special,general,34830,contested,,
+2026-TX-state_senate-4-special,2026,2026-05-02,TX,state_senate,4,,1,special,general,34830,contested,1,
 2026-TX-state_senate-5,2026,2026-11-03,TX,state_senate,5,,1,regular,general,372735,contested,1,flags in the 2026 results file: precincts_incomplete
 2026-TX-state_senate-9,2026,2026-11-03,TX,state_senate,9,,1,regular,general,342734,contested,1,
 2026-UT-house-1,2026,2026-11-03,UT,house,1,,1,regular,general,257286,contested,1,
@@ -5867,21 +5867,21 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-VA-house-8,2026,2026-11-03,VA,house,8,,1,regular,general,326173,contested,1,
 2026-VA-house-9,2026,2026-11-03,VA,house,9,,1,regular,general,299245,contested,1,
 2026-VA-senate,2026,2026-11-03,VA,senate,,,1,regular,general,3655383,contested,1,
-2026-VA-state_house-11-special,2026,2026-01-13,VA,state_house,11,,1,special,general,8604,contested,,
+2026-VA-state_house-11-special,2026,2026-01-13,VA,state_house,11,,1,special,general,8604,contested,1,
 2026-VA-state_house-17-special,2026,2026-01-20,VA,state_house,17,,1,special,general,8425,contested,,
 2026-VA-state_house-20-special,2026,2026-11-03,VA,state_house,20,,1,special,general,24029,contested,1,winner: the leader of the official count (the file names no winner)
-2026-VA-state_house-23-special,2026,2026-01-13,VA,state_house,23,,1,special,general,4015,contested,,
+2026-VA-state_house-23-special,2026,2026-01-13,VA,state_house,23,,1,special,general,4015,contested,1,
 2026-VA-state_house-5-special,2026,2026-02-10,VA,state_house,5,,1,special,general,8657,contested,,
-2026-VA-state_house-77-special,2026,2026-01-06,VA,state_house,77,,1,special,general,7792,contested,,
+2026-VA-state_house-77-special,2026,2026-01-06,VA,state_house,77,,1,special,general,7792,contested,1,
 2026-VA-state_house-98-special,2026,2026-03-17,VA,state_house,98,,1,special,general,13215,contested,,
-2026-VA-state_senate-15-special,2026,2026-01-06,VA,state_senate,15,,1,special,general,17815,contested,,
-2026-VA-state_senate-39-special,2026,2026-02-10,VA,state_senate,39,,1,special,general,15976,contested,,
-2026-VT-attorney_general,2026,2026-11-03,VT,attorney_general,,,1,regular,general,295541,contested,,
-2026-VT-auditor,2026,2026-11-03,VT,auditor,,,1,regular,general,294159,contested,,
+2026-VA-state_senate-15-special,2026,2026-01-06,VA,state_senate,15,,1,special,general,17815,contested,1,
+2026-VA-state_senate-39-special,2026,2026-02-10,VA,state_senate,39,,1,special,general,15976,contested,1,
+2026-VT-attorney_general,2026,2026-11-03,VT,attorney_general,,,1,regular,general,295541,contested,1,
+2026-VT-auditor,2026,2026-11-03,VT,auditor,,,1,regular,general,294159,contested,1,
 2026-VT-governor,2026,2026-11-03,VT,governor,,,1,regular,general,308811,contested,1,
 2026-VT-house-1,2026,2026-11-03,VT,house,1,,1,regular,general,304511,contested,1,
-2026-VT-lieutenant_governor,2026,2026-11-03,VT,lieutenant_governor,,,1,regular,general,303888,contested,,
-2026-VT-secretary_of_state,2026,2026-11-03,VT,secretary_of_state,,,1,regular,general,294959,contested,,
+2026-VT-lieutenant_governor,2026,2026-11-03,VT,lieutenant_governor,,,1,regular,general,303888,contested,1,
+2026-VT-secretary_of_state,2026,2026-11-03,VT,secretary_of_state,,,1,regular,general,294959,contested,1,
 2026-VT-state_house-Addison-1,2026,2026-11-03,VT,state_house,Addison-1,,2,regular,general,5385,uncontested,1,winner: the leader of the official count (the file names no winner)
 2026-VT-state_house-Addison-2,2026,2026-11-03,VT,state_house,Addison-2,,1,regular,general,2315,contested,1,winner: the leader of the official count (the file names no winner)
 2026-VT-state_house-Addison-3,2026,2026-11-03,VT,state_house,Addison-3,,2,regular,general,8585,contested,1,winner: the leader of the official count (the file names no winner)
@@ -6007,7 +6007,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-VT-state_senate-Washington,2026,2026-11-03,VT,state_senate,Washington,,3,regular,general,88276,contested,1,winner: the leader of the official count (the file names no winner)
 2026-VT-state_senate-Windham,2026,2026-11-03,VT,state_senate,Windham,,2,regular,general,34028,contested,1,winner: the leader of the official count (the file names no winner)
 2026-VT-state_senate-Windsor,2026,2026-11-03,VT,state_senate,Windsor,,3,regular,general,78232,contested,1,winner: the leader of the official count (the file names no winner)
-2026-VT-treasurer,2026,2026-11-03,VT,treasurer,,,1,regular,general,297991,contested,,
+2026-VT-treasurer,2026,2026-11-03,VT,treasurer,,,1,regular,general,297991,contested,1,
 2026-WA-house-1,2026,2026-11-03,WA,house,1,,1,regular,general,295962,contested,1,
 2026-WA-house-10,2026,2026-11-03,WA,house,10,,1,regular,general,278965,contested,1,
 2026-WA-house-2,2026,2026-11-03,WA,house,2,,1,regular,general,349261,contested,1,
@@ -6140,7 +6140,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-WA-state_senate-6,2026,2026-11-03,WA,state_senate,6,,1,regular,general,45698,uncontested,1,
 2026-WA-state_senate-7,2026,2026-11-03,WA,state_senate,7,,1,regular,general,67697,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-WA-state_senate-8,2026,2026-11-03,WA,state_senate,8,,1,regular,general,52363,contested,1,
-2026-WI-attorney_general,2026,2026-11-03,WI,attorney_general,,,1,regular,general,2657336,contested,,
+2026-WI-attorney_general,2026,2026-11-03,WI,attorney_general,,,1,regular,general,2657336,contested,1,
 2026-WI-governor,2026,2026-11-03,WI,governor,,,1,regular,general,2673809,contested,1,
 2026-WI-house-1,2026,2026-11-03,WI,house,1,,1,regular,general,306126,contested,1,
 2026-WI-house-2,2026,2026-11-03,WI,house,2,,1,regular,general,324854,uncontested,1,flags in the 2026 results file: differs_from_civicapi
@@ -6150,7 +6150,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-WI-house-6,2026,2026-11-03,WI,house,6,,1,regular,general,326423,contested,1,
 2026-WI-house-7,2026,2026-11-03,WI,house,7,,1,regular,general,340789,contested,1,
 2026-WI-house-8,2026,2026-11-03,WI,house,8,,1,regular,general,327814,contested,1,
-2026-WI-secretary_of_state,2026,2026-11-03,WI,secretary_of_state,,,1,regular,general,2644020,contested,,
+2026-WI-secretary_of_state,2026,2026-11-03,WI,secretary_of_state,,,1,regular,general,2644020,contested,1,
 2026-WI-state_house-1,2026,2026-11-03,WI,state_house,1,,1,regular,general,31911,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-WI-state_house-10,2026,2026-11-03,WI,state_house,10,,1,regular,general,23008,contested,1,flags in the 2026 results file: differs_from_civicapi feed_counties_all_zero
 2026-WI-state_house-11,2026,2026-11-03,WI,state_house,11,,1,regular,general,16782,contested,1,flags in the 2026 results file: feed_counties_all_zero
@@ -6267,133 +6267,133 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-WI-state_senate-5,2026,2026-11-03,WI,state_senate,5,,1,regular,general,87970,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-WI-state_senate-7,2026,2026-11-03,WI,state_senate,7,,1,regular,general,81805,contested,1,flags in the 2026 results file: feed_counties_all_zero
 2026-WI-state_senate-9,2026,2026-11-03,WI,state_senate,9,,1,regular,general,74065,contested,1,flags in the 2026 results file: differs_from_civicapi feed_counties_all_zero
-2026-WI-treasurer,2026,2026-11-03,WI,treasurer,,,1,regular,general,2632979,contested,,
-2026-WV-house-1,2026,2026-11-03,WV,house,1,,1,regular,general,208713,contested,,
-2026-WV-house-2,2026,2026-11-03,WV,house,2,,1,regular,general,242724,contested,,
-2026-WV-senate,2026,2026-11-03,WV,senate,,,1,regular,general,457611,contested,,
-2026-WV-state_house-1,2026,2026-11-03,WV,state_house,1,,1,regular,general,5192,contested,,
-2026-WV-state_house-10,2026,2026-11-03,WV,state_house,10,,1,regular,general,4946,contested,,
-2026-WV-state_house-100,2026,2026-11-03,WV,state_house,100,,1,regular,general,6418,contested,,
-2026-WV-state_house-11,2026,2026-11-03,WV,state_house,11,,1,regular,general,4921,contested,,
-2026-WV-state_house-12,2026,2026-11-03,WV,state_house,12,,1,regular,general,3639,contested,,flags in the 2026 results file: behind_ap; winner: the leader of the official count (the file names no winner)
-2026-WV-state_house-13,2026,2026-11-03,WV,state_house,13,,1,regular,general,4163,contested,,
-2026-WV-state_house-14,2026,2026-11-03,WV,state_house,14,,1,regular,general,4826,contested,,
-2026-WV-state_house-15,2026,2026-11-03,WV,state_house,15,,1,regular,general,4293,contested,,
-2026-WV-state_house-16,2026,2026-11-03,WV,state_house,16,,1,regular,general,5192,contested,,
-2026-WV-state_house-17,2026,2026-11-03,WV,state_house,17,,1,regular,general,4901,contested,,
-2026-WV-state_house-18,2026,2026-11-03,WV,state_house,18,,1,regular,general,4316,contested,,winner: the leader of the official count (the file names no winner)
-2026-WV-state_house-19,2026,2026-11-03,WV,state_house,19,,1,regular,general,4787,contested,,
-2026-WV-state_house-2,2026,2026-11-03,WV,state_house,2,,1,regular,general,4430,contested,,
-2026-WV-state_house-20,2026,2026-11-03,WV,state_house,20,,1,regular,general,5717,contested,,
-2026-WV-state_house-21,2026,2026-11-03,WV,state_house,21,,1,regular,general,5055,contested,,
-2026-WV-state_house-22,2026,2026-11-03,WV,state_house,22,,1,regular,general,3261,uncontested,,
-2026-WV-state_house-23,2026,2026-11-03,WV,state_house,23,,1,regular,general,4372,contested,,
-2026-WV-state_house-24,2026,2026-11-03,WV,state_house,24,,1,regular,general,3753,contested,,
-2026-WV-state_house-25,2026,2026-11-03,WV,state_house,25,,1,regular,general,3137,uncontested,,
-2026-WV-state_house-26,2026,2026-11-03,WV,state_house,26,,1,regular,general,3386,uncontested,,
-2026-WV-state_house-27,2026,2026-11-03,WV,state_house,27,,1,regular,general,3922,contested,,
-2026-WV-state_house-28,2026,2026-11-03,WV,state_house,28,,1,regular,general,4058,contested,,
-2026-WV-state_house-29,2026,2026-11-03,WV,state_house,29,,1,regular,general,2662,contested,,
-2026-WV-state_house-3,2026,2026-11-03,WV,state_house,3,,1,regular,general,4422,contested,,
-2026-WV-state_house-30,2026,2026-11-03,WV,state_house,30,,1,regular,general,3062,contested,,
-2026-WV-state_house-31,2026,2026-11-03,WV,state_house,31,,1,regular,general,3230,contested,,winner: the leader of the official count (the file names no winner)
-2026-WV-state_house-32,2026,2026-11-03,WV,state_house,32,,1,regular,general,4160,contested,,winner: the leader of the official count (the file names no winner)
-2026-WV-state_house-33,2026,2026-11-03,WV,state_house,33,,1,regular,general,3365,contested,,
-2026-WV-state_house-34,2026,2026-11-03,WV,state_house,34,,1,regular,general,3058,contested,,
-2026-WV-state_house-35,2026,2026-11-03,WV,state_house,35,,1,regular,general,2766,contested,,
-2026-WV-state_house-36,2026,2026-11-03,WV,state_house,36,,1,regular,general,2402,contested,,
-2026-WV-state_house-37,2026,2026-11-03,WV,state_house,37,,1,regular,general,3600,contested,,
-2026-WV-state_house-38,2026,2026-11-03,WV,state_house,38,,1,regular,general,3830,contested,,
-2026-WV-state_house-39,2026,2026-11-03,WV,state_house,39,,1,regular,general,3953,contested,,
-2026-WV-state_house-4,2026,2026-11-03,WV,state_house,4,,1,regular,general,6102,contested,,
-2026-WV-state_house-40,2026,2026-11-03,WV,state_house,40,,1,regular,general,4947,contested,,
-2026-WV-state_house-41,2026,2026-11-03,WV,state_house,41,,1,regular,general,5061,contested,,
-2026-WV-state_house-42,2026,2026-11-03,WV,state_house,42,,1,regular,general,3984,contested,,
-2026-WV-state_house-43,2026,2026-11-03,WV,state_house,43,,1,regular,general,2917,uncontested,,
-2026-WV-state_house-44,2026,2026-11-03,WV,state_house,44,,1,regular,general,4145,contested,,
-2026-WV-state_house-45,2026,2026-11-03,WV,state_house,45,,1,regular,general,3265,contested,,
-2026-WV-state_house-46,2026,2026-11-03,WV,state_house,46,,1,regular,general,5230,contested,,
-2026-WV-state_house-47,2026,2026-11-03,WV,state_house,47,,1,regular,general,4840,contested,,
-2026-WV-state_house-48,2026,2026-11-03,WV,state_house,48,,1,regular,general,3531,contested,,
-2026-WV-state_house-49,2026,2026-11-03,WV,state_house,49,,1,regular,general,4207,contested,,
-2026-WV-state_house-5,2026,2026-11-03,WV,state_house,5,,1,regular,general,4814,contested,,
-2026-WV-state_house-50,2026,2026-11-03,WV,state_house,50,,1,regular,general,2826,contested,,flags in the 2026 results file: behind_ap
-2026-WV-state_house-51,2026,2026-11-03,WV,state_house,51,,1,regular,general,4326,contested,,
-2026-WV-state_house-52,2026,2026-11-03,WV,state_house,52,,1,regular,general,4323,contested,,winner: the leader of the official count (the file names no winner)
-2026-WV-state_house-53,2026,2026-11-03,WV,state_house,53,,1,regular,general,4223,contested,,winner: the leader of the official count (the file names no winner)
-2026-WV-state_house-54,2026,2026-11-03,WV,state_house,54,,1,regular,general,4420,contested,,
-2026-WV-state_house-55,2026,2026-11-03,WV,state_house,55,,1,regular,general,5751,contested,,winner: the leader of the official count (the file names no winner)
-2026-WV-state_house-56,2026,2026-11-03,WV,state_house,56,,1,regular,general,3965,uncontested,,
-2026-WV-state_house-57,2026,2026-11-03,WV,state_house,57,,1,regular,general,3898,uncontested,,
-2026-WV-state_house-58,2026,2026-11-03,WV,state_house,58,,1,regular,general,4896,contested,,winner: the leader of the official count (the file names no winner)
-2026-WV-state_house-59,2026,2026-11-03,WV,state_house,59,,1,regular,general,4432,contested,,
-2026-WV-state_house-6,2026,2026-11-03,WV,state_house,6,,1,regular,general,5045,contested,,winner: the leader of the official count (the file names no winner)
-2026-WV-state_house-60,2026,2026-11-03,WV,state_house,60,,1,regular,general,4382,contested,,
-2026-WV-state_house-61,2026,2026-11-03,WV,state_house,61,,1,regular,general,4250,contested,,
-2026-WV-state_house-62,2026,2026-11-03,WV,state_house,62,,1,regular,general,3235,uncontested,,
-2026-WV-state_house-63,2026,2026-11-03,WV,state_house,63,,1,regular,general,3935,contested,,
-2026-WV-state_house-64,2026,2026-11-03,WV,state_house,64,,1,regular,general,4024,contested,,
-2026-WV-state_house-65,2026,2026-11-03,WV,state_house,65,,1,regular,general,4159,contested,,
-2026-WV-state_house-66,2026,2026-11-03,WV,state_house,66,,1,regular,general,4343,contested,,
-2026-WV-state_house-67,2026,2026-11-03,WV,state_house,67,,1,regular,general,5192,contested,,
-2026-WV-state_house-68,2026,2026-11-03,WV,state_house,68,,1,regular,general,3397,uncontested,,
-2026-WV-state_house-69,2026,2026-11-03,WV,state_house,69,,1,regular,general,5143,contested,,
-2026-WV-state_house-7,2026,2026-11-03,WV,state_house,7,,1,regular,general,4316,contested,,
-2026-WV-state_house-70,2026,2026-11-03,WV,state_house,70,,1,regular,general,3909,contested,,
-2026-WV-state_house-71,2026,2026-11-03,WV,state_house,71,,1,regular,general,5628,contested,,
-2026-WV-state_house-72,2026,2026-11-03,WV,state_house,72,,1,regular,general,3127,uncontested,,
-2026-WV-state_house-73,2026,2026-11-03,WV,state_house,73,,1,regular,general,4789,contested,,
-2026-WV-state_house-74,2026,2026-11-03,WV,state_house,74,,1,regular,general,5234,contested,,
-2026-WV-state_house-75,2026,2026-11-03,WV,state_house,75,,1,regular,general,5254,contested,,
-2026-WV-state_house-76,2026,2026-11-03,WV,state_house,76,,1,regular,general,4508,contested,,
-2026-WV-state_house-77,2026,2026-11-03,WV,state_house,77,,1,regular,general,5158,contested,,
-2026-WV-state_house-78,2026,2026-11-03,WV,state_house,78,,1,regular,general,5824,contested,,
-2026-WV-state_house-79,2026,2026-11-03,WV,state_house,79,,1,regular,general,3672,contested,,
-2026-WV-state_house-8,2026,2026-11-03,WV,state_house,8,,1,regular,general,3325,uncontested,,
-2026-WV-state_house-80,2026,2026-11-03,WV,state_house,80,,1,regular,general,3511,contested,,
-2026-WV-state_house-81,2026,2026-11-03,WV,state_house,81,,1,regular,general,2419,uncontested,,
-2026-WV-state_house-82,2026,2026-11-03,WV,state_house,82,,1,regular,general,6082,contested,,
-2026-WV-state_house-83,2026,2026-11-03,WV,state_house,83,,1,regular,general,3184,uncontested,,
-2026-WV-state_house-84,2026,2026-11-03,WV,state_house,84,,1,regular,general,4548,contested,,
-2026-WV-state_house-85,2026,2026-11-03,WV,state_house,85,,1,regular,general,5357,contested,,
-2026-WV-state_house-86,2026,2026-11-03,WV,state_house,86,,1,regular,general,5078,contested,,
-2026-WV-state_house-87,2026,2026-11-03,WV,state_house,87,,1,regular,general,4623,contested,,
-2026-WV-state_house-88,2026,2026-11-03,WV,state_house,88,,1,regular,general,4821,contested,,
-2026-WV-state_house-89,2026,2026-11-03,WV,state_house,89,,1,regular,general,5566,contested,,
-2026-WV-state_house-9,2026,2026-11-03,WV,state_house,9,,1,regular,general,4079,uncontested,,
-2026-WV-state_house-90,2026,2026-11-03,WV,state_house,90,,1,regular,general,6315,contested,,
-2026-WV-state_house-91,2026,2026-11-03,WV,state_house,91,,1,regular,general,4797,contested,,
-2026-WV-state_house-92,2026,2026-11-03,WV,state_house,92,,1,regular,general,5162,contested,,
-2026-WV-state_house-93,2026,2026-11-03,WV,state_house,93,,1,regular,general,3706,contested,,
-2026-WV-state_house-94,2026,2026-11-03,WV,state_house,94,,1,regular,general,4701,contested,,
-2026-WV-state_house-95,2026,2026-11-03,WV,state_house,95,,1,regular,general,4344,contested,,
-2026-WV-state_house-96,2026,2026-11-03,WV,state_house,96,,1,regular,general,4576,contested,,
-2026-WV-state_house-97,2026,2026-11-03,WV,state_house,97,,1,regular,general,6163,contested,,
-2026-WV-state_house-98,2026,2026-11-03,WV,state_house,98,,1,regular,general,5467,contested,,
-2026-WV-state_house-99,2026,2026-11-03,WV,state_house,99,,1,regular,general,6635,contested,,
-2026-WV-state_senate-1,2026,2026-11-03,WV,state_senate,1,,1,regular,general,27383,contested,,
-2026-WV-state_senate-10,2026,2026-11-03,WV,state_senate,10,,1,regular,general,27375,contested,,
-2026-WV-state_senate-11,2026,2026-11-03,WV,state_senate,11,,1,regular,general,25341,contested,,
-2026-WV-state_senate-12,2026,2026-11-03,WV,state_senate,12,,1,regular,general,27013,contested,,
-2026-WV-state_senate-13,2026,2026-11-03,WV,state_senate,13,,1,regular,general,28287,contested,,
-2026-WV-state_senate-14,2026,2026-11-03,WV,state_senate,14,,1,regular,general,27172,contested,,
-2026-WV-state_senate-15,2026,2026-11-03,WV,state_senate,15,,1,regular,general,30738,contested,,
-2026-WV-state_senate-16,2026,2026-11-03,WV,state_senate,16,,1,regular,general,30390,contested,,
-2026-WV-state_senate-17,2026,2026-11-03,WV,state_senate,17,,1,regular,general,27953,contested,,
-2026-WV-state_senate-17-special,2026,2026-11-03,WV,state_senate,17,,1,special,general,27775,contested,,
-2026-WV-state_senate-2,2026,2026-11-03,WV,state_senate,2,,1,regular,general,27099,contested,,
-2026-WV-state_senate-3,2026,2026-11-03,WV,state_senate,3,,1,regular,general,28142,contested,,
-2026-WV-state_senate-3-special,2026,2026-11-03,WV,state_senate,3,,1,special,general,24744,contested,,
-2026-WV-state_senate-4,2026,2026-11-03,WV,state_senate,4,,1,regular,general,15339,uncontested,,
-2026-WV-state_senate-5,2026,2026-11-03,WV,state_senate,5,,1,regular,general,24586,contested,,
-2026-WV-state_senate-6,2026,2026-11-03,WV,state_senate,6,,1,regular,general,19702,contested,,
-2026-WV-state_senate-7,2026,2026-11-03,WV,state_senate,7,,1,regular,general,18983,contested,,
-2026-WV-state_senate-8,2026,2026-11-03,WV,state_senate,8,,1,regular,general,24593,contested,,
-2026-WV-state_senate-9,2026,2026-11-03,WV,state_senate,9,,1,regular,general,21989,contested,,
-2026-WY-auditor,2026,2026-11-03,WY,auditor,,,1,regular,general,158328,uncontested,,
+2026-WI-treasurer,2026,2026-11-03,WI,treasurer,,,1,regular,general,2632979,contested,1,
+2026-WV-house-1,2026,2026-11-03,WV,house,1,,1,regular,general,208713,contested,1,
+2026-WV-house-2,2026,2026-11-03,WV,house,2,,1,regular,general,242724,contested,1,
+2026-WV-senate,2026,2026-11-03,WV,senate,,,1,regular,general,457611,contested,1,
+2026-WV-state_house-1,2026,2026-11-03,WV,state_house,1,,1,regular,general,5192,contested,1,
+2026-WV-state_house-10,2026,2026-11-03,WV,state_house,10,,1,regular,general,4946,contested,1,
+2026-WV-state_house-100,2026,2026-11-03,WV,state_house,100,,1,regular,general,6418,contested,1,
+2026-WV-state_house-11,2026,2026-11-03,WV,state_house,11,,1,regular,general,4921,contested,1,
+2026-WV-state_house-12,2026,2026-11-03,WV,state_house,12,,1,regular,general,3639,contested,1,flags in the 2026 results file: behind_ap; winner: the leader of the official count (the file names no winner)
+2026-WV-state_house-13,2026,2026-11-03,WV,state_house,13,,1,regular,general,4163,contested,1,
+2026-WV-state_house-14,2026,2026-11-03,WV,state_house,14,,1,regular,general,4826,contested,1,
+2026-WV-state_house-15,2026,2026-11-03,WV,state_house,15,,1,regular,general,4293,contested,1,
+2026-WV-state_house-16,2026,2026-11-03,WV,state_house,16,,1,regular,general,5192,contested,1,
+2026-WV-state_house-17,2026,2026-11-03,WV,state_house,17,,1,regular,general,4901,contested,1,
+2026-WV-state_house-18,2026,2026-11-03,WV,state_house,18,,1,regular,general,4316,contested,1,winner: the leader of the official count (the file names no winner)
+2026-WV-state_house-19,2026,2026-11-03,WV,state_house,19,,1,regular,general,4787,contested,1,
+2026-WV-state_house-2,2026,2026-11-03,WV,state_house,2,,1,regular,general,4430,contested,1,
+2026-WV-state_house-20,2026,2026-11-03,WV,state_house,20,,1,regular,general,5717,contested,1,
+2026-WV-state_house-21,2026,2026-11-03,WV,state_house,21,,1,regular,general,5055,contested,1,
+2026-WV-state_house-22,2026,2026-11-03,WV,state_house,22,,1,regular,general,3261,uncontested,1,
+2026-WV-state_house-23,2026,2026-11-03,WV,state_house,23,,1,regular,general,4372,contested,1,
+2026-WV-state_house-24,2026,2026-11-03,WV,state_house,24,,1,regular,general,3753,contested,1,
+2026-WV-state_house-25,2026,2026-11-03,WV,state_house,25,,1,regular,general,3137,uncontested,1,
+2026-WV-state_house-26,2026,2026-11-03,WV,state_house,26,,1,regular,general,3386,uncontested,1,
+2026-WV-state_house-27,2026,2026-11-03,WV,state_house,27,,1,regular,general,3922,contested,1,
+2026-WV-state_house-28,2026,2026-11-03,WV,state_house,28,,1,regular,general,4058,contested,1,
+2026-WV-state_house-29,2026,2026-11-03,WV,state_house,29,,1,regular,general,2662,contested,1,
+2026-WV-state_house-3,2026,2026-11-03,WV,state_house,3,,1,regular,general,4422,contested,1,
+2026-WV-state_house-30,2026,2026-11-03,WV,state_house,30,,1,regular,general,3062,contested,1,
+2026-WV-state_house-31,2026,2026-11-03,WV,state_house,31,,1,regular,general,3230,contested,1,winner: the leader of the official count (the file names no winner)
+2026-WV-state_house-32,2026,2026-11-03,WV,state_house,32,,1,regular,general,4160,contested,1,winner: the leader of the official count (the file names no winner)
+2026-WV-state_house-33,2026,2026-11-03,WV,state_house,33,,1,regular,general,3365,contested,1,
+2026-WV-state_house-34,2026,2026-11-03,WV,state_house,34,,1,regular,general,3058,contested,1,
+2026-WV-state_house-35,2026,2026-11-03,WV,state_house,35,,1,regular,general,2766,contested,1,
+2026-WV-state_house-36,2026,2026-11-03,WV,state_house,36,,1,regular,general,2402,contested,1,
+2026-WV-state_house-37,2026,2026-11-03,WV,state_house,37,,1,regular,general,3600,contested,1,
+2026-WV-state_house-38,2026,2026-11-03,WV,state_house,38,,1,regular,general,3830,contested,1,
+2026-WV-state_house-39,2026,2026-11-03,WV,state_house,39,,1,regular,general,3953,contested,1,
+2026-WV-state_house-4,2026,2026-11-03,WV,state_house,4,,1,regular,general,6102,contested,1,
+2026-WV-state_house-40,2026,2026-11-03,WV,state_house,40,,1,regular,general,4947,contested,1,
+2026-WV-state_house-41,2026,2026-11-03,WV,state_house,41,,1,regular,general,5061,contested,1,
+2026-WV-state_house-42,2026,2026-11-03,WV,state_house,42,,1,regular,general,3984,contested,1,
+2026-WV-state_house-43,2026,2026-11-03,WV,state_house,43,,1,regular,general,2917,uncontested,1,
+2026-WV-state_house-44,2026,2026-11-03,WV,state_house,44,,1,regular,general,4145,contested,1,
+2026-WV-state_house-45,2026,2026-11-03,WV,state_house,45,,1,regular,general,3265,contested,1,
+2026-WV-state_house-46,2026,2026-11-03,WV,state_house,46,,1,regular,general,5230,contested,1,
+2026-WV-state_house-47,2026,2026-11-03,WV,state_house,47,,1,regular,general,4840,contested,1,
+2026-WV-state_house-48,2026,2026-11-03,WV,state_house,48,,1,regular,general,3531,contested,1,
+2026-WV-state_house-49,2026,2026-11-03,WV,state_house,49,,1,regular,general,4207,contested,1,
+2026-WV-state_house-5,2026,2026-11-03,WV,state_house,5,,1,regular,general,4814,contested,1,
+2026-WV-state_house-50,2026,2026-11-03,WV,state_house,50,,1,regular,general,2826,contested,1,flags in the 2026 results file: behind_ap
+2026-WV-state_house-51,2026,2026-11-03,WV,state_house,51,,1,regular,general,4326,contested,1,
+2026-WV-state_house-52,2026,2026-11-03,WV,state_house,52,,1,regular,general,4323,contested,1,winner: the leader of the official count (the file names no winner)
+2026-WV-state_house-53,2026,2026-11-03,WV,state_house,53,,1,regular,general,4223,contested,1,winner: the leader of the official count (the file names no winner)
+2026-WV-state_house-54,2026,2026-11-03,WV,state_house,54,,1,regular,general,4420,contested,1,
+2026-WV-state_house-55,2026,2026-11-03,WV,state_house,55,,1,regular,general,5751,contested,1,winner: the leader of the official count (the file names no winner)
+2026-WV-state_house-56,2026,2026-11-03,WV,state_house,56,,1,regular,general,3965,uncontested,1,
+2026-WV-state_house-57,2026,2026-11-03,WV,state_house,57,,1,regular,general,3898,uncontested,1,
+2026-WV-state_house-58,2026,2026-11-03,WV,state_house,58,,1,regular,general,4896,contested,1,winner: the leader of the official count (the file names no winner)
+2026-WV-state_house-59,2026,2026-11-03,WV,state_house,59,,1,regular,general,4432,contested,1,
+2026-WV-state_house-6,2026,2026-11-03,WV,state_house,6,,1,regular,general,5045,contested,1,winner: the leader of the official count (the file names no winner)
+2026-WV-state_house-60,2026,2026-11-03,WV,state_house,60,,1,regular,general,4382,contested,1,
+2026-WV-state_house-61,2026,2026-11-03,WV,state_house,61,,1,regular,general,4250,contested,1,
+2026-WV-state_house-62,2026,2026-11-03,WV,state_house,62,,1,regular,general,3235,uncontested,1,
+2026-WV-state_house-63,2026,2026-11-03,WV,state_house,63,,1,regular,general,3935,contested,1,
+2026-WV-state_house-64,2026,2026-11-03,WV,state_house,64,,1,regular,general,4024,contested,1,
+2026-WV-state_house-65,2026,2026-11-03,WV,state_house,65,,1,regular,general,4159,contested,1,
+2026-WV-state_house-66,2026,2026-11-03,WV,state_house,66,,1,regular,general,4343,contested,1,
+2026-WV-state_house-67,2026,2026-11-03,WV,state_house,67,,1,regular,general,5192,contested,1,
+2026-WV-state_house-68,2026,2026-11-03,WV,state_house,68,,1,regular,general,3397,uncontested,1,
+2026-WV-state_house-69,2026,2026-11-03,WV,state_house,69,,1,regular,general,5143,contested,1,
+2026-WV-state_house-7,2026,2026-11-03,WV,state_house,7,,1,regular,general,4316,contested,1,
+2026-WV-state_house-70,2026,2026-11-03,WV,state_house,70,,1,regular,general,3909,contested,1,
+2026-WV-state_house-71,2026,2026-11-03,WV,state_house,71,,1,regular,general,5628,contested,1,
+2026-WV-state_house-72,2026,2026-11-03,WV,state_house,72,,1,regular,general,3127,uncontested,1,
+2026-WV-state_house-73,2026,2026-11-03,WV,state_house,73,,1,regular,general,4789,contested,1,
+2026-WV-state_house-74,2026,2026-11-03,WV,state_house,74,,1,regular,general,5234,contested,1,
+2026-WV-state_house-75,2026,2026-11-03,WV,state_house,75,,1,regular,general,5254,contested,1,
+2026-WV-state_house-76,2026,2026-11-03,WV,state_house,76,,1,regular,general,4508,contested,1,
+2026-WV-state_house-77,2026,2026-11-03,WV,state_house,77,,1,regular,general,5158,contested,1,
+2026-WV-state_house-78,2026,2026-11-03,WV,state_house,78,,1,regular,general,5824,contested,1,
+2026-WV-state_house-79,2026,2026-11-03,WV,state_house,79,,1,regular,general,3672,contested,1,
+2026-WV-state_house-8,2026,2026-11-03,WV,state_house,8,,1,regular,general,3325,uncontested,1,
+2026-WV-state_house-80,2026,2026-11-03,WV,state_house,80,,1,regular,general,3511,contested,1,
+2026-WV-state_house-81,2026,2026-11-03,WV,state_house,81,,1,regular,general,2419,uncontested,1,
+2026-WV-state_house-82,2026,2026-11-03,WV,state_house,82,,1,regular,general,6082,contested,1,
+2026-WV-state_house-83,2026,2026-11-03,WV,state_house,83,,1,regular,general,3184,uncontested,1,
+2026-WV-state_house-84,2026,2026-11-03,WV,state_house,84,,1,regular,general,4548,contested,1,
+2026-WV-state_house-85,2026,2026-11-03,WV,state_house,85,,1,regular,general,5357,contested,1,
+2026-WV-state_house-86,2026,2026-11-03,WV,state_house,86,,1,regular,general,5078,contested,1,
+2026-WV-state_house-87,2026,2026-11-03,WV,state_house,87,,1,regular,general,4623,contested,1,
+2026-WV-state_house-88,2026,2026-11-03,WV,state_house,88,,1,regular,general,4821,contested,1,
+2026-WV-state_house-89,2026,2026-11-03,WV,state_house,89,,1,regular,general,5566,contested,1,
+2026-WV-state_house-9,2026,2026-11-03,WV,state_house,9,,1,regular,general,4079,uncontested,1,
+2026-WV-state_house-90,2026,2026-11-03,WV,state_house,90,,1,regular,general,6315,contested,1,
+2026-WV-state_house-91,2026,2026-11-03,WV,state_house,91,,1,regular,general,4797,contested,1,
+2026-WV-state_house-92,2026,2026-11-03,WV,state_house,92,,1,regular,general,5162,contested,1,
+2026-WV-state_house-93,2026,2026-11-03,WV,state_house,93,,1,regular,general,3706,contested,1,
+2026-WV-state_house-94,2026,2026-11-03,WV,state_house,94,,1,regular,general,4701,contested,1,
+2026-WV-state_house-95,2026,2026-11-03,WV,state_house,95,,1,regular,general,4344,contested,1,
+2026-WV-state_house-96,2026,2026-11-03,WV,state_house,96,,1,regular,general,4576,contested,1,
+2026-WV-state_house-97,2026,2026-11-03,WV,state_house,97,,1,regular,general,6163,contested,1,
+2026-WV-state_house-98,2026,2026-11-03,WV,state_house,98,,1,regular,general,5467,contested,1,
+2026-WV-state_house-99,2026,2026-11-03,WV,state_house,99,,1,regular,general,6635,contested,1,
+2026-WV-state_senate-1,2026,2026-11-03,WV,state_senate,1,,1,regular,general,27383,contested,1,
+2026-WV-state_senate-10,2026,2026-11-03,WV,state_senate,10,,1,regular,general,27375,contested,1,
+2026-WV-state_senate-11,2026,2026-11-03,WV,state_senate,11,,1,regular,general,25341,contested,1,
+2026-WV-state_senate-12,2026,2026-11-03,WV,state_senate,12,,1,regular,general,27013,contested,1,
+2026-WV-state_senate-13,2026,2026-11-03,WV,state_senate,13,,1,regular,general,28287,contested,1,
+2026-WV-state_senate-14,2026,2026-11-03,WV,state_senate,14,,1,regular,general,27172,contested,1,
+2026-WV-state_senate-15,2026,2026-11-03,WV,state_senate,15,,1,regular,general,30738,contested,1,
+2026-WV-state_senate-16,2026,2026-11-03,WV,state_senate,16,,1,regular,general,30390,contested,1,
+2026-WV-state_senate-17,2026,2026-11-03,WV,state_senate,17,,1,regular,general,27953,contested,1,
+2026-WV-state_senate-17-special,2026,2026-11-03,WV,state_senate,17,,1,special,general,27775,contested,1,
+2026-WV-state_senate-2,2026,2026-11-03,WV,state_senate,2,,1,regular,general,27099,contested,1,
+2026-WV-state_senate-3,2026,2026-11-03,WV,state_senate,3,,1,regular,general,28142,contested,1,
+2026-WV-state_senate-3-special,2026,2026-11-03,WV,state_senate,3,,1,special,general,24744,contested,1,
+2026-WV-state_senate-4,2026,2026-11-03,WV,state_senate,4,,1,regular,general,15339,uncontested,1,
+2026-WV-state_senate-5,2026,2026-11-03,WV,state_senate,5,,1,regular,general,24586,contested,1,
+2026-WV-state_senate-6,2026,2026-11-03,WV,state_senate,6,,1,regular,general,19702,contested,1,
+2026-WV-state_senate-7,2026,2026-11-03,WV,state_senate,7,,1,regular,general,18983,contested,1,
+2026-WV-state_senate-8,2026,2026-11-03,WV,state_senate,8,,1,regular,general,24593,contested,1,
+2026-WV-state_senate-9,2026,2026-11-03,WV,state_senate,9,,1,regular,general,21989,contested,1,
+2026-WY-auditor,2026,2026-11-03,WY,auditor,,,1,regular,general,158328,uncontested,1,
 2026-WY-governor,2026,2026-11-03,WY,governor,,,1,regular,general,188624,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-WY-house-1,2026,2026-11-03,WY,house,1,,1,regular,general,184254,contested,1,flags in the 2026 results file: differs_from_civicapi
-2026-WY-secretary_of_state,2026,2026-11-03,WY,secretary_of_state,,,1,regular,general,184776,contested,,
+2026-WY-secretary_of_state,2026,2026-11-03,WY,secretary_of_state,,,1,regular,general,184776,contested,1,
 2026-WY-senate,2026,2026-11-03,WY,senate,,,1,regular,general,188318,contested,1,flags in the 2026 results file: differs_from_civicapi
 2026-WY-state_house-1,2026,2026-11-03,WY,state_house,1,,1,regular,general,3834,uncontested,1,
 2026-WY-state_house-10,2026,2026-11-03,WY,state_house,10,,1,regular,general,3527,contested,1,flags in the 2026 results file: differs_from_civicapi feed_counties_all_zero
@@ -6474,5 +6474,5 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-WY-state_senate-6-special,2026,2026-11-03,WY,state_senate,6,,1,special,general,6421,uncontested,1,
 2026-WY-state_senate-7,2026,2026-11-03,WY,state_senate,7,,1,regular,general,5617,contested,1,flags in the 2026 results file: differs_from_civicapi feed_counties_all_zero
 2026-WY-state_senate-9,2026,2026-11-03,WY,state_senate,9,,1,regular,general,4668,uncontested,1,
-2026-WY-superintendent,2026,2026-11-03,WY,superintendent,,,1,regular,general,183734,contested,,
-2026-WY-treasurer,2026,2026-11-03,WY,treasurer,,,1,regular,general,158258,uncontested,,
+2026-WY-superintendent,2026,2026-11-03,WY,superintendent,,,1,regular,general,183734,contested,1,
+2026-WY-treasurer,2026,2026-11-03,WY,treasurer,,,1,regular,general,158258,uncontested,1,

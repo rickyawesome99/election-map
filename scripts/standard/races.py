@@ -90,6 +90,18 @@ def _house_party_labels():
 HOUSE_PARTY_LABELS = _house_party_labels()
 
 
+def third_lines(named, rid, rnd, st, year, names, other, totals):
+    """Candidates named inside the "other" figure (rows of data-entry/race_third_candidates.csv): each becomes a
+    line of the race with its own party, outside the two slots. Returns what is left for "Other candidates"."""
+    for c in named:
+        p = c["party"]
+        party = p if p in "DRLG" else "I" if p in ("I", "N") else "O"
+        cid = names.resolve(c["candidate"], st, year, rid)
+        totals.append([rid, rnd, cid, names.name.get(cid, c["candidate"]), c["candidate"], party, PARTY_LABEL.get(p, "") if party != p or p in "LG" else "", "O", c["votes"], "", "", c["source"]])
+        other -= c["votes"]
+    return other
+
+
 def federal(cur, first_rounds, names, fips_state):
     races, totals, aliases, problems = [], [], [], []
     carried = []  # race_id, field, value on file, value the votes give
@@ -147,12 +159,7 @@ def federal(cur, first_rounds, names, fips_state):
                 totals.append([rid, slot_round, cid, names.name.get(cid, nm or ""), nm or "", party, HOUSE_PARTY_LABELS.get((old, slot), ""), slot, votes, inc if inc == "appointed" else 1 if inc else "", 1 if slot == lead and other <= max(dem, rep) else "", SOURCE_TODAY])
             # Candidates named inside the "other" figure (data-entry/race_third_candidates.csv): each is a line of
             # the race with its own party, outside the two slots, and the rest stays "Other candidates".
-            for c in cur.get("raceThird", {}).get((year, st, office, district, kind), []):
-                p = c["party"]
-                party = p if p in "DRLG" else "I" if p in ("I", "N") else "O"
-                cid = names.resolve(c["candidate"], st, year, rid)
-                totals.append([rid, slot_round, cid, names.name.get(cid, c["candidate"]), c["candidate"], party, PARTY_LABEL.get(p, "") if party != p or p in "LG" else "", "O", c["votes"], "", "", c["source"]])
-                other -= c["votes"]
+            other = third_lines(cur.get("raceThird", {}).get((year, st, office, district, kind), []), rid, slot_round, st, year, names, other, totals)
             if other < 0:
                 problems.append(f"{rid}: the named third candidates exceed the other votes by {-other}")
             if other > 0:
@@ -193,6 +200,9 @@ def federal(cur, first_rounds, names, fips_state):
         for slot, nm, votes, inc in (("D", p.get("demCandidate"), p["demVotes"], p.get("demIncumbent")), ("R", p.get("repCandidate"), p["repVotes"], p.get("repIncumbent"))):
             cid = names.resolve(nm, st) if nm else ""
             totals.append([rid, "general", cid, names.name.get(cid, nm or ""), nm or "", slot, "", slot, votes, 1 if inc else "", 1 if slot == lead else "", SOURCE_TODAY])
+        other = third_lines(cur.get("raceThird", {}).get((p["year"], st, "president", pd, "regular"), []), rid, "general", st, p["year"], names, other, totals)
+        if other < 0:
+            problems.append(f"{rid}: the named third candidates exceed the other votes by {-other}")
         if other > 0:
             totals.append([rid, "general", "", "Other candidates", "", "O", "", "O", other, "", "", SOURCE_TODAY])
     unused = sorted(k for k in first_rounds if k not in first_used and int(k.split("-")[-1] if k.split("-")[-1].isdigit() else k.split("-")[-2]) not in TABLE_YEARS)

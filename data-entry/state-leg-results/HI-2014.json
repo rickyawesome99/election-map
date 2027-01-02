@@ -1083,7 +1083,20 @@
     "demVotes": 9770,
     "repVotes": 4149,
     "othVotes": 0,
-    "totalVotes": 13919
+    "totalVotes": 13919,
+    "candidates": [
+     {
+      "name": "Gil Coloma Keith-Agaran",
+      "party": "D",
+      "votes": 9770,
+      "winner": true
+     },
+     {
+      "name": "Joe Kamaka",
+      "party": "R",
+      "votes": 4149
+     }
+    ]
    },
    "6": {
     "demVotes": 7210,

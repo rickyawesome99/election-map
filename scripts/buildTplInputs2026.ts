@@ -9,7 +9,7 @@
 //   legislature  each state's corrected chamber margins for 2026 (lib/stateLegResults2026.ts),
 //                the same contested / unopposed / not-up pools the model reads for other years
 //   counties     each county's 2026 Senate, Senate special, governor and summed U.S. House votes
-//                (data-entry/results-2026/), for County TPL; countyHouseIneligible marks a
+//                (the standard's 2026 county rows, lib/standard/countyFiles.ts), for County TPL; countyHouseIneligible marks a
 //                county whose House pieces are all uncontested, same-party or party-mislabelled
 //   housePv      the national U.S. House vote on three bases: every vote, contested seats only,
 //                and every seat contested (the uncontested and same-party seats filled as
@@ -28,6 +28,7 @@ import { districtPresidentialData } from "@/lib/districtPresidentialData";
 import { classifyEligibility } from "@/data/raceEligibility";
 import { chamberMargins2026 } from "@/lib/stateLegResults2026";
 import type { Tpl2026Inputs, Tpl2026Race } from "@/lib/tpl2026Inputs";
+import { results2026CountyFileRows } from "@/lib/standard/countyFiles";
 import { results2026SeatRows } from "@/lib/results2026Seats";
 
 const read = (p: string) => fs.readFileSync(path.join(process.cwd(), p), "utf8");
@@ -111,9 +112,12 @@ const pct = (d: number, r: number, t: number) => (t > 0 ? +(((r - d) / t) * 100)
 // data-entry/national_environment_history.csv (lib/genericBallotPopularVote.ts).
 const housePv = { raw: pct(rawD, rawR, rawT), contested: pct(cD, cR, cT), imputed: pct(iD, iR, iT), offset: +offset.toFixed(2), imputedSeats, seats: house.length };
 
-// County results, for County TPL: the official-results county files (data-entry/results-2026/,
-// `npm run results-2026`), party sums per county. A county the source has no row for (Le Flore
-// OK, St. Joseph IN on 2026-11-25) is simply absent and gets no 2026 row.
+// County results, for County TPL: the standard's 2026 county rows (data/standard/county/2026.parquet, through
+// results2026CountyFileRows: every candidate's count by county, with the county's total), summed by the candidates'
+// own parties (an independent in a party's slot is not that party's here; only the /results swing columns count
+// one so). Since 2027-01-01 the raw data-entry/results-2026/ county files are not read: a county correction accepted
+// into the standard reaches County TPL and the results page. A county with no row (Le Flore OK, St. Joseph IN on
+// 2026-11-25) is simply absent and gets no 2026 row.
 //
 // House: a county's row is the sum of its district pieces, as lib/countyHouseData.ts is for
 // other years, but 2026 has the per-district breakdown, so only districts the state model counts
@@ -124,28 +128,42 @@ const housePv = { raw: pct(rawD, rawR, rawT), contested: pct(cD, cR, cT), impute
 // (`countyHouseIneligible`); the model imputes it like any uncontested county House year.
 //
 // The site's county data still carries Alaska's Valdez-Cordova census area (02261); the 2026
-// files report its two successors, Chugach (02063) and Copper River (02066), which are summed.
+// rows report its two successors, Chugach (02063) and Copper River (02066), which are summed.
 const COUNTY_FIPS_MERGE: Record<string, string> = { "02063": "02261", "02066": "02261" };
 const siteFips = (raw: string | undefined) => { const id = String(raw ?? "").padStart(5, "0"); return COUNTY_FIPS_MERGE[id] ?? id; };
 const validFips = (fips: string) => /^\d{5}$/.test(fips) && fips !== "00000";
 type Votes = [number, number, number];
 const addVotes = (a: Votes | undefined, d: number, r: number, t: number): Votes => [(a?.[0] ?? 0) + d, (a?.[1] ?? 0) + r, (a?.[2] ?? 0) + t];
+const countyFile = results2026CountyFileRows();
+/** Party sums per race and county (the county's total taken once per race), in the file's county code. */
+function partySums(pick: (r: Record<string, string>) => boolean): Map<string, { race: Record<string, string>; fips: string; votes: Votes }> {
+  const out = new Map<string, { race: Record<string, string>; fips: string; votes: Votes }>();
+  for (const r of countyFile) {
+    if (!pick(r)) continue;
+    const k = `${r.race_id}|${r.county_fips}`;
+    const e = out.get(k) ?? { race: r, fips: r.county_fips, votes: [0, 0, num(r.county_total)] as Votes };
+    const v = num(r.votes);
+    e.votes = [e.votes[0] + (r.party_simple === "D" ? v : 0), e.votes[1] + (r.party_simple === "R" ? v : 0), e.votes[2]];
+    out.set(k, e);
+  }
+  return out;
+}
 const counties: Tpl2026Inputs["counties"] = {};
-for (const [key, file] of [["S", "county_senate_results_2026.csv"], ["SS", "county_senate_special_results_2026.csv"], ["G", "county_governor_results_2026.csv"]] as const) {
-  for (const r of parseCsv(read(`data-entry/results-2026/${file}`))) {
-    const fips = siteFips(r.county_id), total = num(r.total_2026);
+for (const [key, pick] of [["S", (r: Record<string, string>) => r.office === "senate" && r.special !== "1"], ["SS", (r: Record<string, string>) => r.office === "senate" && r.special === "1"], ["G", (r: Record<string, string>) => r.office === "governor"]] as const) {
+  for (const { fips: raw, votes } of partySums(pick).values()) {
+    const fips = siteFips(raw), total = votes[2];
     if (!validFips(fips) || total <= 0) continue;
-    (counties[fips] ??= {})[key] = addVotes(counties[fips][key], num(r.dem_2026), num(r.gop_2026), total);
+    (counties[fips] ??= {})[key] = addVotes(counties[fips][key], votes[0], votes[1], total);
   }
 }
 // A slot candidate who is not of the slot's party but whom the state model still counts there
 // (CA-06: Kevin Kiley, on the ballot with no party, is its Republican) has no votes in the party
-// sums. Those districts take the two slot candidates' own county votes from counties.csv.
+// sums. Those districts take the two slot candidates' own county votes.
 const surname = (n: string) => n.toLowerCase().replace(/[^a-z ]/g, "").trim().split(/\s+/).filter((w) => !/^(jr|sr|ii|iii|iv)$/.test(w)).pop() ?? "";
 const slotRaces = new Map(races.filter((r) => r.office === "H" && r.eligibility === "eligible" && (r.demParty || r.repParty)).map((r) => [`${r.abbr}|${parseInt(r.id.slice(2), 10) || 1}`, r]));
 const slotVotes = new Map<string, Votes>(); // "ST|district|fips" → [dem slot, rep slot, total]
 if (slotRaces.size > 0) {
-  for (const r of parseCsv(read("data-entry/results-2026/counties.csv"))) {
+  for (const r of countyFile) {
     if (r.office !== "house") continue;
     const key = `${r.state}|${parseInt(r.seat, 10) || 1}`, race = slotRaces.get(key);
     if (!race) continue;
@@ -156,13 +174,13 @@ if (slotRaces.size > 0) {
 }
 const houseClass = new Map(races.filter((r) => r.office === "H").map((r) => [`${r.abbr}|${parseInt(r.id.slice(2), 10) || 1}`, r.eligibility]));
 const housePieces = new Map<string, { eligible?: Votes; all?: Votes; top: { votes: number; cls: Tpl2026Race["eligibility"] } }>();
-for (const r of parseCsv(read("data-entry/results-2026/house_district_county_results_2026.csv"))) {
-  const fips = siteFips(r.county_fips), total = num(r.total);
-  const cls = houseClass.get(`${r.state}|${parseInt(r.district, 10) || 1}`);
+for (const { race: r, fips: raw, votes } of partySums((x) => x.office === "house").values()) {
+  const fips = siteFips(raw), total = votes[2];
+  const cls = houseClass.get(`${r.state}|${parseInt(r.seat, 10) || 1}`);
   if (!validFips(fips) || total <= 0 || !cls) continue;
   const c = housePieces.get(fips) ?? { top: { votes: 0, cls } };
-  const slot = slotVotes.get(`${r.state}|${parseInt(r.district, 10) || 1}|${fips}`);
-  const [dem, gop] = slot ?? [num(r.dem), num(r.gop)];
+  const slot = slotVotes.get(`${r.state}|${parseInt(r.seat, 10) || 1}|${fips}`);
+  const [dem, gop] = slot ?? [votes[0], votes[1]];
   c.all = addVotes(c.all, dem, gop, total);
   if (cls === "eligible") c.eligible = addVotes(c.eligible, dem, gop, total);
   else if (total > c.top.votes) c.top = { votes: total, cls };

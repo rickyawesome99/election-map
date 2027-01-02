@@ -2356,7 +2356,20 @@
     "demVotes": 17305,
     "repVotes": 14398,
     "othVotes": 0,
-    "totalVotes": 31703
+    "totalVotes": 31703,
+    "candidates": [
+     {
+      "name": "Rita Hart",
+      "party": "D",
+      "votes": 17305,
+      "winner": true
+     },
+     {
+      "name": "Andrew Naeve",
+      "party": "R",
+      "votes": 14398
+     }
+    ]
    },
    "50": {
     "demVotes": 20808,
